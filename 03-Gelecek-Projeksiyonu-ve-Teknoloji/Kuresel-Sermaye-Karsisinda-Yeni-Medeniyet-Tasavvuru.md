@@ -77,4 +77,4 @@ Ancak bu diriliş yalnızca kürsülerden konuşularak gerçekleşmez. 21. yüzy
 
 ---
 
-[← Önceki: Yapay Zeka ve Meta-Mühendislik Ahlakı](Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) | [Ana Sayfa](../README.md)
+[← Önceki: Yapay Zeka ve Meta-Mühendislik Ahlakı](Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) | [Ana Sayfa](../README.md) | [Sonraki: İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası →](Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)

@@ -35,6 +35,7 @@ Geçmişi konuşmak sadece bir nostalji değil, geleceği kurmak için bir tramp
 *   **Epistemolojik Bağımsızlık:** Batı'nın algoritmalarına ve veri setlerine mahkum olmadan, kendi ahlaki ve felsefi kodlarımızla (Meta-Engineering) yapay zeka mimarileri tasarlamak.
 *   **Kızılelma'dan Siber-Uzaya:** Kızılelma artık coğrafi bir sınır değil; uzay araştırmalarında, kuantum bilgisayarlarda ve siber vatanda söz sahibi olma, teknolojik altyapıyı "İnsanlığın hayrına" (Hâdimü'l-Haremeyn şuuruyla) yönetme mefkuresidir.
 *   **Teoman Duralı'nın "Küresel Sermaye Diktatörlüğü" Eleştirisi:** İnsanlığı biyolojik ve zihinsel olarak köleleştiren teknolojik-kapitalist sisteme karşı, Anadolu İrfanı'nın merhamet ve adalet odaklı yeni bir bilim felsefesi önermesi.
+*   **İttihad-ı İslâm ve Altın Çağ Haritası (2030–2080):** Kılıç ve istibdadın değil, Meşveret/Şûra ve *Şahs-ı Manevî*nin esas alındığı; Müsbet Milliyetçilik (Türk dünyası mavi zırhı) ile din kardeşliğinin (yeşil ruh) bütünleştiği federatif İslam Cumhuriyetleri ve küresel barış vizyonu.
 
 ## 📂 Proje Klasör Yapısı (Modüller)
 
@@ -51,7 +52,8 @@ Geçmişi konuşmak sadece bir nostalji değil, geleceği kurmak için bir tramp
 ├── 03-Gelecek-Projeksiyonu-ve-Teknoloji/
 │   ├── Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md
 │   ├── Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md
-│   └── Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md
+│   ├── Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md
+│   └── Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md
 ├── assets/
 │   └── banner.jpg
 └── README.md
@@ -74,6 +76,7 @@ Geçmişi konuşmak sadece bir nostalji değil, geleceği kurmak için bir tramp
 8. [Dijital Çağda Kızılelma ve Akıncı Ruhu](03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md)
 9. [Yapay Zeka ve Meta-Mühendislik Ahlakı](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md)
 10. [Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru](03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md)
+11. [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)](03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)
 
 ## ⚔️ Sonuç: Neyi Amaçlıyoruz?
 
