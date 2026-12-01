@@ -1,66 +1,88 @@
-[← Ana Sayfa](../README.md)
+[← Ana Sayfa](../README.md) | [Modül 3 Dizini](README.md)
 
 # Yapay Zeka ve Meta-Mühendislik Ahlakı
 
+![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.svg)
+
 > *"Hangi değerlerin verisiyle eğitilirse, makine o değerlerin sözcüsü olur; tarafsız algoritma yoktur, yalnızca görünmez kılınmış niyetler vardır."*
 
-Yapay zeka (AI), büyük dil modelleri ve otonom karar sistemleri yalnızca yazılım mühendisliğinin yeni bir alt dalı değildir; insanlığın bilgi üretme, karar verme ve hakikati yorumlama biçimini doğrudan dönüştüren **epistemolojik bir güç merkezidir**. Bu nedenle 21. yüzyılda medeniyet restorasyonu, yalnızca edebiyat veya tarih tartışmalarıyla sınırlı kalamaz; doğrudan **algoritmaların, veri setlerinin ve model hizalama (alignment) mimarilerinin felsefî temellerine** inmek zorundadır.
+> [!NOTE]
+> **Odak ve Anahtar Kavramlar:** `Epistemolojik Bağımsızlık` • `Algoritmik Oryantalizm` • `Meta-Mühendislik (Meta-Engineering)` • `Hizalama (Alignment)` • `Veri Egemenliği` • `Human-in-the-Loop (İnsan Denetimi)`
+
+Yapay zekâ (AI), büyük dil modelleri (LLM) ve otonom karar sistemleri yalnızca yazılım mühendisliğinin yeni bir alt dalı değildir; insanlığın bilgi üretme, karar verme, hukuku yorumlama ve hakikati anlamlandırma biçimini doğrudan dönüştüren **epistemolojik bir güç merkezidir**. Bu nedenle 21. yüzyılda medeniyet restorasyonu, yalnızca edebiyat veya tarih tartışmalarıyla sınırlı kalamaz; doğrudan **algoritmaların, veri setlerinin ve model hizalama (alignment) mimarilerinin felsefî temellerine** inmek zorundadır.
 
 ---
 
 ## 1. Epistemolojik Bağımsızlık ve "Algoritmik Oryantalizm"
 
-Tanzimat döneminde aydının zihnini esir alan yabancılaşma, bugün **epistemolojik bağımlılık** biçiminde yeniden ortaya çıkmaktadır. Küresel teknoloji tekellerinin eğittiği modeller, tarafsız ve "saf matematiksel" araçlar değildir. Her büyük model:
+Tanzimat döneminde aydının zihnini esir alan yabancılaşma, bugün **epistemolojik bağımlılık** biçiminde yeniden ortaya çıkmaktadır. Küresel teknoloji tekellerinin eğittiği temel modeller (foundation models), tarafsız ve "saf matematiksel" aynalar değildir. Her büyük model şu üç görünmez katmanı taşır:
 
-* Hangi kaynakların güvenilir sayıldığına karar veren bir **veri seçme politikası**,
-* Neyin "zararlı", "doğru" veya "kabul edilebilir" olduğunu belirleyen bir **hizalama (RLHF / politika) katmanı**,
-* Hangi dillerin, kavramların ve tarih anlatılarının merkeze alındığını belirleyen bir **kültürel ağırlıklandırma** taşır.
+* **Veri Seçim Politikası:** Hangi dillerin, kaynakların ve tarihî anlatıların "yüksek kaliteli bilgi" sayıldığına karar veren derleme filtresi.
+* **Hizalama ve Politika Katmanı (RLHF / RLAIF):** Neyin "zararlı", "doğru", "hassas" veya "kabul edilebilir" olduğunu belirleyen normatif ödül sistemi.
+* **Kültürel ve Kavramsal Ağırlıklandırma:** Kavramların hangi medeniyet bağlamından tanımlandığını belirleyen anlamsal uzay düzeni.
 
-Kendi diliyle, kendi kavram dünyasıyla ve kendi tarih hafızasıyla veri setleri oluşturmayan toplumlar, farkında olmadan **algoritmik oryantalizm** ve **dijital müstağriplik** tuzağına düşer. Genç bir araştırmacı bir medeniyet kavramını dış merkezli bir modele sorduğunda, aslında o modelin politika katmanına gömülü Batı merkezli önkabullerin özetini okur.
+Kendi diliyle, kendi kavram sözlüğüyle ve kendi tarih hafızasıyla yüksek kaliteli veri setleri üretmeyen toplumlar, farkında olmadan **algoritmik oryantalizm** ve **dijital müstağriplik** tuzağına düşer. Genç bir araştırmacı bir medeniyet kavramını dış merkezli bir modele sorduğunda, aslında o modelin politika katmanına gömülü tek merkezli kabullerin özetini okur.
+
+---
 
 ## 2. Meta-Mühendislik (Meta-Engineering) Nedir?
 
-Klasik mühendislik *"bu sistem en hızlı, en ucuz ve en verimli nasıl çalışır?"* sorusuna odaklanır. **Meta-Mühendislik** ise bu sorunun bir üst katmanına çıkar ve şunu sorar:
+Klasik mühendislik *"bu sistem en hızlı, en ölçeklenebilir ve en düşük maliyetle nasıl çalışır?"* sorusuna odaklanır. **Meta-Mühendislik** ise bu teknik sorunun bir üst katmanına çıkar ve şu kurucu soruyu sorar:
 
-> *"Kurduğumuz bu teknik sistem hangi insan tasavvuruna dayanıyor, hangi değerleri ödüllendiriyor ve uzun vadede toplumun ahlakını nasıl dönüştürüyor?"*
+> *"İnşa ettiğimiz bu teknik sistem hangi insan tasavvuruna dayanıyor, hangi davranışları ve değerleri ödüllendiriyor, uzun vadede toplumun ahlakını ve iradesini nasıl dönüştürüyor?"*
 
-Meta-Mühendislik; yazılım mimarisi, veri mühendisliği ve yapay zeka geliştirme süreçlerini **ahlak felsefesi, kültür sosyolojisi ve hikmet bilinciyle** bilinçli biçimde birleştirme disiplinidir.
+Meta-Mühendislik; yazılım mimarisi, veri mühendisliği ve yapay zekâ geliştirme süreçlerini **ahlak felsefesi, kültür psikolojisi ve hikmet bilinciyle** tasarım aşamasında bütünleştirme disiplinidir:
 
 ```mermaid
 flowchart TD
     A["Katman 1: Ontoloji ve Hikmet Zemini (İnsan Onuru, Adalet, Emanet)"] --> B["Katman 2: Epistemoloji ve Veri Egemenliği (Türkçe ve Medeniyet Külliyatı)"]
     B --> C["Katman 3: Model Mimarisi ve Hizalama (Yerli Etik İlkeler ve Şeffaflık)"]
-    C --> D["Katman 4: Uygulama ve Altyapı (Sağlık, Hukuk, Eğitim, Savunma)"]
-    D --> E["Denetim ve Vicdan Geri Beslemesi (İsyan Ahlakı ve Mesuliyet)"]
+    C --> D["Katman 4: Uygulama ve Kritik Altyapı (Sağlık, Hukuk, Eğitim, Savunma)"]
+    D --> E["Sürekli Denetim ve Vicdan Geri Beslemesi (İsyan Ahlakı ve Mesuliyet)"]
     E -->|"Sürekli Islah"| A
 ```
 
-## 3. Anadolu İrfanının Yapay Zeka Hizalama (Alignment) İlkeleri
+---
 
-Küresel yapay zeka etik bildirgeleri çoğunlukla soyut faydacı (utilitarian) veya piyasa merkezli kurallara dayanır. Oysa Anadolu İrfanı ve İslam ahlak geleneği, yapay zeka sistemlerinin tasarımı ve hizalanması için çok daha köklü dört temel ilke sunar:
+## 3. Anadolu İrfanının 4 Yapay Zekâ Hizalama (Alignment) İlkesi
+
+Küresel yapay zekâ etik bildirgeleri çoğunlukla soyut faydacı (utilitarian) hesaplara veya şirketlerin hukukî sorumluluktan kaçınma metinlerine dayanır. Oysa Anadolu İrfanı ve İslam ahlak geleneği, yapay zekâ sistemlerinin tasarımı ve hizalanması için çok daha köklü dört mimari ilke sunar:
 
 | Anadolu İrfanı İlkesi | Teknik ve Mimari Karşılığı | Önlediği Risk |
 | :--- | :--- | :--- |
-| **Adalet (Hakkaniyet)** | Eğitim verisinde temsil dengesi, önyargı (*bias*) denetimi | Azınlık veya yerel kültürlerin görünmez kılınması |
-| **Merhamet** | İnsanı incitmeyen, kırılgan grupları ve çocukları koruyan karar sınırları | Soğuk, mekanik ve insan dışı otomatik yaptırımlar |
-| **Emanet ve Mahremiyet** | Veri minimizasyonu, yerel barındırma, rızaya dayalı kullanım | Gözetim kapitalizmi ve kişisel mahremiyetin istismarı |
-| **İnsan Onuru (*Eşref-i Mahlukat*)** | Nihai karar ve ahlaki sorumluluğun insanda kalması (*human-in-the-loop*) | Sorumluluğun anonim algoritmalara devredilmesi |
+| **Adalet (Hakkaniyet)** | Eğitim verisinde temsil dengesi, sistematik önyargı (*bias*) denetimi, adil erişim | Yerel kültürlerin, dillerin veya dezavantajlı grupların ezilmesi |
+| **Merhamet** | İnsanı incitmeyen, çocukları ve kırılgan grupları koruyan güvenlik sınırları | Soğuk, mekanik ve insan dışı otomatik yaptırımlar |
+| **Emanet ve Mahremiyet** | Veri minimizasyonu, yerel/egemen barındırma, açık rıza ve şifreli saklama | Gözetim kapitalizmi ve kişisel mahremiyetin ticarileşmesi |
+| **İnsan Onuru (*Eşref-i Mahlukat*)** | Nihai karar ve ahlakî sorumluluğun insanda kalması (*human-in-the-loop*) | Mesuliyetin anonim "kara kutu" algoritmalara devredilmesi |
 
-Bu ilkeler sonradan eklenen bir "etik süs" değil, sistemin daha tasarım aşamasında veri şemasına ve ödül fonksiyonlarına işlenen **kurucu mimari kurallardır**.
+Bu ilkeler ürün bittikten sonra üzerine yapıştırılan bir "etik yama" değil; daha veri şeması ve ödül fonksiyonu yazılırken sisteme işlenen **kurucu tasarım kuralları**dır.
 
-## 4. Açık Kaynak, Yerli Külliyat ve Türkçe Bilgi Mühendisliği
+---
 
-Epistemolojik bağımsızlık, dünyaya kapanmak değil; küresel açık kaynak birikimini kullanarak **kendi merkezini inşa etmektir**. Bunun pratik yolları şunlardır:
+## 4. Somut Uygulama ve Mühendislik Kontrol Listesi
 
-1. **Külliyat Dijitalleştirme ve Temiz Veri:** Türk-İslam düşüncesinin klasiklerinden Cumhuriyet dönemi fikir eserlerine kadar geniş bir arşivin yüksek doğruluklu, bağlamı korunmuş Türkçe veri setlerine dönüştürülmesi.
-2. **Kavram Hassasiyeti:** *İrfan, hars, adalet, emanet, kul hakkı, vakıf* gibi medeniyet kavramlarının başka dillerdeki sığ karşılıklarıyla ezilmeden anlam uzaylarında doğru temsil edilmesi.
-3. **Denetlenebilir Yerli Modeller:** Kritik kamu kararlarında (adalet, sağlık, eğitim, finans) kara kutu dış servislere bağımlı kalmadan, açıklanabilir ve yerli denetime açık modellerin kullanılması.
+Meta-Mühendislik yaklaşımını teoriden mühendislik pratiğine indirmek için yerli yapay zekâ projelerinde şu dört somut kriter uygulanmalıdır:
+
+1. **Türkçe Morfoloji ve Kavram Hassasiyeti:** Eklemeli dil yapısına uygun tokenizasyon ve *irfan, hars, adalet, emanet, kul hakkı, vakıf* gibi kavramların sığ İngilizce karşılıklarıyla ezilmeden anlamsal olarak doğru temsili.
+2. **Veri Egemenliği ve Temiz Külliyat:** Klasik Türk-İslam eserlerinden Cumhuriyet dönemi fikir metinlerine kadar geniş bir arşivin yüksek doğruluklu, bağlamı korunmuş açık/egemen veri setlerine dönüştürülmesi.
+3. **Açıklanabilir Kamu Yapay Zekâsı (Explainable AI):** Adalet, sağlık, kredi veya eğitim yönlendirmesi gibi kritik kamu kararlarında gerekçesini gösterebilen, denetlenebilir ve yerli modellerin kullanılması.
+4. **Zorunlu İnsan Denetimi (Human-in-the-Loop):** İnsanın hayatını, özgürlüğünü veya onurunu doğrudan etkileyen hiçbir süreçte tam otonom ve itiraza kapalı karar döngüsüne izin verilmemesi.
+
+---
 
 ## 5. 21. Yüzyıl Çıkarımı: Kodu Ahlakla Mühürlemek
 
-Tanzimat'ta tekniği alıp ruhu koruyamayan kriz, bugün yapay zeka çağında çok daha hızlı ve derin bir biçimde önümüzdedir. Eğer kendi **Meta-Mühendislik** çerçevesini kuramazsak, en iyi mühendislerimiz bile yalnızca küresel devlerin değer yargılarını tercüme eden uygulayıcılar olarak kalır.
+Tanzimat'ta tekniği alıp ruhu koruyamayan kriz, bugün yapay zekâ çağında çok daha hızlı ve derin bir biçimde önümüzdedir. Eğer kendi **Meta-Mühendislik** çerçevemizi kuramazsak, en parlak mühendislerimiz bile yalnızca küresel devlerin değer yargılarını tercüme eden uygulayıcılar olarak kalır.
 
-Gerçek hedef; **hem en ileri yapay zeka mimarilerini kuran hem de bu mimarilerin içine Anadolu İrfanı'nın adalet, merhamet ve hikmet kodlarını yerleştiren** öncü bir mühendislik okulunu hayata geçirmektir.
+Gerçek hedef; **hem en ileri yapay zekâ mimarilerini kuran hem de bu mimarilerin içine Anadolu İrfanı'nın adalet, merhamet ve hikmet kodlarını yerleştiren** öncü bir mühendislik okulunu hayata geçirmektir.
+
+---
+
+## 💡 Okuma ve Tartışma Soruları
+
+1. "Algoritmik oryantalizm" kavramını büyük dil modellerinin eğitim verisi ve hizalama (RLHF) politikaları üzerinden nasıl örneklendirebilirsiniz?
+2. *Emanet* ve *İnsan Onuru* ilkeleri, günümüzde kişisel verilerin toplanması ve büyük modellerin eğitilmesi süreçlerinde ne tür teknik mimari değişiklikler gerektirir?
+3. Kamu hizmetlerinde (sağlık, hukuk, eğitim) kullanılacak yerli bir yapay zekâ sisteminde *human-in-the-loop* sınırı tam olarak nereye çizilmelidir?
 
 ---
 
@@ -72,4 +94,4 @@ Gerçek hedef; **hem en ileri yapay zeka mimarilerini kuran hem de bu mimarileri
 
 ---
 
-[← Önceki: Dijital Çağda Kızılelma ve Akıncı Ruhu](Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) | [Ana Sayfa](../README.md) | [Sonraki: Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru →](Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md)
+[← Önceki: Dijital Çağda Kızılelma ve Akıncı Ruhu](Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) | [Modül 3 Dizini](README.md) | [Sonraki: Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru →](Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md)

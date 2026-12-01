@@ -1,0 +1,56 @@
+[← Ana Sayfa](../README.md) | [Modül 2: Anadolu Sentezi →](../02-Anadolu-Sentezi-ve-Restorasyon/README.md)
+
+# Modül 01 — İki Yüz Yıllık Fay Kırığı ve Kriz
+
+![Modül 01: İki Yüz Yıllık Fay Kırığı](../assets/modul-01-fay-hatti.jpg)
+
+> **Modülün Ana Sorusu:** *"Osmanlı'nın son dönemi ile Cumhuriyet'in ilk yıllarında devleti ve toplumu kurtarma arayışı, neden aydın ile halk arasında ontolojik bir fay kırığına dönüştü ve bu krizin ilk direniş hatları nasıl kuruldu?"*
+
+---
+
+## 🎯 Modül Özeti ve Amacı
+
+1839 Tanzimat Fermanı sonrasında yaşanan siyasal ve askerî sarsıntılar, yalnızca idari bir reform meselesi değildi; bir medeniyetin kendini yeniden tanımlama kriziydi. Eski kurumların (medrese, örfî-şer'î hukuk, esnaf teşkilatı) yanına onları dönüştürmeden ithal kurumların (mektep, seküler bürokrasi) yerleştirilmesi, toplum içinde birbirinin dilini konuşamayan **iki ayrı zihniyet dünyası** doğurdu.
+
+Bu modül, iki yüz yıllık bu krizi üç temel evre üzerinden çözümler:
+1. **Teşhis:** Yabancılaşma ve *müstağrip* aydın tipolojisinin doğuşu (Cemil Meriç, Tanpınar, Şerif Mardin, Ahmet Cevdet Paşa).
+2. **İlk Sistem Arayışı ve Sınırı:** Millî kültürü (*Hars*) koruyup Batı tekniğini (*Medeniyet*) almayı deneyen ancak pozitivizme takılan Ziya Gökalp sosyolojisi.
+3. **Ontolojik Savunma:** Vahiy, tahkiki iman ve ahlakî diriliş zemininden materyalist dalgaya direnen Said Nursi ve Mehmet Akif hattı.
+
+---
+
+## 📚 Okuma Sırası ve Çalışmalar
+
+| Sıra | Çalışma | Ana Odak ve Kilit İsimler | Hedef |
+| :---: | :--- | :--- | :--- |
+| **01** | [Tanzimat Aydını ve Yabancılaşma Sendromu](Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md) | *Mektep–medrese* yarılması, *müstağrip* aydın, Mecelle vs. taklitçilik (Cemil Meriç, Tanpınar, Cevdet Paşa) | Krizin kökenini ve aydın–halk kopuşunu anlamak |
+| **02** | [Gökalp Sosyolojisi ve Pozitivizm Çıkmazı](Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md) | *Hars–Medeniyet*, Durkheimcı sosyolojizm açmazı, *serbest vs. mecburi kültür değişmesi* (Gökalp, Mümtaz Turhan) | Teknik ile kültürün sınırlarını ve sosyolojik eksiği görmek |
+| **03** | [Nursi-Akif Hattı: Materyalizme Karşı Direniş](Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md) | *Felsefe-i tabiiye* eleştirisi, *Medresetüzzehra*, *Hutbe-i Şamiye*, *Asım'ın Nesli* (Said Nursi, Mehmet Akif) | Vahiy, akıl ve çalışma ahlakıyla manevî direnci kavramak |
+
+---
+
+## 🗺️ Krizden Direnişe: Modül 1 Kavramsal Şeması
+
+```mermaid
+flowchart LR
+    A["1839 Tanzimat Şoku"] --> B["Mektep - Medrese İkiliği"]
+    B --> C["Müstağrip Aydın ve Özgüven Erozyonu"]
+    A --> D["Yerli Islahat Arayışları"]
+    D --> E["Gökalp: Hars ve Medeniyet Ayrımı"]
+    E -->|"Pozitivist Sınır"| F["Dinin Sosyolojik Harca İndirgenmesi"]
+    D --> G["Nursi - Akif Hattı"]
+    G --> H["Tahkiki İman + Fen-Din İmtizacı + Asım'ın Nesli"]
+    F --> I["Modül 2: Anadolu Sentezi İhtiyacı"]
+    H --> I
+```
+
+---
+
+## 🔗 İleri Bağlantılar
+
+* Bu modülde teşhis edilen krizin Cumhuriyet döneminde nasıl "yerli" sentezlerle onarılmaya çalışıldığını görmek için [Modül 02 — Anadolu Sentezi ve Restorasyon](../02-Anadolu-Sentezi-ve-Restorasyon/README.md) dizinine geçebilirsiniz.
+* Terimlerin ayrıntılı tanımları için [Kavramlar Sözlüğü](../04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) dosyasına başvurabilirsiniz.
+
+---
+
+[← Ana Sayfa](../README.md) | [İlk Çalışma: Tanzimat Aydını ve Yabancılaşma Sendromu →](Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)

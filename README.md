@@ -2,12 +2,31 @@
 
 # Anadolu Mefkuresi ve Medeniyet Restorasyonu
 
+![Modüller](https://img.shields.io/badge/Mod%C3%BCller-4%20Ana%20B%C3%B6l%C3%BCm-0b1c36?style=for-the-badge)
+![Çalışmalar](https://img.shields.io/badge/%C3%87al%C4%B1%C5%9Fmalar-14%20Metin%20%26%20Rehber-0e7490?style=for-the-badge)
+![Görseller](https://img.shields.io/badge/G%C3%B6rseller-5%20%C3%96zel%20Banner-b45309?style=for-the-badge)
+![Dil](https://img.shields.io/badge/Dil-T%C3%BCrk%C3%A7e%20(UTF--8)-047857?style=for-the-badge)
+
 > *"Ben, kökü mazide olan atiyim."* — Yahya Kemal Beyatlı  
 > *"İzm'ler, idrakimize giydirilmiş deli gömlekleridir."* — Cemil Meriç
 
 Bu depo (repository), Türk milletinin Tanzimat'tan bu yana yaşadığı medeniyet ve kimlik krizini anlama, Batı'nın teknolojik üstünlüğü karşısında yitirilen "özgüveni" yeniden inşa etme ve 21. yüzyılın dijital/teknolojik çağında **Anadolu İrfanı** ile şekillenmiş yeni bir medeniyet tasavvuru kurma projesidir.
 
 Amacımız; bu toprağın hiçbir değerini dışlamadan, birbirini tamamlayan fikir devlerimizin (Gökalp'ten Nursi'ye, Akif'ten Topçu'ya) tezlerini sentezleyerek, geleceğin "Akıncı/Siber" ruhuna felsefi bir altyapı sunmaktır.
+
+---
+
+## 🗺️ Fay Hattından Altın Çağa: Proje Mimarisi
+
+```mermaid
+flowchart LR
+    M1["01 — Fay Hattı ve Kriz (Tanzimat, Gökalp, Nursi-Akif)"] --> M2["02 — Anadolu Sentezi (Güngör, Topçu, Arvasi, Kemal Tahir)"]
+    M2 --> M3["03 — Gelecek Projeksiyonu (Dijital Akıncı, Meta-Mühendislik, İttihad-ı İslâm)"]
+    M4["04 — Referans ve Külliyat (Sözlük, Kronoloji, Okuma Rehberi)"] -.->|"Kavramsal ve Tarihsel Destek"| M1
+    M4 -.-> M2
+    M4 -.-> M3
+    M3 --> V["2030-2080 Kâinat Okulu Altın Çağı (Mavi Zırh + Yeşil Ruh)"]
+```
 
 ---
 
@@ -37,46 +56,83 @@ Geçmişi konuşmak sadece bir nostalji değil, geleceği kurmak için bir tramp
 *   **Teoman Duralı'nın "Küresel Sermaye Diktatörlüğü" Eleştirisi:** İnsanlığı biyolojik ve zihinsel olarak köleleştiren teknolojik-kapitalist sisteme karşı, Anadolu İrfanı'nın merhamet ve adalet odaklı yeni bir bilim felsefesi önermesi.
 *   **İttihad-ı İslâm ve Altın Çağ Haritası (2030–2080):** Kılıç ve istibdadın değil, Meşveret/Şûra ve *Şahs-ı Manevî*nin esas alındığı; Müsbet Milliyetçilik (Türk dünyası mavi zırhı) ile din kardeşliğinin (yeşil ruh) bütünleştiği federatif İslam Cumhuriyetleri ve küresel barış vizyonu.
 
-## 📂 Proje Klasör Yapısı (Modüller)
+## 📚 4. Referans ve Külliyat Katmanı
 
-```text
-├── 01-Fay-Hatti-ve-Kriz/
-│   ├── Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md
-│   ├── Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md
-│   └── Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md
-├── 02-Anadolu-Sentezi-ve-Restorasyon/
-│   ├── Erol-Gungor-ve-Kulturel-Psikoloji.md
-│   ├── Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md
-│   ├── Arvasi-ve-Turk-Islam-Ulkusu.md
-│   └── Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md
-├── 03-Gelecek-Projeksiyonu-ve-Teknoloji/
-│   ├── Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md
-│   ├── Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md
-│   ├── Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md
-│   └── Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md
-├── assets/
-│   └── banner.jpg
-└── README.md
-```
+Depo içindeki tüm çalışmaları desteklemek üzere hazırlanmış sistematik başvuru katmanıdır:
 
-## 📚 Modül ve Okuma Dizini
+*   **Kavramlar Sözlüğü:** 38 temel medeniyet, sosyoloji ve teknoloji felsefesi kavramının alfabetik haritası.
+*   **Kronoloji ve Fikir Haritası:** 1839'dan 2030–2080 ufkuna tarihsel kırılmalar ve 14 mütefekkirin karşılaştırmalı sentez matrisi.
+*   **Okuma Yol Haritası:** Bireysel çalışma ve fikir halkaları için 3 seviyeli müfredat ile birincil kaynak kitap listesi.
 
-### 01 — Fay Hattı ve Kriz
+---
+
+## 🖼️ Modül Vitrini ve Okuma Dizini
+
+### 01 — Fay Hattı ve Kriz ([Modül Giriş Sayfası](01-Fay-Hatti-ve-Kriz/README.md))
+![Modül 01: Fay Hattı ve Kriz](assets/modul-01-fay-hatti.jpg)
+
 1. [Tanzimat Aydını ve Yabancılaşma Sendromu](01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)
 2. [Gökalp Sosyolojisi ve Pozitivizm Çıkmazı](01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md)
 3. [Nursi-Akif Hattı: Materyalizme Karşı Direniş](01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md)
 
-### 02 — Anadolu Sentezi ve Restorasyon
+### 02 — Anadolu Sentezi ve Restorasyon ([Modül Giriş Sayfası](02-Anadolu-Sentezi-ve-Restorasyon/README.md))
+![Modül 02: Anadolu Sentezi ve Restorasyon](assets/modul-02-anadolu-sentezi.jpg)
+
 4. [Erol Güngör ve Kültürel Psikoloji](02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md)
 5. [Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı](02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)
 6. [Arvasi ve Türk-İslam Ülküsü](02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md)
 7. [Kemal Tahir: Kerim Devlet ve Yerlilik](02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)
 
-### 03 — Gelecek Projeksiyonu ve Teknoloji
+### 03 — Gelecek Projeksiyonu ve Teknoloji ([Modül Giriş Sayfası](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md))
+![Modül 03: Gelecek Projeksiyonu ve Teknoloji](assets/modul-03-dijital-akinci.svg)
+
 8. [Dijital Çağda Kızılelma ve Akıncı Ruhu](03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md)
 9. [Yapay Zeka ve Meta-Mühendislik Ahlakı](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md)
 10. [Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru](03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md)
 11. [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)](03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)
+
+### 04 — Referans ve Külliyat ([Modül Giriş Sayfası](04-Referans-ve-Kulliyat/README.md))
+![Modül 04: Referans ve Külliyat](assets/kavramlar-ve-kronoloji.svg)
+
+12. [Kavramlar Sözlüğü (38 Temel Kavram)](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md)
+13. [Kronoloji ve Fikir Haritası (1839–2080)](04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md)
+14. [Okuma Yol Haritası ve Müfredat Rehberi](04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md)
+
+---
+
+## 📂 Proje Klasör Yapısı (Modüller)
+
+```text
+├── 01-Fay-Hatti-ve-Kriz/
+│   ├── README.md
+│   ├── Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md
+│   ├── Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md
+│   └── Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md
+├── 02-Anadolu-Sentezi-ve-Restorasyon/
+│   ├── README.md
+│   ├── Erol-Gungor-ve-Kulturel-Psikoloji.md
+│   ├── Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md
+│   ├── Arvasi-ve-Turk-Islam-Ulkusu.md
+│   └── Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md
+├── 03-Gelecek-Projeksiyonu-ve-Teknoloji/
+│   ├── README.md
+│   ├── Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md
+│   ├── Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md
+│   ├── Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md
+│   └── Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md
+├── 04-Referans-ve-Kulliyat/
+│   ├── README.md
+│   ├── Kavramlar-Sozlugu.md
+│   ├── Kronoloji-ve-Fikir-Haritasi.md
+│   └── Okuma-Yol-Haritasi.md
+├── assets/
+│   ├── banner.jpg
+│   ├── modul-01-fay-hatti.jpg
+│   ├── modul-02-anadolu-sentezi.jpg
+│   ├── modul-03-dijital-akinci.svg
+│   └── kavramlar-ve-kronoloji.svg
+└── README.md
+```
 
 ## ⚔️ Sonuç: Neyi Amaçlıyoruz?
 
