@@ -1,3 +1,5 @@
+![Anadolu Mefkuresi ve Medeniyet Restorasyonu](assets/banner.jpg)
+
 # Anadolu Mefkuresi ve Medeniyet Restorasyonu
 
 > *"Ben, kökü mazide olan atiyim."* — Yahya Kemal Beyatlı  
@@ -50,6 +52,8 @@ Geçmişi konuşmak sadece bir nostalji değil, geleceği kurmak için bir tramp
 │   ├── Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md
 │   ├── Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md
 │   └── Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md
+├── assets/
+│   └── banner.jpg
 └── README.md
 ```
 
