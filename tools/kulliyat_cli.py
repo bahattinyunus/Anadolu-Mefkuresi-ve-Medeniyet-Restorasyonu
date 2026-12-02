@@ -319,7 +319,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_search.set_defaults(func=cmd_search)
 
     p_quote = sub.add_parser("quote", help="Alıntılar Antolojisinden bir alıntı getirir.")
-    p_quote.add_argument("--no", type=int, help="Belirli alıntı numarası (1-62).")
+    p_quote.add_argument("--no", type=int, help="Belirli alıntı numarası (1-100).")
     p_quote.add_argument("--tema", type=str, help="Tema başlığına göre filtrele.")
     p_quote.set_defaults(func=cmd_quote)
 

@@ -4,14 +4,14 @@
 
 ![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.jpg)
 
-> *"Ben, kökü mazide olan atiyim."* — Yahya Kemal Beyatlı (*Eğil Dağlar* / Düşünce Çizgisi)  
+> *"Ne harabiyim, ne harabatiyim / Kökü mazide olan atiyim."* — Yahya Kemal Beyatlı  
 > *"Bin atlı akınlarda çocuklar gibi şendik / Bin atlı o gün dev gibi bir orduyu yendik."* — Yahya Kemal Beyatlı (*Akıncı*)  
 > *"Zaman bendedir ve mekân bana emanettir şuurunda bir gençlik!"* — Necip Fazıl Kısakürek (*Gençliğe Hitabe* Çizgisi)
 
 > [!NOTE]
-> **Odak ve Anahtar Kavramlar:** `Kökü Mazide Olan Ati` • `Sovereign Stack (Egemenlik Yığını)` • `Siber Vatan` • `LEO ve Derin Uzay` • `Yarı İletken ve Kuantum` • `Hâdimü'l-Haremeyn Şuuru` • `Akıncı Mühendis`
+> **Odak ve Anahtar Kavramlar:** `Kökü Mazide Olan Ati` • `Sovereign Stack (Egemenlik Yığını)` • `EDA ve Paketleme Egemenliği` • `RISC-V Açık Donanım` • `LEO/MEO ve OISL` • `Siber Caydırıcılık Ahlakı` • `Hâdimü'l-Haremeyn Şuuru`
 
-Tarih boyunca Türk milletinin yürüyüşünü belirleyen en güçlü mefkurelerden biri **Kızılelma** ve onu sahada taşıyan öncü kuvvet olan **Akıncı / Alperen ruhu**dur. Kızılelma, hiçbir zaman kuru bir toprak genişlemesi veya yağma hırsı olmamış; gidildikçe ufku genişleyen bir **adalet, hikmet ve medeniyet kurma ideali**ni temsil etmiştir. 21. yüzyılda bu ideal, fizikî sınırların ötesine geçerek siber vatana, alçak Dünya yörüngelerine (LEO), kuantum bilişime, çip tasarımına ve otonom derin teknoloji mimarilerine taşınmaktadır.
+Tarih boyunca Türk milletinin yürüyüşünü belirleyen en güçlü mefkurelerden biri **Kızılelma** ve onu sahada taşıyan öncü kuvvet olan **Akıncı / Alperen ruhu**dur. Kızılelma, hiçbir zaman kuru bir toprak genişlemesi veya yağma hırsı olmamış; gidildikçe ufku genişleyen bir **adalet, hikmet ve medeniyet kurma ideali**ni temsil etmiştir. 21. yüzyılda bu ideal, fizikî sınırların ötesine geçerek siber vatana, yarı iletken fabrikasyon ve paketleme hatlarına, alçak ve orta Dünya yörüngelerine (LEO/MEO), kuantum kriptografiye ve otonom derin teknoloji mimarilerine taşınmaktadır.
 
 ---
 
@@ -19,9 +19,11 @@ Tarih boyunca Türk milletinin yürüyüşünü belirleyen en güçlü mefkurele
 
 Yahya Kemal Beyatlı'nın *Aziz İstanbul* ve *Eğil Dağlar* eserlerinde işlediği tarih bilinci, geçmişi bir müze vitrini olarak değil, geleceği inşa eden diri bir enerji kaynağı olarak görür. Kökü mazide olmayan bir gelecek savrulmaya mahkûmdur; ancak atiye (geleceğe) yönelmeyen bir mazi de yalnızca nostaljik bir avuntuya dönüşür.
 
-> **Eserden Öz (*Aziz İstanbul* — Yahya Kemal Beyatlı):** Yahya Kemal, İstanbul'un her tepesinde, camisinde ve mahallesinde yüzyılların emeğiyle yoğrulmuş bir millî kimlik ve coğrafya ruhu görür. Ona göre vatan yalnızca üzerinde yürünen toprak değil, tarih, dil, iman ve sanatla yoğrulmuş canlı bir medeniyet şahsiyetidir.
+> **Eserden Öz (*Aziz İstanbul* — Yahya Kemal Beyatlı):** Yahya Kemal, İstanbul'un her tepesinde, camisinde ve mahallesinde yüzyılların emeğiyle yoğrulmuş bir millî kimlik ve coğrafya ruhu görür. Ona göre vatan yalnızca üzerinde yürünen toprak değil; tarih, dil, iman ve sanatla yoğrulmuş canlı bir medeniyet şahsiyetidir.
 
-Necip Fazıl Kısakürek'in *İdeolocya Örgüsü* ve Sezai Karakoç'un *Diriliş Neslinin Amentüsü* metinlerinde de aynı hakikat yankılanır: **Diriliş, eski zamanların kopyasını çıkarmak değil; tarihî öze sadık kalarak çağın en ileri imkânlarıyla yeniden kurucu özne olmaktır.** Osmanlı'nın en parlak dönemlerinde fetih yalnızca kılıçla değil; rasathane, hendesehane, mimarlık, denizcilik haritaları (Piri Reis) ve döneminin en ileri mühendislik teknolojisiyle desteklenmişti.
+> **Eserden Öz (*Diriliş Neslinin Amentüsü* — Sezai Karakoç):** Diriliş nesli, geçmişin şeklî kopyasını çıkarmaya çalışmaz; tarihî öze sadık kalarak uzun soluklu bir sabır, yüksek ahlak ve çağın en ileri ilim ve tekniğiyle yeniden kurucu özne olur.
+
+Osmanlı'nın en parlak dönemlerinde fetih yalnızca kılıçla değil; rasathane, hendesehane, mimarlık, denizcilik haritaları (Piri Reis) ve döneminin en ileri mühendislik teknolojisiyle desteklenmişti. Bugünün akıncısı; yalnızca hazır bulut API'lerini ve ithal donanımları çalıştıran bir uygulayıcı değil, silisyum katmanından yörünge ağlarına kadar **egemenlik yığınını (sovereign stack)** kurabilen **Akıncı Mühendis**tir.
 
 ---
 
@@ -31,40 +33,78 @@ Eski çağlarda akıncılar serhat boylarında keşif yapar, medeniyetin ve güv
 
 | Geleneksel Akıncı Alanı | 21. Yüzyıl Derin Teknoloji Karşılığı | Stratejik ve Medeniyet Hedefi |
 | :--- | :--- | :--- |
-| **Serhat ve Keşif Kolları** | Siber Vatan, Sıfır Güven (Zero-Trust) ve Millî Kriptografi | Kritik enerji, finans, sağlık ve kamu altyapısını korumak |
-| **Göklerin Gözlemi / Rasathane** | LEO Uydu Takımadaları, Uzay Lojistiği ve Derin Uzay | Yörüngede bağımsız haberleşme, gözlem ve konumlama |
-| **Demir ve Çelik İşçiliği** | Yarı İletkenler, Yerli Çip Tasarımı (ASIC/RISC-V) ve Fotonik | Donanım katmanında dışa bağımlılığı ve arka kapı riskini kırmak |
+| **Serhat ve Keşif Kolları** | Siber Vatan, Sıfır Güven (Zero-Trust) ve Kuantum Sonrası Kriptografi (PQC) | Kritik enerji, finans, sağlık ve kamu altyapısını korumak |
+| **Göklerin Gözlemi / Rasathane** | LEO/MEO Uydu Takımadaları, OISL Optik Haberleşme ve PNT | Yörüngede bağımsız haberleşme, gözlem ve konumlama |
+| **Demir ve Çelik İşçiliği** | Yarı İletkenler, Yerli Çip Tasarımı (RISC-V/ASIC), EDA ve İleri Paketleme | Donanım katmanında dışa bağımlılığı ve arka kapı riskini kırmak |
 | **Hesap ve Hendese Ocakları** | Kuantum Bilişim, Kuantum Anahtar Dağıtımı (QKD) ve Temel Bilimler | Takip eden değil, standart ve algoritma belirleyen merkez olmak |
 | **Savaş ve Savunma Düzeni** | Otonom İHA/SİHA, Sürü Zekâsı ve Akıllı Savunma Ağları | Caydırıcılık, sınır güvenliği ve mazlum coğrafyaları koruma |
 
-Bugünün akıncısı; yalnızca hazır kütüphaneleri çalıştıran bir uygulayıcı değil, donanımdan işletim sistemine, yapay zekâ çekirdeğinden uydu haberleşme protokolüne kadar **egemenlik yığınını (sovereign stack)** kurabilen **Akıncı Mühendis**tir.
+---
+
+## 3. Yarı İletken Tedarik Zinciri Egemenliği: Tasarımdan Paketlemeye
+
+Modern dijital egemenliğin en sert fizikî darboğazı silisyumdur. Bir ülkenin güçlü yazılım geliştiricilere sahip olması, üzerinde çalıştığı işlemcinin tasarım araçları, üretim tesisleri ve paketleme hatları dış denetim altındaysa gerçek bir bağımsızlık sağlamaz.
+
+```mermaid
+flowchart LR
+    A["1. EDA Yazılımları ve PDK Erişimi"] --> B["2. Açık Mimari (RISC-V ve Yerli IP)"]
+    B --> C["3. Dökümhane ve Litografi (Foundry / MPW)"]
+    C --> D["4. İleri Paketleme (2.5D/3D Chiplet ve OSAT)"]
+    D --> E["5. Donanımsal Güven Kökü (Root of Trust)"]
+```
+
+### A. Fabless Tasarım, EDA Bağımlılığı ve Paketleme Darboğazı
+Yarı iletken ekosisteminde egemenlik üç kırılgan halkadan oluşur:
+1. **EDA (Electronic Design Automation) ve IP Çekirdekleri Bağımlılığı:** Bugün ileri düğümlerde (node) çip tasarlayan *fabless* (fabrikasız) ekiplerin neredeyse tamamı birkaç küresel EDA tekeline (sentez, yerleştirme-yönlendirme, zamanlama doğrulama yazılımları) ve dökümhanelerin süreç tasarım kitlerine (PDK) bağımlıdır. Jeopolitik bir yaptırımda EDA lisanslarının veya bulut doğrulama erişiminin kesilmesi, bir ülkenin yerel çip tasarım kapasitesini bir gecede felç edebilir. Bu nedenle yerli ve açık kaynaklı EDA araç zincirlerine (ör. açık sentez/yerleştirme ve formal doğrulama araçları) yatırım yapmak stratejik zorunluluktur.
+2. **Dökümhane (Foundry) ve Litografi Gerçekçiliği:** En ileri litografi (EUV) tesisleri on milyarlarca dolarlık sermaye ve küresel kimya/optik tedarik zinciri gerektirir. Ancak egemenlik, ilk günden tek başına 2 nm fabrika kurmakla başlamaz; **savunma, otomotiv, güç elektroniği, IoT ve rad-hard uzay uygulamalarının büyük çoğunluğu 28 nm–180 nm arası olgun düğümlerde ve SiC/GaN bileşik yarı iletkenlerde** çalışır. Bu katmanda ulusal dökümhane kapasitesi ve Çok Projeli Plaka (MPW - *Multi-Project Wafer*) destekleri kurmak ulaşılabilir ve hayati bir ilk eşiktir.
+3. **İleri Paketleme (Advanced Packaging) ve Chiplet Devrimi:** Monolitik çip küçültmenin fizikî ve malî sınırlarına yaklaşıldıkça rekabet **2.5D/3D paketleme, silikon ara katman (interposer), yüksek bant genişlikli bellek (HBM) entegrasyonu ve OSAT (Outsourced Semiconductor Assembly and Test)** katmanına kaymaktadır. Yurt dışında üretilen yongalar dahi yerel güvenli tesislerde test edilip paketlenmediğinde donanım araya girme ve tedarik kesintisi riski sürer.
+
+### B. Açık Kaynak RISC-V Donanım Ekosistemi
+Kapalı komut kümesi mimarileri (x86 veya sıkı lisanslı ARM çekirdekleri), hem yüksek telif maliyetleri hem de denetlenemeyen mikro-kod katmanları nedeniyle stratejik sistemlerde yapısal kör noktalar doğurur. **RISC-V** açık komut kümesi mimarisi, dijital akıncılık için tarihî bir fırsat sunar:
+* **Lisans ve Yaptırım Bağışıklığı:** Çekirdek mimari spesifikasyonu açık standarttır; hiçbir tekil şirketin veya yabancı devletin tek taraflı lisans iptaline açık değildir.
+* **Donanım Arka Kapılarına Karşı Şeffaflık:** RTL (Register-Transfer Level) seviyesinde açık kaynaklı çekirdekler üzerinde **biçimsel doğrulama (formal verification)** ve yan kanal saldırı (side-channel) testleri bizzat millî ekiplerce yapılabilir.
+* **Özelleştirilmiş Millî Hızlandırıcılar:** RISC-V tabanına doğrudan millî kriptografi hızlandırıcıları, *Root of Trust* (güven kökü) modülleri, insansız sistemler için düşük güç tüketimli vektör/yapay zekâ eş-işlemcileri ve radyasyona dayanıklı hata düzeltme (ECC/TMR) katmanları eklenebilir.
 
 ---
 
-## 3. Hâdimü'l-Haremeyn Şuuru: Gücü İnsanlığın Hayrına Yönetmek
+## 4. Uzay Egemenliği: LEO/MEO Takımadaları ve Optik Uydular Arası Bağlantılar (OISL)
 
-Teknolojik üstünlük, arkasında ahlakî bir sorumluluk bulunmadığında insanlık için yeni bir sömürü ve gözetim aracına dönüşür. Küresel teknoloji tekelleri, bugün milyarlarca insanın verisini, dikkatini ve zihnî alışkanlıklarını ticari ve jeopolitik manipülasyon için işlemektedir.
+Yörünge altyapısı olmadan ne savunma haberleşmesi ne hassas tarım ne de deniz ve hava lojistiği güvencededir. Geleneksel jeosenkron (GEO) uydular yüksek irtifada geniş kapsama sağlasa da yüksek gecikme süresine ve tekil hedef olma kırılganlığına sahiptir.
 
-> *"Âlemlere rahmet olarak gönderilen bir dinin müntesipleri, teknolojiyi de zulmün değil adalet ve merhametin aracı kılmakla mükelleftir."* — Medeniyet Ahlakı İlkesi
-
-Anadolu irfanının Kızılelma anlayışı güç ile mesuliyeti birbirinden ayırmaz. Tarihteki **Hâdimü'l-Haremeyn** (kutsal değerlerin ve mazlumların hizmetkârı) ve **Nizam-ı Alem** şuuru, dijital çağda şu ilkeye tercüme edilir:
-* **Siber Güvenlik:** Başkalarının mahremiyetini yağmalamak için değil, hukuku, mahremiyeti ve dijital egemenliği korumak için kurulur.
-* **Otonom Sistemler:** Saldırganlık ve kibir için değil, caydırıcılık, barış ve mazlumu zalime karşı savunma iradesiyle tasarlanır.
-* **Uzay ve Kuantum Araştırmaları:** Küresel bir tekel ve sömürü ağı kurmak için değil, evrensel ilim mirasına yerli ve adil bir katkı sunmak için yürütülür.
+* **Dağıtık LEO ve MEO Dayanıklılığı:** Alçak Dünya Yörüngesi (LEO, ~500–1.200 km) ve Orta Dünya Yörüngesi (MEO) tabanlı çoklu uydu takımadaları, bir uydunun elektronik karıştırma (jamming) veya kinetik/siber saldırıyla devre dışı bırakılması durumunda trafiği saniyeler içinde komşu uydulara aktararak ağın ayakta kalmasını sağlar.
+* **Optik Uydular Arası Bağlantılar (OISL - Optical Inter-Satellite Links):** Geleneksel uydular veriyi her geçişte bir yer istasyonuna indirmek (*bent-pipe*) zorundadır; bu da düşman veya üçüncü ülke toprakları üzerindeki yer istasyonu bağımlılığı ile RF spektrum sıkışıklığı yaratır. **OISL teknolojisi**, uydular arasında serbest uzay lazer haberleşmesi kurarak veriyi yörüngede **ışık hızında doğrudan hedef bölgeye yönlendirir (orbital mesh routing)**:
+  * RF karıştırmaya ve dinlemeye karşı çok dar lazer hüzmesi sayesinde yüksek fiziksel direnç sağlar.
+  * Denizaltı fiber optik kablolarının hasar gördüğü veya kara sınırlarının kesildiği kriz anlarında devletin, finans sisteminin ve afet yönetiminin küresel bağlantısını kesintisiz sürdürür.
+* **Bağımsız PNT (Konumlama, Seyrüsefer ve Zamanlama):** Enerji şebekelerinin senkronizasyonundan sivil havacılığa kadar pek çok altyapı dış uydu konumlama sinyallerine (GPS vb.) muhtaçtır. Yerli atomik saat teknolojileri ve bölgesel/küresel MEO-LEO hibrit PNT sinyalleri, egemenlik yığınının vazgeçilmez tamamlayıcısıdır.
 
 ---
 
-## 4. Akıncı Mühendis Tipolojisi ve Mimari Sentez
+## 5. Hâdimü'l-Haremeyn Şuuru ve Siber Caydırıcılık Ahlakı
+
+Teknolojik üstünlük, arkasında ahlakî bir sorumluluk bulunmadığında insanlık için yeni bir sömürü ve gözetim aracına dönüşür. Anadolu irfanının Kızılelma anlayışı güç ile mesuliyeti birbirinden ayırmaz. Tarihteki **Hâdimü'l-Haremeyn** (kutsal değerlerin, insan onurunun ve mazlumların hizmetkârı) ve **Nizam-ı Alem** şuuru, dijital çağda **saldırgan siber savaş ile meşru siber caydırıcılık** arasındaki keskin ahlakî sınırı çizer:
+
+| Boyut | Saldırgan ve Kaos Üreten Siber Savaş | Hâdimü'l-Haremeyn Temkin ve Siber Caydırıcılık Ahlakı |
+| :--- | :--- | :--- |
+| **Hedef Meşruiyeti** | Sivil hastaneler, içme suyu, sivil bankacılık ve halk altyapılarını felç eden ayrım gözetmeyen taarruzlar | Sivil hayatı ve temel insanî altyapıyı mutlak dokunulmaz (*maslahat* ve *kul hakkı*) sayan yaklaşım |
+| **Zafiyet Politikası** | Sıfır gün (*zero-day*) açıklarını sınırsızca stoklayıp suç şebekelerine ve kaosa zemin hazırlamak | Öncelikle zafiyetleri kapatmayı, millî ve dost sistemleri sağlamlaştırmayı esas alan sorumlu güvenlik |
+| **Operasyonel İlke** | Güç gösterisi, fidye/şantaj, dijital gözetim ve psikolojik toplum manipülasyonu | Sıfır Güven (*Zero-Trust*), aktif savunma, bal küpü (*deception*) ağları ve orantılı meşru caydırıcılık |
+| **İttifak ve Vizyon** | Küresel veri tekeli kurup diğer ülkeleri dijital sömürgeye çevirmek | Kendi siber vatanını korurken mazlum ve kardeş coğrafyalara da siber kalkan desteği sunmak |
+
+> **Medeniyet Ahlakı İlkesi:** Gücü elde etmenin ölçüsü, o gücü nerede **tutmayı ve sınırlandırmayı** bildiğindir. Siber uzayda *Hâdimü'l-Haremeyn* şuuru; düşmanın dahi sivil halkının mahremiyetine ve hastanesine dokunmayan bir vakarı, kendi kritik altyapısına yönelen saldırıları ise kaynağında durdurabilecek caydırıcı bir kudreti aynı anda taşır.
+
+---
+
+## 6. Akıncı Mühendis Tipolojisi ve 2030–2050 Teknik Kilometre Taşı Matrisi
 
 Dijital çağın Akıncı Ruhu dört temel sütun üzerinde yükselir:
 
 ```mermaid
 flowchart TD
     A["Tarih ve Medeniyet Hafızası (Yahya Kemal, Karakoç, Topçu)"] --> D["Akıncı Mühendis Tipolojisi"]
-    B["Derin Teknik Yetkinlik (Matematik, Çip, Kuantum, Siber)"] --> D
-    C["Ahlak ve Sorumluluk (Hâdimü'l-Haremeyn ve Nizam-ı Alem)"] --> D
-    D --> E["Siber Vatan ve Veri Egemenliği"]
-    D --> F["Uzay, Uydu ve Otonom Sistemler"]
+    B["Derin Teknik Yetkinlik (RISC-V, EDA, OISL, Kuantum)"] --> D
+    C["Ahlak ve Temkin (Hâdimü'l-Haremeyn ve Nizam-ı Alem)"] --> D
+    D --> E["Siber Vatan ve Donanım Egemenliği"]
+    D --> F["LEO/MEO Uzay Ağı ve Otonom Sistemler"]
     D --> G["İnsanlığın Hayrına Küresel Standart Üretimi"]
 ```
 
@@ -73,29 +113,38 @@ flowchart TD
 3. **Sabır ve Sebat Ahlakı:** Kısa vadeli popülerlik veya hızlı kazanç yerine, 10–20 yıllık temel bilim ve derin teknoloji projelerinde sebat etme iradesi.
 4. **Şûra ve Takım Ruhu:** Tek başına kahramanlık değil, kurumlaşmış *Şahs-ı Manevî* ve kolektif mühendislik aklı.
 
+### 2030–2050 Teknik Kilometre Taşı Matrisi
+
+| Teknoloji Alanı | 2026–2030 (Yakın Ufuk: Kritik Eşik) | 2031–2040 (Orta Ufuk: Mimari Özerklik) | 2041–2050 (Uzun Ufuk: Standart Belirleyici) |
+| :--- | :--- | :--- | :--- |
+| **Yarı İletken, EDA & RISC-V** | Kritik kamu/savunma için RISC-V tabanlı *Root of Trust* ve 28–65 nm fabless tasarım; ulusal MPW ve SiC/GaN güç elektroniği hatları | Açık kaynak/yerli EDA doğrulama zinciri; güvenli yerli **2.5D/3D chiplet paketleme ve OSAT** merkezleri; otonom sistemler için millî RISC-V AI hızlandırıcılar | Fotonik ara bağlantılı hibrit işlemciler; stratejik bileşenlerde tasarımdan paketlemeye tam denetlenebilir tedarik zinciri |
+| **Uzay, LEO/MEO & OISL** | Bölgesel LEO gözlem ve IoT takımadalarının kurulumu; yerli rad-hard aviyonik ve optik terminal prototipleri | Çoklu yörünge (LEO+MEO) **OISL lazer örgü haberleşme** ağı ve bölgesel PNT (konumlama/zamanlama) bağımsızlığı | Küresel ölçekte kesintisiz optik uzay omurgası ve derin uzay görevleri için otonom yörünge lojistiği |
+| **Siber Vatan & Kriptografi** | Kritik altyapılarda Zero-Trust geçişi; ulusal sertifikasyonlarda Kuantum Sonrası Kriptografi (PQC) standartlarına uyum | Fiber omurgada yaygın **Kuantum Anahtar Dağıtımı (QKD)** ve yapay zekâ destekli otonom tehdit avcılığı | Uydu-yer entegreli QKD ağı ve kardeş coğrafyalar arası ortak siber savunma kalkanı protokolleri |
+| **İnsan Kaynağı & Kurumlar** | Üniversite–sanayi ortak çip/uzay laboratuvarları ve açık donanım konsorsiyumları | *Kâinat Okulu* modelinde temel bilim + mühendislik + hikmet müfredatından yetişen ilk nesil Ar-Ge liderleri | Uluslararası açık standart konsorsiyumlarına yön veren özgün araştırma enstitüleri |
+
 ---
 
-## 5. Karşı Argümanlar ve Cevaplar
+## 7. Karşı Argümanlar ve Cevaplar
 
 * **İtiraz:** *"Açık kaynak ve küresel tedarik zinciri varken çipten uyduya her katmanda egemenlik aramak ekonomik olarak verimsiz değil mi?"*  
-  **Cevap:** Her bileşeni sıfırdan izole biçimde üretmek gerekmez; küresel açık kaynak ve uluslararası iş birliği elbette kullanılır. **Egemenlik yığını (sovereign stack)** kavramının amacı dünyadan kopmak değil, kritik güvenlik, şifreleme, yapay zekâ ve haberleşme katmanlarında tek bir dış gücün "düğmeye basıp sistemi kapatma" (*kill-switch*) şantajına maruz kalmamaktır.
+  **Cevap:** Her bileşeni dünyadan kopuk ve izole biçimde sıfırdan üretmek gerekmez; küresel açık kaynak (özellikle RISC-V ve açık doğrulama araçları) ve dost ülkelerle ortak üretim elbette kullanılır. **Egemenlik yığını (sovereign stack)** kavramının amacı ticarî otarşi değil; kritik güvenlik, kriptografi, yarı iletken paketleme, yapay zekâ ve uydu haberleşme katmanlarında tek bir dış gücün "lisansı veya düğmeyi kapatma" (*kill-switch*) şantajına maruz kalmamaktır.
 
 ---
 
-## 6. 21. Yüzyıl Çıkarımı: Geleceğin Kodlarını Kendi Elimizle Yazmak
+## 8. 21. Yüzyıl Çıkarımı: Geleceğin Kodlarını Kendi Elimizle Yazmak
 
-Eğer siber uzayın protokollerini, yarı iletkenlerin mimarisini, kuantum şifreleme standartlarını ve otonom sistemlerin karar mekanizmalarını biz yazmazsak, başkalarının yazdığı dijital düzenin yalnızca kullanıcısı ve kiracısı olarak kalırız.
+Eğer siber uzayın protokollerini, yarı iletkenlerin mimarisini, yörünge optik ağlarını ve otonom sistemlerin karar mekanizmalarını biz yazmazsak, başkalarının yazdığı dijital düzenin yalnızca kullanıcısı ve kiracısı olarak kalırız.
 
-Bu yüzden **Dijital Çağda Kızılelma**, hem savunmada hem sivil derin teknolojide *"kökü mazide olan ati"*yi kendi ellerimizle kodlama ve insanlığın hizmetine sunma kararlılığıdır.
+Bu yüzden **Dijital Çağda Kızılelma**, hem savunmada hem sivil derin teknolojide *"kökü mazide olan ati"*yi kendi ellerimizle kodlama, gücü *Hâdimü'l-Haremeyn* vakarıyla sınırlandırma ve insanlığın hizmetine sunma kararlılığıdır.
 
 ---
 
 ## 💡 Okuma ve Tartışma Soruları
 
-1. Tarihteki Kızılelma ülküsü ile 21. yüzyıldaki siber vatan, yarı iletken ve uzay egemenliği hedefleri arasında nasıl bir yapısal süreklilik vardır?
-2. *Hâdimü'l-Haremeyn* şuuru, otonom savunma sistemleri ve yapay zekâ tabanlı karar mekanizmaları geliştirirken mühendislere hangi etik sınırları koyar?
-3. "Egemenlik yığını" (sovereign stack) kurma hedefi ile küresel açık kaynak iş birliği arasındaki denge nasıl kurulmalıdır?
-4. Kısa vadeli tüketim ve hızlı başarı kültürünün baskın olduğu bir çağda, derin teknoloji gerektiren uzun soluklu "Akıncı Mühendis" sabrı eğitim sisteminde nasıl kazandırılabilir?
+1. Bir ülke güçlü yazılım mühendislerine sahip olsa bile **EDA yazılımları, PDK erişimi ve ileri paketleme (OSAT)** katmanlarında dışa bağımlıysa egemenlik yığını neden kırılgan kalır?
+2. **RISC-V** açık donanım ekosistemi, yalnızca maliyet avantajı dışında donanım güvenliği ve arka kapıların denetlenmesi açısından nasıl bir stratejik sıçrama sunar?
+3. **Optik Uydular Arası Bağlantılar (OISL)**, denizaltı kablolarına ve yabancı yer istasyonlarına olan bağımlılığı nasıl dönüştürür?
+4. *Hâdimü'l-Haremeyn* temkin ve öz-denetim ahlakı, devletlerin siber uzaydaki caydırıcılık doktrininde "hedef seçimi" ve "sıfır gün zafiyeti yönetimi" konularında hangi kırmızı çizgileri belirler?
 
 ---
 

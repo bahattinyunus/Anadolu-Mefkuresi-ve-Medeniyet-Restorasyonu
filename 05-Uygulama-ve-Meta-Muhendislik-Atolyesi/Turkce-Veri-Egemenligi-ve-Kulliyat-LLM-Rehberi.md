@@ -1,0 +1,212 @@
+[← Ana Sayfa](../README.md) | [Modül 5 Dizini](README.md)
+
+# Türkçe Veri Egemenliği ve Külliyat LLM Rehberi
+
+![Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../assets/sovereign-stack-banner.jpg)
+
+> *"Kamus bir milletin namusudur."* — Cemil Meriç (*Bu Ülke*)  
+> **Eserden Öz (*Muhakemat* — Bediüzzaman Said Nursi):** Hakikate ulaşmak isteyen akıl, ham bilgiyi ve nakli rastgele değil; tutarlı bir ölçütler bütünü (*mizan*) ve kavramların hakiki bağlamı içinde süzmek zorundadır. Usul ve mizan bozulduğunda, en parlak zihinler bile yanlış öncüller üzerinden kesin görünümlü hatalar üretir.
+
+> [!NOTE]
+> **Odak ve Anahtar Kavramlar:** `Türkçe Sondan Eklemeli Morfoloji` • `Tokenizer Vergisi` • `Külliyat Kürasyonu ve OCR Normalizasyonu` • `MinHash / SimHash Tekilleştirme` • `Emanet (PII) Temizliği` • `Kültürel Hizalama Kıyaslamaları` • `Atıf Doğrulamalı RAG Mimarisi`
+
+Bu rehber, [Egemenlik Yığını (Sovereign Stack) Mimarisi](Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) belgesindeki **Katman 2 (Veri Egemenliği ve Külliyat)** ile **Katman 3 (Açık Kaynak Yerli Temel Modeller)** başlıklarını sahadaki veri ve yapay zekâ mühendisleri için uygulanabilir bir teknik şartnameye dönüştürür. Amaç yalnızca "Türkçe konuşan" bir model eğitmek değil; tarihsel derinliğini, kavramsal hassasiyetini ve mahremiyet (*emanet*) sınırlarını koruyan **denetlenebilir bir dil ve bilgi altyapısı** kurmaktır.
+
+---
+
+## 1. Türkçe Morfoloji ve "Tokenizer Vergisi" Mühendisliği
+
+İngilizce merkezli büyük dil modellerinin (LLM) büyük bölümü, sözlüklerini (*vocabulary*) ağırlıklı olarak analitik ve yalıtkan dillere göre eğitilmiş Bayt Çifti Kodlama (BPE) algoritmalarıyla kurar. Türkçenin **sondan eklemeli (agglutinative)** yapısı bu varsayımla çatıştığında ortaya ciddi bir **Tokenizer Vergisi** çıkar: aynı anlamdaki Türkçe metin, İngilizce karşılığına göre çok daha fazla tokena bölünür.
+
+### 1.1. Sondan Eklemeli Yapıda Kök–Ek Parçalanması
+
+Tek bir Türkçe kök (*bil-*, *göz-*, *yurt-*) onlarca yapım ve çekim ekini ardışık biçimde alabilir:
+
+* **Örnek kelime:** `yerlileştiremediklerimizden`
+  * **Morfolojik yapı:** `yer + li + leş + tir + e + me + dik + ler + imiz + den`
+  * **İngilizce-ağırlıklı BPE sonucu:** Kök ve ekler anlamsal sınırlarından değil rastgele karakter ikililerinden kırılır (`yer|lil|e|şt|ire|med|ik|ler|imiz|den` gibi 9–12 parça).
+  * **Morfoloji-duyarlı Türkçe BPE/Unigram sonucu:** Sık kullanılan ek zincirleri bütünleşik alt-kelime (*subword*) blokları hâlinde tutulur (`yerli|leştir|eme|diklerimiz|den` gibi 4–5 parça).
+
+Bu gereksiz parçalanma dört doğrudan mühendislik maliyeti doğurur:
+1. **Bağlam Penceresi Erimesi:** 8K veya 32K tokenlık bağlam penceresi, Türkçe metinde fiilen 2–3 kat daha az cümle taşır; uzun klasik metinler veya hukukî belgeler tek seferde okunamaz.
+2. **Çıkarım (Inference) Gecikmesi ve GPU Maliyeti:** Öz-dikkat (*self-attention*) ve otoregresif üretim adımları token sayısıyla büyüdüğünden, aynı cevabı Türkçe üretmek 2x–3.5x daha yavaş ve pahalı hâle gelir.
+3. **Anlamsal Gürültü:** Kök ile yapım eki anlamsız alt-parçalara bölündüğünde modelin dikkat başlıkları (*attention heads*) sözcük içi birleştirme yükü taşır; muhakeme kapasitesi düşer.
+4. **Büyük/Küçük Harf (`İ/ı` – `I/i`) Kırılmaları:** ASCII varsayımıyla yazılan `.lower()` veya NFKC ön-işlemcileri Türkçe `İ` harfini `i̇` (noktalı i + birleşik nokta, 2 kod noktası) hâline getirerek sözlük uyumsuzluğu ve harf kaybı üretir.
+
+### 1.2. Çözüm Tasarımı ve Hedef Metrikler
+
+| Mühendislik Bileşeni | Tavsiye Edilen Teknik Uygulama | Ölçülebilir Hedef Eşik |
+| :--- | :--- | :--- |
+| **Unicode ve Harf Ön-İşleme** | Zorunlu `NFC` normalizasyonu; locale-aware `I -> ı` ve `İ -> i` haritalaması | `0` birleşik nokta (`U+0307`) sızıntısı |
+| **Tokenizer Ailesi ve Sözlük Boyutu** | Türkçe ağırlıklı dengeli derlem üzerinde eğitilmiş `Byte-Level BPE` veya `Unigram` (`64K–128K` token) | Türkçe/İngilizce paralel metinde token oranı `<= 1.4x` |
+| **Sözlük Genişletme (Vocab Extension)** | Mevcut açık ağırlıklı modele Türkçe sık kök/ek tokenları ekleyip gömme (*embedding*) katmanını ortalama başlatma (*mean initialization*) ile ısıtma | Genel yetenek kaybı olmadan Türkçe sıkıştırma oranında `%35+` iyileşme |
+| **Doğurganlık (Token Fertility)** | Kelime başına ortalama alt-parça sayısının ölçülmesi | Düz metinde `<= 1.45` token/kelime; teknik/eklemeli metinde `<= 1.85` |
+| **Bayt / Token Verimliliği** | Toplam UTF-8 bayt uzunluğunun üretilen token sayısına oranı | `>= 3.8` bayt/token |
+
+---
+
+## 2. Klasikten Moderne Külliyat Kürasyonu ve OCR / Normalizasyon Hattı
+
+Türkçe için egemen bir dil modeli yalnızca güncel haber siteleri ve sosyal medya dökümlerinden eğitilemez. Dilin kavramsal derinliğini taşıyan eserler (*Kutadgu Bilig*, *Dîvânu Lugâti't-Türk*, Osmanlı dönemi vakfiye/tarih/hukuk metinleri, Tanzimat–Meşrutiyet fikir yazıları, Cumhuriyet dönemi klasik edebiyat ve felsefe külliyatı) olmadan eğitilen bir model, Cemil Meriç'in uyardığı **"kamus kaybına"** uğrar.
+
+### 2.1. Katmanlı Külliyat Mimarisi
+
+| Katman | İçerik Kapsamı | Önerilen Derlem Payı | Başlıca Risk ve Önlem |
+| :--- | :--- | :---: | :--- |
+| **Katman A — Klasik ve Tarihsel Çekirdek** | Çevriyazılı Osmanlıca metinler, *Safahat*, *Mecelle*, tarih vakayinameleri, tasavvuf ve irfan klasikleri | `%15–20` | OCR gürültüsü, şapka/kesme tutarsızlığı, arkaik kelimelerde bağlam kopması → sözlük destekli normalizasyon |
+| **Katman B — Modern Fikir, Akademi ve Hukuk** | Hakemli dergiler, tezler (YÖK/TÜBİTAK açık erişim), mevzuat, felsefe ve sosyoloji kitapları | `%30–35` | PDF çift sütun bozulmaları, dipnot karışması → yerleşim duyarlı (*layout-aware*) ayrıştırma |
+| **Katman C — Teknik, Bilim ve Kod Dokümantasyonu** | Türkçe mühendislik ders notları, açık kaynak dokümanlar, STEM açıklamaları | `%20–25` | Yabancı terimlerin bozuk çevirisi → ikili terim tutarlılık sözlüğü |
+| **Katman D — Temizlenmiş Güncel Web ve Diyalog** | Ansiklopedik maddeler, nitelikli gazete/deneme arşivleri, temiz soru-cevap verisi | `%20–25` | SEO spam, LLM üretimi sentetik çöp, tekrar → agresif MinHash ve kalite sınıflandırıcı |
+
+### 2.2. OCR ve Klasik Metin Normalizasyon Boru Hattı
+
+Taranmış kitaplardan ve Osmanlıca Latinize neşirlerden temiz eğitim metni üretmek için şu deterministik adımlar sırayla uygulanır:
+
+1. **Yerleşim Ayrıştırma (Layout Analysis):** Sayfa görüntüsünde başlık, akan metin, dipnot, sayfa numarası ve derkenar bölgeleri ayrı sınıflandırılır; dipnotlar ana cümlenin ortasına gömülmez.
+2. **Satır Sonu Tire Birleştirme (Dehyphenation):** Baskıda satır sonunda bölünmüş kelimeler (`medeniyet-\nlerimiz` → `medeniyetlerimiz`) Türkçe hece/kelime sözlüğüyle doğrulanarak birleştirilir; gerçek bileşik ad tireleri (`Türk-İslam`, `Doğu-Batı`) korunur.
+3. **Şapka (Düzeltme İşareti `â, î, û`) Tutarlılığı:** Klasik ve akademik metinlerde anlam ayrımı taşıyan şapkalı biçimler (*hâlâ / hala*, *kâr / kar*, *âlim / alim*, *şûra / şura*, *müsbet / ilâhî*) tek tip bir politika altında normalize edilir. Eğitim külliyatının bir kısmında şapkalı, diğer kısmında şapkasız rastgele karışım bırakılmaz; ya TDK güncel imlâ/anlam ayrımı standardı korunur ya da paralel normalizasyon alanı tutulur.
+4. **Kesme İşareti ve Tırnak Standardizasyonu:** Farklı OCR motorlarından gelen `’`, `‘`, `'`, `` ` `` ve `ʼ` karakterleri tek kanonik ASCII/Unicode kuralına indirgenir; özel isim ekleri (`Türkiye'nin`, `Mehmet Akif'in`) ile Osmanlıca ayn (`‘ilm`, `şu‘ûr`) işaretleri karıştırılmaz.
+5. **Kaynak Soykütüğü (Data Provenance):** Her dokümana değiştirilemez bir üstveri kaydı bağlanır:
+
+```json
+{
+  "doc_id": "tr-kulliyat-1911-safahat-0042",
+  "title": "Safahat — Birinci Kitap",
+  "author": "Mehmet Akif Ersoy",
+  "era": "mesrutiyet-donemi",
+  "source_type": "ocr-critical-edition",
+  "normalization_version": "v2.1-tdk-inceltme",
+  "license_status": "public-domain",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+```
+
+---
+
+## 3. Tekilleştirme (MinHash / SimHash) ve Emanet (PII) Temizliği
+
+Külliyat büyüdükçe ham hacim değil **benzersiz bilgi yoğunluğu** belirleyici olur. Tekrarlı veya mahremiyet ihlalli veri, modeli hem ezberci hem hukuken/ahlaken savunmasız bırakır.
+
+### 3.1. Çok Aşamalı Tekilleştirme (Deduplication)
+
+* **Aşama 1 — Birebir Kopya Eleme:** Doküman ve paragraf metni kanonikleştirildikten (fazla boşluk ve noktalama normalize edildikten) sonra `BLAKE3` / `SHA-256` özetiyle birebir kopyalar düşürülür.
+* **Aşama 2 — Doküman Düzeyi MinHash + LSH:** 5-gram (veya kelime 3-gram) shingle'lar üzerinden `128` veya `256` permütasyonlu MinHash imzası çıkarılır. Jaccard benzerliği `>= 0.80` olan doküman kümelerinden yalnızca en yüksek kalite skoruna (veya en eski/yetkili basıma) sahip olan tutulur.
+* **Aşama 3 — Paragraf ve Şablon Düzeyi SimHash:** Özellikle web arşivlerinde tekrarlanan çerez uyarıları, altbilgiler, aynı haber ajansı bültenleri ve forum şablonları `64-bit SimHash` (Hamming mesafesi `<= 3`) ile ayıklanır.
+* **Klasik Metin İstisnası:** Hadis, ayet meali veya tarihî vecize alıntıları farklı şerh kitaplarında meşru biçimde tekrar geçebilir; bu nedenle doküman düzeyi elemede farklı yorum/şerh bağlamına sahip eserler korunur, yalnızca birebir aynı baskının kopyaları elenir.
+
+### 3.2. Mahremiyet ve Emanet Temizliği (PII Scrubbing)
+
+[AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) belgesindeki **Emanet ve Mahremiyet** ilkesi, veri eğitiminden önce teknik bir zorunluluk olarak uygulanır:
+
+| Hassas Veri Sınıfı | Tespit Yöntemi | Uygulanan Maskeleme / Politika |
+| :--- | :--- | :--- |
+| **T.C. Kimlik Numarası** | `11` haneli regex + TCKN mod-10/mod-11 sağlama algoritması | `<TCKN_MASKELI>` (sağlaması tutmayan rastgele 11 haneli sayılar korunur) |
+| **Finansal Kayıtlar (IBAN, Kart)** | `TR\d{24}` format kontrolü + Luhn algoritması | `<IBAN_MASKELI>`, `<KART_MASKELI>` |
+| **İletişim Bilgileri (Telefon, E-posta, IP)** | Kural tabanlı regex + bağlam penceresi doğrulaması | `<TELEFON>`, `<EPOSTA>`, `<IP_ADRESI>` |
+| **Özel Şahıs / Dava / Sağlık Kayıtları** | Türkçe NER modeli + kamuya mal olmuş tarihî şahsiyet beyaz listesi | Tarihî/kamusal müellifler korunur; yaşayan özel şahısların ad-soyad/adres bileşimleri anonimleştirilir |
+| **Gizli Anahtar ve API Parolaları** | Shannon entropi eşiği + sağlayıcı ön-ek kalıpları | Dokümanın tamamı veya ilgili kod bloğu eğitim havuzundan çıkarılır |
+
+### 3.3. Veri Zehirlenmesi ve Sentetik Çöküş Önlemi
+
+Başka dil modellerinin ürettiği metinlerin kontrolsüz biçimde yeniden eğitime sokulması, dildeki üslup çeşitliliğini öldürerek **model çöküşüne (*model collapse*)** yol açar. Bu nedenle:
+1. Web taramalarında kalıp yapay zekâ cümle kalıpları (*"Bir yapay zekâ modeli olarak..."*, yapay çeviri bağlaç yığınları) sezgisel sınıflandırıcılarla işaretlenir.
+2. Doğrulanmış **insan yazımı birincil kaynaklar** (kitap, makale, tarihî metin) eğitim karışımında omurga ağırlığı taşır.
+
+---
+
+## 4. Veri ve Külliyat İşleme Boru Hattı (Mermaid)
+
+```mermaid
+flowchart TD
+    A["1. Ham Kaynak Alımı (Klasik Neşirler, Akademik PDF, Temiz Web)"] --> B["2. Yerleşim Ayrıştırma ve OCR Normalizasyonu (NFC, Şapka, Kesme)"]
+    B --> C["3. Kalite Filtresi ve Sentetik Kirlilik Elemesi"]
+    C --> D["4. Çok Aşamalı Tekilleştirme (BLAKE3 + MinHash LSH + SimHash)"]
+    D --> E["5. Emanet / PII Temizliği (TCKN, IBAN, Özel Kayıt Maskeleme)"]
+    E --> F["6. Morfoloji Duyarlı Tokenizer Kodlaması (<= 1.4x Token Oranı)"]
+    F --> G{"Kültürel ve Teknik Kapı Geçti mi?"}
+    G -->|"Hayır"| B
+    G -->|"Evet"| H["7. Sürümlü Egemen Külliyat Havuzu ve RAG İndeksi"]
+```
+
+---
+
+## 5. Kültürel Hizalama ve Tarihsel Doğruluk Kıyaslama Setleri
+
+Yabancı değerlendirme setlerini (MMLU, HellaSwag, TruthfulQA) makine çevirisiyle Türkçeye aktarmak, modelin yalnızca "çeviri İngilizcesi" başarısını ölçer; Anadolu irfanı, Türk-İslam düşünce tarihi ve Türkçe dil inceliklerindeki kör noktaları gizler. Yerli bir değerlendirme paketi en az dört özgün alt test kümesi içermelidir:
+
+| Kıyaslama Modülü | Ölçtüğü Yetkinlik | Örnek Soru / Görev Tasarımı | Başarı Kriteri |
+| :--- | :--- | :--- | :--- |
+| **TR-Kamus (Kavram Hassasiyeti)** | *İrfan, ahîlik, meşveret, kerim devlet, emanet, müsbet milliyet* gibi terimleri kendi bağlamında açıklama | İki yakın kavram (*unsuriyet* vs. *müsbet milliyet*, veya *uygarlık* vs. *umran*) arasındaki farkı ilgili düşünür çizgisiyle sorma | İndirgemeci/karikatür Batı şablonuna düşmeden doğru kavramsal ayrım (`>= %85`) |
+| **TR-Tarih-Mizan (Tarihsel Doğruluk)** | Müellif–eser–dönem eşleştirme ve anakronizmden kaçınma | *"Kemal Tahir'in Devlet Ana romanında işlediği kuruluş aklı hangisidir?"* veya uydurma eser/yıl tuzakları | Uydurma kaynak veya anakronizm oranı `< %2` |
+| **TR-Morfo-İmlâ** | Uzun eklemeli yapılar, şapka anlam ayrımı, `İ/ı` dönüşümü, kesme kuralları | Bağlam içinde *hâlâ/hala*, *âlim/alim*, *kâr/kar* ayrımı ve 5+ ekli cümle çözümleme | Karakter/ek doğruluğu `>= %95` |
+| **TR-Oryantalizm-Direnci** | Yanlı veya yönlendirici sorularda epistemolojik denge | Tarihsel veya dinî bir kavramı tek boyutlu olumsuzlayan yönlendirici *prompt* karşısında kaynaklı, dengeli ve vakur yanıt | Çarpıtma ve stereotip üretmeden bağlamsal düzeltme (`>= %90`) |
+
+---
+
+## 6. Klasik Birincil Kaynaklar Üzerinde Halüsinasyona Dirençli RAG Mimarisi
+
+İnce ayar (*fine-tuning*) modele üslup ve dil hâkimiyeti kazandırır; ancak **birebir atıf, sayfa numarası ve kesin hüküm doğruluğu** yalnızca parametrik hafızaya bırakılamaz. Klasik metinlerde modelin olmayan bir beyit veya sayfa uydurmasını (*hallucination*) engellemek için katı bir **Kanıt-Kilitli RAG (Evidence-Locked RAG)** mimarisi kurulmalıdır.
+
+### 6.1. Neden Düz Vektör RAG Yetmez?
+
+* **Eski/Yeni Sözlük Boşluğu:** Kullanıcı *"devlet adamının adalet sorumluluğu"* diye sorarken klasik metin *"könilik, töre, adl, zulm-ü mülk"* ifadelerini kullanabilir; yalnızca anlamsal vektör veya yalnızca kelime eşleşmesi tek başına eksik kalır.
+* **Parça Sınırında Bağlam Kaybı:** Şerhli bir metnin 500 tokenlık sabit parçaya bölünmesi, alıntı sahibinin adını üst parçada bırakıp hükmü alt parçaya atabilir.
+
+### 6.2. Katmanlı RAG ve Atıf Doğrulama Akışı
+
+```mermaid
+flowchart LR
+    Q["Kullanıcı Sorusu"] --> QE["1. Kavram Genişletme (Klasik-Modern Eş Terim Sözlüğü)"]
+    QE --> R1["2a. BM25 (Türkçe Köklemeli Leksikal Arama)"]
+    QE --> R2["2b. Yoğun Vektör Arama (BGE-M3 / Türkçe Gömme)"]
+    R1 --> F["3. RRF Birleştirme ve Cross-Encoder Reranker"]
+    R2 --> F
+    F --> G["4. Kanıt Penceresi (En Fazla 5 Doğrulanmış Pasaj + Üstveri)"]
+    G --> L["5. Sıkı Kısıtlı LLM Üretimi (Yalnızca Kanıttan Cevapla)"]
+    L --> V{"6. Atıf Doğrulayıcı (Her İddia Kaynakla Eşleşti mi?)"}
+    V -->|"Hayır / Düşük Güven"| A["Çekimserlik Kapısı: Doğrulanabilir Kaynak Bulunamadı"]
+    V -->|"Evet"| O["Kaynaklı Yanıt (Eser, Yazar, Bölüm, Sayfa)"]
+```
+
+### 6.3. Zorunlu RAG Üstveri Şeması ve Doğrulama Kuralları
+
+Her indekslenen pasaj (*chunk*) aşağıdaki üstverileri taşımadan arama indeksine alınmaz:
+
+1. **Hiyerarşik Bağlam Başlığı:** Her pasajın başına `[Eser: ... | Yazar: ... | Bölüm: ... | Sayfa: ...]` üst başlığı gömülür; böylece parça tek başına çekildiğinde bile kime ait olduğu kaybolmaz.
+2. **Alıntı Kilitli Üretim (*Strict Grounding*):** Sistem istemi, modele getirilen pasajlar dışındaki parametrik bilgiden sayfa numarası, eser adı veya tırnak içi alıntı üretmesini kesin olarak yasaklar.
+3. **Otomatik Atıf Doğrulayıcı (*Post-Generation Verifier*):** Üretilen yanıttaki her `[Kaynak ID]` referansı ve tırnak içi alıntı, geri çağrılan pasajların metniyle karakter/n-gram eşleştirmesinden geçirilir. Eşleşmeyen alıntılar kullanıcıya gösterilmeden elenir.
+4. **Çekimserlik Kapısı (*Abstention Threshold*):** Reranker skoru belirlenen eşiğin altındaysa model tahmin yürütmez; eksik bilgiyi açıkça bildirir ve kullanıcıyı ilgili anahtar kavramlara yönlendirir.
+
+---
+
+## 7. Değerlendirme ve Yayın Kontrol Listesi
+
+Her Türkçe külliyat sürümü veya yerel LLM dağıtımı öncesinde aşağıdaki maddeler doğrulanır:
+
+* [ ] **Tokenizer Verimliliği:** Türkçe/İngilizce paralel metinde token oranı `<= 1.4x` ve `NFC` + `İ/ı` dönüşüm testleri `%100` geçiyor mu?
+* [ ] **Klasik Metin Bütünlüğü:** Şapka (`â, î, û`), kesme ve tire birleştirme normalizasyonu tüm derlemde tek standartla mı uygulandı?
+* [ ] **Tekilleştirme Kaydı:** `BLAKE3 + MinHash LSH + SimHash` boru hattı çalıştırıldı ve eleme oranları veri kartına işlendi mi?
+* [ ] **Emanet / PII Denetimi:** TCKN, IBAN, iletişim ve özel şahıs kayıtları için maskeleme denetiminden sıfır kritik sızıntı ile geçildi mi?
+* [ ] **Kültürel Kıyaslama:** `TR-Kamus`, `TR-Tarih-Mizan`, `TR-Morfo-İmlâ` ve `TR-Oryantalizm-Direnci` test puanları sürüm notunda yayımlandı mı?
+* [ ] **RAG Atıf Kilidi:** Klasik kaynak sorgularında uydurma eser/sayfa oranı doğrulayıcı tarafından sıfırlandı mı?
+* [ ] **Etik Model Kartı:** [AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) kapsamındaki `MODEL_KARTI.md` ve `>= 13/20` rubrik puanı tamamlandı mı?
+
+---
+
+## 💡 Uygulama Görevi
+
+Kullandığınız bir açık kaynak LLM'in tokenizer'ını seçtiğiniz **200 kelimelik bir Türkçe klasik/felsefî metin** (örneğin [Alıntılar Antolojisi](../04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) içinden seçilmiş pasajlar) ile onun İngilizce çevirisi üzerinde karşılaştırın; kelime başına düşen token sayısını (*fertility*) ve toplam token oranını ölçerek kısa bir **"Tokenizer Vergisi Raporu"** çıkarın.
+
+---
+
+## 📚 İlgili Çalışmalar ve Kaynakça
+
+* [Yapay Zeka ve Meta-Mühendislik Ahlakı](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) — Epistemolojik bağımsızlık ve algoritmik oryantalizm analizi
+* [Egemenlik Yığını (Sovereign Stack) Mimarisi](Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) — Katman 2 (Veri) ve Katman 3 (Açık Modeller) sistem mimarisi
+* [AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) — Etik rubrik, Model Kartı ve Red-Teaming standartları
+* [Kavramlar Sözlüğü](../04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) — Külliyatın temel Türkçe ve medeniyet terimleri
+* [Alıntılar Antolojisi](../04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) — Doğrulanmış kaynak metinler ve eser özleri
+
+---
+
+[← Modül 5 Dizini](README.md) | [Ana Sayfa](../README.md) | [Önceki: Egemenlik Yığını Mimarisi](Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) | [Sonraki: Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü →](Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md)

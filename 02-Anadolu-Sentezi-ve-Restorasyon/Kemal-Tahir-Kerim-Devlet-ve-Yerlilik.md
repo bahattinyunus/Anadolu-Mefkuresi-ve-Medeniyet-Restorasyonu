@@ -8,57 +8,83 @@
 > **Eserden Öz (*Notlar: Sosyalizm, Toplum ve Gerçek* — Kemal Tahir):** Bizim tarihimiz Batı'nın feodalizm ve sınıf çatışması kalıplarına sığmaz; kendi toplumumuzu ithal şablonlarla değil, kendi tarihî gerçeğimizin içinden ve kendi gözümüzle anlamak zorundayız.
 
 > [!NOTE]
-> **Odak ve Anahtar Kavramlar:** `Batı Şablonlarının Eleştirisi` • `Asya Tipi Üretim Tarzı (ATÜT)` • `Kerim Devlet` • `Adalet Dairesi` • `Kutadgu Bilig Geleneği` • `Devlet Ana ve Yorgun Savaşçı` • `Sağ–Sol Ezberlerini Aşan Yerlilik`
+> **Odak ve Anahtar Kavramlar:** `Notlar Sosyolojisi` • `Batı Şablonlarının Eleştirisi` • `Asya Tipi Üretim Tarzı (ATÜT)` • `Kerim Devlet` • `Devlet Ana, Yorgun Savaşçı ve Esir Şehir` • `İbn Haldun: Asabiyet ve Umran` • `Adalet Dairesi` • `Dijital Kamu Altyapısı ve Veri Egemenliği`
 
-Anadolu medeniyetinin kendine özgü toplumsal yapısını anlama noktasında **Kemal Tahir**, hem klişeleşmiş sağ kalıpları hem de ithal sol şablonları sarsan özgün bir **yerlilik** çizgisini temsil eder. Yıllarca Batı Avrupa tarihinden devşirilen *"kölelik – feodalizm – kapitalizm – sosyalizm"* şemasının Osmanlı ve Anadolu gerçeğine uymadığını fark eden Kemal Tahir, tarihsel sosyolojimizi **yerinden, belgelerinden ve halkın hafızasından** okumayı önermiştir.
-
----
-
-## 1. Batı Şablonlarının Anadolu'ya Uymaması
-
-19. ve 20. yüzyıl boyunca pek çok aydın, Avrupa'daki toplumsal gelişim çizgisini "tüm insanlığın zorunlu tek yolu" sandı. Oysa Batı Avrupa tarihi; derebeylik (feodalizm), toprak soylularının köylü üzerindeki mutlak mülkiyeti, sermaye birikimi ve bunların ürettiği keskin sınıf çatışmaları üzerine kuruludur.
-
-> **Eserden Öz (*Notlar: Sosyalizm, Toplum ve Gerçek* — Kemal Tahir):** Batı'dan aktarılan hazır tarih şemalarını Osmanlı toplumuna giydirmeye kalkışmak, gerçekliği teoriye uydurmaya çalışmaktır. Osmanlı'da Batı tipi mirasa dayalı kapalı feodal senyörler ve serf düzeni olmadığı için, Avrupa tarihinin sınıf kavgası modelleriyle Anadolu gerçeği açıklanamaz.
-
-Kemal Tahir şu temel tarihî olgulara dikkat çeker:
-* Toprağın rakabesi (asıl mülkiyeti) prensip olarak devlete (*mirî arazi*) aitti; köylü doğrudan feodal bir beyin kölesi değildi.
-* Vakıf sistemi, Ahîlik teşkilatı ve tımar düzeni, sermayenin tek elde toplanıp köylüyü ezmesini engelleyen tarihî denge mekanizmalarıydı.
-* Bu nedenle Batı tarihinin kavramlarıyla kendi tarihine bakan aydın, kendi milletinin devlet refleksini anlayamamıştır.
+Anadolu medeniyetinin kendine özgü toplumsal yapısını anlama noktasında **Kemal Tahir**, hem klişeleşmiş sağ kalıpları hem de ithal sol şablonları sarsan özgün bir **yerlilik** çizgisini temsil eder. Yıllarca Batı Avrupa tarihinden devşirilen *"kölelik – feodalizm – kapitalizm – sosyalizm"* evrim şemasının Osmanlı ve Anadolu gerçeğine uymadığını fark eden Kemal Tahir, tarihsel sosyolojimizi **yerinden, kendi belgelerinden, kurumlarından ve halkın hafızasından** okumayı önermiştir.
 
 ---
 
-## 2. ATÜT Tartışması ve Tarihsel Özgünlüğün İspatı
+## 1. *Notlar* Külliyatında Tarihsel Sosyoloji ve Batı Şablonlarının Reddi
 
-Kemal Tahir, kendi döneminde **Asya Tipi Üretim Tarzı (ATÜT)** tartışmasını, dogmatik bir yabancı modeli kopyalamak için değil; *"Doğu toplumlarının ve özellikle Osmanlı'nın Batı'dan yapısal olarak farklı olduğunu"* sosyolojik zeminde ispatlamak için bir kaldıraç olarak kullanmıştır.
+19. ve 20. yüzyıl boyunca pek çok aydın, Avrupa'daki toplumsal gelişim çizgisini "tüm insanlığın zorunlu ve tek geçerli yolu" sandı. Oysa Batı Avrupa tarihi; derebeylik (feodalizm), toprak soylularının köylü üzerindeki mutlak mülkiyeti, özel sermaye birikimi ve bunların ürettiği keskin sınıf çatışmaları üzerine kuruludur. Kemal Tahir'in ölümünden sonra yayımlanan *Notlar* külliyatı (*Sosyalizm, Toplum ve Gerçek*, *Osmanlılık / Bizim Sosyalizmimiz*, *Batılaşma*, *Çöküntü*), bu zihinsel bağımlılığa karşı sistemli bir **sosyolojik metodoloji** inşa eder.
 
-| Karşılaştırma Eksenleri | Batı Feodal Modeli | Osmanlı–Anadolu Modeli (Kerim Devlet) |
+> **Eserden Öz (*Notlar: Sosyalizm, Toplum ve Gerçek* — Kemal Tahir):** Batı'dan aktarılan hazır tarih şemalarını Osmanlı toplumuna giydirmeye kalkışmak, gerçekliği teoriye uydurmaya çalışmaktır. Osmanlı'da Batı tipi mirasa dayalı kapalı feodal senyörler ve serf düzeni olmadığı için, Avrupa tarihinin sınıf kavgası modelleriyle Anadolu gerçeği açıklanamaz; gerçek ilim, kendi toplumunun özgün yasalarını bizzat kendi tarihî maddesinden çıkarmaktır.
+
+*Notlar* çerçevesinde Kemal Tahir'in altını çizdiği temel yapısal farklar şunlardır:
+* **Mülkiyet ve Devlet Ekseni (*Mirî Arazi*):** Toprağın asıl mülkiyeti (*rakabe*) prensip olarak merkezî devlete aitti; köylü feodal bir senyörün alınıp satılan mülkü (serfi) değil, hukuku kanunnamelerle korunan bir üreticiydi.
+* **Sermaye Tekelini Kesen Kurumlar:** Vakıf sistemi, Ahîlik/lonca teşkilatı, tımar düzeni ve müsaderenin işlevi; servetin devlet dışı feodal hanedanlarda birikip köylüyü ezmesini engelleyen tarihî denge mekanizmalarıydı.
+* **Devletin Merkezî Rolü:** Batı'da devlet çoğu zaman egemen sınıfın baskı aygıtı olarak okunurken, Anadolu-Osmanlı geleneğinde devlet, zayıfı güçlüye ve yerel mütegallibeye karşı koruyan kurucu hakem konumundaydı.
+* **Aydın Yabancılaşmasının Kökü:** Batı tarihinin kavramlarıyla kendi tarihine bakan aydın, kendi milletinin devlet refleksini "geri kalmışlık" sanmış; böylece ne Batı'yı tam anlamış ne de kendi toprağına kök salabilmiştir.
+
+---
+
+## 2. ATÜT Tartışması, Adalet Dairesi ve İbn Haldun'la Kuramsal Diyalog
+
+Kemal Tahir, kendi döneminde **Asya Tipi Üretim Tarzı (ATÜT)** tartışmasını, yabancı bir dogmayı kopyalamak için değil; *"Doğu toplumlarının ve özellikle Osmanlı'nın Batı'dan yapısal olarak farklı olduğunu"* sosyolojik zeminde ispatlamak için bir tartışma kaldıracı olarak kullanmıştır.
+
+| Karşılaştırma Eksenleri | Batı Feodal Modeli | Osmanlı–Anadolu Modeli (*Kerim Devlet*) |
 | :--- | :--- | :--- |
-| **Toprak Mülkiyeti** | Parçalı feodal senyör mülkiyeti | Merkezî devlet (*mirî* düzen) ve kamu yararı |
-| **Toplum İlişkisi** | Keskin sınıfsal çatışma ve serf–lord karşıtlığı | Devlet–millet bütünlüğü ve denge mekanizması |
+| **Toprak Mülkiyeti** | Parçalı feodal senyör ve kilise mülkiyeti | Merkezî devlet (*mirî* düzen) ve kamu yararı |
+| **Toplum İlişkisi** | Keskin sınıfsal çatışma ve serf–lord karşıtlığı | Devlet–millet bütünlüğü ve toplumsal denge |
 | **Adalet Mekanizması** | Soyluların yerel imtiyaz ve keyfî hukuku | *Adalet Dairesi* ve tebaayı koruyan şer'î/örfî hukuk |
 | **Üretim ve Meslek** | Kâr odaklı rekabetçi burjuva gelişimi | Ahîlik, lonca disiplini, vakıf ve kalite denetimi |
-| **Çöküş Dinamiği** | Burjuvazinin feodaliteyi devirmesi | Dış baskılar ve iç düzenin (*Adalet Dairesi*) bozulması |
+| **Çöküş Dinamiği** | Burjuvazinin içeriden feodaliteyi devirmesi | Dış sömürge baskıları ve *Adalet Dairesi*'nin bozulması |
 
 Bu okuma, Yusuf Has Hacib'in *Kutadgu Bilig* eserinden Osmanlı siyasetnamelerine kadar uzanan kadim **"Adalet Dairesi"** ilkesiyle birebir örtüşür: *Adalet olmadan mülk (devlet), mülk olmadan ordu ve güven, güven olmadan da halkın refahı ayakta kalamaz.*
 
+### İbn Haldun'un *Asabiyet* ve *Umran* Nazariyesi ile Diyalog
+
+Kemal Tahir'in tarih sosyolojisi, İslam medeniyetinin büyük tarih filozofu **İbn Haldun**'un *Mukaddime*deki **asabiyet** (kurucu dayanışma ruhu) ve **umran** (medeniyet ve toplumsal gelişme) kavramlarıyla derin bir kuramsal akrabalık taşır:
+
+1. **Asabiyetin Kurumsal Dönüşümü:** İbn Haldun'a göre bir devleti kuran enerji, güçlü bir *asabiyet* (ortak kader ve dayanışma bağı) gerektirir. Kemal Tahir'in *Devlet Ana*sında bu kurucu enerji yalnızca dar bir kan veya kabile asabiyeti olarak kalmaz; Şeyh Edebali'nin irfanı, gazilik ruhu ve Ahîlik disipliniyle birleşerek **evrensel adalet dağıtan kurumsal bir devlet asabiyetine** yükselir.
+2. **Umran Döngüsü ve Çözülme:** İbn Haldun, *bedevî umran*ın (dinamik, dayanışmacı kuruluş ruhunun) zamanla *hadarî umran* içinde lükse, keyfîliğe ve vergi adaletsizliğine saplanarak çökebileceğini belirtir. Kemal Tahir'in Osmanlı çöküşünü okuması da benzerdir: Dış kapitalist kuşatma kadar, içeride *Adalet Dairesi*'nin aşınması, rüşvet, ayanlaşma ve yönetici seçkinlerin halkın gerçeklerinden kopması *umran*ı zayıflatmıştır.
+3. **Kriz Anında Asabiyetin Yeniden Uyanışı:** İbn Haldun'un bıraktığı yerden Anadolu tarihine bakan Kemal Tahir, Anadolu toplumunun tamamen tükenmediğini; işgal ve yıkım anlarında bin yıllık devlet kurma hafızasının yeniden dirildiğini (*Yorgun Savaşçı*) gösterir.
+
 ---
 
-## 3. "Kerim Devlet" Anlayışı: Devlet Ana ve Yorgun Savaşçı
+## 3. Romanlarda Restorasyon Üçlüsü: *Devlet Ana*, *Yorgun Savaşçı* ve *Esir Şehir*
 
-Kemal Tahir'in başyapıtlarından *Devlet Ana*, Osmanlı'nın kuruluş mayasını yalnızca askerî fetihlerle değil; kaosa, eşkıyalığa ve feodal zulme karşı halkı koruyan **Kerim Devlet** (cömert, koruyucu, adalet dağıtıcı devlet) bilinciyle açıklar.
+Kemal Tahir, tarihsel tezlerini yalnızca kuramsal notlarda bırakmamış; Anadolu insanının ve aydınının üç kritik eşikteki hâlini büyük romanlarında et ve kemiğe büründürmüştür:
+
+### A. *Devlet Ana*: Kuruluş Mayası ve *Kerim Devlet*
+*Devlet Ana*, Osmanlı'nın kuruluş mayasını yalnızca askerî fetihlerle değil; Moğol sonrası kaos, eşkıyalık ve yerel zulme karşı halkı koruyan **Kerim Devlet** (cömert, koruyucu, adalet dağıtıcı devlet) bilinciyle açıklar.
 
 > **Eserden Öz (*Devlet Ana* — Kemal Tahir):** Beylikler döneminin kargaşa ve güvensizlik ortamında Osmanlı'yı büyüten asıl güç, yalnızca kılıç kuvveti değil; Ahîliğin dürüstlüğü, dervişlerin gönül kazanması ve zayıfı güçlüye ezdirmeyen adil, koruyucu *Kerim Devlet* düzenidir. Halk devleti kendisine yabancı bir baskı aracı olarak değil, sığınacağı ana ocağı olarak gördüğü için ona sahip çıkmıştır.
+
+### B. *Yorgun Savaşçı*: Yıkım Anında Devlet Refleksi
+*Yorgun Savaşçı*, Birinci Dünya Savaşı yenilgisi ve Mütareke İstanbul'unun boğucu umutsuzluğu içinde, Yüzbaşı Cehennem Cemil üzerinden Anadolu direnişinin ruhî ve tarihî zeminini anlatır.
+
+> **Eserden Öz (*Yorgun Savaşçı* — Kemal Tahir):** İmparatorluğun en ağır yenilgi ve dağılma anlarında bile Anadolu insanı ve subayı tamamen teslim olmaz; çünkü devleti ve vatanı yeniden kurma refleksi bin yıllık devlet-millet hafızasının derinliklerinde yaşamaktadır. Kuruluş ateşinin tüttüğü Anadolu'ya geçildiğinde, dağınık yorgunluk yeniden kurucu iradeye dönüşür.
+
+### C. *Esir Şehir* Üçlemesi: İşgal Aydınından Yerli Özneye Dönüşüm
+*Esir Şehrin İnsanları*, *Esir Şehrin Mahpusu* ve *Yol Ayrımı* romanlarından oluşan üçleme, başkahraman **Kâmil Bey**'in şahsında Batılılaşmış Osmanlı aydınının büyük uyanışını ve erken Cumhuriyet tartışmalarını işler. Paris'te eğitim görmüş, konak kültürüyle yetişmiş, halkının acılarına başlangıçta mesafeli duran Kâmil Bey; işgal İstanbul'unun ihanetiyle, millî mücadele gazetesindeki mücadelesiyle ve hapishanede sıradan Anadolu insanıyla aynı kaderi paylaşmasıyla **alafranga bir seyirciden yerli bir şahsiyete** dönüşür. Üçlemenin son halkası *Yol Ayrımı* ise, zafer sonrası toplumun kendi tarihî gerçekliğiyle mi yoksa tepeden inmeci bürokratik kalıplarla mı yürüyeceği sorusunu cesaretle masaya yatırır.
+
+| Eser | Tarihî Dönem | Merkezî Mesele | Temsil Ettiği Hakikat |
+| :--- | :--- | :--- | :--- |
+| ***Devlet Ana*** | 13. yy sonu (Kuruluş) | Kaosa karşı adil düzen inşası | *Kerim Devlet*, Ahîlik ve gönüllü devlet-millet ittifakı |
+| ***Yorgun Savaşçı*** | Mütareke ve Millî Mücadele başı | Yenilgiden direnişe geçiş | Ölüm anında bile sönmeyen devlet kurma refleksi (*asabiyet*) |
+| ***Esir Şehir* Üçlemesi** | İşgal İstanbul'u ve Erken Cumhuriyet | Aydının halkla ve tarihle yüzleşmesi | Kâmil Bey üzerinden ithal züppelikten yerli mesuliyete geçiş |
 
 ```mermaid
 flowchart TD
     A["Kaotik Beylikler ve Yıkım Ortamı"] --> B["Ahîlik, Gazilik ve Şeyh Edebali İrfanı"]
     B --> C["Kerim Devlet Kuruluşu (Devlet Ana)"]
-    C --> D["Adalet Dairesi: Mülk - Adalet - Halk Refahı"]
-    D --> E["Toplumsal Güven ve Devlet-Millet Bütünlüğü"]
-    E -->|"Kriz Anında Bile"| F["Yorgun Savaşçı: Yeniden Toparlanma İradesi"]
+    C --> D["Adalet Dairesi ve Kurumsal Umran"]
+    D -->|"Kriz ve İşgal Anında"| E["Yorgun Savaşçı: Yeniden Toparlanma İradesi"]
+    D -->|"Aydın Yüzleşmesi"| F["Esir Şehir Üçlemesi: Halkla Bütünleşen Münevver"]
+    E --> G["21. Yüzyıl: Egemen Dijital Kamu Altyapısı"]
+    F --> G
 ```
-
-> **Eserden Öz (*Yorgun Savaşçı* — Kemal Tahir):** İmparatorluğun en ağır yenilgi ve dağılma anlarında bile Anadolu insanı ve subayı tamamen teslim olmaz; çünkü devleti ve vatanı yeniden kurma refleksi bin yıllık devlet-millet hafızasının derinliklerinde yaşamaktadır.
 
 ---
 
@@ -74,34 +100,41 @@ Kemal Tahir'in değeri, 20. yüzyılın sert ideolojik kamplaşmalarının ötes
 
 ## 5. Karşı Argümanlar ve Cevaplar
 
-* **İtiraz:** *"'Kerim Devlet' vurgusu devleti kutsallaştırıp bireysel hakları ve eleştiriyi zayıflatmaz mı?"*  
-  **Cevap:** Tam tersine, *Kerim Devlet* anlayışında devleti meşru kılan şey keyfî güç değil **adalet ve halka hizmet şartıdır**. Şeyh Edebali'nin *"İnsanı yaşat ki devlet yaşasın"* ölçüsü devleti insan onuruna tabi kılar; devlet adaletten sapıp *istibdad*a düştüğünde meşruiyetini de kaybeder.
+* **İtiraz 1:** *"'Kerim Devlet' vurgusu devleti kutsallaştırıp bireysel hakları ve eleştiriyi zayıflatmaz mı?"*  
+  **Cevap:** Tam tersine, *Kerim Devlet* anlayışında devleti meşru kılan şey keyfî güç değil **adalet ve halka hizmet şartıdır**. Şeyh Edebali'nin *"İnsanı yaşat ki devlet yaşasın"* ölçüsü devleti insan onuruna tabi kılar; devlet adaletten sapıp *istibdad*a veya zümre çıkarına düştüğünde kendi meşruiyet zeminini de kaybeder.
+* **İtiraz 2:** *"Kemal Tahir'in Osmanlı tarihini Batı'dan tamamen farklı görmesi, evrensel ekonomi ve hukuk yasalarını inkâr etmek anlamına gelmez mi?"*  
+  **Cevap:** Kemal Tahir evrensel insanlık bilgisini reddetmez; reddettiği şey, Batı Avrupa'nın yerel tarihî tecrübesinin "mutlak evrensel kanun" diye dayatılmasıdır. Tıpkı İbn Haldun gibi o da evrensel nedensellik ilkelerinin her toplumun kendi tarihî şartları ve kurumları içinden somutlaşacağını savunur.
 
 ---
 
-## 6. 21. Yüzyıl Çıkarımı: Kurumsal Egemenlik ve Dijital "Kerim Devlet"
+## 6. 21. Yüzyıl Çıkarımı: Dijital Kamu Altyapısı, Veri Egemenliği ve Algoritmik Adalet
 
-Bugün ekonomi, hukuk, yapay zekâ regülasyonu ve dijital devlet mimarileri tartışılırken, yine aynı tehlikeyle karşı karşıyayız: Küresel merkezlerde hazırlanmış standart politika ve yazılım şablonlarını yerel gerçekliğimizi sormadan uygulamak.
+Bugün ekonomi, hukuk, yapay zekâ regülasyonu ve dijital devlet mimarileri tartışılırken, yine aynı tehlikeyle karşı karşıyayız: Küresel merkezlerde hazırlanmış standart politika, gözetim ve yazılım şablonlarını yerel gerçekliğimizi ve adalet anlayışımızı sormadan uygulamak.
 
-Kemal Tahir'in mirası bize şu ilkeyi hatırlatır: **Kendi verisiyle, kendi hukuk ve devlet geleneğiyle, kendi toplumunun adalet beklentisiyle düşünmeyen bir yapı bağımsız kalamaz.** 21. yüzyılın "Kerim Devlet"i; vatandaşı küresel gözetim kapitalizmine ve veri sömürüsüne terk etmeyen, siber dünyada da hakkaniyet, mahremiyet ve toplumsal güvenliği koruyan yerli ve adil devlet aklıdır.
+Kemal Tahir'in *Kerim Devlet* ve *Adalet Dairesi* mirası, 21. yüzyılın **Dijital Kamu Altyapısı (DPI)** için üç somut mimari ilkeye tercüme edilebilir:
+
+1. **Veri Egemenliği (*Dijital Mirî Düzen*):** Osmanlı'da toprağın *rakabe*sinin kamu yararı adına korunması gibi, bugün de milletin sağlık, finans, harita, dil ve kimlik verilerinin küresel veri tekellerinin özel mülkiyetine terk edilmemesi gerekir. Egemen bulut, yerli büyük dil modelleri ve millî dijital kimlik altyapıları *Kerim Devlet*in çağdaş koruma kalkanıdır.
+2. **Algoritmik Adalet ve Hesap Verebilirlik (*Dijital Adalet Dairesi*):** Yapay zekâ destekli kredi, sigorta, hukuk, işe alım ve kamu kaynak dağıtım sistemleri "kara kutu" olarak kaldığında yeni bir *dijital derebeylik* doğar. Dijital *Kerim Devlet*, algoritmaların zayıfı ve yoksulu ezmeyen, açıklanabilir, denetlenebilir ve hakkaniyetli çalışmasını teminat altına alır.
+3. **Sömürüsüz Kamu Hizmeti ve Mahremiyet:** Vatandaşını yalnızca ticarî veri kaynağı veya sürekli gözetlenen bir nesne olarak değil, **emanet ve onur sahibi insan** olarak gören bir dijital devlet mimarisi, Şeyh Edebali'nin *"İnsanı yaşat ki devlet yaşasın"* düsturunun kod ve hukuk düzeyindeki karşılığıdır.
 
 ---
 
 ## 💡 Okuma ve Tartışma Soruları
 
-1. Kemal Tahir'in Batı Avrupa merkezli tarih şemalarına itirazı, sosyal bilimlerde "kavramsal bağımsızlık" açısından neden önemli bir dönüm noktasıdır?
-2. *Devlet Ana* eserinde anlatılan *Kerim Devlet* ile modern bürokratik devlet veya gözetim devleti arasında nasıl bir temel zihniyet farkı vardır?
-3. *Kutadgu Bilig* ve *Adalet Dairesi* ilkesi, günümüzde yapay zekâ destekli kamu yönetimi ve hukuk sistemleri tasarlanırken nasıl bir ölçü sunabilir?
-4. 21. yüzyılda dijital altyapı, veri egemenliği ve vatandaş mahremiyeti açısından "Kerim Devlet" anlayışı nasıl kurumsallaştırılabilir?
+1. Kemal Tahir'in *Notlar* külliyatında Batı Avrupa merkezli tarih şemalarına itirazı, sosyal bilimlerde "kavramsal bağımsızlık" açısından neden önemli bir dönüm noktasıdır?
+2. İbn Haldun'un *asabiyet* ve *umran* döngüsü ile Kemal Tahir'in *Devlet Ana* ve *Yorgun Savaşçı* romanlarındaki kuruluş–çözülme–toparlanma okuması hangi noktalarda kesişir?
+3. *Esir Şehir* üçlemesindeki Kâmil Bey dönüşümü, günümüzün küreselleşmiş aydınının kendi toplumuyla kurması gereken bağ açısından ne anlatır?
+4. *Kutadgu Bilig* ve *Adalet Dairesi* ilkesi, günümüzde yapay zekâ destekli kamu yönetimi, veri egemenliği ve algoritmik adalet sistemleri tasarlanırken nasıl somut ilkelere dönüştürülebilir?
 
 ---
 
 ## Kaynakça
 * Kemal Tahir, *Devlet Ana*
 * Kemal Tahir, *Yorgun Savaşçı*
+* Kemal Tahir, *Esir Şehrin İnsanları* / *Esir Şehrin Mahpusu* / *Yol Ayrımı*
 * Kemal Tahir, *Notlar: Sosyalizm, Toplum ve Gerçek*
-* Kemal Tahir, *Esir Şehrin İnsanları*
-* Yusuf Has Hacib, *Kutadgu Bilig* (Adalet ve devlet geleneği arka planı)
+* İbn Haldun, *Mukaddime* (Asabiyet ve Umran kuramı arka planı)
+* Yusuf Has Hacib, *Kutadgu Bilig* (Adalet Dairesi ve devlet geleneği arka planı)
 
 ---
 

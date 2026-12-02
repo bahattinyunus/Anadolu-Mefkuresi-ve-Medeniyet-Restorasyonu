@@ -18,9 +18,11 @@ Ana manifestomuzun son cümlesi nettir: *"Bu kod, sadece sosyal bilimlerde deği
 
 | Sıra | Protokol / Kılavuz | Somut Çıktılar | Hedef Kitle |
 | :---: | :--- | :--- | :--- |
-| **18** | [AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) | 0–5 puanlı 4 ilkeli etik rubrik, Türkçe Model Kartı şablonu, Red-Teaming test tablosu | AI/ML mühendisleri, ürün yöneticileri, veri bilimciler |
-| **19** | [Egemenlik Yığını (Sovereign Stack) Mimarisi](Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) | Çipten uyduya 6 katmanlı mimari, tehdit modeli (*kill-switch*, veri sömürüsü) ve kontrol listesi | Sistem mimarları, siber güvenlik uzmanları, Ar-Ge ekipleri |
-| **20** | [Seminer ve Fikir Halkası El Kitabı](Seminer-ve-Fikir-Halkasi-El-Kitabi.md) | 12 haftalık Kâinat Okulu müfredatı, *Meşveret* moderasyon kuralları, 4 hackathon/bitirme projesi | Üniversite toplulukları, öğretmenler, fikir halkaları |
+| **23** | [AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) | 0–5 puanlı rubrik, YAML/JSON Model Kartı, 12 Türkçe Red-Teaming vakası ve 3 alan denetimi | AI/ML mühendisleri, ürün yöneticileri, veri bilimciler |
+| **24** | [Egemenlik Yığını (Sovereign Stack) Mimarisi](Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) | 6 katmanlı açık kaynak referans yığını, *air-gapped* bulut, SBOM, NIST PQC göçü ve tatbikatlar | Sistem mimarları, siber güvenlik uzmanları, Ar-Ge ekipleri |
+| **25** | [Seminer ve Fikir Halkası El Kitabı](Seminer-ve-Fikir-Halkasi-El-Kitabi.md) | 12 haftalık kolaylaştırıcı föyleri, *Meşveret* moderasyon kuralları, 8 bitirme projesi ve rubriği | Üniversite toplulukları, öğretmenler, fikir halkaları |
+| **26** | [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) | Türkçe morfoloji ve tokenizer vergisi, OCR/normalizasyon, MinHash/PII temizliği ve atıf doğrulamalı RAG | NLP/LLM mühendisleri, veri küratörleri, kütüphaneciler |
+| **27** | [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) | RFC yaşam döngüsü, *Şûra Meclisi* tüzüğü, etik lisanslama, şeffaf hazine ve hazır şablonlar | Açık kaynak liderleri, teknoloji vakıfları, yazılım toplulukları |
 
 ---
 
@@ -30,7 +32,7 @@ Ana manifestomuzun son cümlesi nettir: *"Bu kod, sadece sosyal bilimlerde deği
   - `python tools/kulliyat_cli.py audit` — Tüm `.md` dosyalarında BOM, kod bloğu dengesi, Mermaid etiketleri ve göreli link denetimi yapar.
   - `python tools/kulliyat_cli.py stats` — Modül, satır, kelime, kavram ve antoloji istatistiklerini raporlar.
   - `python tools/kulliyat_cli.py search "<terim>"` — Türkçe I/İ duyarlı tam metin araması yapar.
-  - `python tools/kulliyat_cli.py quote` — Alıntılar Antolojisi'nden şerhli alıntı getirir.
+  - `python tools/kulliyat_cli.py quote` — Alıntılar Antolojisi'nden şerhli alıntı getirir (`--no 1-100`).
 * **Etkileşimli Web Portalı ([docs/index.html](../docs/index.html)):** Tarayıcı üzerinden modül keşfi, alıntı arama ve **0–20 Puanlı Meta-Mühendislik Etik Öz-Değerlendirme Hesaplayıcısı** sunar.
 
 ---
@@ -40,9 +42,9 @@ Ana manifestomuzun son cümlesi nettir: *"Bu kod, sadece sosyal bilimlerde deği
 ```mermaid
 flowchart LR
     A["Modül 1-3: Medeniyet İlkeleri (Adalet, Merhamet, Emanet, İnsan Onuru)"] --> B["Etik Denetim Rubriği ve Model Kartı"]
-    B --> C["6 Katmanlı Egemenlik Yığını (Sovereign Stack)"]
-    C --> D["Red-Teaming ve Sürekli CLI/CI Denetimi"]
-    D --> E["12 Haftalık Seminer ve Açık Kaynak Proje Üretimi"]
+    B --> C["6 Katmanlı Egemenlik Yığını ve Türkçe LLM Hattı"]
+    C --> D["Red-Teaming, PQC Tatbikatları ve Sürekli CLI/CI Denetimi"]
+    D --> E["Vakıf & Şûra Yönetişimi ve 12 Haftalık Seminer Üretimi"]
 ```
 
 ---

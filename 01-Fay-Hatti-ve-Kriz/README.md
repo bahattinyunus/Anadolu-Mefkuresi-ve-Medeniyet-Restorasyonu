@@ -12,10 +12,11 @@
 
 1839 Tanzimat Fermanı sonrasında yaşanan siyasal ve askerî sarsıntılar, yalnızca idari bir reform meselesi değildi; bir medeniyetin kendini yeniden tanımlama kriziydi. Eski kurumların (medrese, örfî-şer'î hukuk, esnaf teşkilatı) yanına onları dönüştürmeden ithal kurumların (mektep, seküler bürokrasi) yerleştirilmesi, toplum içinde birbirinin dilini konuşamayan **iki ayrı zihniyet dünyası** doğurdu.
 
-Bu modül, iki yüz yıllık bu krizi üç temel evre üzerinden çözümler:
+Bu modül, iki yüz yıllık bu krizi dört temel eksen üzerinden çözümler:
 1. **Teşhis:** Yabancılaşma ve *müstağrip* aydın tipolojisinin doğuşu (Cemil Meriç, Tanpınar, Şerif Mardin, Ahmet Cevdet Paşa).
 2. **İlk Sistem Arayışı ve Sınırı:** Millî kültürü (*Hars*) koruyup Batı tekniğini (*Medeniyet*) almayı deneyen ancak pozitivizme takılan Ziya Gökalp sosyolojisi.
 3. **Ontolojik Savunma:** Vahiy, tahkiki iman ve ahlakî diriliş zemininden materyalist dalgaya direnen Said Nursi ve Mehmet Akif hattı.
+4. **Fikir Akımlarının Çarpışması:** 1904 *Üç Tarz-ı Siyaset* ve II. Meşrutiyet matbuatı ekseninde Osmanlıcılık–İslamcılık–Türkçülük–Batıcılık gerilimini aşan *Dışlamadan Sentez* zemini.
 
 ---
 
@@ -26,6 +27,7 @@ Bu modül, iki yüz yıllık bu krizi üç temel evre üzerinden çözümler:
 | **01** | [Tanzimat Aydını ve Yabancılaşma Sendromu](Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md) | *Mektep–medrese* yarılması, *müstağrip* aydın, Mecelle vs. taklitçilik (Cemil Meriç, Tanpınar, Cevdet Paşa) | Krizin kökenini ve aydın–halk kopuşunu anlamak |
 | **02** | [Gökalp Sosyolojisi ve Pozitivizm Çıkmazı](Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md) | *Hars–Medeniyet*, Durkheimcı sosyolojizm açmazı, *serbest vs. mecburi kültür değişmesi* (Gökalp, Mümtaz Turhan) | Teknik ile kültürün sınırlarını ve sosyolojik eksiği görmek |
 | **03** | [Nursi-Akif Hattı: Materyalizme Karşı Direniş](Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md) | *Felsefe-i tabiiye* eleştirisi, *Medresetüzzehra*, *Hutbe-i Şamiye*, *Asım'ın Nesli* (Said Nursi, Mehmet Akif) | Vahiy, akıl ve çalışma ahlakıyla manevî direnci kavramak |
+| **04** | [Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması](Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) | *Üç Tarz-ı Siyaset* (1904), Osmanlıcılık–İslamcılık–Türkçülük–Batıcılık, II. Meşrutiyet matbuatı (Yusuf Akçura, Said Halim Paşa) | Yapay kutuplaşmayı çözüp *Dışlamadan Sentez*e geçmek |
 
 ---
 
@@ -40,8 +42,11 @@ flowchart LR
     E -->|"Pozitivist Sınır"| F["Dinin Sosyolojik Harca İndirgenmesi"]
     D --> G["Nursi - Akif Hattı"]
     G --> H["Tahkiki İman + Fen-Din İmtizacı + Asım'ın Nesli"]
+    D --> J["1904 Üç Tarz-ı Siyaset ve Meşrutiyet Tartışmaları"]
+    J -->|"Yapay Kutuplaşmayı Aşma"| K["Dışlamadan Sentez Zemini"]
     F --> I["Modül 2: Anadolu Sentezi İhtiyacı"]
     H --> I
+    K --> I
 ```
 
 ---

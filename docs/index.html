@@ -232,6 +232,43 @@
     color: var(--gold-soft);
   }
 
+  /* Banner Gallery */
+  .banner-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 18px;
+  }
+  .banner-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .banner-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--cyan);
+  }
+  .banner-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+  .banner-caption {
+    padding: 12px 16px;
+  }
+  .banner-caption strong {
+    display: block;
+    font-size: 0.96rem;
+    color: var(--gold-soft);
+    margin-bottom: 2px;
+  }
+  .banner-caption span {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
   /* Quote Explorer */
   .quote-controls {
     display: flex;
@@ -410,6 +447,7 @@
       <div class="brand">ANADOLU MEFKURESİ • DİJİTAL KÜLLİYAT</div>
       <div class="nav-links">
         <a href="#moduller">Modüller</a>
+        <a href="#galeri">Banner Galerisi</a>
         <a href="#alintilar">Alıntılar</a>
         <a href="#kronoloji">Kronoloji</a>
         <a href="#hesaplayici">Meta-Mühendislik Denetimi</a>
@@ -431,9 +469,9 @@
     <!-- Stats -->
     <div class="stats-grid">
       <div class="stat-card"><div class="stat-num">5</div><div class="stat-label">Ana Modül Katmanı</div></div>
-      <div class="stat-card"><div class="stat-num">20+</div><div class="stat-label">Monografi &amp; Protokol</div></div>
-      <div class="stat-card"><div class="stat-num">62</div><div class="stat-label">Seçkin Kaynak Alıntı</div></div>
-      <div class="stat-card"><div class="stat-num">50+</div><div class="stat-label">Sözlük Kavramı</div></div>
+      <div class="stat-card"><div class="stat-num">27</div><div class="stat-label">Monografi &amp; Protokol</div></div>
+      <div class="stat-card"><div class="stat-num">100</div><div class="stat-label">Seçkin Kaynak Alıntı</div></div>
+      <div class="stat-card"><div class="stat-num">100</div><div class="stat-label">Sözlük Kavramı</div></div>
     </div>
 
     <!-- Modules Explorer -->
@@ -453,11 +491,65 @@
       <div class="cards-grid" id="cardsGrid"></div>
     </section>
 
+    <!-- Banner Gallery -->
+    <section id="galeri">
+      <div class="sec-head">
+        <h2>🖼️ Yenilenen ve Yeni Tematik Banner Galerisi</h2>
+        <span>Tüm modül, iktisat, şehircilik ve Meta-Mühendislik kapak tasarımları (12 Görsel)</span>
+      </div>
+      <div class="banner-gallery">
+        <div class="banner-card">
+          <img src="../assets/modul-01-fay-hatti.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/modul-01-fay-hatti.jpg';" alt="Modül 01: Fay Hattı ve Kriz">
+          <div class="banner-caption"><strong>Modül 01 — Fay Hattı ve Kriz</strong><span>Tanzimat kırılması, Gökalp, Nursi–Akif ve Üç Tarz-ı Siyaset</span></div>
+        </div>
+        <div class="banner-card">
+          <img src="../assets/modul-02-anadolu-sentezi.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/modul-02-anadolu-sentezi.jpg';" alt="Modül 02: Anadolu Sentezi">
+          <div class="banner-caption"><strong>Modül 02 — Anadolu Sentezi</strong><span>Güngör, Topçu, Arvasi, Kemal Tahir, Büyük Doğu, Diriliş ve Estetik</span></div>
+        </div>
+        <div class="banner-card">
+          <img src="../assets/modul-03-dijital-akinci.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/modul-03-dijital-akinci.jpg';" alt="Modül 03: Dijital Akıncı">
+          <div class="banner-caption"><strong>Modül 03 — Dijital Akıncı</strong><span>RISC-V, LEO/OISL uzay ağları, kuantum ve Kızılelma ufku</span></div>
+        </div>
+        <div class="banner-card">
+          <img src="../assets/banner.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/banner.jpg';" alt="Mavi Zırh ve Yeşil Ruh">
+          <div class="banner-caption"><strong>İttihad-ı İslâm Haritası</strong><span>Mavi Zırh (Türk Dünyası) ve Yeşil Ruh (Şûra Birliği)</span></div>
+        </div>
+        <div class="banner-card">
+          <img src="../assets/kavramlar-ve-kronoloji.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/kavramlar-ve-kronoloji.jpg';" alt="Modül 04: Referans ve Külliyat">
+          <div class="banner-caption"><strong>Modül 04 — Kavramlar ve Kronoloji</strong><span>100 kavram, 20 mütefekkir ve 52 eserlik okuma müfredatı</span></div>
+        </div>
+        <div class="banner-card">
+          <img src="../assets/modul-05-uygulama-ve-kod.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/modul-05-uygulama-ve-kod.jpg';" alt="Modül 05: Uygulama Atölyesi">
+          <div class="banner-caption"><strong>Modül 05 — Uygulama &amp; Şûra Yönetişimi</strong><span>Açık kaynak Vakıf tüzüğü, 12 haftalık seminer ve denetim</span></div>
+        </div>
+        <div class="banner-card">
+          <img src="../assets/kainat-okulu-banner.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/kainat-okulu-banner.jpg';" alt="Kâinat Okulu Banner">
+          <div class="banner-caption"><strong>Yeni — Kâinat Okulu Manifestosu</strong><span>Hikmet, temel bilim ve mühendisliği birleştiren eğitim kubbesi</span></div>
+        </div>
+        <div class="banner-card">
+          <img src="../assets/yapay-zeka-etik-banner.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/yapay-zeka-etik-banner.jpg';" alt="Yapay Zeka ve Meta-Mühendislik Mizanı">
+          <div class="banner-caption"><strong>Yeni — Meta-Mühendislik &amp; AI Etik Mizanı</strong><span>Adalet, Merhamet, Emanet ve İnsan Onuru dengesi</span></div>
+        </div>
+        <div class="banner-card">
+          <img src="../assets/sovereign-stack-banner.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/sovereign-stack-banner.jpg';" alt="Egemenlik Yığını ve Türkçe Veri Egemenliği">
+          <div class="banner-caption"><strong>Yeni — Sovereign Stack &amp; Türkçe LLM</strong><span>Çipten uyduya egemen teknoloji yığını ve veri altyapısı</span></div>
+        </div>
+        <div class="banner-card">
+          <img src="../assets/medeniyet-ekonomisi-banner.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/medeniyet-ekonomisi-banner.jpg';" alt="Medeniyet İktisadı ve Şehircilik">
+          <div class="banner-caption"><strong>Yeni — Ahîlik, Şehircilik &amp; Dijital Vakıf</strong><span>İnsan ölçekli mahalleler ve tekno-feodalizme karşı adil iktisat</span></div>
+        </div>
+        <div class="banner-card">
+          <img src="../assets/alintilar-antolojisi-banner.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/alintilar-antolojisi-banner.jpg';" alt="Alıntılar Antolojisi">
+          <div class="banner-caption"><strong>Yeni — 100 Seçkin Alıntı Antolojisi</strong><span>Klasik ve modern külliyattan tematik şerhli kaynak derlemesi</span></div>
+        </div>
+      </div>
+    </section>
+
     <!-- Quote Explorer -->
     <section id="alintilar">
       <div class="sec-head">
         <h2>✨ Etkileşimli Alıntılar Vitrini</h2>
-        <span>62 kayıtlık antolojiden seçkin vecize, mısra ve eserden özler</span>
+        <span>100 kayıtlık antolojiden seçkin vecize, mısra ve eserden özler</span>
       </div>
       <div class="quote-featured" id="featuredQuote">
         <blockquote>"Ben, kökü mazide olan atiyim."</blockquote>
@@ -500,17 +592,24 @@
             <tr><th>Mütefekkir</th><th>Disiplin</th><th>Kilit Kavram</th><th>Fay Hattına Katkısı</th></tr>
           </thead>
           <tbody>
+            <tr><td><strong>İbn Haldun</strong></td><td>Tarih &amp; Medeniyet Bilimi</td><td><em>Asabiyet, Umran</em></td><td>Dayanışma, ilim ve mülk döngüsüyle devlet sosyolojisini kurdu.</td></tr>
+            <tr><td><strong>Ahmet Cevdet Paşa</strong></td><td>Hukuk &amp; Tarih</td><td><em>Mecelle, Yerli İhya</em></td><td>Kendi fıkıh mirasını çağdaş kanun sistematiğine kavuşturdu.</td></tr>
+            <tr><td><strong>Yusuf Akçura</strong></td><td>Siyaset Düşüncesi</td><td><em>Üç Tarz-ı Siyaset</em></td><td>Osmanlıcılık, İslamcılık ve Türkçülüğü gerçekçi eksende tartıştı.</td></tr>
             <tr><td><strong>Cemil Meriç</strong></td><td>Fikir Tarihi</td><td><em>Müstağrip, Kamus, İzm'ler</em></td><td>Kavramsal sömürgeleşmeyi ve yerli sözlük namusunu teşhis etti.</td></tr>
-            <tr><td><strong>Ahmet Hamdi Tanpınar</strong></td><td>Edebiyat &amp; Estetik</td><td><em>Devam ederek değişmek</em></td><td>Hafızayı silmeden yenilenmenin estetik dengesini kurdu.</td></tr>
+            <tr><td><strong>Ahmet Hamdi Tanpınar</strong></td><td>Edebiyat &amp; Estetik</td><td><em>Devam ederek değişmek, Beş Şehir</em></td><td>Hafızayı silmeden yenilenmenin estetik dengesini kurdu.</td></tr>
             <tr><td><strong>Ziya Gökalp</strong></td><td>Sosyoloji</td><td><em>Hars ve Medeniyet</em></td><td>Kültürü koruyup tekniği almanın ilk sistemini önerdi.</td></tr>
             <tr><td><strong>Mümtaz Turhan</strong></td><td>Psikoloji</td><td><em>Serbest Kültür Değişmesi</em></td><td>Taklitçilik yerine birinci sınıf bilim kadrosu şartını ispatladı.</td></tr>
+            <tr><td><strong>Şerif Mardin</strong></td><td>Siyaset Sosyolojisi</td><td><em>Merkez–Çevre Kopukluğu</em></td><td>Aydın–bürokrasi ile taşra halkı arasındaki güven kırığını tahlil etti.</td></tr>
             <tr><td><strong>Said Nursi</strong></td><td>Kelam &amp; İhya</td><td><em>Medresetüzzehra, Şûra, Şahs-ı Manevî</em></td><td>Vahiy–akıl bütünlüğünü ve federatif İttihad-ı İslâm'ı çizdi.</td></tr>
             <tr><td><strong>Mehmet Akif Ersoy</strong></td><td>Şiir &amp; Ahlak</td><td><em>Asım'ın Nesli</em></td><td>Yeis ve yanlış tevekküle karşı çalışma ve bilim azmi aşıladı.</td></tr>
             <tr><td><strong>Erol Güngör</strong></td><td>Sosyal Psikoloji</td><td><em>Anomi, Yerli Münevver</em></td><td>İslam'ı Türk kültürünün kurucu özü olarak bilimsel zemine oturttu.</td></tr>
             <tr><td><strong>Nurettin Topçu</strong></td><td>Ahlak Felsefesi</td><td><em>İsyan Ahlakı, Maarif Davası</em></td><td>Makineleşmeye karşı vicdan, merhamet ve ruh mimarlığı önerdi.</td></tr>
             <tr><td><strong>Seyyid Ahmet Arvasi</strong></td><td>Sosyoloji &amp; Felsefe</td><td><em>Beden-Ruh Bütünlüğü, Nizam-ı Alem</em></td><td>Irkçılığı (unsuriyet) reddedip Türk–İslam dengesini kurdu.</td></tr>
             <tr><td><strong>Kemal Tahir</strong></td><td>Tarihsel Sosyoloji</td><td><em>Kerim Devlet, Adalet Dairesi</em></td><td>İthal Batı şablonlarını kırarak Anadolu devlet aklını okudu.</td></tr>
+            <tr><td><strong>Sabri F. Ülgener</strong></td><td>İktisat Tarihi</td><td><em>İktisat Zihniyeti, Ahîlik</em></td><td>Ekonomik yükseliş ve çöküşü iş ahlakı ve kanaat zihniyetiyle açıkladı.</td></tr>
             <tr><td><strong>Necip Fazıl &amp; Sezai Karakoç</strong></td><td>Diriliş &amp; Sanat</td><td><em>Büyük Doğu, Diriliş</em></td><td>Özgüven heyecanı ile uzun nefesli medeniyet sabrını birleştirdi.</td></tr>
+            <tr><td><strong>Yahya Kemal Beyatlı</strong></td><td>Şiir &amp; Tarih</td><td><em>Kökü mâzide olan âti, İmtidad</em></td><td>Anadolu–Rumeli tarihî sürekliliğini estetik hafızaya işledi.</td></tr>
+            <tr><td><strong>Turgut Cansever</strong></td><td>Şehir &amp; Mimarlık</td><td><em>Kubbeyi Yere Koymamak</em></td><td>İnsan ölçekli mahalle ve gözetimsiz Kerim Şehir ufkunu çizdi.</td></tr>
             <tr><td><strong>Şaban Teoman Duralı</strong></td><td>Bilim Felsefesi</td><td><em>Teknobilim Eleştirisi, Hikmet</em></td><td>Küresel sermaye diktatörlüğüne karşı hikmet bilimi savundu.</td></tr>
           </tbody>
         </table>
@@ -571,34 +670,45 @@
 const REPO_BASE = "https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/blob/main/";
 
 const MODULES = [
-  { mod:"01", tag:"01 • Fay Hattı ve Kriz", title:"Tanzimat Aydını ve Yabancılaşma Sendromu", desc:"1839 kırılması, Cevdet Paşa/Mecelle, mektep–medrese ikiliği ve Cemil Meriç'in müstağrip tahlili.", path:"01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md" },
+  { mod:"01", tag:"01 • Fay Hattı ve Kriz", title:"Tanzimat Aydını ve Yabancılaşma Sendromu", desc:"1839 kırılması, Cevdet Paşa/Mecelle, kurumsal ikilik ve Cemil Meriç'in müstağrip tahlili.", path:"01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md" },
   { mod:"01", tag:"01 • Fay Hattı ve Kriz", title:"Gökalp Sosyolojisi ve Pozitivizm Çıkmazı", desc:"Hars–Medeniyet ayrımı, Durkheimcı sınırlar ve Mümtaz Turhan'ın serbest/mecburi kültür değişmesi.", path:"01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md" },
   { mod:"01", tag:"01 • Fay Hattı ve Kriz", title:"Nursi-Akif Hattı: Materyalizme Karşı Direniş", desc:"Tahkiki iman, mana-yı harfi, Medresetüzzehra, Hutbe-i Şamiye ve Asım'ın Nesli.", path:"01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md" },
-  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Erol Güngör ve Kültürel Psikoloji", desc:"Gökalp'in rasyonel tashihi, İslam'ın kurucu rolü, anomi krizi ve yerli münevver ihtiyacı.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md" },
-  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı", desc:"Hareket felsefesi, Anadolu Romantizmi, Maarif Davası ve makineleşmeye karşı vicdan isyanı.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md" },
-  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Arvasi ve Türk-İslam Ülküsü", desc:"Beden-ruh bütünlüğü, unsuriyet reddi, İlay-ı Kelimetullah, Nizam-ı Alem ve estetik.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md" },
-  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Kemal Tahir: Kerim Devlet ve Yerlilik", desc:"Batı feodalizminin reddi, ATÜT, Devlet Ana, Adalet Dairesi ve dijital Kerim Devlet aklı.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md" },
+  { mod:"01", tag:"01 • Fay Hattı ve Kriz", title:"Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması", desc:"1904 Yusuf Akçura analizi, Osmanlıcılık–İslamcılık–Türkçülük–Batıcılık ve Meşrutiyet matbuatı.", path:"01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md" },
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Erol Güngör ve Kültürel Psikoloji", desc:"Gökalp'in rasyonel tashihi, İslam'ın kurucu rolü, dijital anomi krizi ve iki kanatlı münevver.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md" },
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı", desc:"Hareket felsefesi (Blondel), Anadolu Romantizmi, Maarif Davası ve makineye karşı vicdan isyanı.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md" },
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Arvasi ve Türk-İslam Ülküsü", desc:"Beden-ruh bütünlüğü, unsuriyet reddi, İlay-ı Kelimetullah, Nizam-ı Alem ve estetik diyalektik.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md" },
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Kemal Tahir: Kerim Devlet ve Yerlilik", desc:"Batı feodalizminin reddi, ATÜT, Devlet Ana, İbn Haldun diyaloğu ve dijital Kerim Devlet aklı.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md" },
   { mod:"02", tag:"02 • Anadolu Sentezi", title:"Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş", desc:"Aksiyon heyecanı ile metafizik sabrın ve medeniyet dirilişinin sentezi.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md" },
-  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Dijital Çağda Kızılelma ve Akıncı Ruhu", desc:"Siber vatan, LEO uzay, çip/kuantum egemenlik yığını ve Hâdimü'l-Haremeyn ahlakı.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md" },
-  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Yapay Zeka ve Meta-Mühendislik Ahlakı", desc:"Algoritmik oryantalizm, 4 AI hizalama ilkesi, red-teaming ve insan denetimi.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md" },
-  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru", desc:"Teoman Duralı'nın teknobilim analizi, 7 ilkeli bilim felsefesi bildirgesi ve büyük sentez.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md" },
-  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu", desc:"Üçlü müfredat (hikmet + bilim + mühendislik), muallim rolü ve Ar-Ge akademisi.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md" },
-  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)", desc:"Federatif Şûra birliği, Mavi Zırh + Yeşil Ruh, hakiki İsevilerle ittifak ve 3 aşamalı yol haritası.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md" },
-  { mod:"04", tag:"04 • Referans & Külliyat", title:"Alıntılar Antolojisi (62 Kaynak Metin ve Öz)", desc:"Altı tematik bölümde derlenmiş vecize, mısra ve şerh arşivi.", path:"04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md" },
-  { mod:"04", tag:"04 • Referans & Külliyat", title:"Kavramlar Sözlüğü (50+ Kavram)", desc:"Külliyat genelindeki tüm kavramların alfabetik sözlüğü ve çalışma linkleri.", path:"04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md" },
-  { mod:"04", tag:"04 • Referans & Külliyat", title:"Kronoloji ve Fikir Haritası (1839–2080)", desc:"Tarihsel kırılmalar, 14 mütefekkir matrisi ve bütünleşik mimari diyagram.", path:"04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md" },
-  { mod:"04", tag:"04 • Referans & Külliyat", title:"Okuma Yol Haritası ve Müfredat Rehberi", desc:"Üç seviyeli çalışma programı ve kanonik birincil eserler listesi.", path:"04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md" },
-  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"AI Hizalama ve Etik Denetim Çerçevesi", desc:"0–5 puanlı rubrik, Türkçe Model Kartı şablonu ve Red-Teaming test senaryoları.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md" },
-  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Egemenlik Yığını (Sovereign Stack) Mimarisi", desc:"Çipten uyduya ve AI çekirdeğine 6 katmanlı teknik bağımsızlık ve tehdit modeli.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md" },
-  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Seminer ve Fikir Halkası El Kitabı", desc:"12 haftalık Kâinat Okulu seminer müfredatı ve 4 mühendislik proje fikri.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md" }
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza", desc:"Kökü mâzide olan âti, devam ederek değişmek, Aziz İstanbul, Beş Şehir ve Huzur estetiği.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md" },
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı", desc:"Sabri Ülgener'in iktisat zihniyeti analizi, Fütüvvetnameler, Orta Sandığı ve Vakıf medeniyeti.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Dijital Çağda Kızılelma ve Akıncı Ruhu", desc:"Siber vatan, LEO/OISL uzay, RISC-V/çip ve kuantum egemenlik yığını, Hâdimü'l-Haremeyn ahlakı.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Yapay Zeka ve Meta-Mühendislik Ahlakı", desc:"Algoritmik oryantalizm, tokenizer adaleti, 4 AI hizalama ilkesi ve çoklu ajan sorumluluğu.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru", desc:"Teoman Duralı'nın teknobilim analizi, tekno-feodalizm eleştirisi ve 7 ilkeli hikmet bildirgesi.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu", desc:"K-12'den doktoraya üçlü müfredat, AI çağında muallim pedagojisi ve ölçme reformu.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)", desc:"Federatif Şûra birliği, ortak akademi/bulut konsorsiyumu, Mavi Zırh + Yeşil Ruh ve yol haritası.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği", desc:"İnsan ölçekli mahalle, yatay mimari, ekolojik emanet ve gözetimsiz Kerim Akıllı Şehir.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Medeniyet İktisadı, Dijital Vakıf ve Adil Finans", desc:"Risk paylaşımlı katılım finansı, kamusal dijital mallar için Dijital Vakıf ve Ahîlik ağları.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md" },
+  { mod:"04", tag:"04 • Referans & Külliyat", title:"Alıntılar Antolojisi (100 Kaynak Metin ve Öz)", desc:"Altı tematik bölümde derlenmiş 100 vecize, mısra ve şerh arşivi.", path:"04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md" },
+  { mod:"04", tag:"04 • Referans & Külliyat", title:"Kavramlar Sözlüğü (100 Kavram)", desc:"Külliyat genelindeki tüm kavramların alfabetik sözlüğü ve çalışma linkleri.", path:"04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md" },
+  { mod:"04", tag:"04 • Referans & Külliyat", title:"Kronoloji ve Fikir Haritası (13. yy–2080)", desc:"Tarihsel kırılmalar, 20 mütefekkir matrisi ve bütünleşik mimari diyagram.", path:"04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md" },
+  { mod:"04", tag:"04 • Referans & Külliyat", title:"Okuma Yol Haritası ve Müfredat Rehberi", desc:"5 uzmanlık rotası ve 52 kanonik birincil eser listesi.", path:"04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md" },
+  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"AI Hizalama ve Etik Denetim Çerçevesi", desc:"0–5 puanlı rubrik, YAML/JSON Model Kartı, 12 Türkçe Red-Teaming vakası ve 3 alan denetimi.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md" },
+  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Egemenlik Yığını (Sovereign Stack) Mimarisi", desc:"6 katmanlı açık kaynak yığın, air-gapped bulut, SBOM, NIST PQC göçü ve tatbikatlar.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md" },
+  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Seminer ve Fikir Halkası El Kitabı", desc:"12 haftalık kolaylaştırıcı çalışma föyleri ve rubrikli 8 mühendislik projesi.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md" },
+  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Türkçe Veri Egemenliği ve Külliyat LLM Rehberi", desc:"Eklemeli morfoloji, tokenizer vergisi, OCR/normalizasyon, PII temizliği ve atıf doğrulamalı RAG.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md" },
+  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü", desc:"RFC yaşam döngüsü, anti-capture Şûra Meclisi, etik lisanslama ve şeffaf hazine tüzüğü.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md" }
 ];
 
 const QUOTES = [
   { tema:"Kök", text:"\"Ben, kökü mazide olan atiyim.\"", author:"Yahya Kemal Beyatlı — Eğil Dağlar", note:"Geçmişi nostalji değil, geleceği inşa eden diri kök olarak görmek." },
+  { tema:"Kök", text:"\"Sana dün bir tepeden baktım aziz İstanbul! / Görmedim gezmediğim, sevmediğim hiç bir yer.\"", author:"Yahya Kemal Beyatlı — Kendi Gök Kubbemiz", note:"Şehir ve coğrafyayı yaşayan tarihî bir hafıza mekânı olarak sevme şuuru." },
   { tema:"Kök", text:"\"İzm'ler, idrakimize giydirilmiş deli gömlekleridir.\"", author:"Cemil Meriç — Bu Ülke", note:"İthal ideolojik kalıplara karşı bağımsız tefekkür çağrısı." },
   { tema:"Kök", text:"\"Kamus bir milletin namusudur.\"", author:"Cemil Meriç — Bu Ülke", note:"Dilini ve kavram sözlüğünü kaybeden zihin bağımsızlığını da yitirir." },
   { tema:"Kök", text:"\"Devam ederek değişmek, değişerek devam etmek.\"", author:"Ahmet Hamdi Tanpınar", note:"Hafızayı silmeden yenilenmenin estetik ve tarihî formülü." },
   { tema:"Kök", text:"\"Türk milletindenim, İslam ümmetindenim, Garb medeniyetindenim.\"", author:"Ziya Gökalp — Türkleşmek, İslamlaşmak, Muasırlaşmak", note:"Hars ile tekniği uzlaştırmaya çalışan ilk büyük sosyolojik sentez." },
+  { tema:"Kök", text:"Eserden Öz: Bir imparatorluk dağılırken önerilen Osmanlıcılık, İslamcılık ve Türkçülük siyasetleri, aynı hayatta kalma sancısının üç farklı jeopolitik cevabıdır.", author:"Yusuf Akçura — Üç Tarz-ı Siyaset", note:"Fikir akımlarını yapay kutuplaşma yerine stratejik sentezle okuma çağrısı." },
+  { tema:"Kök", text:"Eserden Öz: Hukuk ve adalet dili başka kültürlerden tercüme edilerek yaşatılamaz; kendi fıkıh mirasımızı çağın sistematiğiyle güncellemek mümkündür.", author:"Ahmet Cevdet Paşa — Tezâkir & Mecelle", note:"Taklitçi nakilciliğe karşı yerli ıslahat iradesi." },
+  { tema:"Kök", text:"Eserden Öz: Gerçek kalkınma, yüzeysel yaşam tarzı taklidiyle değil; birinci sınıf bilim insanları ve serbest kültür değişmesi ile gerçekleşir.", author:"Mümtaz Turhan — Garplılaşmanın Neresindeyiz?", note:"Zoraki modernleşmenin deneysel ve bilimsel eleştirisi." },
   { tema:"İman", text:"\"Doğrudan doğruya Kur'an'dan alıp ilhamı, / Asrın idrakine söyletmeliyiz İslam'ı.\"", author:"Mehmet Akif Ersoy — Safahat", note:"Vahyi hurafelerden arındırıp çağın aklıyla buluşturma ideali." },
   { tema:"İman", text:"\"Alınız ilmini Garb'ın, alınız san'atini; / Veriniz hem de mesâinize son sür'atini.\"", author:"Mehmet Akif Ersoy — Safahat", note:"Bilim ve teknik üretimde azami gayret ve çalışma ahlakı." },
   { tema:"İman", text:"\"Vicdanın ziyası ulûm-u diniyedir. Aklın nuru fünun-u medeniyedir. İkisinin imtizacıyla hakikat tecelli eder.\"", author:"Bediüzzaman Said Nursi — Münazarat", note:"Medresetüzzehra ve Kâinat Okulu eğitim modelinin çekirdeği." },
@@ -607,11 +717,17 @@ const QUOTES = [
   { tema:"Ahlak", text:"Eserden Öz: Gerçek isyan, nefsin heveslerine uyarak düzeni yıkmak değil; haksızlığa, kitle konformizmine ve sermaye putlarına karşı vicdanın sesi adına ayağa kalkmaktır.", author:"Nurettin Topçu — İsyan Ahlakı", note:"Sürü psikolojisine teslim olmayan mesuliyet ahlakı." },
   { tema:"Ahlak", text:"Eserden Öz: Mektep yalnızca diploma dağıtan bir memuriyet kapısı değil, nesillerin ruhunu yoğuran bir mabet; muallim ise bir ruh mimarıdır.", author:"Nurettin Topçu — Türkiye'nin Maarif Davası", note:"Eğitimde şahsiyet inşasının önceliği." },
   { tema:"Ahlak", text:"Eserden Öz: Millî kültürün en köklü unsuru dindir; İslam'ı dışarıda bırakarak Türk kültürünü ve millet psikolojisini anlamak mümkün değildir.", author:"Erol Güngör — Türk Kültürü ve Milliyetçilik", note:"Gökalp sosyolojisinin bilimsel zeminle tashihi." },
+  { tema:"Ahlak", text:"Eserden Öz: Bir toplumun iktisadî yükselişi de çözülmesi de yalnızca maddi kaynaklarla değil, çalışma ve kazanca yüklediği ahlakî zihniyetle belirlenir.", author:"Sabri F. Ülgener — İktisadi Çözülmenin Ahlak ve Zihniyet Dünyası", note:"Ahîlik ve kanaat ahlakının atalete dönüşmeden üretime yönlendirilmesi." },
   { tema:"Devlet", text:"\"Türklük bedenimiz, İslamiyet ruhumuzdur. Ruhsuz beden ceset olur.\"", author:"Seyyid Ahmet Arvasi — Türk-İslam Ülküsü", note:"Irkçılığı (unsuriyet) reddeden beden–ruh sentezi." },
   { tema:"Devlet", text:"\"İnsanı yaşat ki devlet yaşasın.\"", author:"Şeyh Edebali", note:"Kerim Devlet ve Adalet Dairesi geleneğinin kurucu ölçüsü." },
   { tema:"Devlet", text:"Eserden Öz: Osmanlı'yı büyüten maya, kargaşaya karşı Ahîlik dürüstlüğünü ve zayıfı koruyan şefkati birleştiren Kerim Devlet aklıdır.", author:"Kemal Tahir — Devlet Ana", note:"Batı feodalizm şablonlarını aşan yerli sosyoloji." },
+  { tema:"Devlet", text:"Eserden Öz: Umran ve devlet ancak güçlü bir toplumsal dayanışma (asabiyet) ile doğar; adalet ve ilim zayıflayıp israf arttığında medeniyet geriler.", author:"İbn Haldun — Mukaddime", note:"Adalet Dairesi ve dijital kamusal düzen için klasik sosyolojik uyarı." },
+  { tema:"Devlet", text:"Eserden Öz: Merkez (bürokratik elit) ile çevre (halk) arasındaki iletişim ve değer kopukluğu onarılmadıkça siyasal ve kurumsal güven tesis edilemez.", author:"Şerif Mardin — Türk Modernleşmesi", note:"Katılımcı ve yerli meşruiyet inşasının temel şartı." },
+  { tema:"Devlet", text:"Eserden Öz: Erdemli şehir (Medinetü'l-Fâzıla), insanların yalnızca hayatta kalmak için değil, hikmet ve adaleti paylaşarak kemale ermek için yardımlaştığı toplumdur.", author:"Fârâbî — El-Medînetü'l-Fâzıla", note:"Şûra ve ortak iyilik temelli şehir ve yönetişim ideali." },
+  { tema:"Devlet", text:"Eserden Öz: Hükümdar ve yönetici ancak adalet, akıl, doğruluk ve kanaatle devlet düzenini koruyabilir; zulüm mülkü içeriden çürütür.", author:"Yusuf Has Hacib — Kutadgu Bilig", note:"Türk-İslam devlet ahlakının kurucu siyasetnamesi." },
   { tema:"Diriliş", text:"\"Tohum saç, bitmezse toprak utansın! / Hedefe varmayan mızrak utansın!\"", author:"Necip Fazıl Kısakürek — Çile", note:"Dava uğruna azim, cesaret ve aksiyon heyecanı." },
   { tema:"Diriliş", text:"\"Onlar sanıyorlar ki, biz sussak mesele kalmayacak. Hâlbuki, biz sussak, tarih susmayacak. Tarih sussa, hakikat susmayacak.\"", author:"Sezai Karakoç", note:"Zor zamanlarda hakikatin sarsılmaz şahitliği ve sabır." },
+  { tema:"Diriliş", text:"Eserden Öz: İnsanın yaşadığı evi ve mahalleyi göğe uzanan kibir kuleleriyle ezmek emanet düzenini bozar; mimari tevazu, insan ölçeğini ve komşuluk hukukunu korur.", author:"Turgut Cansever — Kubbeyi Yere Koymamak", note:"İnsan ölçekli mahalle ve gözetimsiz Kerim Akıllı Şehir ölçüsü." },
   { tema:"Bilim", text:"Eserden Öz: Hikmetten kopan teknobilim yalnızca kâr ve tahakküm aracıdır; buna karşı ahlak ve hikmet temelli yeni bir bilim felsefesi kurmalıyız.", author:"Şaban Teoman Duralı — Çağdaş Küresel Medeniyet", note:"Küresel sermaye diktatörlüğüne karşı yerli bilim felsefesi." },
   { tema:"Bilim", text:"\"Eski hal muhal; ya yeni hal veya izmihlal.\"", author:"Bediüzzaman Said Nursi — Hutbe-i Şamiye", note:"İstibdada karşı Meşveret/Şûra ve Federatif İttihad-ı İslâm çağrısı." },
   { tema:"Bilim", text:"\"Biz muhabbet fedaileriyiz; husumete vaktimiz yoktur.\"", author:"Bediüzzaman Said Nursi — Divan-ı Harb-i Örfî", note:"Müsbet hareket, şûra ve küresel barış cephesi ahlakı." }

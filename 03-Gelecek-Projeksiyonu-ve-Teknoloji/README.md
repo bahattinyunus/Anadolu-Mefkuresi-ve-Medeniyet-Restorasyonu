@@ -10,13 +10,15 @@
 
 ## 🚀 Modül Özeti: Felsefeden Derin Teknolojiye ve Eğitime Köprü
 
-Geçmişi tahlil etmek ve restorasyon mimarlarını anlamak yalnızca tarihî bir merak değil; **geleceği kurmak için stratejik bir sıçrama tahtasıdır**. Bu modül, ilk iki modülde kurulan ontolojik ve sosyolojik omurgayı beş temel eksende geleceğe taşır:
+Geçmişi tahlil etmek ve restorasyon mimarlarını anlamak yalnızca tarihî bir merak değil; **geleceği kurmak için stratejik bir sıçrama tahtasıdır**. Bu modül, ilk iki modülde kurulan ontolojik ve sosyolojik omurgayı yedi temel eksende geleceğe taşır:
 
-1. **Dijital Akıncılık:** Kızılelma ülküsünün coğrafyadan siber vatana, yarı iletkenlere, uzay yörüngelerine ve kuantum hesaplamaya taşınması.
-2. **Meta-Mühendislik:** Algoritmaların ve yapay zekâ hizalamasının (alignment) Anadolu İrfanı'nın *adalet, merhamet, emanet* kodlarıyla yeniden tasarlanması.
-3. **Küresel Teknobilim Eleştirisi:** Teoman Duralı ve Sezai Karakoç ufkuyla küresel sermaye diktatörlüğüne karşı hikmet merkezli yeni bir bilim felsefesi.
-4. **Kâinat Okulu Eğitim Manifestosu:** *Medresetüzzehra*, *Maarif Davası* ve *Asım'ın Nesli* modellerinin 21. yüzyıl üniversite ve Ar-Ge sistemine dönüştürülmesi.
+1. **Dijital Akıncılık:** Kızılelma ülküsünün coğrafyadan siber vatana, yarı iletkenlere (RISC-V), uzay yörüngelerine ve kuantum hesaplamaya taşınması.
+2. **Meta-Mühendislik:** Algoritmaların ve yapay zekâ hizalamasının (*alignment*) Anadolu İrfanı'nın *adalet, merhamet, emanet* kodlarıyla yeniden tasarlanması.
+3. **Küresel Teknobilim Eleştirisi:** Teoman Duralı ve Sezai Karakoç ufkuyla tekno-feodalizme ve küresel sermaye diktatörlüğüne karşı hikmet merkezli yeni bir bilim felsefesi.
+4. **Kâinat Okulu Eğitim Manifestosu:** *Medresetüzzehra*, *Maarif Davası* ve *Asım'ın Nesli* modellerinin 21. yüzyıl K-12'den doktoraya üniversite ve Ar-Ge sistemine dönüştürülmesi.
 5. **İttihad-ı İslâm ve 2030–2080 Altın Çağ Haritası:** Said Nursi'nin *Meşveret / Şûra* ve *Şahs-ı Manevî* modeliyle mavi zırh (*Müsbet Milliyetçilik*) ve yeşil ruhu (*Din Kardeşliği*) birleştiren federatif medeniyet projeksiyonu.
+6. **Medeniyet Şehirciliği:** Turgut Cansever'in *Kubbeyi Yere Koymamak* ve insan ölçekli *mahalle* mirasının gözetim tiranlığı olmayan **"Kerim Akıllı Şehir"** tasarımına dönüştürülmesi.
+7. **Medeniyet İktisadı ve Dijital Vakıf:** Risk paylaşımlı adil finans (*mudarebe*, *müşareke*) ile açık kaynak kamusal dijital malları yaşatan **Dijital Vakıf** ve Ahîlik üretim ağlarının kurulması.
 
 ---
 
@@ -24,11 +26,13 @@ Geçmişi tahlil etmek ve restorasyon mimarlarını anlamak yalnızca tarihî bi
 
 | Sıra | Çalışma | Stratejik Alan | Kurucu Vurgu |
 | :---: | :--- | :--- | :--- |
-| **09** | [Dijital Çağda Kızılelma ve Akıncı Ruhu](Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) | Siber vatan, LEO/uzay, çip/yarı iletken, kuantum, egemenlik yığını | *Kökü mazide olan ati* ve *Hâdimü'l-Haremeyn* ahlakı |
-| **10** | [Yapay Zeka ve Meta-Mühendislik Ahlakı](Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) | Yapay zekâ mimarisi, veri egemenliği, hizalama (alignment) | Algoritmik oryantalizmin aşılması ve 4 Meta-Mühendislik katmanı |
-| **11** | [Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru](Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md) | Bilim felsefesi, küresel sermaye eleştirisi, diriliş ufku | Duralı'nın *Çağdaş Küresel Medeniyet* analizi ve 7 ilkeli manifesto |
-| **12** | [Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu](Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) | Eğitim felsefesi, üniversite, Ar-Ge ve muallim yetiştirme | *Medresetüzzehra* + *Maarif Davası* + *Asım'ın Nesli* sentezi |
-| **13** | [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) | Federatif Şûra birliği, 2030–2080 yol haritası, küresel ittifak | Mavi zırh + yeşil ruh + *hakiki İsevilerle* barış cephesi |
+| **12** | [Dijital Çağda Kızılelma ve Akıncı Ruhu](Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) | Siber vatan, LEO/OISL uzay, RISC-V/yarı iletken, kuantum, egemenlik yığını | *Kökü mazide olan ati* ve *Hâdimü'l-Haremeyn* ahlakı |
+| **13** | [Yapay Zeka ve Meta-Mühendislik Ahlakı](Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) | Yapay zekâ mimarisi, veri egemenliği, tokenizer adaleti, hizalama (*alignment*) | Algoritmik oryantalizmin aşılması ve 4 Meta-Mühendislik katmanı |
+| **14** | [Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru](Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md) | Bilim felsefesi, tekno-feodalizm eleştirisi, diriliş ufku | Duralı'nın *Çağdaş Küresel Medeniyet* analizi ve 7 ilkeli manifesto |
+| **15** | [Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu](Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) | Eğitim felsefesi, üniversite, Ar-Ge ve AI çağında *muallim* pedagojisi | *Medresetüzzehra* + *Maarif Davası* + *Asım'ın Nesli* sentezi |
+| **16** | [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) | Federatif Şûra birliği, 2030–2080 yol haritası, küresel ittifak | Mavi zırh + yeşil ruh + *hakiki İsevilerle* barış cephesi |
+| **17** | [Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği](Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) | İnsan ölçekli *mahalle*, yatay mimari, ekolojik emanet, *Kerim Akıllı Şehir* | *Kubbeyi Yere Koymamak* ve gözetimsiz mahremiyet şehirciliği |
+| **18** | [Medeniyet İktisadı, Dijital Vakıf ve Adil Finans](Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) | Katılımcı finans (*mudarebe/müşareke*), *Dijital Vakıf*, Ahîlik kooperatifleri | Platform tekellerine ve borç ekonomisine karşı kamusal dijital mallar |
 
 ---
 
@@ -38,8 +42,10 @@ Geçmişi tahlil etmek ve restorasyon mimarlarını anlamak yalnızca tarihî bi
 flowchart LR
     A["Anadolu Sentezi Omurgası (Modül 2)"] --> B["Dijital Akıncı ve Egemenlik Yığını"]
     B --> C["Meta-Mühendislik ve Veri Egemenliği"]
-    C --> D["Hikmet Bilim Felsefesi ve Kâinat Okulu Eğitimi"]
+    C --> D["Hikmet Bilim Felsefesi ve Kâinat Okulu"]
+    C --> F["Kerim Akıllı Şehir ve Dijital Vakıf İktisadı"]
     D --> E["Federatif İttihad-ı İslâm ve Altın Çağ (2030-2080)"]
+    F --> E
 ```
 
 ---

@@ -1,0 +1,125 @@
+[← Ana Sayfa](../README.md) | [Modül 3 Dizini](README.md)
+
+# Medeniyet İktisadı, Dijital Vakıf ve Adil Finans
+
+![Medeniyet İktisadı ve Dijital Vakıf](../assets/medeniyet-ekonomisi-banner.jpg)
+
+> **Eserden Öz (*İslam İktisat Zihniyeti* / *İktisadi Çözülmenin Ahlak ve Zihniyet Dünyası* — Sabri F. Ülgener):** İktisadî düzen yalnızca arz-talep mekanizmalarından ibaret değildir; bir toplumun emeğe, kazanca, kanaate ve mülkiyete yüklediği ahlakî anlam (*zihniyet*) değiştiğinde üretim gücü ve kurumsal dayanışma da çöker veya yeniden dirilir.  
+> **Eserden Öz (*Ahlak Nizamı* — Nurettin Topçu):** Mülkiyet insanın keyfî tasarrufuna verilmiş mutlak bir put değil, toplumsal adalet ve ortak hayır uğruna emanet edilmiş bir sorumluluktur; sermayenin emeği ve insan ruhunu ezdiği yerde iktisat değil zulüm düzeni işler.
+
+> [!NOTE]
+> **Odak ve Anahtar Kavramlar:** `Katılımcı ve Faizsiz Risk Paylaşımı (Mudarebe & Müşareke)` • `Dijital Vakıf` • `Kamusal Dijital Mallar (Açık Veri, Açık Ağırlık, Külliyat)` • `Ahîlik Üretim Ağları` • `Tekno-Feodalizm Eleştirisi` • `Emanet Mülkiyet`
+
+Küresel sermaye diktatörlüğüne ve dijital sömürgeciliğe karşı yalnızca felsefî eleştiriler üretmek yetmez; **bilgiyi, teknolojiyi ve şehri finanse edecek egemen ve adil bir iktisadî mimari** kurmak zorunludur. Bugün dünya ekonomisi bir yandan borç ve faiz sarmalıyla reel emeği ezerken, diğer yandan dev bulut ve platform tekelleri üzerinden yeni bir **tekno-feodalizm** (veriden, algoritmadan ve erişim kapılarından haraç kesen dijital derebeylik) inşa etmektedir. Medeniyet iktisadı; **risk paylaşımına dayalı adil finansı (*mudarebe*, *müşareke*)**, kamusal dijital malları yaşatan **Dijital Vakıf** modelini ve platform tekellerine direnen **Ahîlik temelli kooperatif üretim ağlarını** 21. yüzyılın iktisat çözümü olarak birleştirir.
+
+---
+
+## 1. Tekno-Feodalizm ve Borç Ekonomisinin Çıkmazı
+
+Klasik piyasa kapitalizmi dahi yerini giderek platform tekellerinin ve finansal rantın belirlediği **tekno-feodal düzene** bırakmaktadır:
+
+* **Faiz ve Borç Asimetrisi:** Klasik borç ekonomisinde sermaye sahibi riski girişimciye ve çalışana yıkar; proje zarar etse bile ana para artı faiz tahsil edilir. Bu yapı uzun vadeli temel bilim ve riskli yüksek teknoloji Ar-Ge'si yerine kısa vadeli spekülasyonu ve arsa/finans rantını ödüllendirir.
+* **Dijital Haraç ve Algoritmik Tekeller:** Küresel bulut, uygulama mağazası, arama ve e-ticaret devleri; küçük üreticiden, yazılımcıdan ve kuryeden hem yüksek komisyon keser hem de ürettikleri veriye el koyar.
+* **Kapalı Ar-Ge ve Enshittification (Çürüme) Döngüsü:** Risk sermayesi (VC) baskısıyla büyüyen platformlar başlangıçta ücretsiz/ucuz görünür; tekelleştikleri anda hem kullanıcıyı verisiyle sömürür hem de geliştiriciyi/üreticiyi kapalı ekosisteme hapseder.
+
+> **Eserden Öz (*İslam'ın Dirilişi* Çizgisi — Sezai Karakoç):** İslam'ın iktisadî ve medenî dirilişi, ne serveti tek elde toplayıp insanı köleleştiren vahşi kapitalizmi ne de teşebbüs hürriyetini boğup insanı devlet memuruna indirgeyen bürokratik kolektivizmi taklit eder; mülkiyeti hakkaniyet, infak ve ortak sorumlulukla terbiye eden üçüncü bir adalet yolu açar.
+
+---
+
+## 2. Faizsiz ve Risk Paylaşımlı Finans: *Mudarebe* ve *Müşareke*
+
+Gerçek katılım finansı, klasik faizli kredinin adını değiştirip teminatlı sabit getirili borç üretmek (*şeklî murabaha* bağımlılığı) değildir. Medeniyet iktisadının özü, **kârın da riskin de hakkaniyetle paylaşıldığı gerçek ortaklık** ilkeleridir:
+
+* ***Mudarebe* (Emek–Sermaye Ortaklığı):** Sermaye sahibi (*rabbü'l-mal*) fonu sağlar; mühendis, araştırmacı veya girişimci (*mudarib*) emeğini, bilgisini ve yönetimini koyar. Başarıda kâr önceden belirlenen oranda paylaşılır; dürüst yönetim altında oluşan malî zararı sermaye sahibi üstlenirken, girişimci ise emeğinin karşılığını alamamakla riski paylaşmış olur—ancak başarısız bir girişimci ömür boyu bileşik faiz borcuna mahkûm edilmez.
+* ***Müşareke* (Katılımlı Sermaye ve Emek Ortaklığı):** Birden çok yatırımcı, kooperatif veya kamu-vakıf fonu hem sermaye hem denetim sorumluluğuyla projeye ortak olur; kâr ve zarar hisse ve sözleşme adaletine göre dağıtılır.
+* **Reel Üretime Çapa:** Finansman doğrudan somut çip tasarımına, temiz enerji altyapısına, tarım teknolojisine veya yazılıma bağlanır; karşılıksız türev kâğıtların ve sanal borç balonlarının önü kesilir.
+
+| Boyut | Faizci / Tekno-Feodal Sermaye | Medeniyet İktisadı (*Mudarebe*, *Müşareke*, *Vakıf*) |
+| :--- | :--- | :--- |
+| **Risk Dağılımı** | Tüm risk girişimci ve çalışanda; garanti getiri sermayede | Kâr ve zarar emek ile sermaye arasında sözleşmeyle paylaşılır |
+| **Teknoloji Yönelimi** | Kısa vadeli tekelleşme, reklam ve gözetim kârı | Uzun soluklu temel bilim, reel üretim ve toplum faydası |
+| **Mülkiyet Anlayışı** | Mutlak ve sınırsız bireysel/şirket hâkimiyeti | *Emanet* mülkiyet; zekât, vakıf ve toplumsal mesuliyet sınırı |
+| **Dijital Altyapı** | Kapalı kaynak tekel platformları ve veri haraççılığı | *Dijital Vakıf* eliyle açık kaynak kamu malları ve federe ağlar |
+
+---
+
+## 3. *Dijital Vakıf*: Açık Kaynak Kamusal Dijital Malların Finansmanı
+
+Osmanlı ve İslam medeniyetinde yollar, köprüler, şifahaneler, kütüphaneler ve medreseler ne sadece merkezî devlet bütçesinin keyfine ne de kâr peşindeki tüccarların tekeline bırakılmıştı; onları **Vakıf** müessesesi yaşatıyordu. 21. yüzyılda aynı kurumun karşılığı **Dijital Vakıf**tır.
+
+Bir **Dijital Vakıf** nasıl işler?
+1. **Asl-ı Vakıf (Kalıcı Ana Sermaye):** Bağışçılar, katılımcı kurumlar, kooperatifler ve kamu fonları tarafından vakfedilen ana sermaye (nakit, gayrimenkul, yenilenebilir enerji tesisi veya *müşareke* üretim hisseleri) asla tüketilmez.
+2. **Helal ve Reel Getiri Üretimi:** Bu ana sermaye reel üretimde (*müşareke* / kira sertifikası / enerji ve lojistik yatırımları) işletilir.
+3. **Meşruta (Amaca Özgülenmiş Sürekli Gelir):** Elde edilen yıllık net gelir, doğrudan şu **kamusal dijital malların** sürekliliğine aktarılır:
+   * **Türkçe ve Medeniyet Külliyatı Veri Havuzları:** Doğrulanmış, açık lisanslı, yüksek nitelikli metin ve bilim korpusları.
+   * **Açık Ağırlıklı Temel Yapay Zekâ Modelleri:** Kâr baskısıyla sansürlenmeyen veya reklamla yozlaşmayan, *Meta-Mühendislik* ilkeleriyle hizalanmış açık ağırlıklı (open-weight) modeller.
+   * **Açık Dijital Kütüphaneler ve Tahkikli Eserler:** Bütün tarihî, edebî ve ilmî mirasın herkesin erişimine açık, aranabilir dijital kütüphaneleri.
+   * **Açık Donanım, İşletim Sistemi ve Eğitim Araçları:** *Kâinat Okulu* öğrencilerinin ve KOBİ'lerin kullanabileceği açık kaynak EDA (çip tasarım), siber güvenlik ve öğrenme yazılımları.
+
+```mermaid
+flowchart LR
+    A["Vakıf Ana Sermayesi (Bağış, Müşareke Payı, Kurumsal Katkı)"] --> B["Reel Üretim Yatırımları (Enerji, Sanayi, Kira Geliri)"]
+    B --> C["Dijital Vakıf Yıllık Meşruta Fonu"]
+    C --> D["Açık Külliyat ve Veri Setleri"]
+    C --> E["Açık Ağırlıklı Yerli AI Modelleri"]
+    C --> F["Kâinat Okulu Burs ve Ar-Ge Hibeleri"]
+    D --> G["Ahîlik Kooperatifleri ve Bağımsız Geliştiriciler"]
+    E --> G
+    F --> G
+    G -->|"Üretim Artışı ve Gönüllü Katkı"| A
+```
+
+Bu döngü sayesinde açık kaynak yazılımcılar ve temel bilim araştırmacıları ne küresel şirketlerin maaşlı reklam işçisine dönüşür ne de geçici kamu ihalelerine mahkûm kalır.
+
+---
+
+## 4. Ahîlik Üretim Ağları ve Platform Kooperatifçiliği
+
+Anadolu'nun tarihî üretim mucizesini kuran **Ahîlik** teşkilatı; yalnızca bir esnaf derneği değil, **üretim kalitesini, meslek ahlakını (*fütüvvet*), usta-çırak eğitimini ve ortak sermaye havuzunu (*orta sandığı*)** birleştiren sivil bir iktisat ağıydı.
+
+Tekno-feodal platformların emeği atomize ettiği 21. yüzyılda Ahîlik üç somut kurumsal modele tercüme edilir:
+
+1. **Ortak Bulut ve Hesaplama Loncaları (Compute Guilds):** Küçük yazılım ekipleri, üniversite laboratuvarları ve KOBİ'ler pahalı GPU kümelerini yabancı bulut devlerinden kiralamak yerine, ortaklaşa kurulan kooperatif/vakıf veri merkezlerinden adil maliyetle hesaplama gücü paylaşır.
+2. **Açık Protokollü Kooperatif Pazar Yerleri:** Kuryelerin, zanaatkârların, çiftçilerin ve bağımsız geliştiricilerin %30–40 komisyon kesen tekel uygulamalar yerine, kendi yönettikleri düşük maliyetli açık protokol ağları üzerinden alıcıyla buluşması sağlanır.
+3. **Dijital *Orta Sandığı* ve Kalite Nizamı:** Üretici ağları arasında karşılıklı sigorta/dayanışma sandıkları (*tekaful* ve *orta sandığı*) kurulur; haksız fiyat kırmaya, kalitesiz üretime ve veri istismarına karşı *Ahîlik* meslek standartları uygulanır.
+
+---
+
+## 5. Karşı Argümanlar ve Cevaplar
+
+* **İtiraz 1:** *"Faizsiz ve risk paylaşımlı finans (*mudarebe/müşareke*), milyarlarca dolar gerektiren çip veya yapay zekâ altyapısı gibi büyük yatırımları finanse edecek ölçeğe ulaşabilir mi?"*  
+  **Cevap:** Tarihte de büyük sermaye havuzları tek bir bankacının keyfiyle değil, çok ortaklı *müşareke* şirketleri, lonca sandıkları ve vakıf konsorsiyumlarıyla bir araya getirilmiştir. Bugün büyük ölçekli derin teknoloji projeleri; katılımcı sendikasyon fonları, kamu-özel stratejik *müşareke* ortaklıkları ve *Dijital Vakıf* varlık havuzları birleştirildiğinde rahatlıkla ölçeklenebilir—üstelik şirket battığında arkasında ülke ekonomisini kilitleyen toksik faiz borçları bırakmadan.
+
+* **İtiraz 2:** *"Açık kaynaklı Dijital Vakıf modelleri, devasa bütçeli kapalı kaynak teknoloji devleriyle rekabet edebilir mi?"*  
+  **Cevap:** Tek bir kapalı şirket yalnızca kendi ücretli çalışanlarının aklıyla ilerlerken; açık protokoller, paylaşılan külliyatlar ve üniversite-kooperatif ağları bütün bir medeniyet havzasının kolektif zekâsını (*Şahs-ı Manevî*) birleştirir. Kaldı ki hedef her alanda devlerin tüketim uygulamalarını taklit etmek değil; kritik dil, bilim, hukuk, eğitim ve kamu altyapısında **bağımsız, denetlenebilir ve sürdürülebilir egemen katman** kurmaktır.
+
+* **İtiraz 3:** *"Ahîlik lonca yapısı zamanla dışarıya kapanıp yenilikçiliği ve rekabeti boğan tekelci yapılara dönüşmez mi?"*  
+  **Cevap:** Tarihî geç dönem gedik sistemindeki katılaşma önemli bir uyarıdır. 21. yüzyıl Ahîlik ağları **kapalı imtiyaz loncaları** değil; açık girişli, liyakat ve kalite standardını (*edeb ve ustalık*) esas alan, açık kaynaklı protokollerle şeffaf çalışan **rekabetçi dayanışma kooperatifleri** olarak tasarlanmalıdır.
+
+---
+
+## 6. 21. Yüzyıl Çıkarımı: Kâinat Okulu'nun İktisadî Omurgası
+
+*Kâinat Okulu* bilgiyi ve şahsiyeti, *Cansever Şehirciliği* mekânı ve mahalleyi inşa ederken; **Medeniyet İktisadı** bu bütünün maddî ve kurumsal kan dolaşımını sağlar. *Mudarebe* ve *müşareke* ile emeği koruyan adil finans, *Dijital Vakıf* ile bilgiyi kamusal emanete çeviren açık kaynak altyapısı ve *Ahîlik* kooperatifleriyle tekno-feodalizme direnen üretim ağları bir araya geldiğinde, [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) için sağlam bir iktisadî zemin kurulmuş olur.
+
+---
+
+## 💡 Okuma ve Tartışma Soruları
+
+1. Katılım finans kurumlarının pratikte sıkça başvurduğu sabit getirili *murabaha* işlemleri ile gerçek risk paylaşımına dayanan *mudarebe* / *müşareke* modelleri arasında girişimci davranışını değiştiren temel fark nedir?
+2. Bir *Dijital Vakıf* modeliyle finanse edilecek ilk üç "kamusal dijital mal" (örneğin Türkçe bilim külliyatı, açık ağırlıklı eğitim modeli veya açık kaynak çip araçları) hangileri olmalıdır?
+3. *Ahîlik* geleneğindeki *orta sandığı* ve *fütüvvet* ahlakı, günümüzün uzaktan çalışan yazılımcıları veya platform kuryeleri için nasıl somut bir platform kooperatifine dönüştürülebilir?
+4. Tekno-feodal platform tekellerinin veri ve komisyon tahakkümünü kırmak için açık protokol standartları mı yoksa hukukî düzenlemeler mi daha belirleyicidir; ikisi birlikte nasıl çalışmalıdır?
+
+---
+
+## Kaynakça
+* Sabri F. Ülgener, *İktisadi Çözülmenin Ahlak ve Zihniyet Dünyası*
+* Nurettin Topçu, *Ahlak Nizamı*
+* Sezai Karakoç, *İslam'ın Dirilişi*
+* Şaban Teoman Duralı, *Çağdaş Küresel Medeniyet*
+* Halil İnalcık, *Osmanlı İmparatorluğu'nun Ekonomik ve Sosyal Tarihi* (Vakıf ve Ahîlik bağlamı)
+
+---
+
+[← Önceki: Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği](Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) | [Modül 3 Dizini](README.md) | [Sonraki: İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası →](Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)
