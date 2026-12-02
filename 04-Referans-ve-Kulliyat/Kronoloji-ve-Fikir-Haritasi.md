@@ -2,7 +2,7 @@
 
 # Kronoloji ve Fikir Haritası (1839 – 2080)
 
-![Modül 04: Referans ve Külliyat](../assets/kavramlar-ve-kronoloji.svg)
+![Modül 04: Referans ve Külliyat](../assets/kavramlar-ve-kronoloji.jpg)
 
 > *"Tarih bir mezarlık değil, geleceği inşa eden diri bir laboratuvardır."*
 

@@ -2,18 +2,19 @@
 
 # Anadolu Mefkuresi ve Medeniyet Restorasyonu
 
-![Modüller](https://img.shields.io/badge/Mod%C3%BCller-4%20Ana%20Mod%C3%BCl-0b1c36?style=for-the-badge)
-![Çalışmalar](https://img.shields.io/badge/%C3%87al%C4%B1%C5%9Fmalar-17%20Metin%20%26%20Rehber-0e7490?style=for-the-badge)
+[![Külliyat CI](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml/badge.svg)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
+![Modüller](https://img.shields.io/badge/Mod%C3%BCller-5%20Ana%20Mod%C3%BCl-0b1c36?style=for-the-badge)
+![Çalışmalar](https://img.shields.io/badge/%C3%87al%C4%B1%C5%9Fmalar-20%20Metin%20%26%20Protokol-0e7490?style=for-the-badge)
 ![Alıntılar](https://img.shields.io/badge/Al%C4%B1nt%C4%B1lar-62%20Se%C3%A7kin%20Metin-7c3aed?style=for-the-badge)
-![Görseller](https://img.shields.io/badge/G%C3%B6rseller-6%20%C3%96zel%20Banner-b45309?style=for-the-badge)
-![Dil](https://img.shields.io/badge/Dil-T%C3%BCrk%C3%A7e%20(UTF--8)-047857?style=for-the-badge)
+![Kavramlar](https://img.shields.io/badge/S%C3%B6zl%C3%BCk-56%20Kavram-b45309?style=for-the-badge)
+![Araçlar](https://img.shields.io/badge/Ara%C3%A7lar-Python%20CLI%20%26%20Web%20Portal-047857?style=for-the-badge)
 
 > *"Ben, kökü mazide olan atiyim."* — Yahya Kemal Beyatlı  
 > *"İzm'ler, idrakimize giydirilmiş deli gömlekleridir."* — Cemil Meriç (*Bu Ülke*)
 
 Bu depo (repository), Türk milletinin Tanzimat'tan bu yana yaşadığı medeniyet ve kimlik krizini anlama, Batı'nın teknolojik üstünlüğü karşısında yitirilen "özgüveni" yeniden inşa etme ve 21. yüzyılın dijital/teknolojik çağında **Anadolu İrfanı** ile şekillenmiş yeni bir medeniyet tasavvuru kurma projesidir.
 
-Amacımız; bu toprağın hiçbir değerini dışlamadan, birbirini tamamlayan fikir devlerimizin (Gökalp'ten Nursi'ye, Akif'ten Topçu'ya, Kemal Tahir'den Sezai Karakoç ve Teoman Duralı'ya) tezlerini sentezleyerek, geleceğin "Akıncı/Siber" ruhuna felsefî, kurumsal ve mühendislik temelli bir altyapı sunmaktır. Bu külliyat üç büyük eksen üzerinde yükselir: **Fay Hattının Teşhisi**, **Anadolu Sentezinin İnşası** ve **2030–2080 Kâinat Okulu Altın Çağı Projeksiyonu**.
+Amacımız; bu toprağın hiçbir değerini dışlamadan, birbirini tamamlayan fikir devlerimizin (Gökalp'ten Nursi'ye, Akif'ten Topçu'ya, Kemal Tahir'den Sezai Karakoç ve Teoman Duralı'ya) tezlerini sentezleyerek, geleceğin "Akıncı/Siber" ruhuna felsefî, kurumsal ve mühendislik temelli bir altyapı sunmaktır. Bu külliyat dört büyük eksen üzerinde yükselir: **Fay Hattının Teşhisi**, **Anadolu Sentezinin İnşası**, **2030–2080 Kâinat Okulu Altın Çağı Projeksiyonu** ve **Uygulamalı Meta-Mühendislik Atölyesi**.
 
 ---
 
@@ -25,6 +26,7 @@ Amacımız; bu toprağın hiçbir değerini dışlamadan, birbirini tamamlayan f
 * [🧬 2. Restorasyon Mimarları: Sentez ve İnşa](#-2-restorasyon-mimarları-sentez-ve-i̇nşa)
 * [🚀 3. Gelecek Vizyonu: Dijital Çağda Akıncı Ruhu](#-3-gelecek-vizyonu-dijital-çağda-akıncı-ruhu)
 * [🌐 4. Haritanın İki Kanadı: Kızılelma ve İslambol](#-4-haritanın-i̇ki-kanadı-kızılelma-mavi-zırh-ve-i̇slambol-yeşil-ruh)
+* [🛠️ 5. Uygulama Atölyesi, Web Portalı ve Python CLI](#-5-uygulama-atölyesi-web-portalı-ve-python-cli)
 * [🧠 Mütefekkirler Panoraması (14 Büyük İsim)](#-mütefekkirler-panoraması-14-büyük-i̇sim)
 * [🖼️ Modül Vitrini ve Açıklamalı Okuma Dizini](#️-modül-vitrini-ve-açıklamalı-okuma-dizini)
 * [🧭 Okuyucu Profillerine Göre 3 Okuma Rotası](#-okuyucu-profillerine-göre-3-okuma-rotası)
@@ -68,20 +70,22 @@ Amacımız; bu toprağın hiçbir değerini dışlamadan, birbirini tamamlayan f
 flowchart LR
     M1["01 — Fay Hattı ve Kriz (Tanzimat, Gökalp, Turhan, Nursi-Akif)"] --> M2["02 — Anadolu Sentezi (Güngör, Topçu, Arvasi, Tahir, Büyük Doğu & Diriliş)"]
     M2 --> M3["03 — Gelecek Projeksiyonu (Dijital Akıncı, Meta-Mühendislik, Kâinat Okulu, İttihad-ı İslâm)"]
-    M4["04 — Referans ve Külliyat (62 Alıntı, 46 Kavram, Kronoloji, Okuma Rehberi)"] -.->|"Kavramsal ve Tarihsel Destek"| M1
+    M3 --> M5["05 — Uygulama Atölyesi (Etik Rubrik, Sovereign Stack, 12 Haftalık Seminer)"]
+    M4["04 — Referans ve Külliyat (62 Alıntı, 56 Kavram, Kronoloji, Okuma Rehberi)"] -.->|"Kavramsal ve Tarihsel Destek"| M1
     M4 -.-> M2
     M4 -.-> M3
-    M3 --> V["2030-2080 Kâinat Okulu Altın Çağı (Mavi Zırh + Yeşil Ruh)"]
+    M4 -.-> M5
+    M5 --> V["2030-2080 Kâinat Okulu Altın Çağı (Kodda, Veride ve Şûrada İnşa)"]
 ```
 
 ### Üç Çağ Karşılaştırma Matrisi
 
-| Eksen | İki Yüz Yıllık Kriz (Modül 01) | Anadolu Restorasyonu (Modül 02) | 2030–2080 Altın Çağ Ufku (Modül 03) |
+| Eksen | İki Yüz Yıllık Kriz (Modül 01) | Anadolu Restorasyonu (Modül 02) | 2030–2080 Altın Çağ Ufku (Modül 03 & 05) |
 | :--- | :--- | :--- | :--- |
 | **İnsan Tasavvuru** | İkiye bölünmüş zihin; *müstağrip* aydın vs. savunmacı çevre | Vicdan, irade ve beden-ruh bütünlüğüne sahip yerli şahsiyet | *Asım'ın Nesli* donanımlı, *İsyan Ahlakı* sahibi **Akıncı Mühendis** |
-| **Bilim ve Teknoloji** | Felsefî materyalizm (*felsefe-i tabiiye*) ve teknik taklitçilik | Tekniği reddetmeden ahlak ve kültür psikolojisiyle çerçeveleme | **Meta-Mühendislik**, *Sovereign Stack*, hikmet merkezli AI ve kuantum |
+| **Bilim ve Teknoloji** | Felsefî materyalizm (*felsefe-i tabiiye*) ve teknik taklitçilik | Tekniği reddetmeden ahlak ve kültür psikolojisiyle çerçeveleme | **Meta-Mühendislik**, 6 katmanlı *Sovereign Stack*, hikmet merkezli AI |
 | **Devlet ve Yönetim** | Merkez–çevre güvensizliği, *istibdat* veya ithal bürokrasi | *Kerim Devlet* ve *Adalet Dairesi* şuurunun yeniden keşfi | **Meşveret / Şûra** ve *Şahs-ı Manevî* temelli federatif iş birliği |
-| **Eğitim Modeli** | *Mektep–medrese* yarılması ve ezberci malumat yükleme | *Maarif Davası*: Şahsiyet ve ruh mimarlığı arayışı | **Kâinat Okulu**: Hikmet + Temel Bilim + Mühendislik üçlü müfredatı |
+| **Eğitim Modeli** | *Mektep–medrese* yarılması ve ezberci malumat yükleme | *Maarif Davası*: Şahsiyet ve ruh mimarlığı arayışı | **Kâinat Okulu**: Hikmet + Temel Bilim + Mühendislik + 12 Haftalık Seminer |
 | **Kimlik ve Birlik** | Kavmiyetçilik ile köksüz evrenselcilik arasında savrulma | *Türk-İslam Ülküsü* ve *unsuriyet* reddiyle denge | **Mavi Zırh** (Türk dünyası) + **Yeşil Ruh** (*İttihad-ı İslâm*) + Küresel Barış |
 
 ---
@@ -156,6 +160,30 @@ Said Nursi'nin vizyonunda ve 2030–2080 projeksiyonumuzda **İttihad-ı İslâm
 
 ---
 
+## 🛠️ 5. Uygulama Atölyesi, Web Portalı ve Python CLI
+
+Bu külliyat yalnızca okunmak için değil; uygulanmak, denetlenmek ve geliştirilmek üzere tasarlanmıştır:
+
+* **Modül 05 Uygulama Protokolleri:** [AI Hizalama ve Etik Denetim Çerçevesi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) (0–20 puanlık rubrik + Model Kartı + Red-Teaming), [Egemenlik Yığını Mimarisi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) (6 katmanlı mimari) ve [Seminer El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) (12 haftalık program).
+* **Etkileşimli Web Portalı ([docs/index.html](docs/index.html)):** GitHub Pages uyumlu, sıfır dış bağımlılıklı portal; modül keşfi, canlı alıntı arama ve **0–20 Puanlı Meta-Mühendislik Etik Öz-Değerlendirme Hesaplayıcısı** içerir.
+* **Python Külliyat CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)) & CI ([ci.yml](.github/workflows/ci.yml)):**
+
+```bash
+# Tüm Markdown dosyalarında BOM, kod bloğu, Mermaid ve göreli link denetimi
+python tools/kulliyat_cli.py audit
+
+# Külliyat istatistiklerini ve bölüm dağılımını görüntüle (--json destekli)
+python tools/kulliyat_cli.py stats
+
+# Tüm çalışmalarda Türkçe duyarlı tam metin araması yap
+python tools/kulliyat_cli.py search "Meta-Mühendislik"
+
+# Alıntılar Antolojisinden rastgele veya temalı alıntı getir
+python tools/kulliyat_cli.py quote --tema İman
+```
+
+---
+
 ## 🧠 Mütefekkirler Panoraması (14 Büyük İsim)
 
 | Mütefekkir | Ana Katkısı | Kilit Kavramı | İlgili Çalışma |
@@ -196,7 +224,7 @@ Said Nursi'nin vizyonunda ve 2030–2080 projeksiyonumuzda **İttihad-ı İslâm
 8. [Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş](02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) — *Aksiyon heyecanı ile metafizik sabrın ve medeniyet dirilişinin sentezi.*
 
 ### 03 — Gelecek Projeksiyonu ve Teknoloji ([Modül Giriş Sayfası](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md))
-![Modül 03: Gelecek Projeksiyonu ve Teknoloji](assets/modul-03-dijital-akinci.svg)
+![Modül 03: Gelecek Projeksiyonu ve Teknoloji](assets/modul-03-dijital-akinci.jpg)
 
 9. [Dijital Çağda Kızılelma ve Akıncı Ruhu](03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) — *Siber vatan, LEO uzay, çip/kuantum egemenlik yığını ve Hâdimü'l-Haremeyn ahlakı.*
 10. [Yapay Zeka ve Meta-Mühendislik Ahlakı](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) — *Algoritmik oryantalizm, 4 AI hizalama ilkesi, red-teaming ve insan denetimi protokolü.*
@@ -205,26 +233,39 @@ Said Nursi'nin vizyonunda ve 2030–2080 projeksiyonumuzda **İttihad-ı İslâm
 13. [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)](03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) — *Federatif Şûra birliği, Mavi Zırh + Yeşil Ruh, hakiki İsevilerle ittifak ve 3 aşamalı yol haritası.*
 
 ### 04 — Referans ve Külliyat ([Modül Giriş Sayfası](04-Referans-ve-Kulliyat/README.md))
-![Modül 04: Referans ve Külliyat](assets/kavramlar-ve-kronoloji.svg)
+![Modül 04: Referans ve Külliyat](assets/kavramlar-ve-kronoloji.jpg)
 
 14. [Alıntılar Antolojisi (62 Kaynak Metin ve Öz)](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) — *Altı tematik bölümde derlenmiş vecize, mısra ve şerh arşivi.*
-15. [Kavramlar Sözlüğü (46 Temel Kavram)](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) — *Tüm çalışmalara bağlı alfabetik kavram sözlüğü.*
+15. [Kavramlar Sözlüğü (51 Temel Kavram)](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) — *Tüm çalışmalara bağlı alfabetik kavram sözlüğü.*
 16. [Kronoloji ve Fikir Haritası (1839–2080)](04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md) — *Tarihsel kırılmalar, 14 mütefekkir matrisi ve bütünleşik mimari diyagram.*
 17. [Okuma Yol Haritası ve Müfredat Rehberi](04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md) — *Üç seviyeli çalışma programı ve kanonik birincil eserler listesi.*
+
+### 05 — Uygulama ve Meta-Mühendislik Atölyesi ([Modül Giriş Sayfası](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md))
+![Modül 05: Uygulama ve Meta-Mühendislik Atölyesi](assets/modul-05-uygulama-ve-kod.jpg)
+
+18. [AI Hizalama ve Etik Denetim Çerçevesi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) — *0–5 puanlı rubrik, Türkçe Model Kartı şablonu ve Red-Teaming test senaryoları.*
+19. [Egemenlik Yığını (Sovereign Stack) Mimarisi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) — *6 katmanlı yerli teknoloji mimarisi, kill-switch/PQC tehdit modeli ve geçiş kontrol listesi.*
+20. [Seminer ve Fikir Halkası El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) — *12 haftalık Kâinat Okulu müfredatı ve 4 hackathon/bitirme projesi.*
 
 ---
 
 ## 🧭 Okuyucu Profillerine Göre 3 Okuma Rotası
 
 * **Rota A — Fikir ve Tarih Okuyucusu:** [Modül 01](01-Fay-Hatti-ve-Kriz/README.md) → [Modül 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) → [Kronoloji ve Fikir Haritası](04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md) sıralamasıyla iki yüz yıllık serüveni baştan sona takip edin.
-* **Rota B — Mühendis & Yapay Zekâ Araştırmacısı:** [Meta-Mühendislik Ahlakı](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) → [Dijital Çağda Kızılelma](03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) → [Kâinat Okulu](03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) → [Tanzimat Aydını](01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md) rotasıyla teknik pratiği kökleriyle birleştirin.
-* **Rota C — Fikir Halkası ve Seminer Yöneticisi:** Haftalık oturumlar için [Okuma Yol Haritası](04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md) müfredatını, her çalışmanın sonundaki **💡 Okuma ve Tartışma Soruları**nı ve [Alıntılar Antolojisi](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md)ni kullanın.
+* **Rota B — Mühendis & Yapay Zekâ Araştırmacısı:** [Meta-Mühendislik Ahlakı](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) → [AI Hizalama Çerçevesi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) → [Egemenlik Yığını](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) → [Dijital Çağda Kızılelma](03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) rotasıyla teknik pratiği kökleriyle birleştirin.
+* **Rota C — Fikir Halkası ve Seminer Yöneticisi:** Haftalık oturumlar için [12 Haftalık Seminer El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md), [Okuma Yol Haritası](04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md) ve [Alıntılar Antolojisi](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) araçlarını kullanın.
 
 ---
 
 ## 📂 Proje Klasör Yapısı (Modüller)
 
 ```text
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   └── yeni-calisma.md
+│   ├── workflows/
+│   │   └── ci.yml
+│   └── PULL_REQUEST_TEMPLATE.md
 ├── 01-Fay-Hatti-ve-Kriz/
 │   ├── README.md
 │   ├── Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md
@@ -250,13 +291,26 @@ Said Nursi'nin vizyonunda ve 2030–2080 projeksiyonumuzda **İttihad-ı İslâm
 │   ├── Kavramlar-Sozlugu.md
 │   ├── Kronoloji-ve-Fikir-Haritasi.md
 │   └── Okuma-Yol-Haritasi.md
+├── 05-Uygulama-ve-Meta-Muhendislik-Atolyesi/
+│   ├── README.md
+│   ├── AI-Hizalama-ve-Etik-Denetim-Cercevesi.md
+│   ├── Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md
+│   └── Seminer-ve-Fikir-Halkasi-El-Kitabi.md
 ├── assets/
 │   ├── hero-banner.png
 │   ├── banner.jpg
 │   ├── modul-01-fay-hatti.jpg
 │   ├── modul-02-anadolu-sentezi.jpg
-│   ├── modul-03-dijital-akinci.svg
-│   └── kavramlar-ve-kronoloji.svg
+│   ├── modul-03-dijital-akinci.jpg
+│   ├── kavramlar-ve-kronoloji.jpg
+│   └── modul-05-uygulama-ve-kod.jpg
+├── docs/
+│   └── index.html
+├── tools/
+│   └── kulliyat_cli.py
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── LICENSE
 └── README.md
 ```
 
@@ -265,7 +319,7 @@ Said Nursi'nin vizyonunda ve 2030–2080 projeksiyonumuzda **İttihad-ı İslâm
 ## ❓ Sık Sorulan Sorular (SSS) ve Yanlış Anlamalara Cevaplar
 
 ### 1. Bu proje geçmişe dönüş nostaljisi mi, yoksa geleceğe dönük bir mühendislik ve medeniyet vizyonu mu?
-Geçmişe dönüş nostaljisi değildir. Yahya Kemal'in *"Ben, kökü mazide olan atiyim"* sözünde ifade ettiği üzere mazi, atiyi (geleceği) inşa etmek için bir enerji ve hafıza kaynağıdır. Bu yüzden deponun üçüncü modülü doğrudan **yapay zekâ hizalaması (alignment), egemenlik yığını (sovereign stack), kuantum bilişim, uzay ağları ve Kâinat Okulu eğitim mimarisi** gibi 21. yüzyılın en somut teknoloji başlıklarına ayrılmıştır.
+Geçmişe dönüş nostaljisi değildir. Yahya Kemal'in *"Ben, kökü mazide olan atiyim"* sözünde ifade ettiği üzere mazi, atiyi (geleceği) inşa etmek için bir enerji ve hafıza kaynağıdır. Bu yüzden deponun üçüncü ve beşinci modülleri doğrudan **yapay zekâ hizalaması (alignment), egemenlik yığını (sovereign stack), kuantum bilişim, uzay ağları, Kâinat Okulu eğitim mimarisi ve çalışan denetim/portal araçlarına** ayrılmıştır.
 
 ### 2. "Mavi Zırh (Müsbet Milliyetçilik)" kavramı etnik bir üstünlük veya ırkçılık iddiası taşır mı?
 Hayır. Hem Seyyid Ahmet Arvasi'nin *unsuriyet* (biyolojik ırkçılık) reddi hem de Said Nursi'nin *menfî milliyet – müsbet milliyet* ayrımı bu kapıyı kesin biçimde kapatır. Haritadaki Mavi Zırh (Anadolu–Kafkasya–Orta Asya), başka milletleri ezmek için değil; *Maide 54* ve *Hâdimü'l-Haremeyn* şuuruyla Yeşil Ruh'un (ümmet ve insanlık kardeşliğinin) güvenliğini, teşkilatını ve teknolojik zırhını sağlamak için sorumluluk üstlenir.
@@ -283,7 +337,7 @@ Biri diğerinin alanına müdahale etmeden, birbirini tamamlayarak bir araya gel
 
 ## 🤝 Katkı İlkeleri ve Meşveret Kültürü
 
-Bu depo açık bir fikir ve mühendislik meşvereti alanıdır. Katkı sunarken şu üç ilke gözetilir:
+Bu depo açık bir fikir ve mühendislik meşvereti alanıdır. Katkı sunarken [CONTRIBUTING.md](CONTRIBUTING.md) ve [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) belgelerindeki şu üç ilke gözetilir:
 1. **Dışlamadan Sentezleme:** Kendi medeniyetimizin hiçbir sahici damarını ötekileştirmeden, birbirini tamamlayan yanlarını öne çıkarmak.
 2. **Kaynak ve Alıntı Titizliği:** Uydurma atıf yapmamak; her alıntıyı gerçek eseriyle ve bağlamıyla sunmak.
 3. **Teoriden Koda Köprü:** Sosyal ve felsefî tespitleri mutlaka eğitim, yazılım, yapay zekâ ve kurumsal mimari önerileriyle tamamlamak.

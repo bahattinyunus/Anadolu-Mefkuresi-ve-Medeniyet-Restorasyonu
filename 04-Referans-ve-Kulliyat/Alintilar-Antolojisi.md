@@ -2,7 +2,7 @@
 
 # Külliyattan Seçkin Alıntılar Antolojisi (60+ Kaynak Metin ve Öz)
 
-![Modül 04: Referans ve Külliyat](../assets/kavramlar-ve-kronoloji.svg)
+![Modül 04: Referans ve Külliyat](../assets/kavramlar-ve-kronoloji.jpg)
 
 > *"Bir medeniyetin dirilişi, önce onun büyük cümlelerini ve kavramlarını yeniden hatırlamakla başlar."*
 

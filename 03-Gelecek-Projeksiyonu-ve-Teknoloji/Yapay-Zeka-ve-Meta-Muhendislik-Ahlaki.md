@@ -2,7 +2,7 @@
 
 # Yapay Zeka ve Meta-Mühendislik Ahlakı
 
-![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.svg)
+![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.jpg)
 
 > *"Kamus bir milletin namusudur."* — Cemil Meriç (*Bu Ülke*)  
 > *"Hangi değerlerin verisiyle eğitilirse, makine o değerlerin sözcüsü olur; tarafsız algoritma yoktur, yalnızca görünmez kılınmış niyetler vardır."*

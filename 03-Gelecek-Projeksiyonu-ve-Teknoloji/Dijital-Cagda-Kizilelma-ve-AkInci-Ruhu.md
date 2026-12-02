@@ -2,7 +2,7 @@
 
 # Dijital Çağda Kızılelma ve Akıncı Ruhu
 
-![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.svg)
+![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.jpg)
 
 > *"Ben, kökü mazide olan atiyim."* — Yahya Kemal Beyatlı (*Eğil Dağlar* / Düşünce Çizgisi)  
 > *"Bin atlı akınlarda çocuklar gibi şendik / Bin atlı o gün dev gibi bir orduyu yendik."* — Yahya Kemal Beyatlı (*Akıncı*)  

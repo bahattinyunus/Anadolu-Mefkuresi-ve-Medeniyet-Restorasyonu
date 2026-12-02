@@ -2,7 +2,7 @@
 
 # Okuma Yol Haritası ve Müfredat Rehberi
 
-![Modül 04: Referans ve Külliyat](../assets/kavramlar-ve-kronoloji.svg)
+![Modül 04: Referans ve Külliyat](../assets/kavramlar-ve-kronoloji.jpg)
 
 > *"Sentez, bütün sesleri dinledikten sonra kendi cümlesini kurabilen zihinlerin işidir."*
 
@@ -34,6 +34,9 @@ Bu seviye, mühendisleri, araştırmacıları ve stratejistleri felsefî kökler
 12. [Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md) — *Bilim felsefesi ve büyük sentez*
 13. [Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) — *Üçlü müfredat ve Ar-Ge akademisi*
 14. [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) — *Federatif Şûra birliği ve 2030–2080 projeksiyonu*
+15. [AI Hizalama ve Etik Denetim Çerçevesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) — *0–5 puanlı etik rubrik, Model Kartı ve Red-Teaming*
+16. [Egemenlik Yığını (Sovereign Stack) Mimarisi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) — *6 katmanlı yerli teknoloji mimarisi ve tehdit modeli*
+17. [Seminer ve Fikir Halkası El Kitabı](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) — *12 haftalık Kâinat Okulu seminer planı ve hackathon projeleri*
 
 ---
 
@@ -74,4 +77,4 @@ Depodaki tüm değerlendirmeleri doğrudan müelliflerin kendi kaleminden okumak
 
 ---
 
-[← Önceki: Kronoloji ve Fikir Haritası](Kronoloji-ve-Fikir-Haritasi.md) | [Modül 4 Dizini](README.md) | [Ana Sayfa →](../README.md)
+[← Önceki: Kronoloji ve Fikir Haritası](Kronoloji-ve-Fikir-Haritasi.md) | [Modül 4 Dizini](README.md) | [Sonraki Modül: Uygulama ve Meta-Mühendislik Atölyesi →](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md)

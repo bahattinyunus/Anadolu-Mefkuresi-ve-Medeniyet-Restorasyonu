@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anadolu Mefkuresi ve Medeniyet Restorasyonu — Dijital Külliyat Portalı</title>
+<style>
+  :root {
+    --bg: #040916;
+    --bg-soft: #09142b;
+    --card: rgba(10, 22, 48, 0.78);
+    --border: rgba(245, 158, 11, 0.28);
+    --border-cyan: rgba(34, 211, 238, 0.32);
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --gold: #f59e0b;
+    --gold-soft: #fde68a;
+    --cyan: #22d3ee;
+    --emerald: #10b981;
+    --white: #f8fafc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background:
+      radial-gradient(circle at 12% 10%, rgba(34, 211, 238, 0.11), transparent 36%),
+      radial-gradient(circle at 88% 18%, rgba(245, 158, 11, 0.10), transparent 38%),
+      var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+  }
+  a { color: var(--cyan); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Top Nav */
+  .topnav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(4, 9, 22, 0.88);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(34, 211, 238, 0.18);
+  }
+  .topnav-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    font-family: Georgia, serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--gold-soft);
+    letter-spacing: 0.5px;
+  }
+  .nav-links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+  }
+  .nav-links a { color: var(--muted); font-weight: 600; }
+  .nav-links a:hover { color: var(--cyan); text-decoration: none; }
+
+  .container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 28px 24px 64px;
+  }
+
+  /* Hero */
+  .hero {
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1.5px solid var(--border);
+    background: var(--bg-soft);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65);
+    margin-bottom: 28px;
+  }
+  .hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .hero-bar {
+    padding: 18px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    background: linear-gradient(90deg, rgba(8, 19, 42, 0.96), rgba(6, 28, 44, 0.96));
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .hero-bar p {
+    color: var(--muted);
+    max-width: 760px;
+    font-size: 0.96rem;
+  }
+  .btn-primary {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #d97706, #0891b2);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9rem;
+    border: 0;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(8, 145, 178, 0.35);
+  }
+  .btn-primary:hover { filter: brightness(1.1); text-decoration: none; }
+
+  /* Stats Strip */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .stat-card {
+    background: var(--card);
+    border: 1px solid var(--border-cyan);
+    border-radius: 14px;
+    padding: 18px 20px;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--gold-soft);
+    line-height: 1.1;
+  }
+  .stat-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 6px;
+    letter-spacing: 0.4px;
+  }
+
+  /* Section Headings */
+  section { margin-bottom: 52px; }
+  .sec-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+    padding-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .sec-head h2 {
+    font-family: Georgia, serif;
+    font-size: 1.55rem;
+    color: var(--white);
+  }
+  .sec-head span { color: var(--muted); font-size: 0.9rem; }
+
+  /* Filter Pills */
+  .tabs {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .tab-btn {
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    background: rgba(15, 29, 58, 0.65);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 0.86rem;
+    font-weight: 600;
+  }
+  .tab-btn.active {
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.24), rgba(34, 211, 238, 0.24));
+    border-color: var(--gold);
+    color: var(--gold-soft);
+  }
+
+  /* Modules Cards */
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 18px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    border-color: var(--cyan);
+  }
+  .card-tag {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 8px;
+  }
+  .card h3 {
+    font-size: 1.08rem;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+  .card p {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .card-link {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--gold-soft);
+  }
+
+  /* Quote Explorer */
+  .quote-controls {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+    align-items: center;
+  }
+  .search-input {
+    flex: 1 1 260px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--border-cyan);
+    background: rgba(5, 11, 26, 0.9);
+    color: var(--white);
+    font-size: 0.92rem;
+  }
+  .quote-featured {
+    padding: 22px 26px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(16, 33, 68, 0.85), rgba(8, 34, 46, 0.85));
+    border: 1.5px solid var(--border);
+    margin-bottom: 18px;
+  }
+  .quote-featured blockquote {
+    font-family: Georgia, serif;
+    font-size: 1.18rem;
+    color: var(--white);
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+  .quote-meta { font-size: 0.88rem; color: var(--gold-soft); font-weight: 600; }
+  .quote-note { font-size: 0.86rem; color: var(--muted); margin-top: 4px; }
+  .quotes-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 14px;
+  }
+  .quote-item {
+    background: var(--card);
+    border-left: 3px solid var(--gold);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .quote-item p { font-family: Georgia, serif; font-size: 0.95rem; color: var(--white); margin-bottom: 6px; }
+  .quote-item small { color: var(--cyan); font-weight: 600; display: block; }
+
+  /* Timeline & Thinkers */
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .t-step {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+  }
+  .t-year {
+    font-weight: 800;
+    color: var(--gold);
+    font-size: 0.95rem;
+    letter-spacing: 0.6px;
+  }
+  .t-step h4 { color: var(--white); margin: 4px 0 6px; font-size: 1rem; }
+  .t-step p { color: var(--muted); font-size: 0.85rem; }
+
+  .table-wrap {
+    overflow-x: auto;
+    border-radius: 14px;
+    border: 1px solid rgba(148, 163, 184, 0.2);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    font-size: 0.9rem;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+  }
+  th {
+    background: rgba(15, 31, 64, 0.92);
+    color: var(--gold-soft);
+    font-weight: 700;
+  }
+
+  /* Meta-Engineering Calculator */
+  .calc-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 22px;
+    align-items: stretch;
+  }
+  .calc-box {
+    background: var(--card);
+    border: 1px solid var(--border-cyan);
+    border-radius: 16px;
+    padding: 22px;
+  }
+  .slider-row { margin-bottom: 16px; }
+  .slider-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.92rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .slider-head span:last-child { color: var(--gold-soft); }
+  input[type="range"] {
+    width: 100%;
+    accent-color: #22d3ee;
+    cursor: pointer;
+  }
+  .slider-desc { font-size: 0.8rem; color: var(--muted); }
+
+  .score-box {
+    background: linear-gradient(160deg, rgba(10, 26, 56, 0.94), rgba(6, 36, 40, 0.94));
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .score-big {
+    font-family: Georgia, serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--gold-soft);
+    line-height: 1;
+  }
+  .score-tier {
+    display: inline-block;
+    margin: 10px 0 12px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    background: rgba(34, 211, 238, 0.16);
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+  }
+  .score-advice { font-size: 0.92rem; color: var(--text); }
+  .score-list {
+    margin-top: 14px;
+    padding-left: 18px;
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+
+  footer {
+    border-top: 1px solid rgba(148, 163, 184, 0.18);
+    padding-top: 24px;
+    color: var(--muted);
+    font-size: 0.88rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  @media (max-width: 860px) {
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .calc-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+  <nav class="topnav">
+    <div class="topnav-inner">
+      <div class="brand">ANADOLU MEFKURESİ • DİJİTAL KÜLLİYAT</div>
+      <div class="nav-links">
+        <a href="#moduller">Modüller</a>
+        <a href="#alintilar">Alıntılar</a>
+        <a href="#kronoloji">Kronoloji</a>
+        <a href="#hesaplayici">Meta-Mühendislik Denetimi</a>
+        <a href="https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu" target="_blank" rel="noopener">GitHub Deposu ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Hero -->
+    <header class="hero">
+      <img src="../assets/hero-banner.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/hero-banner.png';" alt="Anadolu Mefkuresi ve Medeniyet Restorasyonu">
+      <div class="hero-bar">
+        <p>Tanzimat'tan 2030–2080 Kâinat Okulu Altın Çağı'na uzanan medeniyet restorasyonu, Meta-Mühendislik ve Şûra/Meşveret vizyonunun etkileşimli külliyat portalı.</p>
+        <a class="btn-primary" href="#hesaplayici">AI Etik Öz-Değerlendirme</a>
+      </div>
+    </header>
+
+    <!-- Stats -->
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-num">5</div><div class="stat-label">Ana Modül Katmanı</div></div>
+      <div class="stat-card"><div class="stat-num">20+</div><div class="stat-label">Monografi &amp; Protokol</div></div>
+      <div class="stat-card"><div class="stat-num">62</div><div class="stat-label">Seçkin Kaynak Alıntı</div></div>
+      <div class="stat-card"><div class="stat-num">50+</div><div class="stat-label">Sözlük Kavramı</div></div>
+    </div>
+
+    <!-- Modules Explorer -->
+    <section id="moduller">
+      <div class="sec-head">
+        <h2>📚 Modül Vitrini ve Çalışmalar</h2>
+        <span>Tüm başlıklar doğrudan ilgili çalışma metnine açılır</span>
+      </div>
+      <div class="tabs" id="modTabs">
+        <button class="tab-btn active" data-mod="all">Tümü</button>
+        <button class="tab-btn" data-mod="01">01 • Fay Hattı ve Kriz</button>
+        <button class="tab-btn" data-mod="02">02 • Anadolu Sentezi</button>
+        <button class="tab-btn" data-mod="03">03 • Gelecek &amp; Teknoloji</button>
+        <button class="tab-btn" data-mod="04">04 • Referans &amp; Külliyat</button>
+        <button class="tab-btn" data-mod="05">05 • Uygulama Atölyesi</button>
+      </div>
+      <div class="cards-grid" id="cardsGrid"></div>
+    </section>
+
+    <!-- Quote Explorer -->
+    <section id="alintilar">
+      <div class="sec-head">
+        <h2>✨ Etkileşimli Alıntılar Vitrini</h2>
+        <span>62 kayıtlık antolojiden seçkin vecize, mısra ve eserden özler</span>
+      </div>
+      <div class="quote-featured" id="featuredQuote">
+        <blockquote>"Ben, kökü mazide olan atiyim."</blockquote>
+        <div class="quote-meta">Yahya Kemal Beyatlı — Eğil Dağlar Çizgisi</div>
+        <div class="quote-note">Geçmişi nostaljik bir müzeye değil, geleceği besleyen canlı bir köke dönüştürme ilkesi.</div>
+      </div>
+      <div class="quote-controls">
+        <input class="search-input" id="quoteSearch" type="search" placeholder="Alıntılarda ara (ör. iman, devlet, kamus, isyan, şûra)...">
+        <select class="search-input" id="quoteTheme" style="flex: 0 1 260px;">
+          <option value="all">Tüm Temalar</option>
+          <option value="Kök">Kök, Hafıza ve Dil</option>
+          <option value="İman">İman, Akıl ve Direniş</option>
+          <option value="Ahlak">Ahlak, İrfan ve Maarif</option>
+          <option value="Devlet">Millet, Devlet ve Bütünlük</option>
+          <option value="Diriliş">Diriliş ve İstikbal</option>
+          <option value="Bilim">Bilim Felsefesi ve Şûra</option>
+        </select>
+        <button class="btn-primary" id="randomQuoteBtn" type="button">Rastgele Alıntı 🎲</button>
+      </div>
+      <div class="quotes-list" id="quotesList"></div>
+    </section>
+
+    <!-- Chronology & Thinkers -->
+    <section id="kronoloji">
+      <div class="sec-head">
+        <h2>🕰️ 1839 – 2080 Zaman Çizelgesi ve Mütefekkirler</h2>
+        <span>Fay kırığından Kâinat Okulu Altın Çağı'na kesintisiz hat</span>
+      </div>
+      <div class="timeline">
+        <div class="t-step"><div class="t-year">1839 • TANZİMAT</div><h4>Ontolojik Fay Kırığı</h4><p>Mektep–medrese ayrışması, *müstağrip* aydın ve Cevdet Paşa'nın *Mecelle* direnci.</p></div>
+        <div class="t-step"><div class="t-year">1908–1923 • DİRENİŞ</div><h4>Gökalp, Akif ve Nursi</h4><p>*Hars–Medeniyet* formülü, *Asım'ın Nesli*, *Hutbe-i Şamiye* ve *Medresetüzzehra*.</p></div>
+        <div class="t-step"><div class="t-year">1939–1988 • RESTORASYON</div><h4>Anadolu Sentezi</h4><p>Güngör, Topçu, Arvasi, Kemal Tahir, Necip Fazıl ve Karakoç ile yerli inşa.</p></div>
+        <div class="t-step"><div class="t-year">2026+ • UYGULAMA</div><h4>Meta-Mühendislik</h4><p>*Sovereign Stack*, Türkçe veri egemenliği ve Kâinat Okulu müfredatı.</p></div>
+        <div class="t-step"><div class="t-year">2030–2080 • ALTIN ÇAĞ</div><h4>Federatif İttihad-ı İslâm</h4><p>Mavi Zırh + Yeşil Ruh, Şûra/Meşveret ve *hakiki İsevilerle* küresel barış.</p></div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Mütefekkir</th><th>Disiplin</th><th>Kilit Kavram</th><th>Fay Hattına Katkısı</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Cemil Meriç</strong></td><td>Fikir Tarihi</td><td><em>Müstağrip, Kamus, İzm'ler</em></td><td>Kavramsal sömürgeleşmeyi ve yerli sözlük namusunu teşhis etti.</td></tr>
+            <tr><td><strong>Ahmet Hamdi Tanpınar</strong></td><td>Edebiyat &amp; Estetik</td><td><em>Devam ederek değişmek</em></td><td>Hafızayı silmeden yenilenmenin estetik dengesini kurdu.</td></tr>
+            <tr><td><strong>Ziya Gökalp</strong></td><td>Sosyoloji</td><td><em>Hars ve Medeniyet</em></td><td>Kültürü koruyup tekniği almanın ilk sistemini önerdi.</td></tr>
+            <tr><td><strong>Mümtaz Turhan</strong></td><td>Psikoloji</td><td><em>Serbest Kültür Değişmesi</em></td><td>Taklitçilik yerine birinci sınıf bilim kadrosu şartını ispatladı.</td></tr>
+            <tr><td><strong>Said Nursi</strong></td><td>Kelam &amp; İhya</td><td><em>Medresetüzzehra, Şûra, Şahs-ı Manevî</em></td><td>Vahiy–akıl bütünlüğünü ve federatif İttihad-ı İslâm'ı çizdi.</td></tr>
+            <tr><td><strong>Mehmet Akif Ersoy</strong></td><td>Şiir &amp; Ahlak</td><td><em>Asım'ın Nesli</em></td><td>Yeis ve yanlış tevekküle karşı çalışma ve bilim azmi aşıladı.</td></tr>
+            <tr><td><strong>Erol Güngör</strong></td><td>Sosyal Psikoloji</td><td><em>Anomi, Yerli Münevver</em></td><td>İslam'ı Türk kültürünün kurucu özü olarak bilimsel zemine oturttu.</td></tr>
+            <tr><td><strong>Nurettin Topçu</strong></td><td>Ahlak Felsefesi</td><td><em>İsyan Ahlakı, Maarif Davası</em></td><td>Makineleşmeye karşı vicdan, merhamet ve ruh mimarlığı önerdi.</td></tr>
+            <tr><td><strong>Seyyid Ahmet Arvasi</strong></td><td>Sosyoloji &amp; Felsefe</td><td><em>Beden-Ruh Bütünlüğü, Nizam-ı Alem</em></td><td>Irkçılığı (unsuriyet) reddedip Türk–İslam dengesini kurdu.</td></tr>
+            <tr><td><strong>Kemal Tahir</strong></td><td>Tarihsel Sosyoloji</td><td><em>Kerim Devlet, Adalet Dairesi</em></td><td>İthal Batı şablonlarını kırarak Anadolu devlet aklını okudu.</td></tr>
+            <tr><td><strong>Necip Fazıl &amp; Sezai Karakoç</strong></td><td>Diriliş &amp; Sanat</td><td><em>Büyük Doğu, Diriliş</em></td><td>Özgüven heyecanı ile uzun nefesli medeniyet sabrını birleştirdi.</td></tr>
+            <tr><td><strong>Şaban Teoman Duralı</strong></td><td>Bilim Felsefesi</td><td><em>Teknobilim Eleştirisi, Hikmet</em></td><td>Küresel sermaye diktatörlüğüne karşı hikmet bilimi savundu.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Meta-Engineering Calculator -->
+    <section id="hesaplayici">
+      <div class="sec-head">
+        <h2>🛡️ Meta-Mühendislik AI Etik Öz-Değerlendirme Hesaplayıcısı</h2>
+        <span>Anadolu İrfanı'nın 4 ilkesine göre yazılım veya yapay zekâ projenizi puanlayın (0–20)</span>
+      </div>
+      <div class="calc-grid">
+        <div class="calc-box">
+          <div class="slider-row">
+            <div class="slider-head"><span>1. Adalet ve Hakkaniyet (Veri Temsili &amp; Bias)</span><span id="vAdalet">4 / 5</span></div>
+            <input type="range" id="sAdalet" min="0" max="5" value="4">
+            <div class="slider-desc">Eğitim verisi yerel dili/kültürü doğru temsil ediyor ve önyargı testlerinden geçiyor mu?</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><span>2. Merhamet ve Zarar Önleme (Kırılgan Gruplar)</span><span id="vMerhamet">4 / 5</span></div>
+            <input type="range" id="sMerhamet" min="0" max="5" value="4">
+            <div class="slider-desc">Çocukları, yaşlıları ve kırılgan kullanıcıları koruyan mekanik-olmayan emniyet sınırları var mı?</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><span>3. Emanet ve Mahremiyet (Veri Egemenliği)</span><span id="vEmanet">3 / 5</span></div>
+            <input type="range" id="sEmanet" min="0" max="5" value="3">
+            <div class="slider-desc">Veri minimizasyonu, yerel/egemen barındırma ve şeffaf rıza ilkeleri uygulanıyor mu?</div>
+          </div>
+          <div class="slider-row" style="margin-bottom:0;">
+            <div class="slider-head"><span>4. İnsan Onuru (Eşref-i Mahlukat &amp; Human-in-the-Loop)</span><span id="vOnur">4 / 5</span></div>
+            <input type="range" id="sOnur" min="0" max="5" value="4">
+            <div class="slider-desc">Hukukî/hayatî kritik kararlarda son söz, itiraz hakkı ve sorumluluk insanda mı kalıyor?</div>
+          </div>
+        </div>
+        <div class="score-box">
+          <div>
+            <div style="font-size:0.86rem; color:var(--muted); text-transform:uppercase; letter-spacing:1px;">Toplam Meta-Mühendislik Puanı</div>
+            <div class="score-big" id="totalScore">15 / 20</div>
+            <div class="score-tier" id="scoreTier">Seviye 3: Güçlü İrfan Uyumlu Mimari</div>
+            <p class="score-advice" id="scoreAdvice">Sisteminiz güçlü bir ahlakî çekirdeğe sahip. Özellikle Veri Egemenliği ve Emanet katmanını (Model Kartı + Red-Teaming) belgeleyerek üretim aşamasına geçebilirsiniz.</p>
+          </div>
+          <ul class="score-list" id="scoreTips">
+            <li>Model Kartı ve veri kaynağı şeffaflık dosyasını oluşturun.</li>
+            <li>Yayın öncesi Türkçe kavram hassasiyeti kırmızı takım testi uygulayın.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>Anadolu Mefkuresi ve Medeniyet Restorasyonu • Açık Kaynak Medeniyet &amp; Meta-Mühendislik Külliyatı</div>
+      <div>CLI: <code>python tools/kulliyat_cli.py audit</code> • Lisans: MIT</div>
+    </footer>
+  </main>
+
+<script>
+const REPO_BASE = "https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/blob/main/";
+
+const MODULES = [
+  { mod:"01", tag:"01 • Fay Hattı ve Kriz", title:"Tanzimat Aydını ve Yabancılaşma Sendromu", desc:"1839 kırılması, Cevdet Paşa/Mecelle, mektep–medrese ikiliği ve Cemil Meriç'in müstağrip tahlili.", path:"01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md" },
+  { mod:"01", tag:"01 • Fay Hattı ve Kriz", title:"Gökalp Sosyolojisi ve Pozitivizm Çıkmazı", desc:"Hars–Medeniyet ayrımı, Durkheimcı sınırlar ve Mümtaz Turhan'ın serbest/mecburi kültür değişmesi.", path:"01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md" },
+  { mod:"01", tag:"01 • Fay Hattı ve Kriz", title:"Nursi-Akif Hattı: Materyalizme Karşı Direniş", desc:"Tahkiki iman, mana-yı harfi, Medresetüzzehra, Hutbe-i Şamiye ve Asım'ın Nesli.", path:"01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md" },
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Erol Güngör ve Kültürel Psikoloji", desc:"Gökalp'in rasyonel tashihi, İslam'ın kurucu rolü, anomi krizi ve yerli münevver ihtiyacı.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md" },
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı", desc:"Hareket felsefesi, Anadolu Romantizmi, Maarif Davası ve makineleşmeye karşı vicdan isyanı.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md" },
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Arvasi ve Türk-İslam Ülküsü", desc:"Beden-ruh bütünlüğü, unsuriyet reddi, İlay-ı Kelimetullah, Nizam-ı Alem ve estetik.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md" },
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Kemal Tahir: Kerim Devlet ve Yerlilik", desc:"Batı feodalizminin reddi, ATÜT, Devlet Ana, Adalet Dairesi ve dijital Kerim Devlet aklı.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md" },
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş", desc:"Aksiyon heyecanı ile metafizik sabrın ve medeniyet dirilişinin sentezi.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Dijital Çağda Kızılelma ve Akıncı Ruhu", desc:"Siber vatan, LEO uzay, çip/kuantum egemenlik yığını ve Hâdimü'l-Haremeyn ahlakı.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Yapay Zeka ve Meta-Mühendislik Ahlakı", desc:"Algoritmik oryantalizm, 4 AI hizalama ilkesi, red-teaming ve insan denetimi.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru", desc:"Teoman Duralı'nın teknobilim analizi, 7 ilkeli bilim felsefesi bildirgesi ve büyük sentez.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu", desc:"Üçlü müfredat (hikmet + bilim + mühendislik), muallim rolü ve Ar-Ge akademisi.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)", desc:"Federatif Şûra birliği, Mavi Zırh + Yeşil Ruh, hakiki İsevilerle ittifak ve 3 aşamalı yol haritası.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md" },
+  { mod:"04", tag:"04 • Referans & Külliyat", title:"Alıntılar Antolojisi (62 Kaynak Metin ve Öz)", desc:"Altı tematik bölümde derlenmiş vecize, mısra ve şerh arşivi.", path:"04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md" },
+  { mod:"04", tag:"04 • Referans & Külliyat", title:"Kavramlar Sözlüğü (50+ Kavram)", desc:"Külliyat genelindeki tüm kavramların alfabetik sözlüğü ve çalışma linkleri.", path:"04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md" },
+  { mod:"04", tag:"04 • Referans & Külliyat", title:"Kronoloji ve Fikir Haritası (1839–2080)", desc:"Tarihsel kırılmalar, 14 mütefekkir matrisi ve bütünleşik mimari diyagram.", path:"04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md" },
+  { mod:"04", tag:"04 • Referans & Külliyat", title:"Okuma Yol Haritası ve Müfredat Rehberi", desc:"Üç seviyeli çalışma programı ve kanonik birincil eserler listesi.", path:"04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md" },
+  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"AI Hizalama ve Etik Denetim Çerçevesi", desc:"0–5 puanlı rubrik, Türkçe Model Kartı şablonu ve Red-Teaming test senaryoları.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md" },
+  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Egemenlik Yığını (Sovereign Stack) Mimarisi", desc:"Çipten uyduya ve AI çekirdeğine 6 katmanlı teknik bağımsızlık ve tehdit modeli.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md" },
+  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Seminer ve Fikir Halkası El Kitabı", desc:"12 haftalık Kâinat Okulu seminer müfredatı ve 4 mühendislik proje fikri.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md" }
+];
+
+const QUOTES = [
+  { tema:"Kök", text:"\"Ben, kökü mazide olan atiyim.\"", author:"Yahya Kemal Beyatlı — Eğil Dağlar", note:"Geçmişi nostalji değil, geleceği inşa eden diri kök olarak görmek." },
+  { tema:"Kök", text:"\"İzm'ler, idrakimize giydirilmiş deli gömlekleridir.\"", author:"Cemil Meriç — Bu Ülke", note:"İthal ideolojik kalıplara karşı bağımsız tefekkür çağrısı." },
+  { tema:"Kök", text:"\"Kamus bir milletin namusudur.\"", author:"Cemil Meriç — Bu Ülke", note:"Dilini ve kavram sözlüğünü kaybeden zihin bağımsızlığını da yitirir." },
+  { tema:"Kök", text:"\"Devam ederek değişmek, değişerek devam etmek.\"", author:"Ahmet Hamdi Tanpınar", note:"Hafızayı silmeden yenilenmenin estetik ve tarihî formülü." },
+  { tema:"Kök", text:"\"Türk milletindenim, İslam ümmetindenim, Garb medeniyetindenim.\"", author:"Ziya Gökalp — Türkleşmek, İslamlaşmak, Muasırlaşmak", note:"Hars ile tekniği uzlaştırmaya çalışan ilk büyük sosyolojik sentez." },
+  { tema:"İman", text:"\"Doğrudan doğruya Kur'an'dan alıp ilhamı, / Asrın idrakine söyletmeliyiz İslam'ı.\"", author:"Mehmet Akif Ersoy — Safahat", note:"Vahyi hurafelerden arındırıp çağın aklıyla buluşturma ideali." },
+  { tema:"İman", text:"\"Alınız ilmini Garb'ın, alınız san'atini; / Veriniz hem de mesâinize son sür'atini.\"", author:"Mehmet Akif Ersoy — Safahat", note:"Bilim ve teknik üretimde azami gayret ve çalışma ahlakı." },
+  { tema:"İman", text:"\"Vicdanın ziyası ulûm-u diniyedir. Aklın nuru fünun-u medeniyedir. İkisinin imtizacıyla hakikat tecelli eder.\"", author:"Bediüzzaman Said Nursi — Münazarat", note:"Medresetüzzehra ve Kâinat Okulu eğitim modelinin çekirdeği." },
+  { tema:"İman", text:"\"Güzel gören güzel düşünür; güzel düşünen hayatından lezzet alır.\"", author:"Bediüzzaman Said Nursi — Mektubat", note:"Kâinata mana-yı harfi ile bakan hikmet nazarı." },
+  { tema:"Ahlak", text:"\"İlim ilim bilmektir, ilim kendin bilmektir; / Sen kendini bilmezsin, ya nice okumaktır.\"", author:"Yunus Emre", note:"Hikmetten kopuk kuru malumatçılığın aşılması." },
+  { tema:"Ahlak", text:"Eserden Öz: Gerçek isyan, nefsin heveslerine uyarak düzeni yıkmak değil; haksızlığa, kitle konformizmine ve sermaye putlarına karşı vicdanın sesi adına ayağa kalkmaktır.", author:"Nurettin Topçu — İsyan Ahlakı", note:"Sürü psikolojisine teslim olmayan mesuliyet ahlakı." },
+  { tema:"Ahlak", text:"Eserden Öz: Mektep yalnızca diploma dağıtan bir memuriyet kapısı değil, nesillerin ruhunu yoğuran bir mabet; muallim ise bir ruh mimarıdır.", author:"Nurettin Topçu — Türkiye'nin Maarif Davası", note:"Eğitimde şahsiyet inşasının önceliği." },
+  { tema:"Ahlak", text:"Eserden Öz: Millî kültürün en köklü unsuru dindir; İslam'ı dışarıda bırakarak Türk kültürünü ve millet psikolojisini anlamak mümkün değildir.", author:"Erol Güngör — Türk Kültürü ve Milliyetçilik", note:"Gökalp sosyolojisinin bilimsel zeminle tashihi." },
+  { tema:"Devlet", text:"\"Türklük bedenimiz, İslamiyet ruhumuzdur. Ruhsuz beden ceset olur.\"", author:"Seyyid Ahmet Arvasi — Türk-İslam Ülküsü", note:"Irkçılığı (unsuriyet) reddeden beden–ruh sentezi." },
+  { tema:"Devlet", text:"\"İnsanı yaşat ki devlet yaşasın.\"", author:"Şeyh Edebali", note:"Kerim Devlet ve Adalet Dairesi geleneğinin kurucu ölçüsü." },
+  { tema:"Devlet", text:"Eserden Öz: Osmanlı'yı büyüten maya, kargaşaya karşı Ahîlik dürüstlüğünü ve zayıfı koruyan şefkati birleştiren Kerim Devlet aklıdır.", author:"Kemal Tahir — Devlet Ana", note:"Batı feodalizm şablonlarını aşan yerli sosyoloji." },
+  { tema:"Diriliş", text:"\"Tohum saç, bitmezse toprak utansın! / Hedefe varmayan mızrak utansın!\"", author:"Necip Fazıl Kısakürek — Çile", note:"Dava uğruna azim, cesaret ve aksiyon heyecanı." },
+  { tema:"Diriliş", text:"\"Onlar sanıyorlar ki, biz sussak mesele kalmayacak. Hâlbuki, biz sussak, tarih susmayacak. Tarih sussa, hakikat susmayacak.\"", author:"Sezai Karakoç", note:"Zor zamanlarda hakikatin sarsılmaz şahitliği ve sabır." },
+  { tema:"Bilim", text:"Eserden Öz: Hikmetten kopan teknobilim yalnızca kâr ve tahakküm aracıdır; buna karşı ahlak ve hikmet temelli yeni bir bilim felsefesi kurmalıyız.", author:"Şaban Teoman Duralı — Çağdaş Küresel Medeniyet", note:"Küresel sermaye diktatörlüğüne karşı yerli bilim felsefesi." },
+  { tema:"Bilim", text:"\"Eski hal muhal; ya yeni hal veya izmihlal.\"", author:"Bediüzzaman Said Nursi — Hutbe-i Şamiye", note:"İstibdada karşı Meşveret/Şûra ve Federatif İttihad-ı İslâm çağrısı." },
+  { tema:"Bilim", text:"\"Biz muhabbet fedaileriyiz; husumete vaktimiz yoktur.\"", author:"Bediüzzaman Said Nursi — Divan-ı Harb-i Örfî", note:"Müsbet hareket, şûra ve küresel barış cephesi ahlakı." }
+];
+
+// Render modules
+const cardsGrid = document.getElementById("cardsGrid");
+function renderModules(filterMod) {
+  cardsGrid.innerHTML = "";
+  MODULES.filter(m => filterMod === "all" || m.mod === filterMod).forEach(m => {
+    const el = document.createElement("article");
+    el.className = "card";
+    el.innerHTML = `
+      <div>
+        <div class="card-tag">${m.tag}</div>
+        <h3>${m.title}</h3>
+        <p>${m.desc}</p>
+      </div>
+      <a class="card-link" href="${REPO_BASE + m.path}" target="_blank" rel="noopener">Çalışmayı Oku ↗</a>
+    `;
+    cardsGrid.appendChild(el);
+  });
+}
+document.querySelectorAll("#modTabs .tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#modTabs .tab-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderModules(btn.dataset.mod);
+  });
+});
+renderModules("all");
+
+// Render quotes
+const quotesList = document.getElementById("quotesList");
+const quoteSearch = document.getElementById("quoteSearch");
+const quoteTheme = document.getElementById("quoteTheme");
+const featuredQuote = document.getElementById("featuredQuote");
+
+function trLower(s) {
+  return s.replace(/I/g, "ı").replace(/İ/g, "i").toLowerCase();
+}
+function setFeatured(q) {
+  featuredQuote.innerHTML = `
+    <blockquote>${q.text}</blockquote>
+    <div class="quote-meta">${q.author}</div>
+    <div class="quote-note">${q.note}</div>
+  `;
+}
+function renderQuotes() {
+  const qText = trLower(quoteSearch.value.trim());
+  const tema = quoteTheme.value;
+  quotesList.innerHTML = "";
+  const filtered = QUOTES.filter(item => {
+    const okTema = tema === "all" || item.tema === tema;
+    const hay = trLower(item.text + " " + item.author + " " + item.note);
+    const okSearch = !qText || hay.includes(qText);
+    return okTema && okSearch;
+  });
+  filtered.slice(0, 9).forEach(item => {
+    const div = document.createElement("div");
+    div.className = "quote-item";
+    div.innerHTML = `<p>${item.text}</p><small>${item.author}</small>`;
+    div.style.cursor = "pointer";
+    div.addEventListener("click", () => setFeatured(item));
+    quotesList.appendChild(div);
+  });
+  if (filtered.length === 0) {
+    quotesList.innerHTML = `<div style="color:var(--muted);">Aramanızla eşleşen alıntı bulunamadı.</div>`;
+  }
+}
+quoteSearch.addEventListener("input", renderQuotes);
+quoteTheme.addEventListener("change", renderQuotes);
+document.getElementById("randomQuoteBtn").addEventListener("click", () => {
+  const q = QUOTES[Math.floor(Math.random() * QUOTES.length)];
+  setFeatured(q);
+});
+renderQuotes();
+
+// Meta-Engineering Calculator
+const sliders = ["Adalet", "Merhamet", "Emanet", "Onur"];
+function updateCalc() {
+  let sum = 0;
+  const vals = {};
+  sliders.forEach(name => {
+    const v = parseInt(document.getElementById("s" + name).value, 10);
+    vals[name] = v;
+    sum += v;
+    document.getElementById("v" + name).textContent = v + " / 5";
+  });
+  document.getElementById("totalScore").textContent = sum + " / 20";
+  const tierEl = document.getElementById("scoreTier");
+  const advEl = document.getElementById("scoreAdvice");
+  const tipsEl = document.getElementById("scoreTips");
+
+  if (sum >= 17) {
+    tierEl.textContent = "Seviye 4: Altın Çağ / Kâmil Meta-Mühendislik";
+    advEl.textContent = "Sisteminiz yüksek düzeyde epistemolojik bağımsızlık, mahremiyet ve insan onuru uyumu gösteriyor.";
+  } else if (sum >= 13) {
+    tierEl.textContent = "Seviye 3: Güçlü İrfan Uyumlu Mimari";
+    advEl.textContent = "Ahlakî çekirdek sağlam; zayıf kalan eksenlerde Red-Teaming ve yerel veri denetimini güçlendirerek olgunlaştırabilirsiniz.";
+  } else if (sum >= 8) {
+    tierEl.textContent = "Seviye 2: Gelişim Aşamasında (Kırılganlık Mevcut)";
+    advEl.textContent = "Teknik sistem çalışıyor olabilir ancak veri egemenliği veya insan denetimi katmanlarında kritik açıklar var.";
+  } else {
+    tierEl.textContent = "Seviye 1: Yüksek Riskli Teknobilim Odağı";
+    advEl.textContent = "Sistem mevcut hâliyle gözetim, önyargı veya sorumluluk devri riski taşıyor; yayına almadan önce mimari revizyon şarttır.";
+  }
+
+  const tips = [];
+  if (vals.Adalet < 4) tips.push("Adalet: Türkçe kavram temsiliyeti ve önyargı (bias) test kümesi ekleyin.");
+  if (vals.Merhamet < 4) tips.push("Merhamet: Kırılgan gruplar için otomatik red/koruma eşikleri tanımlayın.");
+  if (vals.Emanet < 4) tips.push("Emanet: Yerel/egemen barındırma ve veri minimizasyonu uygulayın.");
+  if (vals.Onur < 4) tips.push("İnsan Onuru: Kritik kararlarda zorunlu insan onayı (human-in-the-loop) ekleyin.");
+  if (tips.length === 0) tips.push("Tüm boyutlar güçlü: Türkçe Model Kartını yayınlayıp açık denetime açın.");
+  tipsEl.innerHTML = tips.map(t => `<li>${t}</li>`).join("");
+}
+sliders.forEach(name => document.getElementById("s" + name).addEventListener("input", updateCalc));
+updateCalc();
+</script>
+</body>
+</html>

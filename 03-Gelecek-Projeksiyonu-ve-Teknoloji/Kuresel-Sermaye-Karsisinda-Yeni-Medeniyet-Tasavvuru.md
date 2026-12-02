@@ -2,7 +2,7 @@
 
 # Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru
 
-![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.svg)
+![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.jpg)
 
 > *"Bilgiyle diril, hikmetle yürü; adalet mülkün ve insanlığın temelidir."* — Yusuf Has Hacib (*Kutadgu Bilig* Çizgisi)  
 > **Eserden Öz (*Çağdaş Küresel Medeniyet* — Şaban Teoman Duralı):** Bugünkü küresel düzen, tarihte ilk kez bütün insanlığı ve tabiatı sınırsız sermaye birikimi ve kâr hırsı uğruna tek tipleştiren mekanik bir uygarlıktır; buna karşı tek çıkış yolu, hikmet ve ahlak temelli yeni bir bilim felsefesi inşa etmektir.

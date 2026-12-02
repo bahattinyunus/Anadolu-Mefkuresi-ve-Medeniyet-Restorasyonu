@@ -2,7 +2,7 @@
 
 # Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu
 
-![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.svg)
+![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.jpg)
 
 > *"Vicdanın ziyası ulûm-u diniyedir. Aklın nuru fünun-u medeniyedir. İkisinin imtizacıyla hakikat tecelli eder."* — Bediüzzaman Said Nursi (*Münazarat*)  
 > **Eserden Öz (*Türkiye'nin Maarif Davası* — Nurettin Topçu):** İnsanı yalnızca sınavlara ve memuriyet basamaklarına hazırlayan okul, ruhsuz bir malumat fabrikasıdır; hakiki maarif ise şahsiyet, aşk, hakikat ve mesuliyet inşa eden bir irfan ocağıdır.

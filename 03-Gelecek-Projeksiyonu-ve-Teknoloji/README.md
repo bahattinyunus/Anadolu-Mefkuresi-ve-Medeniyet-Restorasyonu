@@ -2,7 +2,7 @@
 
 # Modül 03 — Gelecek Projeksiyonu, Teknoloji ve Altın Çağ
 
-![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.svg)
+![Modül 03: Gelecek Projeksiyonu ve Teknoloji](../assets/modul-03-dijital-akinci.jpg)
 
 > **Modülün Ana Sorusu:** *"Anadolu İrfanı ve Türk-İslam medeniyet hafızası, 21. yüzyılın yapay zekâ, siber vatan, kuantum bilişim, eğitim ve uzay teknolojileri çağında nasıl bağımsız bir bilim felsefesine ve 2030–2080 Altın Çağ mimarisine dönüşür?"*
 

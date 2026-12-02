@@ -2,7 +2,7 @@
 
 # Modül 04 — Referans ve Külliyat Rehberi
 
-![Modül 04: Referans ve Külliyat](../assets/kavramlar-ve-kronoloji.svg)
+![Modül 04: Referans ve Külliyat](../assets/kavramlar-ve-kronoloji.jpg)
 
 > **Modülün Amacı:** *"Depo boyunca işlenen kavramları ve 60+ seçkin alıntıyı tek bir merkezde toplamak, 1839'dan 2080'e uzanan fikrî sürekliliği kronolojik ve karşılaştırmalı bir haritaya dökmek ve okuyucular için kademeli bir okuma müfredatı sunmak."*
 
