@@ -121,4 +121,12 @@ Bugünün gençliğinde zaman zaman iki uç savrulma görülür: Ya derinliği v
 
 ---
 
+## 🔗 İlgili Çalışmalar
+* [Nursi-Akif Hattı: Materyalizme Karşı Direniş](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md) — *Diriliş ve Büyük Doğu hattının manevî direniş öncülleri*
+* [Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza](Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) — *Şiir, dil ve şehir hafızasında süreklilik estetiği*
+* [Dijital Çağda Kızılelma ve Akıncı Ruhu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) — *Aksiyon heyecanı ve metafizik sabrın dijital çağdaki karşılığı*
+* [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) — *İslam'ın Dirilişi vizyonunun 2030–2080 Şûra haritası*
+
+---
+
 [← Önceki: Kemal Tahir: Kerim Devlet ve Yerlilik](Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) | [Modül 2 Dizini](README.md) | [Sonraki: Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza →](Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)

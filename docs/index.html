@@ -857,6 +857,301 @@
     border-top: 1px solid rgba(148, 163, 184, 0.14);
   }
 
+  /* 10-Basin Explorer & 4-Ring Shura Framework */
+  .map-subblock {
+    margin-top: 34px;
+    padding-top: 26px;
+    border-top: 1px solid rgba(148, 163, 184, 0.16);
+  }
+  .sub-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+  .sub-head h3 {
+    font-family: Georgia, serif;
+    font-size: 1.28rem;
+    color: var(--gold-soft);
+  }
+  .sub-head span {
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+  .basin-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  .basin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 16px;
+  }
+  .basin-card {
+    background: var(--card);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 14px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+  }
+  .basin-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+  }
+  .basin-card.mavi {
+    border-left: 3px solid var(--cyan);
+    border-color: rgba(34, 211, 238, 0.34);
+  }
+  .basin-card.yesil {
+    border-left: 3px solid var(--emerald);
+    border-color: rgba(16, 185, 129, 0.34);
+  }
+  .basin-card.kilit-accent {
+    border-left: 3px solid var(--gold);
+    border-color: rgba(245, 158, 11, 0.45);
+    background: linear-gradient(155deg, rgba(14, 28, 58, 0.88), rgba(10, 26, 46, 0.86));
+  }
+  .basin-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+  .basin-wing {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.75px;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .basin-wing.mavi {
+    color: var(--cyan);
+    background: rgba(34, 211, 238, 0.13);
+    border: 1px solid rgba(34, 211, 238, 0.32);
+  }
+  .basin-wing.yesil {
+    color: var(--emerald);
+    background: rgba(16, 185, 129, 0.13);
+    border: 1px solid rgba(16, 185, 129, 0.32);
+  }
+  .basin-index {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .basin-card h4 {
+    font-family: Georgia, serif;
+    font-size: 1.05rem;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+  .basin-countries {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .basin-country {
+    font-size: 0.75rem;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: rgba(5, 12, 28, 0.82);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    color: var(--text);
+    font-weight: 600;
+  }
+  .basin-meta-list {
+    display: grid;
+    gap: 8px;
+    font-size: 0.85rem;
+  }
+  .basin-meta-row {
+    background: rgba(4, 9, 22, 0.56);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    border-radius: 9px;
+    padding: 9px 11px;
+    color: var(--muted);
+  }
+  .basin-meta-row strong {
+    display: block;
+    font-size: 0.74rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+    margin-bottom: 2px;
+  }
+  .basin-card.mavi .basin-meta-row.role strong { color: var(--cyan); }
+  .basin-card.yesil .basin-meta-row.role strong { color: var(--emerald); }
+
+  /* 4-Ring Shura Stepper */
+  .shura-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.42);
+  }
+  .shura-stepper {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .shura-step-btn {
+    text-align: left;
+    padding: 13px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    background: rgba(5, 11, 26, 0.76);
+    color: var(--text);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    transition: border-color 0.16s ease, background 0.16s ease, transform 0.16s ease;
+  }
+  .shura-step-btn:hover {
+    border-color: var(--cyan);
+    transform: translateY(-1px);
+  }
+  .shura-step-btn.active {
+    background: linear-gradient(145deg, rgba(245, 158, 11, 0.2), rgba(34, 211, 238, 0.18));
+    border-color: var(--gold);
+    box-shadow: 0 8px 24px rgba(245, 158, 11, 0.16);
+  }
+  .shura-step-num {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--cyan);
+  }
+  .shura-step-btn.active .shura-step-num {
+    color: var(--gold-soft);
+  }
+  .shura-step-title {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.3;
+  }
+  .shura-panel {
+    background: linear-gradient(160deg, rgba(7, 17, 38, 0.94), rgba(5, 25, 36, 0.92));
+    border: 1px solid rgba(34, 211, 238, 0.28);
+    border-radius: 14px;
+    padding: 22px 24px;
+  }
+  .shura-panel-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .shura-panel-head h4 {
+    font-family: Georgia, serif;
+    font-size: 1.22rem;
+    color: var(--gold-soft);
+  }
+  .shura-horizon {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--cyan);
+    background: rgba(34, 211, 238, 0.12);
+    border: 1px solid rgba(34, 211, 238, 0.3);
+    padding: 4px 11px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .shura-lead {
+    font-size: 0.94rem;
+    color: var(--text);
+    margin-bottom: 16px;
+    max-width: 920px;
+  }
+  .shura-pillars {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .shura-pillar {
+    background: rgba(4, 9, 22, 0.68);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 10px;
+    padding: 13px 14px;
+  }
+  .shura-pillar strong {
+    display: block;
+    font-size: 0.88rem;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+  .shura-pillar p {
+    font-size: 0.83rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .shura-panel-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-top: 14px;
+    border-top: 1px solid rgba(148, 163, 184, 0.14);
+  }
+  .shura-nav-btns {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Fiili Dua & Niyet Callout */
+  .niyyet-callout {
+    margin-top: 20px;
+    padding: 20px 24px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(16, 30, 58, 0.78), rgba(6, 33, 38, 0.74));
+    border: 1px solid rgba(245, 158, 11, 0.34);
+    border-left: 4px solid var(--gold);
+  }
+  .niyyet-label {
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+    margin-bottom: 6px;
+  }
+  .niyyet-callout p {
+    font-family: Georgia, serif;
+    font-size: 0.96rem;
+    color: var(--text);
+    line-height: 1.72;
+    font-style: italic;
+  }
+  .niyyet-sign {
+    margin-top: 10px;
+    font-size: 0.82rem;
+    color: var(--muted);
+    font-style: normal;
+  }
+
   footer {
     border-top: 1px solid rgba(148, 163, 184, 0.18);
     padding-top: 24px;
@@ -872,6 +1167,12 @@
     .stats-grid { grid-template-columns: repeat(2, 1fr); }
     .calc-grid { grid-template-columns: 1fr; }
     .map-regions { grid-template-columns: 1fr; }
+    .shura-stepper { grid-template-columns: repeat(2, 1fr); }
+    .shura-pillars { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 520px) {
+    .shura-stepper { grid-template-columns: 1fr; }
+    .basin-grid { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -989,6 +1290,58 @@
             <a class="card-link" href="https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/blob/main/03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md" target="_blank" rel="noopener">Monografi ↗</a>
           </div>
         </article>
+      </div>
+
+      <!-- 10-Basin Country Explorer -->
+      <div class="map-subblock" id="havza-kesif">
+        <div class="sub-head">
+          <h3>🗺️ Haritadaki Ülkeler ve Havzalar (10 Medeniyet Havzası)</h3>
+          <span>Mavi Zırh (4 Havza) ve Yeşil Ruh (6 Havza) ülkeleri, tarihî güçleri ve federatif birlik rolleri</span>
+        </div>
+        <div class="basin-controls">
+          <div class="tabs" id="basinTabs" role="tablist" aria-label="Havza kanadı filtresi" style="margin-bottom:0;">
+            <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-basin-filter="all">Tümü (10 Havza)</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-basin-filter="mavi">Mavi Zırh (4 Havza)</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-basin-filter="yesil">Yeşil Ruh (6 Havza)</button>
+          </div>
+          <span class="count-pill" id="basinCountPill">10 / 10 Havza</span>
+        </div>
+        <div class="basin-grid" id="basinGrid"></div>
+      </div>
+
+      <!-- 4-Ring Shura Union Framework -->
+      <div class="map-subblock" id="sura-mimarisi">
+        <div class="sub-head">
+          <h3>🏛️ Birliğin Çerçevesi: 4 Halkalı Kademeli Şûra Mimarisi</h3>
+          <span>Kılıçla değil; ilim, iktisat, egemen teknoloji ve meşveret hukukuyla yükselen federatif Şahs-ı Manevî</span>
+        </div>
+        <div class="shura-box">
+          <div class="shura-stepper" id="shuraStepper" role="tablist" aria-label="4 Halkalı Şûra Mimarisi adımları">
+            <button class="shura-step-btn active" type="button" role="tab" aria-selected="true" data-ring="0">
+              <span class="shura-step-num">1. Halka • Çekirdek</span>
+              <span class="shura-step-title">İlim, Dil &amp; Eğitim</span>
+            </button>
+            <button class="shura-step-btn" type="button" role="tab" aria-selected="false" data-ring="1">
+              <span class="shura-step-num">2. Halka • Damar</span>
+              <span class="shura-step-title">İktisat, Lojistik &amp; Dijital Vakıf</span>
+            </button>
+            <button class="shura-step-btn" type="button" role="tab" aria-selected="false" data-ring="2">
+              <span class="shura-step-num">3. Halka • Zırh</span>
+              <span class="shura-step-title">Teknoloji &amp; Siber Kalkan</span>
+            </button>
+            <button class="shura-step-btn" type="button" role="tab" aria-selected="false" data-ring="3">
+              <span class="shura-step-num">4. Halka • Mizan</span>
+              <span class="shura-step-title">Siyasî Meşveret &amp; Tahkim Şûrası</span>
+            </button>
+          </div>
+          <div class="shura-panel" id="shuraPanel" role="tabpanel" aria-live="polite"></div>
+        </div>
+
+        <aside class="niyyet-callout" aria-label="Fiilî Dua ve Niyet">
+          <div class="niyyet-label">✦ Fiilî Dua ve Niyet</div>
+          <p>"Kavmî kibre, istibdada ve husumete düşmeden; ilimle, adaletle, ihlasla ve emanet şuuruyla çalışanların meşveretini bereketlendir. Kavlî duamızı; hakkaniyetli kurumlar, temiz yazılım, adil iktisat ve insan onurunu koruyan fiilî dua ile tamamlamayı nasip eyle."</p>
+          <div class="niyyet-sign">Niyet İlkesi: Mavi Zırh'ta <em>müsbet milliyet</em> ve adalet nöbeti • Yeşil Ruh'ta <em>uhuvvet</em> ve merhamet köprüsü • Küresel ölçekte insanlık barışı</div>
+        </aside>
       </div>
     </section>
 
@@ -1936,6 +2289,309 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
   window.addEventListener("resize", () => {
     if (modal.classList.contains("open")) applyTransform();
   });
+})();
+
+// 7. Interactive 10-Basin Country Explorer (Haritadaki Ülkeler ve Havzalar)
+(function initBasinExplorer() {
+  const MAP_BASINS = [
+    {
+      num: "01",
+      wing: "mavi",
+      wingLabel: "Mavi Zırh • Kilit Taşı",
+      isKeystone: true,
+      name: "Türkiye (Anadolu / İslambol)",
+      countries: ["Türkiye", "İstanbul & Boğazlar", "Anadolu Yarımadası", "KKTC"],
+      strength: "Bin yıllık Kerim Devlet geleneği, Selçuklu–Osmanlı–Cumhuriyet kurumsal devamlılığı, yüksek savunma/sanayi derinliği ve kıtalararası boğaz konumu.",
+      role: "Mavi Zırh ile Yeşil Ruh'u kilitleyen merkez köprü; Meşveret diplomasisi, Kâinat Okulu çekirdeği, Sovereign Stack ve kıtalararası lojistik kavşağı."
+    },
+    {
+      num: "02",
+      wing: "mavi",
+      wingLabel: "Mavi Zırh",
+      name: "Azerbaycan (Kafkasya & Hazar Kapısı)",
+      countries: ["Azerbaycan", "Nahçıvan / Zengezur Hattı", "Hazar Kıyısı"],
+      strength: "Enerji mühendisliği, Kafkasya geçit hâkimiyeti, güçlü millî dayanışma ve Anadolu ile Türkistan arasındaki stratejik karakol konumu.",
+      role: "Anadolu'yu Hazar üzerinden Türkistan'a bağlayan kesintisiz enerji, fiber ve Orta Koridor ulaştırma kapısı."
+    },
+    {
+      num: "03",
+      wing: "mavi",
+      wingLabel: "Mavi Zırh",
+      name: "Türkistan (Orta Asya Çekirdeği)",
+      countries: ["Kazakistan", "Özbekistan", "Türkmenistan", "Kırgızistan"],
+      strength: "Semerkant, Buhara, Harezm ve Yesi'nin kadim ilim–irfan mirası; geniş coğrafî derinlik, enerji, kritik madenler ve uzay üssü tecrübesi.",
+      role: "Avrasya'nın stratejik üretim, nadir toprak işleme, ortak uzay-uydu Ar-Ge'si ve Doğu–Batı ticaret omurgası."
+    },
+    {
+      num: "04",
+      wing: "mavi",
+      wingLabel: "Mavi Zırh",
+      name: "Kırım – İdil-Ural – Doğu Türkistan",
+      countries: ["Kırım", "Tataristan", "Başkurdistan", "Doğu Türkistan (Kaşgar–Turfan)"],
+      strength: "İsmail Gaspıralı'nın 'dilde, fikirde, işte birlik' cedidî maarif geleneği, İdil-Ural sanayi-ilim hafızası ve Karahanlı–Kaşgar medeniyet kökleri.",
+      role: "Türk dünyasının kuzey ve doğu uçlarındaki kültürel-ilmî hafıza köprüsü; çok dilli külliyat dijitalleştirme ve eğitim dayanışması odağı."
+    },
+    {
+      num: "05",
+      wing: "yesil",
+      wingLabel: "Yeşil Ruh",
+      name: "Balkanlar / Rumeli",
+      countries: ["Bosna-Hersek", "Arnavutluk", "Kosova", "Kuzey Makedonya", "Sancak & Batı Trakya"],
+      strength: "Yüzyıllara yayılan çok kültürlü birlikte yaşama tecrübesi, Saraybosna–Prizren–Üsküp vakıf estetiği ve Avrupa içindeki özgün Müslüman kimlik.",
+      role: "Avrupa ile barış, insan onuru ve hakiki İsevilerle ahlak diyaloğunun tarihî batı köprüsü ve kültürel diplomasi kapısı."
+    },
+    {
+      num: "06",
+      wing: "yesil",
+      wingLabel: "Yeşil Ruh",
+      name: "Mağrip & Kuzey Afrika",
+      countries: ["Fas", "Cezayir", "Tunus", "Libya", "Mısır", "Moritanya"],
+      strength: "Endülüs–Kayrevan–Karaviyyin–Ezher ilim zinciri, İbn Haldun'un umran sosyolojisi, Akdeniz–Süveyş–Cebelitarık deniz geçitleri ve enerji potansiyeli.",
+      role: "Akdeniz havzasında deniz güvenliği, yenilenebilir enerji üretimi, kadim fıkıh-ilim mirası ve Afrika açılımının kuzey kapısı."
+    },
+    {
+      num: "07",
+      wing: "yesil",
+      wingLabel: "Yeşil Ruh",
+      name: "Sahel & Doğu Afrika",
+      countries: ["Senegal", "Mali", "Nijer", "Çad", "Sudan", "Somali", "Cibuti", "Eritre & Doğu Afrika Kıyıları"],
+      strength: "Timbuktu yazma eser geleneği, genç ve dinamik demografi, Kızıldeniz–Babülmendep deniz geçidi ve bereketli tarım-su havzaları.",
+      role: "Dijital Vakıf destekli adil kalkınma, ortak gıda güvenliği, temiz enerji ve sömürü karşıtı müşareke yatırımlarının yükselen alanı."
+    },
+    {
+      num: "08",
+      wing: "yesil",
+      wingLabel: "Yeşil Ruh",
+      name: "Kalbgâh & Horasan",
+      countries: ["Hicaz / Suudi Arabistan", "Filistin–Kudüs", "Şam / Suriye", "Ürdün", "Lübnan", "Irak", "Körfez", "İran", "Afganistan–Horasan", "Yemen"],
+      strength: "Mekke, Medine ve Kudüs'ün vahiy ve manevî merkeziyeti; Bağdat–Şam–Nişabur–Herat hikmet mirası, küresel enerji rezervleri ve sermaye birikimi.",
+      role: "İslam dünyasının manevî kalbi, Hâdimü'l-Haremeyn hizmet bilinci, katılım finansı sermaye havuzu ve Şûra Tahkim Divanı'nın merkez sahası."
+    },
+    {
+      num: "09",
+      wing: "yesil",
+      wingLabel: "Yeşil Ruh",
+      name: "Güney Asya",
+      countries: ["Pakistan", "Bangladeş (Bengal)", "Maldivler", "Altkıta İlim Havzası"],
+      strength: "Muhammed İkbal'in diriliş düşüncesi, yüksek genç mühendis ve yazılımcı nüfusu, stratejik caydırıcılık ve Hint Okyanusu deniz derinliği.",
+      role: "Yazılım, yapay zekâ ve savunma-uzay Ar-Ge'sinde insan kaynağı lokomotifi; Arap Denizi ile Bengal Körfezi arasında deniz ticaret hattı."
+    },
+    {
+      num: "10",
+      wing: "yesil",
+      wingLabel: "Yeşil Ruh",
+      name: "Nusantarya (Güneydoğu Asya)",
+      countries: ["Endonezya", "Malezya", "Brunei", "Güney Tayland (Patani) & Moro Havzası"],
+      strength: "Malakka Boğazı deniz ticareti hâkimiyeti, küresel helal ekonomi ve katılım finansı öncülüğü, yarı iletken/elektronik üretim ve denizcilik kültürü.",
+      role: "Hint–Pasifik açılımı, küresel katılım finansı standartları, açık donanım/çip tedarik zinciri ve adalararası dijital ticaret köprüsü."
+    }
+  ];
+
+  const basinGrid = document.getElementById("basinGrid");
+  const basinCountPill = document.getElementById("basinCountPill");
+  const basinTabs = document.querySelectorAll("#basinTabs [data-basin-filter]");
+  if (!basinGrid || !basinTabs.length) return;
+
+  let activeFilter = "all";
+
+  function renderBasins() {
+    const filtered = MAP_BASINS.filter(b => activeFilter === "all" || b.wing === activeFilter);
+    basinCountPill.textContent = `${filtered.length} / ${MAP_BASINS.length} Havza`;
+    basinGrid.innerHTML = "";
+
+    filtered.forEach(b => {
+      const card = document.createElement("article");
+      const extraClass = b.isKeystone ? " kilit-accent" : "";
+      card.className = `basin-card ${b.wing}${extraClass}`;
+      const countriesHtml = b.countries
+        .map(c => `<span class="basin-country">${escapeHtml(c)}</span>`)
+        .join("");
+      card.innerHTML = `
+        <div>
+          <div class="basin-top">
+            <span class="basin-wing ${b.wing}">${escapeHtml(b.wingLabel)}</span>
+            <span class="basin-index">Havza #${escapeHtml(b.num)}</span>
+          </div>
+          <h4>${escapeHtml(b.name)}</h4>
+          <div class="basin-countries">${countriesHtml}</div>
+          <div class="basin-meta-list">
+            <div class="basin-meta-row">
+              <strong>Tarihî Güç &amp; Miras</strong>
+              ${escapeHtml(b.strength)}
+            </div>
+            <div class="basin-meta-row role">
+              <strong>Birlikteki Rolü</strong>
+              ${escapeHtml(b.role)}
+            </div>
+          </div>
+        </div>
+      `;
+      basinGrid.appendChild(card);
+    });
+  }
+
+  basinTabs.forEach(btn => {
+    btn.addEventListener("click", () => {
+      basinTabs.forEach(b => {
+        b.classList.remove("active");
+        b.setAttribute("aria-selected", "false");
+      });
+      btn.classList.add("active");
+      btn.setAttribute("aria-selected", "true");
+      activeFilter = btn.dataset.basinFilter || "all";
+      renderBasins();
+    });
+  });
+
+  renderBasins();
+})();
+
+// 8. Interactive 4-Ring Shura Union Framework (Birliğin Çerçevesi)
+(function initShuraFramework() {
+  const SHURA_RINGS = [
+    {
+      step: "1. Halka",
+      title: "İlim, Dil & Eğitim",
+      horizon: "Çekirdek Halka • 2030–2040 Önceliği",
+      lead: "İbn Sina–Farabi–Biruni ilim geleneğini 21. yüzyılın temel bilimleriyle buluşturan Kâinat Okulu müfredatı; beyin göçünü tersine çeviren ortak akademi ve çok dilli etik yapay zekâ külliyatı.",
+      pillars: [
+        {
+          head: "İbn Sina–Farabi–Biruni İlim Hattı",
+          body: "Üye ülkeler arasında diploma denkliği, ortak doktora programları ve Kâinat Okulu çift kanatlı (hikmet + mühendislik) eğitim akreditasyonu."
+        },
+        {
+          head: "Kâinat Okulu & Muallim Ağı",
+          body: "Semerkant'tan Saraybosna'ya, Kazan'dan Kahire ve Açe'ye uzanan açık araştırma enstitüleri ve Dijital Vakıf burs programları."
+        },
+        {
+          head: "Çok Dilli Etik AI Külliyatı",
+          body: "Türkçe, Arapça, Farsça, Urduca, Malayca/Endonezce ve Boşnakça/Arnavutça arasında adil tokenizer ve atıf doğrulamalı açık bilim veri havuzları."
+        }
+      ],
+      docLabel: "Kâinat Okulu Manifestosunu Oku ↗",
+      docUrl: REPO_BASE + "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      step: "2. Halka",
+      title: "İktisat, Lojistik & Dijital Vakıf",
+      horizon: "Damar Halka • Reel Üretim & Adil Ticaret",
+      lead: "Tek bir dış rezerv paranın yaptırım şantajına ve tekno-feodalizme karşı; millî paralarla takas, risk paylaşımlı katılım finansı ve kıtalararası kesintisiz enerji-ticaret koridorları.",
+      pillars: [
+        {
+          head: "Millî Paralarla Takas Odası",
+          body: "Üye ülkeler arası dış ticarette yerel para ve reel emtia/hizmet sepetine dayalı çok taraflı takas ve sınır ötesi ödeme protokolü."
+        },
+        {
+          head: "Katılım Finansı & Dijital Vakıf",
+          body: "Faizsiz müşareke yatırım bankacılığı ile kamusal dijital malları (açık yazılım, açık veri, eğitim) kalıcı fonlayan Dijital Vakıf hazinesi."
+        },
+        {
+          head: "Kesintisiz Lojistik Koridorları",
+          body: "Anadolu–Hazar–Türkistan Orta Koridoru'nu Rumeli, Mağrip–Afrika, Basra ve Malakka deniz yollarına bağlayan akıllı liman ve demiryolu ağı."
+        }
+      ],
+      docLabel: "Medeniyet İktisadı ve Dijital Vakıf ↗",
+      docUrl: REPO_BASE + "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+    },
+    {
+      step: "3. Halka",
+      title: "Teknoloji & Siber Kalkan",
+      horizon: "Zırh Halka • Egemen Altyapı & Savunma",
+      lead: "Çipten uyduya, veri merkezinden yapay zekâ modeline kadar dışa bağımlılığı kıran Sovereign Stack mimarisi; federe egemen bulut ve 7/24 ortak siber savunma kalkanı.",
+      pillars: [
+        {
+          head: "Sovereign Stack & RISC-V / Çip",
+          body: "Açık kaynak işletim sistemi, SBOM tedarik şeffaflığı ve üye ülkelerin ortak yarı iletken/RISC-V donanım geliştirme konsorsiyumu."
+        },
+        {
+          head: "LEO Uydu & Yedekli Haberleşme",
+          body: "Alçak yörünge (LEO/OISL) optik uydu takımyıldızları ile karasal fiber omurgaları yedekleyen kesintisiz kıtalararası iletişim altyapısı."
+        },
+        {
+          head: "Ortak CERT & Post-Kuantum Kalkan",
+          body: "Kritik kamu, sağlık ve enerji altyapılarını koruyan federe egemen bulut, 7/24 ortak siber tehdit istihbaratı (CERT) ve NIST PQC şifreleme."
+        }
+      ],
+      docLabel: "Egemenlik Yığını (Sovereign Stack) Mimarisi ↗",
+      docUrl: REPO_BASE + "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+    },
+    {
+      step: "4. Halka",
+      title: "Siyasî Meşveret & Tahkim Şûrası",
+      horizon: "Mizan Halka • Federatif Hukuk & Küresel Barış",
+      lead: "İstibdadı ve dış güçlerin böl-yönet müdahalelerini engelleyen katmanlı yetki paylaşımı (subsidiarite), bağlayıcı tahkim hukuku ve insanlık barışını gözeten küresel diplomasi.",
+      pillars: [
+        {
+          head: "İslam Dünyası Tahkim ve Meşveret Divanı",
+          body: "Sınır ötesi su, ticaret, enerji ve veri uyuşmazlıklarını Mecelle hakkaniyet ilkeleri ve modern tahkim hukukuyla bağlayıcı biçimde çözen bağımsız divan."
+        },
+        {
+          head: "Katmanlı Yetki & Şahs-ı Manevî",
+          body: "İç yönetim ve mahalle ölçeğini üye ülkelere bırakan, makro stratejiyi ise parlamenterler ile bağımsız âlim-mühendis kurullarının meşveretiyle yürüten yapı."
+        },
+        {
+          head: "Küresel Barış Diplomasisi",
+          body: "Kapalı bir çatışma bloku değil; teknolojik deccalizm ve gözetim kapitalizmine karşı hakiki İsevilerle ve vicdan sahibi insanlıkla adalet ittifakı."
+        }
+      ],
+      docLabel: "İttihad-ı İslâm Medeniyet Haritası Monografisi ↗",
+      docUrl: REPO_BASE + "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+    }
+  ];
+
+  const stepperBtns = Array.from(document.querySelectorAll("#shuraStepper [data-ring]"));
+  const panelEl = document.getElementById("shuraPanel");
+  if (!stepperBtns.length || !panelEl) return;
+
+  let activeRing = 0;
+
+  function renderRing(idx) {
+    activeRing = (idx + SHURA_RINGS.length) % SHURA_RINGS.length;
+    const r = SHURA_RINGS[activeRing];
+
+    stepperBtns.forEach((btn, i) => {
+      const isCurrent = i === activeRing;
+      btn.classList.toggle("active", isCurrent);
+      btn.setAttribute("aria-selected", isCurrent ? "true" : "false");
+    });
+
+    const pillarsHtml = r.pillars.map(p => `
+      <div class="shura-pillar">
+        <strong>${escapeHtml(p.head)}</strong>
+        <p>${escapeHtml(p.body)}</p>
+      </div>
+    `).join("");
+
+    panelEl.innerHTML = `
+      <div class="shura-panel-head">
+        <h4>${escapeHtml(r.step)}: ${escapeHtml(r.title)}</h4>
+        <span class="shura-horizon">${escapeHtml(r.horizon)}</span>
+      </div>
+      <p class="shura-lead">${escapeHtml(r.lead)}</p>
+      <div class="shura-pillars">${pillarsHtml}</div>
+      <div class="shura-panel-foot">
+        <div class="shura-nav-btns">
+          <button class="btn-secondary" type="button" id="shuraPrevBtn">← Önceki Halka</button>
+          <button class="btn-secondary" type="button" id="shuraNextBtn">Sonraki Halka →</button>
+        </div>
+        <a class="card-link" href="${escapeHtml(r.docUrl)}" target="_blank" rel="noopener">${escapeHtml(r.docLabel)}</a>
+      </div>
+    `;
+
+    const prevBtn = document.getElementById("shuraPrevBtn");
+    const nextBtn = document.getElementById("shuraNextBtn");
+    if (prevBtn) prevBtn.addEventListener("click", () => renderRing(activeRing - 1));
+    if (nextBtn) nextBtn.addEventListener("click", () => renderRing(activeRing + 1));
+  }
+
+  stepperBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const idx = parseInt(btn.dataset.ring, 10);
+      if (!Number.isNaN(idx)) renderRing(idx);
+    });
+  });
+
+  renderRing(0);
 })();
 </script>
 </body>

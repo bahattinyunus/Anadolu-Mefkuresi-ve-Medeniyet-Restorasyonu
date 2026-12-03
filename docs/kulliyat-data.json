@@ -10,47 +10,47 @@
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi"
     ],
     "markdown_dosyasi": 39,
-    "gorsel_sayisi": 12,
-    "toplam_satir": 5309,
-    "toplam_kelime": 66065,
-    "alinti_oz_satiri": 309,
+    "gorsel_sayisi": 13,
+    "toplam_satir": 5648,
+    "toplam_kelime": 72320,
+    "alinti_oz_satiri": 337,
     "antoloji_kaydi": 100,
     "sozluk_kavrami": 100,
     "bolum_detaylari": {
       ".github": {
         "dosya": 2,
-        "satir": 37,
-        "kelime": 205
+        "satir": 39,
+        "kelime": 232
       },
       "01-Fay-Hatti-ve-Kriz": {
         "dosya": 5,
-        "satir": 699,
-        "kelime": 8708
+        "satir": 712,
+        "kelime": 9212
       },
       "02-Anadolu-Sentezi-ve-Restorasyon": {
         "dosya": 8,
-        "satir": 1004,
-        "kelime": 12528
+        "satir": 1077,
+        "kelime": 13442
       },
       "03-Gelecek-Projeksiyonu-ve-Teknoloji": {
         "dosya": 8,
-        "satir": 1127,
-        "kelime": 14445
+        "satir": 1226,
+        "kelime": 16787
       },
       "04-Referans-ve-Kulliyat": {
         "dosya": 5,
-        "satir": 792,
-        "kelime": 11614
+        "satir": 842,
+        "kelime": 12196
       },
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi": {
         "dosya": 6,
-        "satir": 1132,
-        "kelime": 13247
+        "satir": 1193,
+        "kelime": 14324
       },
       "Kök / Topluluk": {
         "dosya": 3,
-        "satir": 460,
-        "kelime": 4766
+        "satir": 501,
+        "kelime": 5575
       },
       "templates": {
         "dosya": 2,
@@ -65,8 +65,8 @@
       "dir": "01-Fay-Hatti-ve-Kriz",
       "path": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md",
       "title": "Gökalp Sosyolojisi ve Pozitivizm Çıkmazı",
-      "words": 1876,
-      "reading_minutes": 9,
+      "words": 1988,
+      "reading_minutes": 10,
       "banner": "assets/modul-01-fay-hatti.jpg",
       "summary": "Hars (Millî Kültür) • Medeniyet (Uluslararası Teknik) • Türkleşmek–İslamlaşmak–Muasırlaşmak • Durkheimcı Pozitivizm • İctimai Vicdan ve Mefkure vs. Vahiy • Serbest vs. Mecburi Kültür Değişmesi • Yazılım/Yapay Zekâ Çağında Hars–Medeniyet Geçirgenliği"
     },
@@ -75,8 +75,8 @@
       "dir": "01-Fay-Hatti-ve-Kriz",
       "path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md",
       "title": "Nursi-Akif Hattı: Materyalizme Karşı Direniş",
-      "words": 2026,
-      "reading_minutes": 10,
+      "words": 2152,
+      "reading_minutes": 11,
       "banner": "assets/modul-01-fay-hatti.jpg",
       "summary": "Felsefe-i Tabiiye • Bilim vs. Bilimcilik (Neo-Pozitivizm) • Tahkiki İman • Mana-yı Harfi • Medresetüzzehra ve Üç Lisan Birliği • Hutbe-i Şamiye (6 Hastalık / 6 İlaç) • Yeis ve Yanlış Tevekkül • Asım'ın Nesli"
     },
@@ -85,8 +85,8 @@
       "dir": "01-Fay-Hatti-ve-Kriz",
       "path": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md",
       "title": "Tanzimat Aydını ve Yabancılaşma Sendromu",
-      "words": 2299,
-      "reading_minutes": 11,
+      "words": 2418,
+      "reading_minutes": 12,
       "banner": "assets/modul-01-fay-hatti.jpg",
       "summary": "Tanzimat Kırılması (1839) • Mektep–Medrese İkiliği • Ahmet Cevdet Paşa ve Mecelle Usulü • Müstağrip Aydın • Kamus ve Hafıza Krizi • Alafranga Züppe Tipolojisi • Namık Kemal ve Meşrutiyet Sentezi • Merkez–Çevre Kopukluğu • Dijital Müstağriplik"
     },
@@ -95,8 +95,8 @@
       "dir": "01-Fay-Hatti-ve-Kriz",
       "path": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
       "title": "Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması",
-      "words": 2010,
-      "reading_minutes": 10,
+      "words": 2124,
+      "reading_minutes": 11,
       "banner": "assets/modul-01-fay-hatti.jpg",
       "summary": "Üç Tarz-ı Siyaset (1904) • Osmanlıcılık • İslamcılık • Türkçülük • Batıcılık (Garbcılık) • Sırat-ı Müstakim / Sebilürreşad • Türk Yurdu • İçtihad • Yapay Kutuplaşma • Dışlamadan Sentez"
     },
@@ -105,8 +105,8 @@
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
       "title": "Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı",
-      "words": 1443,
-      "reading_minutes": 7,
+      "words": 1516,
+      "reading_minutes": 8,
       "banner": "assets/medeniyet-ekonomisi-banner.jpg",
       "summary": "Sabri Ülgener • İktisat Zihniyeti ve Orta Çağlaşma • Ahî Evran ve Fütüvvetnameler • Kalite Disiplini ve Orta Sandığı • Vakıf Medeniyeti (Waqf) • Kanaat ve Helal Kazanç • Sömürücü Kapitalizm ve Planlı Eskitmeye Karşı Direnç"
     },
@@ -115,8 +115,8 @@
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
       "title": "Arvasi ve Türk-İslam Ülküsü",
-      "words": 1699,
-      "reading_minutes": 8,
+      "words": 1766,
+      "reading_minutes": 9,
       "banner": "assets/modul-02-anadolu-sentezi.jpg",
       "summary": "Beden ve Ruh Bütünlüğü • Müsbet Milliyet vs. Unsuriyet (Irkçılık) • İlay-ı Kelimetullah • Nizam-ı Alem • Kendini Arayan İnsan • İnsan ve İnsan Ötesi • Diyalektiğimiz ve Estetiğimiz"
     },
@@ -125,8 +125,8 @@
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
       "title": "Erol Güngör ve Kültürel Psikoloji",
-      "words": 2058,
-      "reading_minutes": 10,
+      "words": 2131,
+      "reading_minutes": 11,
       "banner": "assets/modul-02-anadolu-sentezi.jpg",
       "summary": "Kültürel Psikoloji • Gökalp'in Rasyonel Tashihi • Yüksek Kültür vs. Kitle Tüketimi • Tasavvufun İç Terbiyesi vs. Kuru Şekilcilik • Anomi (Normsuzluk) • Dikkat Ekonomisi • İki Kanatlı Yerli Münevver"
     },
@@ -135,8 +135,8 @@
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
       "title": "Kemal Tahir: Kerim Devlet ve Yerlilik",
-      "words": 1834,
-      "reading_minutes": 9,
+      "words": 1903,
+      "reading_minutes": 10,
       "banner": "assets/modul-02-anadolu-sentezi.jpg",
       "summary": "Notlar Sosyolojisi • Batı Şablonlarının Eleştirisi • Asya Tipi Üretim Tarzı (ATÜT) • Kerim Devlet • Devlet Ana, Yorgun Savaşçı ve Esir Şehir • İbn Haldun: Asabiyet ve Umran • Adalet Dairesi • Dijital Kamu Altyapısı ve Veri Egemenliği"
     },
@@ -145,8 +145,8 @@
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
       "title": "Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş",
-      "words": 1498,
-      "reading_minutes": 7,
+      "words": 1566,
+      "reading_minutes": 8,
       "banner": "assets/modul-02-anadolu-sentezi.jpg",
       "summary": "Büyük Doğu Mefkuresi • İdeolocya Örgüsü • Diriliş Medeniyeti • İslam'ın Dirilişi ve Yitik Cennet • Diriliş Neslinin Amentüsü • Medeniyet Hafızası Olarak Şiir ve Estetik • Aksiyon Heyecanı ve Metafizik Sabır"
     },
@@ -155,7 +155,7 @@
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
       "title": "Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı",
-      "words": 1713,
+      "words": 1780,
       "reading_minutes": 9,
       "banner": "assets/modul-02-anadolu-sentezi.jpg",
       "summary": "Hareket Felsefesi (Maurice Blondel Diyaloğu) • Conformisme et Révolte (İsyan Ahlakı) • Anadolu Toplumculuğu ve Mesuliyet Hareketi • Türkiye'nin Maarif Davası • Ahlak Nizamı • Kültür ve Medeniyet • Algoritmik Otomasyon vs. Vicdan"
@@ -165,8 +165,8 @@
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
       "title": "Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza",
-      "words": 1692,
-      "reading_minutes": 8,
+      "words": 1759,
+      "reading_minutes": 9,
       "banner": "assets/modul-02-anadolu-sentezi.jpg",
       "summary": "Kökü Mâzide Olan Âti • İmtidad (Süreklilik) • Devam Ederek Değişmek • Aziz İstanbul ve Eğil Dağlar • Beş Şehir ve Huzur • İhsan, Mümtaz ve Nuran • Kültürel Hafıza Olarak Musiki, Mimari ve Dil • Dijital Tek-Tipleşmeye Karşı Estetik Savunma"
     },
@@ -175,8 +175,8 @@
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md",
       "title": "Dijital Çağda Kızılelma ve Akıncı Ruhu",
-      "words": 2189,
-      "reading_minutes": 11,
+      "words": 2394,
+      "reading_minutes": 12,
       "banner": "assets/modul-03-dijital-akinci.jpg",
       "summary": "Kökü Mazide Olan Ati • Sovereign Stack (Egemenlik Yığını) • EDA ve Paketleme Egemenliği • RISC-V Açık Donanım • LEO/MEO ve OISL • Siber Caydırıcılık Ahlakı • Hâdimü'l-Haremeyn Şuuru"
     },
@@ -185,8 +185,8 @@
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md",
       "title": "İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)",
-      "words": 2697,
-      "reading_minutes": 13,
+      "words": 3686,
+      "reading_minutes": 18,
       "banner": "assets/banner.jpg",
       "summary": "Federatif İttihad-ı İslâm • Meşveret (Şûra) ve Şahs-ı Manevî • Mavi Zırh (Müsbet Milliyetçilik) • Yeşil Ruh (Din Kardeşliği) • Ortak İlimler Akademisi ve Egemen Bulut Konsorsiyumu • Enerji/Ticaret Koridorları ve Şûra Tahkimi • Hakiki İsevilerle İttifak"
     },
@@ -195,8 +195,8 @@
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md",
       "title": "Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu",
-      "words": 1927,
-      "reading_minutes": 10,
+      "words": 2144,
+      "reading_minutes": 11,
       "banner": "assets/kainat-okulu-banner.jpg",
       "summary": "Kâinat Okulu • Medresetüzzehra Güncellemesi • K-12'den Doktora'ya Aşamalı Müfredat • Yapay Zekâ Çağında Sohbet ve Usta-Çırak Pedagojisi • Testokrasi Sonrası Ölçme Reformu • Üçlü Müfredat (Hikmet + Temel Bilim + Mühendislik)"
     },
@@ -205,8 +205,8 @@
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md",
       "title": "Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru",
-      "words": 1963,
-      "reading_minutes": 10,
+      "words": 2183,
+      "reading_minutes": 11,
       "banner": "assets/modul-03-dijital-akinci.jpg",
       "summary": "Çağdaş Küresel Medeniyet • Sorun Çağının Anatomisi • Omurgasızlaştırılmış Türklük • Bilim vs. Teknobilim • Platform Kapitalizmi ve Tekno-Feodalizm • Hikmet Merkezli Ar-Ge Finansmanı • 7 İlkeli Bilim Felsefesi Bildirgesi"
     },
@@ -215,8 +215,8 @@
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md",
       "title": "Medeniyet İktisadı, Dijital Vakıf ve Adil Finans",
-      "words": 1558,
-      "reading_minutes": 8,
+      "words": 1802,
+      "reading_minutes": 9,
       "banner": "assets/medeniyet-ekonomisi-banner.jpg",
       "summary": "Katılımcı ve Faizsiz Risk Paylaşımı (Mudarebe & Müşareke) • Dijital Vakıf • Kamusal Dijital Mallar (Açık Veri, Açık Ağırlık, Külliyat) • Ahîlik Üretim Ağları • Tekno-Feodalizm Eleştirisi • Emanet Mülkiyet"
     },
@@ -225,8 +225,8 @@
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md",
       "title": "Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği",
-      "words": 1472,
-      "reading_minutes": 7,
+      "words": 1723,
+      "reading_minutes": 9,
       "banner": "assets/medeniyet-ekonomisi-banner.jpg",
       "summary": "İnsan Ölçekli Mahalle • Yatay Mimari vs. Dikey Beton Yabancılaşması • Kubbeyi Yere Koymamak • Tevazu ve Mahremiyet • Ekolojik Emanet Şehirciliği • Kerim Akıllı Şehir (Gözetimsiz Akıllılık)"
     },
@@ -235,8 +235,8 @@
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md",
       "title": "Yapay Zeka ve Meta-Mühendislik Ahlakı",
-      "words": 2031,
-      "reading_minutes": 10,
+      "words": 2247,
+      "reading_minutes": 11,
       "banner": "assets/yapay-zeka-etik-banner.jpg",
       "summary": "Epistemolojik Bağımsızlık • RLHF Değer Önyargısı • Token Vergisi ve Bağlam Seyrelmesi • Epistemik Kirlilik • Meta-Mühendislik • Emanet ve Sorumluluk Zinciri • Human-in-the-Loop"
     },
@@ -265,8 +265,8 @@
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
       "title": "Kronoloji ve Fikir Haritası (Klasik Köklerden 2080'e)",
-      "words": 1502,
-      "reading_minutes": 8,
+      "words": 1840,
+      "reading_minutes": 9,
       "banner": "assets/kavramlar-ve-kronoloji.jpg",
       "summary": "Bu sayfa, 13. yüzyıl Ahîlik ve İbn Haldun köklerinden 1839 Tanzimat fay kırığına, 20. yüzyıl Anadolu sentezinden 2025–2080 dijital egemenlik ve Altın Çağ projeksiyonuna uzanan temel kırılmaları kro..."
     },
@@ -275,8 +275,8 @@
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
       "title": "Okuma Yol Haritası ve Müfredat Rehberi",
-      "words": 2334,
-      "reading_minutes": 12,
+      "words": 2578,
+      "reading_minutes": 13,
       "banner": "assets/kavramlar-ve-kronoloji.jpg",
       "summary": "Bu rehber, deponun içeriğini yalnızca hızlıca gözden geçirmek için değil; bireysel okuma, üniversite fikir halkaları ve teknoloji/mühendislik ekipleri için 5 uzmanlık rotası, 52 kanonik birincil ka..."
     },
@@ -285,8 +285,8 @@
       "dir": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi",
       "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md",
       "title": "Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü",
-      "words": 2056,
-      "reading_minutes": 10,
+      "words": 2464,
+      "reading_minutes": 12,
       "banner": "assets/modul-05-uygulama-ve-kod.jpg",
       "summary": "Dijital Vakıf Mütevellisi • Ahîlik Liyakat Düzeni • Şûra Meclisi (Anti-Capture) • RFC Yaşam Döngüsü • Etik Lisanslama ve Müşterekler • Şeffaf Hazine Yönetimi • CHARTER.md ve RFC Şablonları"
     },
@@ -305,7 +305,7 @@
       "dir": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi",
       "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md",
       "title": "Egemenlik Yığını (Sovereign Stack) Mimarisi",
-      "words": 2452,
+      "words": 2455,
       "reading_minutes": 12,
       "banner": "assets/sovereign-stack-banner.jpg",
       "summary": "6 Katmanlı Egemenlik Yığını • Açık Kaynak Referans Yığını • Air-Gapped Egemen Bulut • SBOM ve Tekrarlanabilir Derleme • NIST ML-KEM / ML-DSA PQC Göçü • Yaptırım ve Kesinti Tatbikatları"
@@ -315,7 +315,7 @@
       "dir": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi",
       "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
       "title": "Seminer ve Fikir Halkası El Kitabı (12 Haftalık Müfredat)",
-      "words": 3330,
+      "words": 3339,
       "reading_minutes": 17,
       "banner": "assets/modul-05-uygulama-ve-kod.jpg",
       "summary": "12 Haftalık Seminer Planı • Kolaylaştırıcı Çalışma Föyleri • Meşveret Moderasyon Kuralları • 8 Hackathon / Bitirme Projesi • Değerlendirme Rubrikleri • Şahs-ı Manevî Takım Ruhu"
@@ -325,8 +325,8 @@
       "dir": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi",
       "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
       "title": "Türkçe Veri Egemenliği ve Külliyat LLM Rehberi",
-      "words": 2395,
-      "reading_minutes": 12,
+      "words": 3052,
+      "reading_minutes": 15,
       "banner": "assets/sovereign-stack-banner.jpg",
       "summary": "Türkçe Sondan Eklemeli Morfoloji • Tokenizer Vergisi • Külliyat Kürasyonu ve OCR Normalizasyonu • MinHash / SimHash Tekilleştirme • Emanet (PII) Temizliği • Kültürel Hizalama Kıyaslamaları • Atıf Doğrulamalı RAG Mimarisi"
     }

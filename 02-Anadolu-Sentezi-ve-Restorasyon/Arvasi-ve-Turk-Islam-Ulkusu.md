@@ -137,4 +137,12 @@ Küreselleşen dijital çağda bir yanda yerel kimlikleri eritip tek tip tüketi
 
 ---
 
+## 🔗 İlgili Çalışmalar
+* [Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) — *Dışlamadan sentez ve unsuriyet reddinin tarihsel arka planı*
+* [Erol Güngör ve Kültürel Psikoloji](Erol-Gungor-ve-Kulturel-Psikoloji.md) — *Kültür-medeniyet bütünlüğü ve değer psikolojisi diyaloğu*
+* [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) — *Nizam-ı Alem idealinin kıtalararası Şûra mimarisi*
+* [AI Hizalama ve Etik Denetim Çerçevesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) — *Değer-yüklü bilim ve insan onurunun yapay zekâ standartlarına aktarımı*
+
+---
+
 [← Önceki: Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md) | [Modül 2 Dizini](README.md) | [Sonraki: Kemal Tahir: Kerim Devlet ve Yerlilik →](Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)

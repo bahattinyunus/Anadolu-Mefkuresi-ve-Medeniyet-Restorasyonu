@@ -31,6 +31,138 @@ ETHICS_PRINCIPLES = (
     ("onur", "İnsan Onuru (Eşref-i Mahlukat)"),
 )
 
+HAVZALAR: tuple[dict[str, str], ...] = (
+    {
+        "id": "mavi-anadolu",
+        "kanat": "mavi",
+        "kanat_adi": "Mavi Zırh",
+        "havza": "Anadolu & Trakya (Kilit Taşı)",
+        "ulkeler": "Türkiye (Anadolu & Trakya)",
+        "hafiza": "Boğazlar, savunma ve mühendislik ekosistemi, Selçuklu–Osmanlı–Cumhuriyet devlet tecrübesi",
+        "rol": "Mavi Zırh ile Yeşil Ruh'un kesişim noktası; teknoloji, diplomasi, Kâinat Okulu ve meşveret köprüsü",
+    },
+    {
+        "id": "mavi-kafkasya",
+        "kanat": "mavi",
+        "kanat_adi": "Mavi Zırh",
+        "havza": "Kafkasya",
+        "ulkeler": "Azerbaycan",
+        "hafiza": "Hazar geçişi, enerji ve Orta Koridor kapısı, köklü edebiyat ve devlet geleneği",
+        "rol": "Anadolu'yu Türkistan'a bağlayan stratejik enerji, veri ve lojistik boğazı",
+    },
+    {
+        "id": "mavi-turkistan",
+        "kanat": "mavi",
+        "kanat_adi": "Mavi Zırh",
+        "havza": "Türkistan",
+        "ulkeler": "Kazakistan, Özbekistan, Türkmenistan, Kırgızistan",
+        "hafiza": "Semerkand–Buhara–Yesi ilim mirası, Avrasya derinliği, enerji ve nadir element kaynakları",
+        "rol": "Stratejik üretim, uzay/uydu, nadir elementler, tarım ve yüksek teknoloji derinliği",
+    },
+    {
+        "id": "mavi-kuzey-dogu",
+        "kanat": "mavi",
+        "kanat_adi": "Mavi Zırh",
+        "havza": "Kuzey & Doğu Hafıza",
+        "ulkeler": "Kırım, İdil-Ural (Tataristan & Başkurdistan), Doğu Türkistan",
+        "hafiza": "İsmail Gaspıralı'nın 'Dilde, fikirde, işte birlik' mirası; Kaşgarlı Mahmud ve Kutadgu Bilig yurdu",
+        "rol": "Kültürel-dilbilimsel süreklilik, ilmî hafıza ve insan onuru temelli vicdan sorumluluğu",
+    },
+    {
+        "id": "yesil-balkanlar",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "havza": "Balkanlar / Rumeli",
+        "ulkeler": "Bosna-Hersek, Arnavutluk, Kosova, Sancak & Rumeli havzası",
+        "hafiza": "Avrupa'nın kalbinde çok kültürlü bir arada yaşama tecrübesi, Aliya İzzetbegoviç çizgisi ve vakıf estetiği",
+        "rol": "Avrupa ile medeniyet diyaloğu, hukuk ve estetik köprüsü",
+    },
+    {
+        "id": "yesil-magrip",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "havza": "Mağrip & Kuzey Afrika",
+        "ulkeler": "Fas, Cezayir, Tunus, Libya, Mısır",
+        "hafiza": "Cebelitarık–Süveyş deniz kapıları, Ezher–Kayrevan–Karaviyyin ilim merkezleri, güneş enerjisi ve genç nüfus",
+        "rol": "Akdeniz güvenliği, temiz enerji üretimi, klasik ilim ve deniz ticareti hattı",
+    },
+    {
+        "id": "yesil-sahel-dogu-afrika",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "havza": "Sahel & Doğu Afrika",
+        "ulkeler": "Moritanya, Mali, Nijer, Çad, Sudan, Somali, Cibuti",
+        "hafiza": "Kızıldeniz–Babülmendep geçidi, geniş tarım alanları ve hızla büyüyen genç demografi",
+        "rol": "Sömürgecilik sonrası adil kalkınma, gıda güvenliği, sağlık ve eğitim ortaklığı",
+    },
+    {
+        "id": "yesil-kalbgah-horasan",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "havza": "Kalbgâh & Horasan",
+        "ulkeler": "Suudi Arabistan, Filistin, Ürdün, Suriye, Lübnan, Irak, Körfez Ülkeleri, Yemen, İran, Afganistan",
+        "hafiza": "Haremeyn ve Kudüs'ün manevi merkeziyeti, enerji/sermaye birikimi, kadim felsefe ve medrese havzaları",
+        "rol": "Manevi birlik, katılım finansı sermayesi; mezhepçilik ve istibdadı aşan Şûra ve kardeşlik sınavı",
+    },
+    {
+        "id": "yesil-guney-asya",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "havza": "Güney Asya",
+        "ulkeler": "Pakistan, Bangladeş (Bengal)",
+        "hafiza": "400+ milyonluk dinamik nüfus; Pakistan'ın savunma/yazılım gücü, Bangladeş'in üretim ve deniz ticareti",
+        "rol": "Savunma–mühendislik ortaklığı, geniş yazılım/insan kaynağı ve Hint Okyanusu lojistiği",
+    },
+    {
+        "id": "yesil-nusantarya",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "havza": "Nusantarya (Güneydoğu Asya)",
+        "ulkeler": "Endonezya, Malezya, Brunei",
+        "hafiza": "Malakka Boğazı, Malezya'nın İslamî finans ve yarı iletken ekosistemi, Endonezya'nın demografik ve demokratik ağırlığı",
+        "rol": "Hint–Pasifik ticareti, küresel katılım finansı standartları ve yüksek teknoloji/çip ortaklığı",
+    },
+)
+
+SURA_HALKALARI: tuple[dict[str, Any], ...] = (
+    {
+        "halka": 1,
+        "baslik": "İlim, Dil ve Eğitim Birliği",
+        "alt_baslik": "Bugünden Başlayabilen Çekirdek",
+        "ozet": (
+            "İbn Sina–Farabi–Biruni öğrenci ve akademisyen değişim ağları, denk diploma, "
+            "Kâinat Okulu ortak araştırma enstitüleri ve çok dilli açık kaynak etik yapay zekâ veri külliyatı."
+        ),
+    },
+    {
+        "halka": 2,
+        "baslik": "İktisat, Lojistik ve Adil Finans Birliği",
+        "alt_baslik": "Ortak Refah Zemini",
+        "ozet": (
+            "Millî paralarla ticaret ve faizsiz katılım finansı takas odası, Malakka–Hint Okyanusu–Kızıldeniz–"
+            "Orta Koridor–Balkanlar kesintisiz ticaret hattı, ortak gıda/enerji/ilaç güvence fonları ve Dijital Vakıf modeli."
+        ),
+    },
+    {
+        "halka": 3,
+        "baslik": "Teknoloji, Siber Kalkan ve Savunma Ortaklığı",
+        "alt_baslik": "Egemenlik Yığını",
+        "ozet": (
+            "Türkiye, Azerbaycan, Kazakistan, Özbekistan, Pakistan, Malezya ve Endonezya öncülüğünde ortak RISC-V/çip tasarımı, "
+            "LEO uydu haberleşme ağı, ortak Siber Müdahale Merkezi (CERT) ve kill-switch bağımlılığı olmayan Sovereign Stack bulut altyapısı."
+        ),
+    },
+    {
+        "halka": 4,
+        "baslik": "Siyasî Meşveret ve Kriz Çözüm Şûrası",
+        "alt_baslik": "Konfederatif Çatı",
+        "ozet": (
+            "Sınır, su ve mezhep ihtilaflarını kendi içinde çözen İslam Dünyası Tahkim ve Meşveret Divanı, "
+            "ortak insani yardım/afet müdahale mekanizması ve hakiki İseviler ile adalet yanlısı tüm halklarla küresel barış diplomasisi."
+        ),
+    },
+)
+
 
 def tr_lower(text: str) -> str:
     """Türkçe I/İ duyarlı küçük harf dönüşümü."""
@@ -645,6 +777,48 @@ def cmd_ethics_check(args: argparse.Namespace) -> int:
     return 0 if result["gecti"] else 1
 
 
+def collect_havzalar(kanat: str = "tumu") -> dict[str, Any]:
+    """10 jeopolitik-medeniyet havzasını ve 4 halkalı Şûra Birliği mimarisini döndürür."""
+    if kanat not in {"tumu", "mavi", "yesil"}:
+        raise ValueError(f"Geçersiz kanat filtresi: {kanat} ('mavi', 'yesil' veya 'tumu' olmalı).")
+    filtered = [
+        dict(h) for h in HAVZALAR if kanat == "tumu" or h["kanat"] == kanat
+    ]
+    return {
+        "filtre": kanat,
+        "havza_sayisi": len(filtered),
+        "mavi_zirh_sayisi": sum(1 for h in filtered if h["kanat"] == "mavi"),
+        "yesil_ruh_sayisi": sum(1 for h in filtered if h["kanat"] == "yesil"),
+        "havzalar": filtered,
+        "sura_halkalari": [dict(r) for r in SURA_HALKALARI],
+    }
+
+
+def cmd_havzalar(args: argparse.Namespace) -> int:
+    """10 jeopolitik-medeniyet havzasını ve 4 halkalı Kademeli Şûra mimarisini yazdırır."""
+    data = collect_havzalar(args.kanat)
+    if args.json:
+        print(json.dumps(data, ensure_ascii=False, indent=2))
+        return 0
+
+    print("=== KIZILELMA'DAN İSLAMBOL'A — 10 JEOPOLİTİK-MEDENİYET HAVZASI & 4 HALKALI ŞÛRA MİMARİSİ ===")
+    print(
+        f"Filtre: {data['filtre']} | Gösterilen Havza: {data['havza_sayisi']} "
+        f"(Mavi Zırh: {data['mavi_zirh_sayisi']}, Yeşil Ruh: {data['yesil_ruh_sayisi']})"
+    )
+    print("\n--- Jeopolitik-Medeniyet Havzaları ---")
+    for idx, h in enumerate(data["havzalar"], start=1):
+        print(f"  {idx:>2}. [{h['kanat_adi']}] {h['havza']} — {h['ulkeler']}")
+        print(f"      Hafıza & Güç     : {h['hafiza']}")
+        print(f"      Tamamlayıcı Rol  : {h['rol']}")
+
+    print("\n--- Kademeli Şûra Birliği Mimarisi (4 Halka) ---")
+    for r in data["sura_halkalari"]:
+        print(f"  Halka {r['halka']} — {r['baslik']} ({r['alt_baslik']})")
+        print(f"      {r['ozet']}")
+    return 0
+
+
 def cmd_export_data(args: argparse.Namespace) -> int:
     """docs/kulliyat-data.json ve docs/kulliyat-data.js dosyalarını üretir veya doğrular."""
     dataset = build_portal_dataset()
@@ -732,6 +906,19 @@ def build_parser() -> argparse.ArgumentParser:
     p_export = sub.add_parser("export-data", help="Web portalı için docs/kulliyat-data.json ve .js dosyalarını üretir.")
     p_export.add_argument("--check", action="store_true", help="Mevcut portal veri dosyalarının güncelliğini doğrula.")
     p_export.set_defaults(func=cmd_export_data)
+
+    p_havzalar = sub.add_parser(
+        "havzalar",
+        help="10 jeopolitik-medeniyet havzasını (Mavi Zırh & Yeşil Ruh) ve 4 halkalı Şûra mimarisini gösterir.",
+    )
+    p_havzalar.add_argument(
+        "--kanat",
+        choices=("mavi", "yesil", "tumu"),
+        default="tumu",
+        help="Havzaları kanada göre filtrele: mavi, yesil veya tumu (varsayılan: tumu).",
+    )
+    p_havzalar.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
+    p_havzalar.set_defaults(func=cmd_havzalar)
 
     return parser
 

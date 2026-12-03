@@ -138,4 +138,12 @@ Kemal Tahir'in *Kerim Devlet* ve *Adalet Dairesi* mirası, 21. yüzyılın **Dij
 
 ---
 
+## 🔗 İlgili Çalışmalar
+* [Tanzimat Aydını ve Yabancılaşma Sendromu](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md) — *Esir Şehir üçlemesindeki aydın yabancılaşmasının tarihsel kökeni*
+* [Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı](Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) — *Kerim Devlet ve Adalet Dairesi'nin esnaf ve vakıf dayanağı*
+* [Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md) — *Yerli devlet aklının küresel finans ve bağımlılık düzenine cevabı*
+* [Egemenlik Yığını (Sovereign Stack) Mimarisi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) — *Kerim Devlet'in 21. yüzyıldaki egemen dijital kamu altyapısı*
+
+---
+
 [← Önceki: Arvasi ve Türk-İslam Ülküsü](Arvasi-ve-Turk-Islam-Ulkusu.md) | [Modül 2 Dizini](README.md) | [Sonraki: Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş →](Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)

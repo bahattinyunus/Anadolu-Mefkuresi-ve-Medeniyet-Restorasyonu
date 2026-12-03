@@ -128,4 +128,12 @@ Yahya Kemal ve Tanpınar çizgisi bize şu hayati savunma hattını sunar:
 
 ---
 
+## 🔗 İlgili Çalışmalar
+* [Tanzimat Aydını ve Yabancılaşma Sendromu](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md) — *Zaman ve hafıza yarılmasının Tanzimat dönemindeki teşhisi*
+* [Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş](Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) — *Poetika, estetik şuur ve medeniyet hafızası diyaloğu*
+* [Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) — *Aziz İstanbul ve Beş Şehir ruhunun çağdaş mimari ve şehircilik açılımı*
+* [Alıntılar Antolojisi](../04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) — *Külliyattaki seçkin mısralar ve medeniyet vecizeleri*
+
+---
+
 [← Önceki: Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş](Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) | [Modül 2 Dizini](README.md) | [Sonraki: Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı →](Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md)

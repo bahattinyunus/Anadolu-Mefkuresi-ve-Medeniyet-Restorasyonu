@@ -101,7 +101,31 @@ Teknik bağımsızlık ekonomik bağımsızlıkla ayakta durur. Dijital Vakıf h
 
 ---
 
-## 6. Çatışma Çözümü ve Davranış Kuralları Protokolü
+## 6. Dört Halkalı Kademeli Şûra Birliği ile Federe Yönetişim Hizalaması
+
+Tek bir depo veya ulusal vakıf ölçeğinde kurulan *Şûra Meclisi* ve *Dijital Vakıf* protokolü, [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) vizyonundaki **4 Halkalı Kademeli Şûra Birliği** ile birebir hizalanarak çok ülkeli açık kaynak müştereklerine ölçeklenir:
+
+| Şûra Birliği Halkası | Açık Kaynak ve Dijital Vakıf Karşılığı | Sorumlu Federe Yapı |
+| :--- | :--- | :--- |
+| **1. Halka — İlim ve Dil Birliği** | Çok dilli medeniyet külliyatı, ortak tokenizer standartları, açık ders ve *Kâinat Okulu* müfredat depoları | Çok dilli Külliyat ve Bilim *Usta* Kurulları |
+| **2. Halka — Teknoloji ve Standart Birliği** | Federe *Sovereign Stack*, PQC/RISC-V referans uygulamaları, ortak SBOM ve CERT güvenlik yamaları | Çok Ülkeli Çekirdek Sürdürücüler (*Federated Maintainers*) |
+| **3. Halka — İktisat ve Dijital Vakıf Birliği** | Sınır ötesi faizsiz Ar-Ge hibeleri, *Ahî Bursu* programları, açık donanım/yazılım ödül (*bounty*) havuzları | Çok-İmzalı Federe *Dijital Vakıf* Hazinesi |
+| **4. Halka — Stratejik Eşgüdüm ve Şûra Tahkim Birliği** | Üst tüzük (`CHARTER`) değişiklikleri, sınır ötesi lisans/veri uyuşmazlıkları ve ele geçirme karşıtı hakemlik | Üst *Şûra Meclisi* ve Bağımsız Tahkim Heyeti |
+
+### 6.1. Çok Ülkeli Federe Sürdürücüler, Çift Nisap ve Sınır Ötesi Hazine
+
+1. **Çok Ülkeli Federe Sürdürücü Ağı (*Subsidiarite*):** Çekirdek standartlar ortak RFC ile belirlenirken yerel dil modülleri, hukukî uyarlamalar ve bölgesel yansılar (Anadolu/İslambol, Kafkasya–Türkistan, Balkanlar, Orta Doğu–Mağrip, Güney ve Güneydoğu Asya) ilgili bölge *Usta* (*Maintainer*) halkalarının özerk yetkisinde yürütülür.
+2. **Ele Geçirme Karşıtı Çift Nisap (*Anti-Capture Quorum*):**
+   * **Kurumsal ve Coğrafî Çift Tavan:** Federe Şûra Meclisinde tek bir şirket/kuruluş toplam oyların en fazla **`%33`**'üne, tek bir ülke/yargı alanı ise en fazla **`%40`**'ına sahip olabilir.
+   * **Nitelikli Çoğunluk ve Çok-Bölgeli Onay:** Çekirdek mimari, lisans veya tüzük değişikliği içeren RFC'ler için toplam oyların en az **`2/3`**'ü ve **en az 3 farklı ülke/bölge temsilcisinin** olumlu oyu şarttır.
+   * **Coğrafî Dağıtık Çoklu İmza:** Kök yayın anahtarları, alan adları ve kritik hazine yetkileri en az 4 farklı yargı alanına dağıtılmış **`5-of-9` HSM çoklu imzasıyla** korunur; tek bir ülkenin veya şirketin yaptırım/müdahale baskısıyla projeyi kilitlemesi engellenir.
+3. **Sınır Ötesi Burs ve Ödül Hazinesi (*Cross-Border Scholarship & Bounty Treasury*):**
+   * *Dijital Vakıf*, farklı ülkelerdeki öğrenci, araştırmacı ve bağımsız geliştiricilere yerel para veya faizsiz çok taraflı takas mekanizması üzerinden doğrudan **miltaşı odaklı *Ahî Bursu*** ve güvenlik/RFC ödülü (*bounty*) aktarır.
+   * Tek bir bağışçı veya devlet fonunun yıllık hazine payı **`%25`** tavanını geçemez; tüm sınır ötesi hibe kalemleri alıcı mahremiyetini koruyarak çeyreklik `TRANSPARENCY_LEDGER.md` defterinde kriptografik özetle yayımlanır.
+
+---
+
+## 7. Çatışma Çözümü ve Davranış Kuralları Protokolü
 
 [Seminer ve Fikir Halkası El Kitabı](Seminer-ve-Fikir-Halkasi-El-Kitabi.md) içinde tanımlanan **Müsbet Hareket** ilkesi gereği toplulukta eleştiri kişiliğe değil *koda, veriye ve argümana* yönelir:
 
@@ -114,11 +138,11 @@ Teknik bağımsızlık ekonomik bağımsızlıkla ayakta durur. Dijital Vakıf h
 
 ---
 
-## 7. Doğrudan Kullanıma Hazır Yönetişim Şablonları
+## 8. Doğrudan Kullanıma Hazır Yönetişim Şablonları
 
 Yeni bir açık kaynak proje veya teknoloji vakfı başlatırken aşağıdaki iki şablonu doğrudan deponuzun kök dizinine kopyalayarak kullanabilirsiniz.
 
-### 7.1. `CHARTER.md` Şablonu
+### 8.1. `CHARTER.md` Şablonu
 
 ```markdown
 # Proje Yönetişim Tüzüğü (CHARTER)
@@ -145,7 +169,7 @@ Bu proje, [Proje Adı] yazılım ve açık bilgi müştereklerini hiçbir kişi 
 Tartışmalar şahıslar üzerinden değil teknik kanıt ve metin üzerinden yürütülür. İhlal bildirimleri [iletisim@ornek-vakif.org] adresindeki Hakem Heyeti'ne gizli olarak iletilir.
 ```
 
-### 7.2. `RFC-TEMPLATE.md` Şablonu
+### 8.2. `RFC-TEMPLATE.md` Şablonu
 
 ```markdown
 # RFC-[NUMARA]: [Kısa ve Açıklayıcı Başlık]
@@ -198,4 +222,4 @@ Yürüttüğünüz veya katkıda bulunduğunuz bir açık kaynak projenin mevcut
 
 ---
 
-[← Modül 5 Dizini](README.md) | [Ana Sayfa](../README.md) | [Önceki: Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) | [AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md)
+[← Önceki: Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) | [Modül 5 Dizini](README.md) | [Ana Sayfa →](../README.md)

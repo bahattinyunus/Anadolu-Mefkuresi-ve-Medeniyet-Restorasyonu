@@ -208,4 +208,4 @@ Demo Gününde bir projenin **"Kâinat Okulu Mezuniyet / Yayın Rozeti"** alabil
 
 ---
 
-[← Önceki: Egemenlik Yığını (Sovereign Stack) Mimarisi](Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) | [Modül 5 Dizini](README.md) | [Ana Sayfa →](../README.md)
+[← Önceki: Egemenlik Yığını (Sovereign Stack) Mimarisi](Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) | [Modül 5 Dizini](README.md) | [Ana Sayfa](../README.md) | [Sonraki: Türkçe Veri Egemenliği ve Külliyat LLM Rehberi →](Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md)

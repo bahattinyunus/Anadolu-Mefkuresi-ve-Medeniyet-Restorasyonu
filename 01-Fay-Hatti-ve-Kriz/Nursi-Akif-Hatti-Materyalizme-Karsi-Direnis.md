@@ -134,6 +134,9 @@ Bugün genetik mühendisliğinden yapay zekâya, nörobilimden kuantum bilişime
 
 *Modern Asım'ın Nesli* ve *Medresetüzzehra* ruhu; yalnızca en ileri algoritmaları yazan ve laboratuvar kuran değil, aynı zamanda kâinata *mana-yı harfi* ve *emanet* bilinciyle bakan, neo-pozitivist insan indirgemeciliğine teslim olmayan, *yeis*e kapılmadan üreten ve teknolojinin insan onuruna hizmet etmesini sağlayan nesildir. Bu yaklaşımın 21. yüzyıl eğitim sistemine uyarlanmış hâlini Modül 3'teki [Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) çalışmasında ayrıntılı olarak ele alıyoruz.
 
+> [!IMPORTANT]
+> **Kızılelma–İslambol ve 2030–2080 İzdüşümü:** Nursi–Akif hattı, yalnızca tarihî bir materyalizm eleştirisi değil, **2030–2080 Kızılelma–İslambol** restorasyonunun ontolojik bağışıklık sistemi ve anayasal ruhudur. *Medresetüzzehra*'nın çift kanatlı müfredatı ve çok dilli *uhuvvet* modeli **4 Halkalı Şûra Birliği**'nin **1. Halka**'sında (*İlim, Dil ve Eğitim Birliği* — *Kâinat Okulu* ve Ortak İlimler Akademisi) somutlaşırken; Akif'in *yeis* ve yanlış tevekkülü reddeden *sa'y* ahlakı **2. ve 3. Halkalar**daki adil üretim, *Dijital Vakıf* ve *Sovereign Stack* mühendisliğini diri tutar. *Hutbe-i Şamiye*'nin *istibdat*a karşı reçete ettiği *Meşveret / Şûra*, *Şahs-ı Manevî* ve *müsbet milliyet* ilkeleri ise **Mavi Zırh** ile **Yeşil Ruh**'u **4. Halka**'da (*Siyasî Meşveret ve Kriz Çözüm Şûrası*) eşit hukukla buluşturup, teknolojik indirgemeciliğe karşı *hakiki İseviler*le küresel bir adalet ve barış cephesi açar (bkz. [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)).
+
 ---
 
 ## 💡 Okuma ve Tartışma Soruları

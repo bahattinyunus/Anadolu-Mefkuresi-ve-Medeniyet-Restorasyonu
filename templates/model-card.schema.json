@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/templates/model-card.schema.json",
+  "$id": "https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/templates/model-card.schema.json",
   "title": "Meta-Mühendislik AI Model Kartı Şeması",
   "description": "Modül 05 AI Hizalama ve Etik Denetim Çerçevesi için makine okunur Model Kartı doğrulama şeması.",
   "type": "object",

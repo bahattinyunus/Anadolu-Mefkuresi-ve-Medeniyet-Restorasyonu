@@ -54,6 +54,7 @@ flowchart LR
 ## 🔗 İleri Bağlantılar
 
 * Bu modülde teşhis edilen krizin Cumhuriyet döneminde nasıl "yerli" sentezlerle onarılmaya çalışıldığını görmek için [Modül 02 — Anadolu Sentezi ve Restorasyon](../02-Anadolu-Sentezi-ve-Restorasyon/README.md) dizinine geçebilirsiniz.
+* İki yüz yıllık fay kırıklarının **Mavi Zırh & Yeşil Ruh** ekseninde ve **4 Halkalı Şûra Birliği** mimarisiyle 2030–2080 ufkuna nasıl taşındığını görmek için [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) çalışmasını inceleyebilirsiniz.
 * Terimlerin ayrıntılı tanımları için [Kavramlar Sözlüğü](../04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) dosyasına başvurabilirsiniz.
 
 ---

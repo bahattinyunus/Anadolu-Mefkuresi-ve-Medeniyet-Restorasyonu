@@ -78,6 +78,17 @@ Kerim Akıllı Şehir'in beş anayasal tasarım kuralı şunlardır:
 4. **Afet ve İhtiyaç Odaklı Zekâ:** Yapay zekâ, reklam veya tüketim yönlendirmesi için değil; deprem sonrası enkaz/altyapı tespiti, yaşlı/engelli erişilebilirliği ve akıllı mikro-şebeke yük dengelemesi için çalışır.
 5. **Mahalle Meclisi Denetimi:** Şehirde kurulacak her yeni dijital sensör veya otomasyon katmanı, *mahalle şûrası*nın açık onayı ve düzenli teknik denetimine tabidir.
 
+### 2030–2080 Ölçülebilir Hedefler (KPI) ve 4-Halkalı Şûra Katkısı
+
+> [!IMPORTANT]
+> **4-Halkalı Kademeli Şûra Mimarisi'ndeki Konumu:** Turgut Cansever çizgisindeki *Kerim Akıllı Şehir* ve *Mahalle Şûrası*, 4-Halkalı Kademeli Şûra Mimarisi'nin mekânsal ve yerel yönetim omurgası olan **Halka 2 (İktisat / Şehir / Vakıf)** katmanında yer alır; **Halka 3 (Sovereign Stack / AI)**'ün uçta işlemeli mahremiyet teknolojisini gözetimsiz biçimde sahaya indirir ve **Halka 4 (Meşveret / Küresel Barış)**'ın *subsidiarite* (yerinden yönetim) ilkesini mahalle ölçeğinde somutlaştırır.
+
+| Dönem | Ölçülebilir Hedef (KPI) | Birlik ve Medeniyet Katkısı |
+| :--- | :--- | :--- |
+| **2030–2040** | Deprem riskli havzalarda 2–4 katlı yatay-kompakt ve avlulu pilot *mahalle-şehir* yerleşimleri; yeni imar projelerinde %100 yağmur suyu hasadı/gri su dönüşümü ve biyometrik gözetimi yasaklayan *Kerim Şehir* belediye şartnamesi | Arsa rantının kırılması, afet direncinin yükselmesi ve *Dijital Vakıf* destekli yerel açık kaynak belediye yazılımlarının ([Medeniyet İktisadı ve Dijital Vakıf](Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md)) yaygınlaşması |
+| **2041–2060** | Hızlı raylı hatlarla birbirine bağlı dengeli ölçekli yeni *mahalle-şehir* ağları; kamu ulaşım, enerji ve afet sensörlerinde %100 uç bilişim (*edge-only*) ve açık protokol standardı; yerel taş/CLT hibrit yapılarla konut karbon ayak izinde ≥%50 düşüş | Mavi Zırh & Yeşil Ruh şehirleri arasında ortak *Medeniyet Şehirciliği* ve afet direnci standardı; *Mahalle Şûrası* modelinin kurumsallaşması |
+| **2061–2080** | Panoptikon gözetim şehirlerine karşı insan ölçekli, sıfır gözetimli ve ekolojik olarak kendi kendine yeten *Kerim Akıllı Şehir*lerin küresel kentsel dönüşüm referansına dönüşmesi | Taşa, ahşaba ve koda işlenen merhametle 21. yüzyıl ekoloji ve yabancılaşma krizine evrensel mekânsal çözüm (Halka 2 → Halka 4) |
+
 ---
 
 ## 5. Karşı Argümanlar ve Cevaplar

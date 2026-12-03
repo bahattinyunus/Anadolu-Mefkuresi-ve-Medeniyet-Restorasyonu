@@ -66,6 +66,20 @@ Mimarlar, şehir plancıları, edebiyat–sanat okurları ve mekân hafızası �
 
 ---
 
+## 🗺️ Harita, Havzalar ve 4 Halkalı Şûra Birliği Okuma Paketi
+
+Depo haritasındaki **Anadolu / İslambol** kilit taşından **Mavi Zırh** ve **Yeşil Ruh** havzalarına, oradan **4 Halkalı Federatif Şûra Birliği** ve **2030–2080** vizyonuna hızlıca nüfuz etmek isteyen okuyucular için beş modülü birbirine bağlayan özet paket:
+
+| Halka / Eksen | Coğrafî & Fikrî Kapsam | Modül 01–05 Anahtar Monografileri |
+| :--- | :--- | :--- |
+| **Fikrî Kök & Teşhis (Modül 01–02)** | *Üç Tarz-ı Siyaset*, *müsbet milliyet*–*uhuvvet* dengesi, *Kerim Devlet* ve *Ahîlik–Vakıf* zemini | [Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) • [Nursi–Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md) • [Arvasi ve Türk-İslam Ülküsü](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md) • [Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) |
+| **1. Halka — Kilit Taşı (Anadolu / İslambol)** | Mavi Zırh ile Yeşil Ruh'un buluştuğu merkez köprü; *Kâinat Okulu* ve yerli teknoloji yığını | [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) • [Sovereign Stack Mimarisi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) |
+| **2. Halka — Mavi Zırh (Türk Dünyası)** | Kafkasya, Kırım, İdil-Ural, Türkistan ve Doğu Türkistan; Orta Koridor, savunma ve siber-uzay öncülüğü | [Dijital Çağda Kızılelma](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) • [İttihad-ı İslâm Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) |
+| **3. Halka — Yeşil Ruh (İttihad-ı İslâm Havzaları)** | Balkanlar/Rumeli, Mağrip–Sahel–Doğu Afrika, Hicaz–Horasan, Pakistan–Bengal ve Nusantarya; *Dijital Vakıf* ve adil finans | [İttihad-ı İslâm Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) • [Medeniyet İktisadı ve Dijital Vakıf](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) • [Açık Kaynak Vakıf ve Şûra](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) |
+| **4. Halka — Küresel Ahlak Cephesi & Referans** | *Hakiki İsevilerle* barış ittifakı, *Şahs-ı Manevî* tahkimi ve kronolojik-kavramsal çapraz doğrulama | [Kronoloji ve Fikir Haritası](Kronoloji-ve-Fikir-Haritasi.md) • [Kavramlar Sözlüğü](Kavramlar-Sozlugu.md) • [AI Hizalama ve Etik Denetim](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) |
+
+---
+
 ## 📖 Kanonik Birincil Kaynaklar Listesi (52 Temel Eser)
 
 Depodaki tüm tahlilleri doğrudan müelliflerin kendi kaleminden okumak isteyenler için tarihsel kökten 21. yüzyıla uzanan temel birincil kitaplık:

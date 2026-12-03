@@ -115,4 +115,12 @@ Günümüzün küresel platform ekonomisi üç büyük hastalık üretmektedir: 
 
 ---
 
+## 🔗 İlgili Çalışmalar
+* [Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md) — *Emek onuru ve Anadolu Toplumculuğu perspektifi*
+* [Kemal Tahir: Kerim Devlet ve Yerlilik](Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) — *Ahî teşkilatı ile Kerim Devlet kuruluşu arasındaki bağ*
+* [Medeniyet İktisadı, Dijital Vakıf ve Adil Finans](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) — *Ahîlik ve Vakıf ilkelerinin 21. yüzyıl finans ve Dijital Vakıf mimarisi*
+* [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) — *Vakıf ve lonca özerkliğinin açık kaynak yönetişimine uygulanması*
+
+---
+
 [← Önceki: Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza](Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) | [Modül 2 Dizini](README.md) | [Sonraki Modül: Dijital Çağda Kızılelma ve Akıncı Ruhu →](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md)

@@ -179,16 +179,52 @@ Her indekslenen pasaj (*chunk*) aşağıdaki üstverileri taşımadan arama inde
 
 ---
 
-## 7. Değerlendirme ve Yayın Kontrol Listesi
+## 7. Çok Dilli Medeniyet Külliyatı Köprüsü (1. Halka — İlim ve Dil Birliği)
+
+Türkçe veri egemenliği, yalıtılmış bir dil adası kurmayı değil; [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) vizyonunun **1. Halkası (İlim ve Dil Birliği)** kapsamında Anadolu/İslambol kilit taşından **Mavi Zırh** ve **Yeşil Ruh** coğrafyasına uzanan çok dilli bir külliyat köprüsü kurmayı hedefler. Ortak tarihî kavram mirasını paylaşan diller tek bir adil mühendislik omurgasında buluşturulur.
+
+### 7.1. Çapraz Dilli Tokenizer Adaleti (Cross-Lingual Tokenizer Fairness)
+
+Küresel ticari modellerde yalnızca Türkçe değil; Arapça, Farsça, Urduca, Malayca/Endonezce, Boşnakça/Arnavutça ile Kazakça, Özbekçe, Azerbaycanca, Uygurca ve Tatarca gibi Türkî diller de ağır bir **Tokenizer Vergisi** (`2.5x–6x`) öder. 1. Halka ortak sözlük tasarımında şu kurallar uygulanır:
+
+| Dil Kümesi | Alfabe / Yazı Sistemi | Özgün Tokenizer Riski | Hedef Adalet Ölçütü |
+| :--- | :--- | :--- | :--- |
+| **Türkçe ve Kardeş Türkî Diller** *(Azerbaycanca, Kazakça, Özbekçe, Uygurca, Tatarca)* | Latin, Kiril, Arap (Uygur) | Sondan eklemeli kök–ek parçalanması ve üç farklı alfabe arasında ortak köklerin bölünmesi | Paralel metinde İngilizceye göre token oranı `<= 1.45x`; ortak kök/ek alt-kelime paylaşımı |
+| **Arapça, Farsça ve Urduca** | Arap / Fars-Arap / Nestalik Unicode | Bitişik harf formları, hareke tutarsızlığı ve `U+0643`/`U+06A9` (*kef*) ile `U+064A`/`U+06CC` (*ye*) kod ayrışması | Alfabe bazlı bayt şişmesi olmadan token oranı `<= 1.6x`; zorunlu `NFC` + harf kanonikleştirmesi |
+| **Malayca / Endonezce & Boşnakça / Arnavutça** | Latin (diyakritikli: `č, ć, đ, š, ž, ë, ç`) | Düşük kaynaklı web payı nedeniyle hece/harf düzeyinde aşırı bölünme | Dengeli örnekleme (`temperature sampling`) ile `<= 1.4x` token eşitliği |
+
+* **Dengeli Sözlük Eğitimi:** Ortak `128K–192K` `Byte-Level BPE` veya `Unigram` sözlüğü, yüksek kaynaklı dillerin alt-kelime kotasını yutmasını önlemek için **düşük kaynaklı dilleri koruyan üssel örnekleme** (`α ≈ 0.3`) ile eğitilir.
+* **Alfabe-Üstü Morfoloji Testi:** Her sürümde aynı paralel metin (ör. 100 maddelik temel hukuk, ahlak ve bilim pasajı) tüm hedef dillerde tokenlaştırılır; diller arası en yüksek/en düşük token oranı farkı (`Parity Gap`) `<= 1.35x` sınırında tutulur.
+
+### 7.2. Klasikten Moderne Ortak Külliyat Hizalaması
+
+Semerkant, Buhara, Kazan, Saraybosna, Kahire, Şam, Lahor ve Açe kütüphanelerindeki birincil kaynaklar tek tek yalıtılmış silolar yerine **kavram-hizalı (concept-aligned)** bir çok dilli külliyat grafında birleştirilir:
+
+1. **Ortak Kavram ve Terim Ontolojisi:** *Adalet, meşveret/şûra, vakıf, emanet, hikmet, irfan, ahîlik/fütüvvet, umran* gibi temel medeniyet kavramları; Türkçe, Arapça, Farsça, Urduca, Malayca/Endonezce, Boşnakça/Arnavutça ve Türkî dillerdeki (Kazakça, Özbekçe, Azerbaycanca, Uygurca, Tatarca) tarihsel ve modern karşılıklarıyla eşleştirilir (`SKOS / JSON-LD` terim grafı).
+2. **Çok Alfabeli Çevriyazı ve Normalizasyon Köprüsü:** Osmanlıca, Çağatayca, Arapça ve Farsça klasik metinler ile modern Latin/Kiril/Arap alfabeli neşirler arasında deterministik normalizasyon tabloları kullanılır; aynı eserin farklı dillerdeki şerh ve tercümeleri ortak `canonical_work_id` ile bağlanır.
+3. **Paralel Klasik–Modern Derlem:** Birincil metin pasajı, dönemsel şerhi ve doğrulanmış çağdaş dil karşılığı üçlü hizalama (*triple-aligned*) yapısında saklanarak çeviri kaynaklı anlam kayması (*kamus aşınması*) önlenir.
+
+### 7.3. Atıf Doğrulamalı Çok Dilli RAG (Citation-Verified Multilingual RAG)
+
+Bir araştırmacı Boşnakça, Kazakça, Urduca veya Endonezce bir soru sorduğunda sistem, cevabı yalnızca o dildeki dar web sayfalarından değil, Türkçe/Arapça/Farsça birincil klasik kaynaklardan da **kanıt-kilitli** biçimde getirebilmelidir:
+
+* **Çapraz Dilli Kavram Genişletme:** Kullanıcı sorgusu önce ortak kavram ontolojisi üzerinden ilgili dillerdeki klasik/modern anahtar terimlere genişletilir; ardından çok dilli yoğun gömme (`BGE-M3` vb.) ve dil-duyarlı `BM25` hibrit araması paralel çalıştırılır.
+* **Çift Sütunlu Kanıt ve Birebir Alıntı Kilidi:** Üretilen yanıtta her hüküm, hem **özgün dildeki birebir alıntı** hem de kullanıcının dilindeki **doğrulanmış çeviri/özet** ile birlikte `[canonical_work_id | Dil | Eser | Bölüm | Sayfa]` etiketiyle sunulur.
+* **Çeviri Halüsinasyonu Koruması:** Otomatik doğrulayıcı (*Post-Generation Verifier*), yalnızca hedef dildeki özeti değil kaynak dildeki özgün metin pasajıyla anlamsal tutarlılığı (*cross-lingual NLI*) da denetler; eşik altında kalan yanıtlar **Çekimserlik Kapısı** ile durdurulur.
+
+---
+
+## 8. Değerlendirme ve Yayın Kontrol Listesi
 
 Her Türkçe külliyat sürümü veya yerel LLM dağıtımı öncesinde aşağıdaki maddeler doğrulanır:
 
 * [ ] **Tokenizer Verimliliği:** Türkçe/İngilizce paralel metinde token oranı `<= 1.4x` ve `NFC` + `İ/ı` dönüşüm testleri `%100` geçiyor mu?
+* [ ] **Çok Dilli Tokenizer Adaleti (1. Halka):** Hedef medeniyet dilleri (Türkî diller, Arapça, Farsça, Urduca, Malayca/Endonezce, Boşnakça/Arnavutça) arasında token parite farkı `<= 1.35x` sınırında doğrulandı mı?
 * [ ] **Klasik Metin Bütünlüğü:** Şapka (`â, î, û`), kesme ve tire birleştirme normalizasyonu tüm derlemde tek standartla mı uygulandı?
 * [ ] **Tekilleştirme Kaydı:** `BLAKE3 + MinHash LSH + SimHash` boru hattı çalıştırıldı ve eleme oranları veri kartına işlendi mi?
 * [ ] **Emanet / PII Denetimi:** TCKN, IBAN, iletişim ve özel şahıs kayıtları için maskeleme denetiminden sıfır kritik sızıntı ile geçildi mi?
 * [ ] **Kültürel Kıyaslama:** `TR-Kamus`, `TR-Tarih-Mizan`, `TR-Morfo-İmlâ` ve `TR-Oryantalizm-Direnci` test puanları sürüm notunda yayımlandı mı?
-* [ ] **RAG Atıf Kilidi:** Klasik kaynak sorgularında uydurma eser/sayfa oranı doğrulayıcı tarafından sıfırlandı mı?
+* [ ] **RAG Atıf Kilidi:** Tek dilli ve çok dilli klasik kaynak sorgularında uydurma eser/sayfa oranı doğrulayıcı tarafından sıfırlandı mı?
 * [ ] **Etik Model Kartı:** [AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) kapsamındaki `MODEL_KARTI.md` ve `>= 13/20` rubrik puanı tamamlandı mı?
 
 ---
@@ -202,6 +238,7 @@ Kullandığınız bir açık kaynak LLM'in tokenizer'ını seçtiğiniz **200 ke
 ## 📚 İlgili Çalışmalar ve Kaynakça
 
 * [Yapay Zeka ve Meta-Mühendislik Ahlakı](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) — Epistemolojik bağımsızlık ve algoritmik oryantalizm analizi
+* [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) — 1. Halka (Ortak İlimler Akademisi ve çok dilli külliyat köprüsü) vizyonu
 * [Egemenlik Yığını (Sovereign Stack) Mimarisi](Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) — Katman 2 (Veri) ve Katman 3 (Açık Modeller) sistem mimarisi
 * [AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) — Etik rubrik, Model Kartı ve Red-Teaming standartları
 * [Kavramlar Sözlüğü](../04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) — Külliyatın temel Türkçe ve medeniyet terimleri
@@ -209,4 +246,4 @@ Kullandığınız bir açık kaynak LLM'in tokenizer'ını seçtiğiniz **200 ke
 
 ---
 
-[← Modül 5 Dizini](README.md) | [Ana Sayfa](../README.md) | [Önceki: Egemenlik Yığını Mimarisi](Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) | [Sonraki: Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü →](Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md)
+[← Önceki: Seminer ve Fikir Halkası El Kitabı](Seminer-ve-Fikir-Halkasi-El-Kitabi.md) | [Modül 5 Dizini](README.md) | [Ana Sayfa](../README.md) | [Sonraki: Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü →](Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md)

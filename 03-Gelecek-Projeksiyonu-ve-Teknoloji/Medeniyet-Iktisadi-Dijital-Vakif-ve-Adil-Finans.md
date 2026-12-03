@@ -102,6 +102,18 @@ Tekno-feodal platformların emeği atomize ettiği 21. yüzyılda Ahîlik üç s
 
 *Kâinat Okulu* bilgiyi ve şahsiyeti, *Cansever Şehirciliği* mekânı ve mahalleyi inşa ederken; **Medeniyet İktisadı** bu bütünün maddî ve kurumsal kan dolaşımını sağlar. *Mudarebe* ve *müşareke* ile emeği koruyan adil finans, *Dijital Vakıf* ile bilgiyi kamusal emanete çeviren açık kaynak altyapısı ve *Ahîlik* kooperatifleriyle tekno-feodalizme direnen üretim ağları bir araya geldiğinde, [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) için sağlam bir iktisadî zemin kurulmuş olur.
 
+### Kıtalararası 2. Halka Bağlantısı: Katılım Finans Takas Odası ve Dijital Vakıf Ağı
+
+Dört halkalı kademeli şûra konfederasyonunun **2. Halkası (İktisat, Lojistik ve Katılım Takas Odası)**, bu bölümde geliştirilen ilkeleri ulusal ölçekten kıtalararası ölçeğe taşır. Tek bir dış rezerv paranın yaptırım ve faiz baskısına karşı kurulan **Katılım Finans Takas Odası** ile **Kıtalararası Dijital Vakıf Ağı**, üç stratejik medeniyet eksenini birbirine bağlar:
+
+| 2. Halka Ekseni | Öncü Coğrafyalar | Katılım Takas Odası ve Dijital Vakıf Rolü |
+| :--- | :--- | :--- |
+| **Katılım Finansı ve Standart Çıpası** | **Malezya–Brunei & Körfez** | *Sukuk*, *müşareke* ve çok taraflı yerel para/emtia takası standartlarının kurulması; yüksek likiditenin reel sanayi ve vakıf ana sermayesine (*asl-ı vakıf*) yönlendirilmesi |
+| **Üretim, Sanayi ve Lojistik Omurgası** | **Türkiye & Türkistan (Azerbaycan–Kazakistan–Özbekistan–Türkmenistan–Kırgızistan)** | Orta Koridor demiryolu-liman ağı, savunma/makine/enerji üretimi ve *Ahîlik* tedarik zincirlerinin takas odası üzerinden faizsiz finanse edilmesi |
+| **Adil Kalkınma ve Fırsat Eşitliği Alanı** | **Sahel ve Afrika (Moritanya–Mali–Nijer–Çad–Sudan–Somali–Cibuti & Mağrip)** | Sömürgeci borç kredileri yerine *müşareke* tarım-güneş enerjisi yatırımları ve *Dijital Vakıf* burs/açık eğitim altyapısıyla yerel katma değerin yerinde tutulması |
+
+Bu üçlü köprü sayesinde Körfez ve Malezya'nın katılım finansı derinliği Batı tahvillerinde veya spekülatif fonlarda erimek yerine Türkiye–Türkistan üretim-lojistik hatlarını ve Sahel–Afrika'nın adil kalkınma projelerini finanse eder; elde edilen *meşruta* vakıf gelirleri ise tüm havzaların ortak **1. Halka (*İbn Sina–Farabi–Biruni*)** ilim ağını ve **3. Halka (*Sovereign Stack*)** açık dijital altyapısını besler. Detaylı kurumsal mimari için bkz. [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md).
+
 ---
 
 ## 💡 Okuma ve Tartışma Soruları

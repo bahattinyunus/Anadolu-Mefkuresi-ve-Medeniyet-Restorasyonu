@@ -110,7 +110,7 @@ Modül 2'de inceleyeceğimiz **Anadolu Sentezi ve Restorasyon** kuşağı (Nuret
 
 ---
 
-## Karşı Argümanlar ve Cevaplar
+## 6. Karşı Argümanlar ve Cevaplar
 
 * **İtiraz 1:** *"Bu dört akım felsefî olarak birbirine zıt öncüllere dayanıyor; hepsinden birer parça almak tutarsız bir eklektizm olmaz mı?"*  
   **Cevap:** Eklektizm, birbiriyle çelişen dogmaları rastgele yan yana yapıştırmaktır; **sentez** ise üst bir ilke (*tevhid, adalet ve hikmet*) etrafında her akımın yakaladığı kısmi gerçeği kendi yerli yerine oturtmaktır. Örneğin Abdullah Cevdet'in materyalist dogması ile Akif'in iman çizgisi elbette uzlaşmaz; ancak bilimsel Ar-Ge disiplini (*Batıcılığın teknik talebi*) ile Kur'anî çalışma ahlakı (*İslamcılığın özü*) ve sade Türkçe şuuru (*Türkçülüğün katkısı*) mükemmel biçimde bütünleşir.
@@ -119,7 +119,7 @@ Modül 2'de inceleyeceğimiz **Anadolu Sentezi ve Restorasyon** kuşağı (Nuret
 
 ---
 
-## 21. Yüzyıl Çıkarımı: Kutuplaşmadan Senteze ve Dijital Çağda Dört Eksen
+## 7. 21. Yüzyıl Çıkarımı: Kutuplaşmadan Senteze ve Dijital Çağda Dört Eksen
 
 Bugün Türkiye'nin ve İslam dünyasının fikrî tartışmalarında 1910'ların *Sebilürreşad–Türk Yurdu–İçtihad* gerilimleri farklı kılıklar altında hâlâ tekrarlanmaktadır: Kimi çevreler teknoloji ve küresel entegrasyonu kendi değerlerinden kopuşla eşitlemekte (*yeni İçtihadçılık*), kimileri etnik veya seküler kalıplara hapsolmakta, kimileri ise geçmişin savunmacı refleksleriyle çağdaş bilim ve mühendislik üretiminde geri kalmaktadır.
 
@@ -128,6 +128,9 @@ Oysa 21. yüzyılın **Akıncı Mühendis** ve **Kurucu Münevver** kuşağı bu
 * Dil, tarih ve vatan sadakatinde **Anadolu Türk kültürünü** (*Türkçülük'ün müsbet özü*),
 * Devlet ve bölgesel iş birliğinde **kapsayıcı Nizam-ı Âlem ufkunu** (*Osmanlıcılık'ın adalet mirası*),
 * Bilim, yazılım ve sanayide **en ileri mühendislik yetkinliğini** (*Batıcılık'tan süzülen teknik akıl*).
+
+> [!IMPORTANT]
+> **Kızılelma–İslambol ve 2030–2080 İzdüşümü:** Yusuf Akçura'nın 1904'te birbirinin rakibi gibi tarttığı stratejik yollar, **2030–2080 Kızılelma–İslambol** vizyonunda birbirini dışlayan ideolojiler olmaktan çıkıp iç içe geçmiş kıtalararası bir medeniyet mimarisine dönüşür. *Türkçülük*'ün müsbet dil ve teşkilat çekirdeği Anadolu'dan Türkistan'a uzanan **Mavi Zırh**'ı, *İslamcılık*'ın *uhuvvet* ve *meşveret* ruhu Balkanlar ve Mağrip'ten Bengal ve Nusantarya'ya uzanan **Yeşil Ruh**'u inşa eder. *Osmanlıcılık*'ın çok kültürlü *Adalet Dairesi* mirası **4 Halkalı Şûra Birliği**'nin **4. Halka**'sında (*Siyasî Meşveret ve Tahkim Divanı*) zorlamasız federatif hukuk olarak hayat bulurken, materyalizmden arındırılmış bilimsel ve teknik yetkinlik **1., 2. ve 3. Halkalar**da (Ortak İlimler Akademisi, Orta Koridor–Katılım Finansı ve Egemen Teknoloji/Siber Kalkan) somutlaşır (bkz. [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)).
 
 ---
 

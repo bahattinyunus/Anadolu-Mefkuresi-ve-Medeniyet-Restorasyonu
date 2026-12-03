@@ -176,4 +176,4 @@ Kemal Tahir'in *Devlet Ana* eserindeki koruyucu ve adil *Kerim Devlet* anlayış
 
 ---
 
-[← Önceki: AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) | [Modül 5 Dizini](README.md) | [Sonraki: Seminer ve Fikir Halkası El Kitabı →](Seminer-ve-Fikir-Halkasi-El-Kitabi.md)
+[← Önceki: AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) | [Modül 5 Dizini](README.md) | [Ana Sayfa](../README.md) | [Sonraki: Seminer ve Fikir Halkası El Kitabı →](Seminer-ve-Fikir-Halkasi-El-Kitabi.md)

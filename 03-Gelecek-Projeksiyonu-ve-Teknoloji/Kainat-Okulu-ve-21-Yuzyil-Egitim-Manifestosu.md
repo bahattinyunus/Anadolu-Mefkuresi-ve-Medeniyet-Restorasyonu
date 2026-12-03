@@ -107,6 +107,17 @@ Kâinat Okulu yalnızca teorik bir ilkokul-lise hayali değildir; üniversite ve
 * **Türkçe Bilim ve Külliyat Laboratuvarları:** Kendi tarihî ve edebî metinlerimizi dijitalleştiren, Türkçe yüksek nitelikli açık veri setleri üreten ve yerli kavram sözlükleri geliştiren merkezler kurulur.
 * **Kıtalararası Mavi Zırh & Yeşil Ruh Ortak Öğrenci ve Ar-Ge Ağı:** Anadolu merkez olmak üzere Kafkasya, Kırım, İdil-Ural, Türkistan ve Doğu Türkistan'ı kapsayan Mavi Zırh ile Balkanlar/Rumeli, Mağrip–Sahel–Doğu Afrika, Orta Doğu–Horasan, Güney Asya (Pakistan–Bengal) ve Nusantarya'yı (Malezya–Endonezya) kucaklayan Yeşil Ruh coğrafyasının genç zihinlerini ortak projelerde buluşturan değişim, burs (*vakıf*) ve araştırma koridorları açılır.
 
+### 2030–2080 Ölçülebilir Hedefler (KPI) ve 4-Halkalı Şûra Katkısı
+
+> [!IMPORTANT]
+> **4-Halkalı Kademeli Şûra Mimarisi'ndeki Konumu:** *Kâinat Okulu*, [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)'ndaki 4-Halkalı Kademeli Şûra Mimarisi'nin kurucu **Halka 1 (İlim ve Kâinat Okulu)** katmanıdır; **Halka 2 (İktisat/Şehir/Vakıf)** için ahlaklı mimar ve iktisatçıları, **Halka 3 (Sovereign Stack/AI/Uzay)** için *Akıncı Mühendis*leri, **Halka 4 (Meşveret/Küresel Barış)** için ise ortak *kamus*lu *Şahs-ı Manevî* kadrolarını yetiştirir.
+
+| Dönem | Ölçülebilir Hedef (KPI) | Birlik ve Medeniyet Katkısı |
+| :--- | :--- | :--- |
+| **2030–2040** | K-12'de pilot *Kâinat Okulu* ağlarının kurulması; lise/üniversite geçişinde çoktan seçmeli test ağırlığının ≤%50'ye indirilerek zaman damgalı portfolyo + kör şifahî jüriye geçilmesi; ≥50 çift kanatlı (mühendislik + hikmet/hukuk) Ar-Ge grubu | Ortak İlimler Akademisi çekirdeğinin kurulması ve *Medresetüzzehra* idealinin modern Ar-Ge standartlarına kavuşması |
+| **2041–2060** | Mavi Zırh & Yeşil Ruh üniversiteleri arasında tam diploma denkliği ve yılda ≥100.000 *Dijital Vakıf* destekli öğrenci/araştırmacı hareketliliği; Türkçe ve kardeş dillerde hakemli açık bilim külliyatı | Beyin göçünün tersine çevrilmesi; *Sovereign Stack* (Halka 3) ve *Kerim Şehir* (Halka 2) projelerinin kendi yetiştirdiği lider ekiplerce yürütülmesi |
+| **2061–2080** | Testokrasinin tamamen tasfiyesi; *muallim–sohbet–atölye* pedagojisinin ve *Kâinat Okulu* üçlü müfredatının uluslararası referans eğitim modeline dönüşmesi | 2030–2080 Altın Çağı'nın kendi kavramlarını ve kuramlarını üreten evrensel bilim ve hikmet neslinin olgunlaşması (Halka 4) |
+
 ---
 
 ## 7. Karşı Argümanlar ve Cevaplar

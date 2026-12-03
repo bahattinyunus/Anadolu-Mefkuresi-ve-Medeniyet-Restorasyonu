@@ -123,6 +123,17 @@ flowchart LR
 
 > **Eserden Öz (*İslam'ın Dirilişi* — Sezai Karakoç):** İslam medeniyeti tarihten çekilmiş bir müze hatırası değil, insanlığın küresel sermaye ve anlam krizi karşısında yeniden soluk alabileceği evrensel bir diriliş kaynağıdır. Ancak bu diriliş, çağın en ileri ilim ve sanat seviyesini aşan yeni bir şuurla gerçekleşebilir.
 
+### 2030–2080 Ölçülebilir Hedefler (KPI) ve 4-Halkalı Şûra Katkısı
+
+> [!IMPORTANT]
+> **4-Halkalı Kademeli Şûra Mimarisi'ndeki Konumu:** Hikmet merkezli bilim felsefesi ve sabırlı Ar-Ge finansmanı, **Halka 2 (İktisat / Şehir / Vakıf)** ile **Halka 1 (İlim / Kâinat Okulu)** ve **Halka 3 (Sovereign Stack)** arasındaki sermaye ve anlam köprüsüdür; tekno-feodal dijital kirayı kırarak **Halka 4 (Meşveret / Küresel Barış)**'ın adil iktisadî zeminini hazırlar.
+
+| Dönem | Ölçülebilir Hedef (KPI) | Birlik ve Medeniyet Katkısı |
+| :--- | :--- | :--- |
+| **2030–2040** | Ar-Ge fonlarının en az %30'unun 10–20 yıl vadeli *vakıf / sabırlı sermaye* ve *Dijital Kamu Malları* (açık Türkçe derlem, RISC-V, MPW, egemen bulut) havuzuna ayrılması | Kısa vadeci spekülatif VC ve dış bulut/API kira bağımlılığının yapısal olarak geriletilmesi ([Medeniyet İktisadı ve Dijital Vakıf](Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md)) |
+| **2041–2060** | Stratejik kamu alımı (*anchor customer*) ve *müşareke* fonlarıyla Mavi Zırh & Yeşil Ruh ortak derin teknoloji girişimlerinde kritik mülkiyetin birlik içinde korunması (sıfır zorunlu erken *exit* sızıntısı) | Küresel tekno-feodal platformlara alternatif açık standartlı bulut, veri ve ödeme altyapılarının ölçeklenmesi (Halka 2 → Halka 3) |
+| **2061–2080** | 7 İlkeli Bilim Felsefesi Bildirgesi'nin (hikmet, insan onuru, ekolojik emanet, dil egemenliği) uluslararası araştırma fonları ve üniversite akreditasyonlarında ölçüt hâline gelmesi | Sermaye diktatörlüğüne karşı dünyanın tüm vicdanlı bilim insanlarıyla evrensel açık ilim ve adalet ortaklığı (Halka 4) |
+
 ---
 
 ## 7. Karşı Argümanlar ve Cevaplar

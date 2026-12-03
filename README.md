@@ -2,13 +2,14 @@
 
 # Anadolu Mefkuresi ve Medeniyet Restorasyonu
 
-[![Külliyat CI](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml/badge.svg)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
+[![Külliyat CI](https://img.shields.io/github/actions/workflow/status/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/ci.yml?style=for-the-badge&label=K%C3%BClliyat%20CI)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
 ![Modüller](https://img.shields.io/badge/Mod%C3%BCller-5%20Ana%20Mod%C3%BCl-0b1c36?style=for-the-badge)
 ![Çalışmalar](https://img.shields.io/badge/%C3%87al%C4%B1%C5%9Fmalar-27%20Metin%20%26%20Protokol-0e7490?style=for-the-badge)
 ![Alıntılar](https://img.shields.io/badge/Al%C4%B1nt%C4%B1lar-100%20Se%C3%A7kin%20Metin-7c3aed?style=for-the-badge)
 ![Kavramlar](https://img.shields.io/badge/S%C3%B6zl%C3%BCk-100%20Kavram-b45309?style=for-the-badge)
-![Bannerlar](https://img.shields.io/badge/G%C3%B6rseller-12%20Tema%20Banner-be185d?style=for-the-badge)
+![Bannerlar](https://img.shields.io/badge/G%C3%B6rseller-13%20Tema%20Banner-be185d?style=for-the-badge)
 ![Araçlar](https://img.shields.io/badge/Ara%C3%A7lar-Python%20CLI%20%26%20Web%20Portal-047857?style=for-the-badge)
+[![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-1e293b?style=for-the-badge)](LICENSE)
 
 > *"Ben, kökü mazide olan atiyim."* — Yahya Kemal Beyatlı  
 > *"İzm'ler, idrakimize giydirilmiş deli gömlekleridir."* — Cemil Meriç (*Bu Ülke*)
@@ -22,19 +23,19 @@ Amacımız; bu toprağın hiçbir değerini dışlamadan, birbirini tamamlayan f
 ## 🧭 Hızlı İçindekiler
 
 * [✨ Külliyattan Seçkin Alıntılar Vitrini](#-külliyattan-seçkin-alıntılar-vitrini)
-* [🗺️ Fay Hattından Altın Çağa: Proje Mimarisi ve Dönemler Matrisi](#️-fay-hattından-altın-çağa-proje-mimarisi-ve-dönemler-matrisi)
-* [🏛️ 1. Temel Problem: İki Yüz Yıllık Fay Kırığı](#️-1-temel-problem-i̇ki-yüz-yıllık-fay-kırığı)
+* [🗺️ Fay Hattından Altın Çağa: Proje Mimarisi ve Dönemler Matrisi](#-fay-hattından-altın-çağa-proje-mimarisi-ve-dönemler-matrisi)
+* [🏛️ 1. Temel Problem: İki Yüz Yıllık Fay Kırığı](#-1-temel-problem-i̇ki-yüz-yıllık-fay-kırığı)
 * [🧬 2. Restorasyon Mimarları: Sentez ve İnşa](#-2-restorasyon-mimarları-sentez-ve-i̇nşa)
 * [🚀 3. Gelecek Vizyonu: Dijital Çağda Akıncı Ruhu](#-3-gelecek-vizyonu-dijital-çağda-akıncı-ruhu)
 * [🌐 4. Haritanın İki Kanadı: Kızılelma ve İslambol](#-4-haritanın-i̇ki-kanadı-kızılelma-mavi-zırh-ve-i̇slambol-yeşil-ruh)
 * [🛠️ 5. Uygulama Atölyesi, Web Portalı ve Python CLI](#-5-uygulama-atölyesi-web-portalı-ve-python-cli)
 * [🧠 Mütefekkirler Panoraması (20 Büyük İsim)](#-mütefekkirler-panoraması-20-büyük-i̇sim)
-* [🖼️ Modül Vitrini ve Açıklamalı Okuma Dizini](#️-modül-vitrini-ve-açıklamalı-okuma-dizini)
+* [🖼️ Modül Vitrini ve Açıklamalı Okuma Dizini](#-modül-vitrini-ve-açıklamalı-okuma-dizini)
 * [🧭 Okuyucu Profillerine Göre 5 Okuma Rotası](#-okuyucu-profillerine-göre-5-okuma-rotası)
 * [📂 Proje Klasör Yapısı](#-proje-klasör-yapısı-modüller)
 * [❓ Sık Sorulan Sorular (SSS)](#-sık-sorulan-sorular-sss-ve-yanlış-anlamalara-cevaplar)
 * [🤝 Katkı İlkeleri ve Meşveret Kültürü](#-katkı-i̇lkeleri-ve-meşveret-kültürü)
-* [⚔️ Sonuç: Neyi Amaçlıyoruz?](#️-sonuç-neyi-amaçlıyoruz)
+* [⚔️ Sonuç: Neyi Amaçlıyoruz?](#-sonuç-neyi-amaçlıyoruz)
 
 ---
 
@@ -167,6 +168,42 @@ Said Nursi'nin vizyonunda ve 2030–2080 projeksiyonumuzda **İttihad-ı İslâm
 | **Anadolu–İslambol (Kilit Taşı)** | İstanbul–Anadolu havzası (Boğazlar, Karadeniz–Akdeniz–Avrasya düğümü) | Mavi Zırh ile Yeşil Ruh'un kesiştiği tarihî, stratejik, kültürel ve dijital köprü; sentez ve meşveret merkezi | *Kâinat Okulu* ana akademileri, *Sovereign Stack* referans mimarisi, *Dijital Vakıf* ve Şûra koordinasyon düğümü |
 | **Yeşil Ruh (İttihad-ı İslâm)** | Balkanlar/Rumeli (Bosna, Arnavutluk, Kosova), Mağrip–Kuzey Afrika, Sahel ve Doğu Afrika, Hicaz–Şam–Mezopotamya–İran–Horasan, Güney Asya (Pakistan, Bangladeş/Bengal), Güneydoğu Asya / Nusantarya (Malezya, Endonezya) | Eşit hukuk, *uhuvvet*, adil paylaşım ve hikmet merkezli küresel vicdan kuşağı | Federatif *Şûra* ekonomisi, katılım finansı ve *Dijital Vakıf* ağları, çok dilli etik yapay zekâ ve ortak bilim-eğitim koridorları |
 
+### Haritadaki Ülkeler ve Havzalar İncelemesi
+
+Haritada ışıklandırılan her ülke ve havza, bu medeniyet tasavvurunun farklı bir yeteneğini, tarihî hafızasını ve stratejik tamamlayıcılığını temsil eder:
+
+| Kanat | Ülkeler / Havzalar | Tarihî Hafıza ve Özgün Güç | Birlik İçindeki Tamamlayıcı Rol |
+| :--- | :--- | :--- | :--- |
+| **Mavi Zırh (Kilit Taşı)** | **Türkiye (Anadolu & Trakya)** | Boğazlar, savunma ve mühendislik ekosistemi, Selçuklu–Osmanlı–Cumhuriyet devlet tecrübesi | Mavi Zırh ile Yeşil Ruh'un kesişim noktası; teknoloji, diplomasi, *Kâinat Okulu* ve meşveret köprüsü |
+| **Mavi Zırh (Kafkasya)** | **Azerbaycan** | Hazar geçişi, enerji ve Orta Koridor kapısı, köklü edebiyat ve devlet geleneği | Anadolu'yu Türkistan'a bağlayan stratejik enerji, veri ve lojistik boğazı |
+| **Mavi Zırh (Türkistan)** | **Kazakistan, Özbekistan, Türkmenistan, Kırgızistan** | Semerkand–Buhara–Yesi ilim mirası, Avrasya derinliği, enerji ve nadir element kaynakları | Stratejik üretim, uzay/uydu, nadir elementler, tarım ve yüksek teknoloji derinliği |
+| **Mavi Zırh (Kuzey & Doğu Hafıza)** | **Kırım, İdil-Ural (Tataristan & Başkurdistan), Doğu Türkistan** | İsmail Gaspıralı'nın *"Dilde, fikirde, işte birlik"* mirası; Kaşgarlı Mahmud ve *Kutadgu Bilig* yurdu | Kültürel-dilbilimsel süreklilik, ilmî hafıza ve insan onuru temelli vicdan sorumluluğu |
+| **Yeşil Ruh (Balkanlar / Rumeli)** | **Bosna-Hersek, Arnavutluk, Kosova, Sancak & Rumeli havzası** | Avrupa'nın kalbinde çok kültürlü bir arada yaşama tecrübesi, Aliya İzzetbegoviç çizgisi ve vakıf estetiği | Avrupa ile medeniyet diyaloğu, hukuk ve estetik köprüsü |
+| **Yeşil Ruh (Mağrip & Kuzey Afrika)** | **Fas, Cezayir, Tunus, Libya, Mısır** | Cebelitarık–Süveyş deniz kapıları, Ezher–Kayrevan–Karaviyyin ilim merkezleri, güneş enerjisi ve genç nüfus | Akdeniz güvenliği, temiz enerji üretimi, klasik ilim ve deniz ticareti hattı |
+| **Yeşil Ruh (Sahel & Doğu Afrika)** | **Moritanya, Mali, Nijer, Çad, Sudan, Somali, Cibuti** | Kızıldeniz–Babülmendep geçidi, geniş tarım alanları ve hızla büyüyen genç demografi | Sömürgecilik sonrası adil kalkınma, gıda güvenliği, sağlık ve eğitim ortaklığı |
+| **Yeşil Ruh (Kalbgâh & Horasan)** | **Suudi Arabistan, Filistin, Ürdün, Suriye, Lübnan, Irak, Körfez Ülkeleri, Yemen, İran, Afganistan** | Haremeyn ve Kudüs'ün manevi merkeziyeti, enerji/sermaye birikimi, kadim felsefe ve medrese havzaları | Manevi birlik, katılım finansı sermayesi; mezhepçilik ve istibdadı aşan **Şûra ve kardeşlik** sınavı |
+| **Yeşil Ruh (Güney Asya)** | **Pakistan, Bangladeş (Bengal)** | 400+ milyonluk dinamik nüfus; Pakistan'ın savunma/yazılım gücü, Bangladeş'in üretim ve deniz ticareti | Savunma–mühendislik ortaklığı, geniş yazılım/insan kaynağı ve Hint Okyanusu lojistiği |
+| **Yeşil Ruh (Nusantarya)** | **Endonezya, Malezya, Brunei** | Malakka Boğazı, Malezya'nın İslamî finans ve yarı iletken ekosistemi, Endonezya'nın demografik ve demokratik ağırlığı | Hint–Pasifik ticareti, küresel katılım finansı standartları ve yüksek teknoloji/çip ortaklığı |
+
+### Bu Birliğin Çerçevesi Nasıl Olabilir? (Kademeli Şûra Mimarisi)
+
+![Dört Halkalı Kademeli Şûra ve Medeniyet Birliği Mimarisi](assets/sura-birligi-mimarisi.jpg)
+
+Böylesine geniş bir coğrafyanın birliği, 19. yüzyıl tarzı tek merkezli bir imparatorluk ya da zorlayıcı bir siyasetle değil; **egemen devletlerin gönüllü katılımı, eşit hukuk ve kademeli kurumsal entegrasyon** ilkeleriyle mümkündür. AB, ASEAN ve Türk Devletleri Teşkilatı gibi çağdaş tecrübelerden ders çıkarıp ruhunu **Meşveret (Şûra)** ve **Adalet Dairesi**'nden alan dört katmanlı gerçekçi çerçeve şöyle kurulabilir:
+
+1. **1. Halka — İlim, Dil ve Eğitim Birliği (*Bugünden Başlayabilen Çekirdek*):** Sınır veya rejim tartışmasına takılmadan hemen kurulabilecek ilk katmandır. *İbn Sina–Farabi–Biruni* öğrenci ve akademisyen değişim ağları, denk diploma ve *Kâinat Okulu* ortak araştırma enstitüleri, Türkçe–Arapça–Farsça–Urduca–Malayca–Boşnakça ortak açık kaynak kütüphane ve etik yapay zekâ veri külliyatı.
+2. **2. Halka — İktisat, Lojistik ve Adil Finans Birliği (*Ortak Refah Zemini*):** Millî paralarla ticaret ve faizsiz katılım finansı takas odası; Malakka–Hint Okyanusu–Kızıldeniz–Orta Koridor–Balkanlar kesintisiz ticaret ve gümrük kolaylığı; ortak gıda, enerji ve ilaç güvence fonları; kamusal yazılımlar için **Dijital Vakıf** modeli.
+3. **3. Halka — Teknoloji, Siber Kalkan ve Savunma Ortaklığı (*Egemenlik Yığını*):** Türkiye, Azerbaycan, Kazakistan, Özbekistan, Pakistan, Malezya ve Endonezya gibi teknoloji üreten merkezlerin öncülüğünde ortak RISC-V/çip tasarımı, LEO uydu haberleşme ağı, ortak Siber Müdahale Merkezi (CERT) ve dış *kill-switch* bağımlılığı olmayan **Sovereign Stack** bulut altyapısı.
+4. **4. Halka — Siyasî Meşveret ve Kriz Çözüm Şûrası (*Konfederatif Çatı*):** Kardeş ülkeler arasındaki sınır, su ve mezhep ihtilaflarını dış güçlerin hakemliğine bırakmadan kendi içinde çözen **İslam Dünyası Tahkim ve Meşveret Divanı**, ortak insani yardım/afet müdahale mekanizması ve küresel ölçekte *hakiki İseviler* ile adalet yanlısı tüm halklarla barış diplomasisi.
+
+**Gerçekçi Yüzleşme — Önümüzdeki Üç Engel ve İlacı:**
+* *Mezhepçilik ve etnik şovenizm (menfî milliyet)* → **İlacı:** *Uhuvvet*, eşit hukuk ve *unsuriyet* reddi.
+* *İstibdat, hukuksuzluk ve şahsî keyfîlik* → **İlacı:** Kurumsal **Meşveret / Şûra**, şeffaflık ve *Şahs-ı Manevî*.
+* *Teknolojik, ilmî ve finansal dışa bağımlılık* → **İlacı:** *Kâinat Okulu*, *Meta-Mühendislik* ve ortak Ar-Ge konsorsiyumları.
+
+> [!NOTE]
+> **Fiilî Dua ve Niyet:** *Kavlî (sözlü) dua dille, fiilî dua ise ilimle, ahlakla, kodla ve kurumla yapılır.* Bu harita ve kurumsal çerçeve bir tahakküm iddiası değil; iki yüz yıllık parçalanmışlığı aşmaya, insan onurunu ve adaleti ayağa kaldırmaya yönelik bir **zihin inşası ve fiilî dua** niyetidir. *"Gayret bizden, tevfik Allah'tandır."*
+
 ---
 
 ## 🛠️ 5. Uygulama Atölyesi, Web Portalı ve Python CLI
@@ -194,6 +231,9 @@ python tools/kulliyat_cli.py quote --tema İman
 
 # 0–20 Meta-Mühendislik AI etik denetim kapısını çalıştır ve Model Kartı üret
 python tools/kulliyat_cli.py ethics-check --name "Kainat-AI" --adalet 4 --merhamet 5 --emanet 4 --onur 4
+
+# 10 havza (Mavi Zırh & Yeşil Ruh) ve 4 Halkalı Şûra Mimarisi özeti (--kanat mavi|yesil|tumu, --json)
+python tools/kulliyat_cli.py havzalar
 
 # Web portalı için JSON/JS veri setini üret ve birim testlerini çalıştır
 python tools/kulliyat_cli.py export-data --check
@@ -358,7 +398,8 @@ python -m unittest discover -s tests -v
 │   ├── yapay-zeka-etik-banner.jpg
 │   ├── sovereign-stack-banner.jpg
 │   ├── medeniyet-ekonomisi-banner.jpg
-│   └── alintilar-antolojisi-banner.jpg
+│   ├── alintilar-antolojisi-banner.jpg
+│   └── sura-birligi-mimarisi.jpg
 ├── docs/
 │   ├── index.html
 │   ├── kulliyat-data.js

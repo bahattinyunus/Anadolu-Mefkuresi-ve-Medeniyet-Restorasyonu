@@ -48,15 +48,32 @@ flowchart TD
     F --> G
     I --> G
     J --> G
-    G --> H["Modül 3: Dijital Çağda Kızılelma ve Meta-Mühendislik"]
+    G --> H["Kızılelma-İslambol Şûra Birliği: 4 Halka ve Modül 3"]
 ```
+
+---
+
+## 🌐 Anadolu Sentezinden Kızılelma–İslambol Şûra Birliği'ne: 4 Halka Sentez Matrisi
+
+Modül 02'deki yedi restorasyon sütunu yalnızca tarihî bir fikir mirası değil; kıtalararası **Kızılelma–İslambol Şûra Birliği**'nin dört kurumsal halkasını (İlim/Eğitim, İktisat/Vakıf, Teknoloji/Ahlak, Meşveret/Estetik) doğrudan besleyen canlı bir kurucu anayasadır:
+
+| Restorasyon Sütunu | 1. Halka: İlim ve Eğitim | 2. Halka: İktisat ve Vakıf | 3. Halka: Teknoloji ve Ahlak | 4. Halka: Meşveret ve Estetik |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Erol Güngör](Erol-Gungor-ve-Kulturel-Psikoloji.md)** | İki kanatlı yerli münevver; anomiye karşı kültürel bağışıklık | Taklitçi tüketim yerine değer temelli yerli sanayileşme psikolojisi | Dikkat ekonomisi ve dijital yabancılaşmaya karşı iç terbiye ve sosyal ahlak | Yüksek kültür üretimi, toplumsal güven ve aydın–halk barışı |
+| **[Nurettin Topçu](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)** | *Maarif Davası*: Malumat yükleme yerine "ruh mimarı muallim" | Sömürü ve konformizme karşı *Anadolu Toplumculuğu* ve emek onuru | Makine tahakkümü ve algoritmik körlüğe karşı vicdan merkezli *İsyan Ahlakı* | Mesuliyet ve *hareket* felsefesi üzerine kurulu *Ahlak Nizamı* |
+| **[Seyyid Ahmet Arvasi](Arvasi-ve-Turk-Islam-Ulkusu.md)** | Değer-yüklü bilim sosyolojisi; bütüncül insan tasavvuru | Marksizm–kapitalizm ikilemini aşan adil kalkınma ve mülkiyet dengesi | Beden–ruh bütünlüğü; transhümanizme karşı insan onuru ve *Sovereign Stack* | *Unsuriyet* (ırkçılık) reddiyle *Nizam-ı Alem* ve *Diyalektiğimiz ve Estetiğimiz* |
+| **[Kemal Tahir](Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)** | İthal tarih şablonlarını kıran kavramsal bağımsızlık ve yerli sosyoloji | Kamu yararını ve zayıfı koruyan *Kerim Devlet* iktisadı | Egemen dijital kamu altyapısı ve stratejik teknoloji bağımsızlığı | *Adalet Dairesi* ve *Devlet Ana* ruhuyla eşitlikçi, gönüllü Şûra devleti |
+| **[Necip Fazıl & Sezai Karakoç](Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)** | Günübirlik sloganları aşan *Diriliş Nesli* ve uzun soluklu külliyat inşası | Medeniyet dirilişinin maddî zemini olarak adil paylaşım ve vakıf iradesi | *Büyük Doğu* heyecanı ile *Diriliş* sabrını birleştiren yerli Ar-Ge azmi | Şiir, poetika ve metafizik şuurla kıtalararası hafıza ve *İslam'ın Dirilişi* |
+| **[Yahya Kemal & Tanpınar](Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)** | *Kökü mâzide olan âti* ve *imtidad* bilinciyle dil, tarih ve kültür eğitimi | Şehir ekonomisi, zanaat estetiği ve mekânı koruyan vakıf–imar geleneği | Dijital tek-tipleşmeye karşı yazılım, arayüz ve medyada estetik bağışıklık | *Beş Şehir* ve *Aziz İstanbul* hafızasıyla mimari, musiki ve insan ölçekli şehir |
+| **[Ahîlik, Vakıf & Sabri Ülgener](Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md)** | *Fütüvvet* usta–çırak disiplini; *orta çağlaşma* ataletine karşı ilim dinamizmi | *Orta Sandığı*, faizsiz katılım finansı, helal kazanç ve açık kaynak için **Dijital Vakıf** | *"Pabucun dama atılması"* standardıyla kalite güvencesi ve planlı eskitme reddi | Lonca ve vakıf özerkliğiyle yerelden yükselen sivil meşveret ve adalet kültürü |
 
 ---
 
 ## 🔗 İleri Bağlantılar
 
 * Bu restorasyon omurgasının 21. yüzyılın yapay zekâ, siber vatan ve 2030–2080 Altın Çağ vizyonuna nasıl taşındığını görmek için [Modül 03 — Gelecek Projeksiyonu ve Teknoloji](../03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md) dizinine geçin.
-* Düşünürlerin kronolojik ve kavramsal karşılaştırması için [Kronoloji ve Fikir Haritası](../04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md), seçkin vecize ve mısralar için [Alıntılar Antolojisi](../04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) sayfalarını inceleyin.
+* 4 Halka mimarisinin teknik, etik ve yönetişim protokolleri için [Modül 05 — Uygulama ve Meta-Mühendislik Atölyesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) dizinini inceleyin.
+* Düşünürlerin kronolojik ve kavramsal karşılaştırması için [Kronoloji ve Fikir Haritası](../04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md), temel kavramlar için [Kavramlar Sözlüğü](../04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) ve seçkin vecizeler için [Alıntılar Antolojisi](../04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) sayfalarına başvurun.
 
 ---
 

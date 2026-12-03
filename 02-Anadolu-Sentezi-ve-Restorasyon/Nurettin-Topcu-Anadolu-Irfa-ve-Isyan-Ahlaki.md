@@ -131,4 +131,12 @@ Nurettin Topçu'nun *İsyan Ahlakı*, 21. yüzyılın mühendisine ve gencine ş
 
 ---
 
+## 🔗 İlgili Çalışmalar
+* [Nursi-Akif Hattı: Materyalizme Karşı Direniş](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md) — *Materyalizme karşı ahlak ve vicdan direnişinin kökeni*
+* [Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı](Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) — *Anadolu Toplumculuğu'nun tarihsel iktisat ve esnaf zemini*
+* [Yapay Zeka ve Meta-Mühendislik Ahlakı](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) — *Makine tahakkümüne karşı vicdan ve insan denetimi*
+* [Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) — *Maarif Davası ve "ruh mimarı muallim" idealinin güncel projeksiyonu*
+
+---
+
 [← Önceki: Erol Güngör ve Kültürel Psikoloji](Erol-Gungor-ve-Kulturel-Psikoloji.md) | [Modül 2 Dizini](README.md) | [Sonraki: Arvasi ve Türk-İslam Ülküsü →](Arvasi-ve-Turk-Islam-Ulkusu.md)

@@ -150,4 +150,12 @@ Bugün küresel algoritmaların, sosyal medya akışlarının ve tek tipleştiri
 
 ---
 
-[← Önceki Modül: Nursi-Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md) | [Modül 2 Dizini](README.md) | [Sonraki: Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı →](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)
+## 🔗 İlgili Çalışmalar
+* [Gökalp Sosyolojisi ve Pozitivizm Çıkmazı](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md) — *Erol Güngör'ün eleştirdiği pozitivist sosyoloji zemini*
+* [Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md) — *Kültürel psikolojinin ahlak ve maarif felsefesindeki tamamlayıcısı*
+* [Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) — *İki kanatlı yerli münevverin 21. yüzyıl eğitim modeli*
+* [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) — *Yüksek kültür ve dil hafızasının dijital çağda korunması*
+
+---
+
+[← Önceki Modül: Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) | [Modül 2 Dizini](README.md) | [Sonraki: Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı →](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)

@@ -122,6 +122,15 @@ flowchart TD
 | **Siber Vatan & Kriptografi** | Kritik altyapılarda Zero-Trust geçişi; ulusal sertifikasyonlarda Kuantum Sonrası Kriptografi (PQC) standartlarına uyum | Fiber omurgada yaygın **Kuantum Anahtar Dağıtımı (QKD)** ve yapay zekâ destekli otonom tehdit avcılığı | Uydu-yer entegreli QKD ağı ve kardeş coğrafyalar arası ortak siber savunma kalkanı protokolleri |
 | **İnsan Kaynağı & Kurumlar** | Üniversite–sanayi ortak çip/uzay laboratuvarları ve açık donanım konsorsiyumları | *Kâinat Okulu* modelinde temel bilim + mühendislik + hikmet müfredatından yetişen ilk nesil Ar-Ge liderleri | Uluslararası açık standart konsorsiyumlarına yön veren özgün araştırma enstitüleri |
 
+> [!IMPORTANT]
+> **4-Halkalı Kademeli Şûra Mimarisi'ndeki Yeri ve 2030–2080 Birlik Katkısı (KPI):** Bu çalışma, [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) içinde tanımlanan 4-Halkalı Kademeli Şûra Mimarisi'nin **Halka 3 (Sovereign Stack, AI, Uzay ve Siber Kalkan)** çekirdeğini oluşturur; insan kaynağını **Halka 1 (İlim / Kâinat Okulu)**'ndan, sabırlı Ar-Ge sermayesini **Halka 2 (İktisat / Vakıf)**'tan alır ve **Halka 4 (Meşveret / Küresel Barış)**'ın caydırıcılık kalkanını üretir.
+>
+> | Dönem | Ölçülebilir KPI (Halka 3: Egemenlik Yığını) | Birlik Katkısı (Mavi Zırh & Yeşil Ruh) |
+> | :--- | :--- | :--- |
+> | **2030–2040** | Kritik kamu/savunma altyapısında %100 yerli *Root of Trust* ve PQC geçişi; ulusal MPW ile yılda ≥20 RISC-V/ASIC *tape-out*; ilk bölgesel LEO/OISL gösterim uyduları | Ortak Siber Kalkan (CERT) erken uyarı protokolü ve kardeş ülkelerle açık donanım paylaşımı |
+> | **2041–2060** | Stratejik çip paketleme/OSAT katmanında ≥%70 bölgesel öz-yeterlilik; çoklu yörünge (LEO+MEO) OISL ve bölgesel PNT ağının tam operasyona geçmesi | Denizaltı kablo ve yaptırım kesintilerine karşı kıtalararası kesintisiz haberleşme ve siber caydırıcılık |
+> | **2061–2080** | Uydu-yer entegreli QKD omurgası; açık donanım, uzay güvenliği ve sorumlu siber caydırıcılıkta küresel referans standartları | *Hâdimü'l-Haremeyn* ahlakıyla sivil altyapıyı dokunulmaz kılan küresel siber barış doktrini (Halka 4) |
+
 ---
 
 ## 7. Karşı Argümanlar ve Cevaplar

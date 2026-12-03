@@ -143,6 +143,9 @@ Tanzimat'ın iki yüzüncü yılına yaklaşırken aynı fay kırığı bu kez *
 
 Bugünün "Bihruz Bey"leri, yalnızca yabancı kelimelerle konuşan salon tipleri değil; toplumun gerçek ihtiyaçlarına ve dil dokusuna yabancı kalmış, dış merkezli trendleri yerel gerçeklikmiş gibi sunan dijital elitlerdir. Buna karşılık gerçek restorasyon; modern bilimi ve mühendisliği reddetmek değil, **kendi özgüvenini kuşanmış, halkının irfanıyla barışık, kendi *kamus*unu koruyan ve küresel bilgiyi kendi medeniyet süzgecinden geçirebilen** yeni bir münevver ve mühendis kuşağı inşa etmektir.
 
+> [!IMPORTANT]
+> **Kızılelma–İslambol ve 2030–2080 İzdüşümü:** Tanzimat'ın açtığı *mektep–medrese* ve *merkez–çevre* kırığı, 2030–2080 ufku içinde yalnızca geçmişe ağıt yakarak değil, Ahmet Cevdet Paşa'nın *Mecelle* usulünü ve Cemil Meriç'in *kamus* şuurunu kıtalararası ölçekte kurumlaştırarak kapanır. Anadolu–İslambol kilit taşından **Mavi Zırh**'a (Türk dünyası) ve **Yeşil Ruh**'a (*İttihad-ı İslâm*) uzanan **4 Halkalı Şûra Birliği** mimarisinde; yabancı şablonları tercüme eden *dijital müstağriplik* yerine, **1. Halka**'da (*İlim, Dil ve Eğitim Birliği*) kendi kavram dünyamızı koruyan çok dilli açık kaynak külliyat ve veri egemenliği, **4. Halka**'da (*Siyasî Meşveret ve Kriz Çözüm Şûrası*) ise *Kavâid-i Külliye* adaletinden beslenen bağımsız Tahkim Divanı kurulur. Böylece Tanpınar'ın *"devam ederek değişmek"* ilkesi, devleti halkın vicdanıyla barıştıran çağdaş bir medeniyet hukukuna dönüşür (bkz. [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)).
+
 ---
 
 ## 💡 Okuma ve Tartışma Soruları
