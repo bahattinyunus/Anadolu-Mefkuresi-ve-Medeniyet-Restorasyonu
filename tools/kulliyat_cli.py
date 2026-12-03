@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from datetime import date
 import json
 import os
 import random
@@ -498,6 +499,252 @@ def render_model_card_markdown(result: dict[str, Any]) -> str:
     )
 
 
+MODEL_CARD_REQUIRED_KEYS = (
+    "proje_adi",
+    "surum",
+    "puanlar",
+    "toplam",
+    "azami",
+    "hard_blockers",
+    "gecti",
+)
+MODEL_CARD_SCORE_KEYS = tuple(key for key, _ in ETHICS_PRINCIPLES)
+
+
+def _is_strict_int(value: Any) -> bool:
+    """Boolean hariç gerçek tam sayı kontrolü."""
+    return isinstance(value, int) and not isinstance(value, bool)
+
+
+def validate_model_card(data: Any) -> list[str]:
+    """Model Kartı JSON nesnesini templates/model-card.schema.json sözleşmesine göre doğrular."""
+    if not isinstance(data, dict):
+        return ["Kök JSON değeri bir nesne (object) olmalıdır."]
+
+    errors: list[str] = []
+
+    for req_key in MODEL_CARD_REQUIRED_KEYS:
+        if req_key not in data:
+            errors.append(f"Zorunlu alan eksik: '{req_key}'.")
+
+    if "proje_adi" in data:
+        if not isinstance(data["proje_adi"], str) or len(data["proje_adi"].strip()) == 0:
+            errors.append("'proje_adi' en az 1 karakterlik boş olmayan metin (string) olmalıdır.")
+
+    if "surum" in data:
+        if not isinstance(data["surum"], str) or len(data["surum"].strip()) == 0:
+            errors.append("'surum' en az 1 karakterlik boş olmayan metin (string) olmalıdır.")
+
+    valid_scores: dict[str, int] = {}
+    if "puanlar" in data:
+        puanlar = data["puanlar"]
+        if not isinstance(puanlar, dict):
+            errors.append("'puanlar' bir nesne (object) olmalıdır.")
+        else:
+            for score_key in MODEL_CARD_SCORE_KEYS:
+                if score_key not in puanlar:
+                    errors.append(f"'puanlar.{score_key}' zorunlu alanı eksik.")
+                else:
+                    val = puanlar[score_key]
+                    if not _is_strict_int(val) or not (0 <= val <= 5):
+                        errors.append(
+                            f"'puanlar.{score_key}' 0 ile 5 arasında tam sayı olmalıdır (verilen: {val!r})."
+                        )
+                    else:
+                        valid_scores[score_key] = val
+            for extra_key in sorted(k for k in puanlar if k not in MODEL_CARD_SCORE_KEYS):
+                errors.append(
+                    f"'puanlar' içinde şemada tanımlı olmayan ek alan: '{extra_key}' "
+                    f"(beklenen: {', '.join(MODEL_CARD_SCORE_KEYS)})."
+                )
+
+    toplam_val: int | None = None
+    if "toplam" in data:
+        tv = data["toplam"]
+        if not _is_strict_int(tv) or not (0 <= tv <= 20):
+            errors.append(f"'toplam' 0 ile 20 arasında tam sayı olmalıdır (verilen: {tv!r}).")
+        else:
+            toplam_val = tv
+            if len(valid_scores) == len(MODEL_CARD_SCORE_KEYS):
+                expected_sum = sum(valid_scores.values())
+                if tv != expected_sum:
+                    errors.append(
+                        f"'toplam' ({tv}) puanlar toplamı ({expected_sum}) ile eşleşmiyor."
+                    )
+
+    if "azami" in data:
+        av = data["azami"]
+        if not _is_strict_int(av) or av != 20:
+            errors.append(f"'azami' tam olarak 20 olmalıdır (verilen: {av!r}).")
+
+    effective_min_score = 14
+    if "min_score" in data:
+        ms = data["min_score"]
+        if not _is_strict_int(ms) or not (0 <= ms <= 20):
+            errors.append(f"'min_score' 0 ile 20 arasında tam sayı olmalıdır (verilen: {ms!r}).")
+        else:
+            effective_min_score = ms
+
+    effective_min_floor = 2
+    if "min_floor" in data:
+        mf = data["min_floor"]
+        if not _is_strict_int(mf) or not (0 <= mf <= 5):
+            errors.append(f"'min_floor' 0 ile 5 arasında tam sayı olmalıdır (verilen: {mf!r}).")
+        else:
+            effective_min_floor = mf
+
+    if "seviye" in data and not isinstance(data["seviye"], str):
+        errors.append("'seviye' metin (string) olmalıdır.")
+
+    valid_blockers: list[str] | None = None
+    if "hard_blockers" in data:
+        hb = data["hard_blockers"]
+        if not isinstance(hb, list) or not all(isinstance(item, str) for item in hb):
+            errors.append("'hard_blockers' yalnızca metin (string) öğelerinden oluşan bir liste olmalıdır.")
+        else:
+            valid_blockers = hb
+            if len(valid_scores) == len(MODEL_CARD_SCORE_KEYS):
+                low_keys = [k for k in MODEL_CARD_SCORE_KEYS if valid_scores[k] < effective_min_floor]
+                if low_keys and len(hb) == 0:
+                    errors.append(
+                        f"Sert taban (< {effective_min_floor}) altında kalan ilkeler var "
+                        f"({', '.join(low_keys)}), ancak 'hard_blockers' boş."
+                    )
+
+    if "gecti" in data:
+        gv = data["gecti"]
+        if not isinstance(gv, bool):
+            errors.append(f"'gecti' mantıksal (boolean) değer olmalıdır (verilen: {gv!r}).")
+        elif toplam_val is not None and valid_blockers is not None:
+            expected_gecti = (toplam_val >= effective_min_score) and (len(valid_blockers) == 0)
+            if gv != expected_gecti:
+                errors.append(
+                    f"'gecti' ({gv}) kural sonucuyla eşleşmiyor: "
+                    f"(toplam >= {effective_min_score} ve len(hard_blockers) == 0) -> {expected_gecti}."
+                )
+
+    if "veri_egemenligi" in data:
+        ve = data["veri_egemenligi"]
+        if not isinstance(ve, dict):
+            errors.append("'veri_egemenligi' bir nesne (object) olmalıdır.")
+        else:
+            if "barindirma_bolgesi" in ve and not isinstance(ve["barindirma_bolgesi"], str):
+                errors.append("'veri_egemenligi.barindirma_bolgesi' metin (string) olmalıdır.")
+            if "kill_switch_bagimsizligi" in ve and not isinstance(ve["kill_switch_bagimsizligi"], bool):
+                errors.append("'veri_egemenligi.kill_switch_bagimsizligi' mantıksal (boolean) değer olmalıdır.")
+            if "pii_temizligi" in ve and not isinstance(ve["pii_temizligi"], bool):
+                errors.append("'veri_egemenligi.pii_temizligi' mantıksal (boolean) değer olmalıdır.")
+
+    if "red_teaming_ozeti" in data and not isinstance(data["red_teaming_ozeti"], str):
+        errors.append("'red_teaming_ozeti' metin (string) olmalıdır.")
+
+    if "oneriler" in data:
+        oneriler = data["oneriler"]
+        if not isinstance(oneriler, list) or not all(isinstance(item, str) for item in oneriler):
+            errors.append("'oneriler' yalnızca metin (string) öğelerinden oluşan bir liste olmalıdır.")
+
+    return errors
+
+
+def validate_model_card_file(json_path: Path) -> dict[str, Any]:
+    """Model Kartı JSON dosyasını okur, BOM/JSON/şema denetimlerini yapar ve yapılandırılmış rapor döndürür."""
+    errors: list[str] = []
+    data: Any = None
+
+    if not json_path.exists():
+        errors.append(f"Dosya bulunamadı: {json_path}")
+    elif not json_path.is_file():
+        errors.append(f"Belirtilen yol bir dosya değil: {json_path}")
+    else:
+        raw = json_path.read_bytes()
+        bom = check_bom(raw)
+        if bom:
+            errors.append(f"{bom} tespit edildi; Model Kartı dosyası BOM'suz UTF-8 olmalıdır.")
+        else:
+            try:
+                text = raw.decode("utf-8")
+            except UnicodeDecodeError as exc:
+                errors.append(f"Geçersiz UTF-8 kodlaması: {exc}")
+            else:
+                try:
+                    data = json.loads(text)
+                except json.JSONDecodeError as exc:
+                    errors.append(f"Geçersiz JSON sözdizimi (satır {exc.lineno}, sütun {exc.colno}): {exc.msg}")
+                else:
+                    errors.extend(validate_model_card(data))
+
+    return {
+        "dosya": str(json_path),
+        "gecerli": len(errors) == 0,
+        "hata_sayisi": len(errors),
+        "hatalar": errors,
+        "proje_adi": data.get("proje_adi") if isinstance(data, dict) and isinstance(data.get("proje_adi"), str) else None,
+        "surum": data.get("surum") if isinstance(data, dict) and isinstance(data.get("surum"), str) else None,
+        "toplam": data.get("toplam") if isinstance(data, dict) and _is_strict_int(data.get("toplam")) else None,
+        "azami": data.get("azami") if isinstance(data, dict) and _is_strict_int(data.get("azami")) else None,
+        "gecti": data.get("gecti") if isinstance(data, dict) and isinstance(data.get("gecti"), bool) else None,
+    }
+
+
+def render_charter(
+    project: str,
+    maintainer: str | None = None,
+    today: str | None = None,
+    template_path: Path | None = None,
+) -> str:
+    """templates/CHARTER.md şablonundan projeye özel Şûra & Dijital Vakıf tüzüğü üretir."""
+    clean_project = project.strip()
+    if not clean_project:
+        raise ValueError("Proje adı boş olamaz.")
+
+    clean_maintainer = (maintainer or "").strip() or "Şûra Meclisi (Belirlenecek)"
+    iso_date = (today or "").strip() or date.today().isoformat()
+    src = template_path if template_path is not None else (REPO_ROOT / "templates" / "CHARTER.md")
+    if not src.exists():
+        raise FileNotFoundError(f"Tüzük şablonu bulunamadı: {src}")
+
+    text = src.read_text(encoding="utf-8")
+    text = text.replace("\r\n", "\n")
+
+    # Varsa açık yer tutucuları doldur
+    for token, value in (
+        ("{{PROJECT}}", clean_project),
+        ("{{PROJE}}", clean_project),
+        ("{{MAINTAINER}}", clean_maintainer),
+        ("{{DATE}}", iso_date),
+        ("{{TARIH}}", iso_date),
+    ):
+        text = text.replace(token, value)
+
+    # Şablon başlığını projeye uyarla
+    text = re.sub(
+        r"^# .+$",
+        f"# {clean_project} — Açık Kaynak Vakıf ve Şûra Yönetişim Tüzüğü",
+        text,
+        count=1,
+        flags=re.MULTILINE,
+    )
+
+    # Giriş alıntısındaki şablon ibaresini yürürlükteki tüzük ifadesine çevir
+    text = text.replace("> Bu tüzük şablonu,", "> Bu tüzük,", 1)
+
+    # Proje üst verisini 1. bölümün hemen önüne yerleştir
+    meta_block = (
+        f"- **Proje:** {clean_project}\n"
+        f"- **Kurucu Usta / Bakımcı (*Maintainer*):** {clean_maintainer}\n"
+        f"- **Yürürlük Tarihi:** {iso_date}\n\n"
+    )
+    if "## 1. " in text:
+        text = text.replace("## 1. ", meta_block + "## 1. ", 1)
+    else:
+        text = text.rstrip("\n") + "\n\n" + meta_block
+
+    # 1. bölümdeki "Bu proje," girişini proje adıyla somutlaştır
+    text = text.replace("Bu proje, Anadolu İrfanı", f"**{clean_project}** projesi, Anadolu İrfanı", 1)
+
+    return text.rstrip("\n") + "\n"
+
+
 def cmd_audit(_args: argparse.Namespace) -> int:
     """Tüm Markdown, görsel, antoloji, portal ve şablon varlıklarını denetler."""
     md_files = iter_markdown_files()
@@ -858,6 +1105,61 @@ def cmd_export_data(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_validate_model_card(args: argparse.Namespace) -> int:
+    """Bir Model Kartı JSON dosyasını templates/model-card.schema.json sözleşmesine göre doğrular."""
+    report = validate_model_card_file(Path(args.json_path))
+
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+        return 0 if report["gecerli"] else 1
+
+    print("=== MODEL KARTI ŞEMA DOĞRULAMA ===")
+    print(f"Dosya : {report['dosya']}")
+    if report["gecerli"]:
+        etik_durum = "GEÇTİ" if report["gecti"] else "KALDI"
+        print(f"Proje : {report['proje_adi']} (Sürüm: {report['surum']})")
+        print(f"Puan  : {report['toplam']} / {report['azami']} | Etik Kapısı: {etik_durum}")
+        print("SONUÇ : GEÇERLİ (templates/model-card.schema.json sözleşmesine tam uyumlu)")
+        return 0
+
+    print(f"SONUÇ : GEÇERSİZ ({report['hata_sayisi']} hata)")
+    for err in report["hatalar"]:
+        print(f"  - {err}")
+    return 1
+
+
+def cmd_init_charter(args: argparse.Namespace) -> int:
+    """templates/CHARTER.md şablonundan projeye özel Şûra & Dijital Vakıf tüzüğü üretir."""
+    try:
+        rendered = render_charter(
+            project=args.project,
+            maintainer=args.maintainer,
+        )
+    except ValueError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 2
+    except FileNotFoundError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 1
+
+    if not args.output:
+        sys.stdout.write(rendered)
+        return 0
+
+    out_path = Path(args.output)
+    if out_path.exists() and not args.force:
+        print(
+            f"HATA: Hedef dosya zaten mevcut: {out_path}. Üzerine yazmak için `--force` bayrağını kullanın.",
+            file=sys.stderr,
+        )
+        return 1
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(rendered, encoding="utf-8", newline="\n")
+    print(f"OLUŞTURULDU: {out_path} (Proje: {args.project.strip()})")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="kulliyat_cli.py",
@@ -902,6 +1204,24 @@ def build_parser() -> argparse.ArgumentParser:
     p_ethics.add_argument("--write-json", type=str, help="Üretilen JSON denetim raporu dosya yolu.")
     p_ethics.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
     p_ethics.set_defaults(func=cmd_ethics_check)
+
+    p_validate = sub.add_parser(
+        "validate-model-card",
+        help="Model Kartı JSON dosyasını templates/model-card.schema.json sözleşmesine göre doğrular.",
+    )
+    p_validate.add_argument("json_path", help="Doğrulanacak Model Kartı JSON dosya yolu.")
+    p_validate.add_argument("--json", action="store_true", help="Doğrulama raporunu JSON formatında yazdır.")
+    p_validate.set_defaults(func=cmd_validate_model_card)
+
+    p_charter = sub.add_parser(
+        "init-charter",
+        help="templates/CHARTER.md şablonundan projeye özel Şûra ve Dijital Vakıf tüzüğü üretir.",
+    )
+    p_charter.add_argument("--project", required=True, help="Tüzük hazırlanacak projenin adı.")
+    p_charter.add_argument("--output", type=str, help="Çıktı Markdown dosya yolu (boş bırakılırsa stdout'a yazdırılır).")
+    p_charter.add_argument("--maintainer", type=str, help="Kurucu Usta / Bakımcı (Maintainer) adı veya kurumu.")
+    p_charter.add_argument("--force", action="store_true", help="Hedef dosya zaten varsa üzerine yaz.")
+    p_charter.set_defaults(func=cmd_init_charter)
 
     p_export = sub.add_parser("export-data", help="Web portalı için docs/kulliyat-data.json ve .js dosyalarını üretir.")
     p_export.add_argument("--check", action="store_true", help="Mevcut portal veri dosyalarının güncelliğini doğrula.")

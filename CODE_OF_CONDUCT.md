@@ -13,3 +13,11 @@ Bu proje, fikir tartışmalarını kaba polemiklerden çıkarıp **ilim, edeb, i
 5. **Yapıcı Geri Bildirim:** İncelemelerde ve issue tartışmalarında eksik veya hatalı görülen noktalar, düzeltme önerisi ve kaynak gösterimiyle birlikte nazikçe paylaşılır.
 
 Bu kurallara uymayan içerik ve yorumlar depo sorumluları tarafından düzenlenebilir veya kapatılabilir.
+
+## Bildirim ve Meşveret İletişim Kanalı
+
+Topluluk üyeleri, davranış kurallarına aykırı tutumları veya kaynak/alıntı güvenilirliğine dair çekincelerini aşağıdaki kanallardan bildirebilir:
+
+* **Alıntı, Kaynak ve Metin Tashihi:** Doğrulanamayan alıntı, bağlam hatası veya kırık bağlantı tespit ettiğinizde [.github/ISSUE_TEMPLATE/hata-veya-duzeltme.md](.github/ISSUE_TEMPLATE/hata-veya-duzeltme.md) şablonunu kullanarak GitHub Issues üzerinden açık bir düzeltme kaydı açabilirsiniz.
+* **Davranış Kuralı İhlali ve Hassas Bildirimler:** Kırıcı, dışlayıcı veya ilim adabına aykırı davranışları ilgili issue/PR bağlantısıyla birlikte GitHub Issues üzerinden ya da doğrudan depo sorumlularına (maintainers) ulaşarak iletebilirsiniz.
+* **Değerlendirme İlkesi:** Tüm bildirimler şahısları değil olguları ve delilleri esas alan bir meşveret anlayışıyla incelenir; gerekli görülen içerik düzenlemesi, tashih veya erişim tedbiri en kısa sürede uygulanır. Katkı ve doğrulama süreçleri için [CONTRIBUTING.md](CONTRIBUTING.md) rehberine başvurabilirsiniz.

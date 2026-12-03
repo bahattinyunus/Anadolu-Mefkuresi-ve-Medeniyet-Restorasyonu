@@ -9,18 +9,18 @@
       "04-Referans-ve-Kulliyat",
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi"
     ],
-    "markdown_dosyasi": 39,
+    "markdown_dosyasi": 41,
     "gorsel_sayisi": 13,
-    "toplam_satir": 5648,
-    "toplam_kelime": 72320,
-    "alinti_oz_satiri": 337,
+    "toplam_satir": 6042,
+    "toplam_kelime": 77099,
+    "alinti_oz_satiri": 342,
     "antoloji_kaydi": 100,
     "sozluk_kavrami": 100,
     "bolum_detaylari": {
       ".github": {
-        "dosya": 2,
-        "satir": 39,
-        "kelime": 232
+        "dosya": 3,
+        "satir": 66,
+        "kelime": 411
       },
       "01-Fay-Hatti-ve-Kriz": {
         "dosya": 5,
@@ -44,18 +44,18 @@
       },
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi": {
         "dosya": 6,
-        "satir": 1193,
-        "kelime": 14324
+        "satir": 1243,
+        "kelime": 14628
       },
       "Kök / Topluluk": {
-        "dosya": 3,
-        "satir": 501,
-        "kelime": 5575
+        "dosya": 4,
+        "satir": 802,
+        "kelime": 9542
       },
       "templates": {
         "dosya": 2,
-        "satir": 58,
-        "kelime": 552
+        "satir": 74,
+        "kelime": 881
       }
     }
   },

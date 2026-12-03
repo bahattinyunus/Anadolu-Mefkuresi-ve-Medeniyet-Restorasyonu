@@ -138,6 +138,197 @@ class TestKulliyatCLI(unittest.TestCase):
             self.assertTrue(all(h["kanat"] == kanat for h in filtered["havzalar"]))
             self.assertEqual(len(filtered["sura_halkalari"]), 4)
 
+    def test_validate_model_card_valid_and_tampered(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            valid_json = tmp / "valid_card.json"
+
+            # 1) ethics-check ile üretilen geçerli kart (geçti=True)
+            with contextlib.redirect_stdout(io.StringIO()):
+                rc_gen = kulliyat_cli.main([
+                    "ethics-check",
+                    "--name", "Anadolu-Sovereign-7B",
+                    "--adalet", "4",
+                    "--merhamet", "5",
+                    "--emanet", "4",
+                    "--onur", "5",
+                    "--write-json", str(valid_json),
+                ])
+            self.assertEqual(rc_gen, 0)
+
+            buf_ok = io.StringIO()
+            with contextlib.redirect_stdout(buf_ok):
+                rc_ok = kulliyat_cli.main(["validate-model-card", str(valid_json)])
+            self.assertEqual(rc_ok, 0)
+            self.assertIn("GEÇERLİ", buf_ok.getvalue())
+            self.assertIn("Anadolu-Sovereign-7B", buf_ok.getvalue())
+
+            buf_ok_json = io.StringIO()
+            with contextlib.redirect_stdout(buf_ok_json):
+                rc_ok_json = kulliyat_cli.main(["validate-model-card", str(valid_json), "--json"])
+            self.assertEqual(rc_ok_json, 0)
+            parsed_ok = json.loads(buf_ok_json.getvalue())
+            self.assertTrue(parsed_ok["gecerli"])
+            self.assertEqual(parsed_ok["hata_sayisi"], 0)
+            self.assertEqual(parsed_ok["toplam"], 18)
+
+            # 2) ethics-check tarafından sert taban ihlaliyle üretilen ama şemaca tutarlı kart (gecti=False)
+            failing_gate_json = tmp / "failing_gate_card.json"
+            with contextlib.redirect_stdout(io.StringIO()):
+                rc_fg = kulliyat_cli.main([
+                    "ethics-check",
+                    "--name", "Riskli-Model",
+                    "--adalet", "5",
+                    "--merhamet", "5",
+                    "--emanet", "5",
+                    "--onur", "1",
+                    "--write-json", str(failing_gate_json),
+                ])
+            self.assertEqual(rc_fg, 1)
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(kulliyat_cli.main(["validate-model-card", str(failing_gate_json)]), 0)
+
+            # 3) Kurcalanmış (tampered) kart: toplam yanlış, azami yanlış, gecti çelişkili, ek puan alanı
+            tampered = json.loads(valid_json.read_text(encoding="utf-8"))
+            tampered["toplam"] = 12
+            tampered["azami"] = 25
+            tampered["gecti"] = True
+            tampered["puanlar"]["ekstra"] = 3
+            tampered_json = tmp / "tampered_card.json"
+            tampered_json.write_text(json.dumps(tampered, ensure_ascii=False, indent=2), encoding="utf-8")
+
+            buf_bad = io.StringIO()
+            with contextlib.redirect_stdout(buf_bad):
+                rc_bad = kulliyat_cli.main(["validate-model-card", str(tampered_json)])
+            self.assertEqual(rc_bad, 1)
+            self.assertIn("GEÇERSİZ", buf_bad.getvalue())
+
+            buf_bad_json = io.StringIO()
+            with contextlib.redirect_stdout(buf_bad_json):
+                rc_bad_json = kulliyat_cli.main(["validate-model-card", str(tampered_json), "--json"])
+            self.assertEqual(rc_bad_json, 1)
+            parsed_bad = json.loads(buf_bad_json.getvalue())
+            self.assertFalse(parsed_bad["gecerli"])
+            self.assertGreaterEqual(parsed_bad["hata_sayisi"], 4)
+
+            # 4) Sert taban gizlenmiş (onur=1 ama hard_blockers=[] ve gecti=True)
+            hidden_blocker = {
+                "proje_adi": "Gizli-Risk",
+                "surum": "0.1.0",
+                "puanlar": {"adalet": 5, "merhamet": 5, "emanet": 5, "onur": 1},
+                "toplam": 16,
+                "azami": 20,
+                "hard_blockers": [],
+                "gecti": True,
+            }
+            hb_json = tmp / "hidden_blocker.json"
+            hb_json.write_text(json.dumps(hidden_blocker, ensure_ascii=False), encoding="utf-8")
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(kulliyat_cli.main(["validate-model-card", str(hb_json)]), 1)
+
+            # 5) Boolean puan, eksik dosya, bozuk JSON ve UTF-8 BOM durumları
+            bool_errors = kulliyat_cli.validate_model_card({
+                "proje_adi": "Bool-Test",
+                "surum": "1.0.0",
+                "puanlar": {"adalet": True, "merhamet": 4, "emanet": 4, "onur": 4},
+                "toplam": 13,
+                "azami": 20,
+                "hard_blockers": [],
+                "gecti": False,
+            })
+            self.assertTrue(any("puanlar.adalet" in e for e in bool_errors))
+
+            missing_json = tmp / "yok.json"
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(kulliyat_cli.main(["validate-model-card", str(missing_json)]), 1)
+
+            broken_json = tmp / "broken.json"
+            broken_json.write_text("{bozuk json", encoding="utf-8")
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(kulliyat_cli.main(["validate-model-card", str(broken_json)]), 1)
+
+            bom_json = tmp / "bom.json"
+            bom_json.write_bytes(b"\xef\xbb\xbf" + valid_json.read_bytes())
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(kulliyat_cli.main(["validate-model-card", str(bom_json)]), 1)
+
+    def test_init_charter_stdout_and_file_output(self) -> None:
+        # 1) Stdout çıktısı ve Şûra / Dijital Vakıf bölümlerinin korunması
+        buf_out = io.StringIO()
+        with contextlib.redirect_stdout(buf_out):
+            rc_stdout = kulliyat_cli.main([
+                "init-charter",
+                "--project", "Kainat-Vakif-LLM",
+                "--maintainer", "Anadolu Açık Bilim Şûrası",
+            ])
+        self.assertEqual(rc_stdout, 0)
+        stdout_text = buf_out.getvalue()
+        self.assertIn("# Kainat-Vakif-LLM — Açık Kaynak Vakıf ve Şûra Yönetişim Tüzüğü", stdout_text)
+        self.assertIn("**Proje:** Kainat-Vakif-LLM", stdout_text)
+        self.assertIn("**Kurucu Usta / Bakımcı (*Maintainer*):** Anadolu Açık Bilim Şûrası", stdout_text)
+        self.assertIn("## 1. Vakfiye Amacı ve Kamu Yararı Kilidi", stdout_text)
+        self.assertIn("## 2. Şûra Meclisi (Anti-Capture Yönetişim)", stdout_text)
+        self.assertIn("## 3. Ahîlik Katkı Merdiveni ve Karar Süreci (RFC)", stdout_text)
+        self.assertIn("Dijital Vakıf Mütevellisi", stdout_text)
+        # Şablondaki tüm alt başlıkların (## ...) eksiksiz korunduğunu doğrula
+        template_headings = [
+            line.strip()
+            for line in (REPO_ROOT / "templates" / "CHARTER.md").read_text(encoding="utf-8").splitlines()
+            if line.startswith("## ")
+        ]
+        self.assertGreaterEqual(len(template_headings), 4)
+        for heading in template_headings:
+            self.assertIn(heading, stdout_text)
+
+        # 2) Dosyaya yazma, BOM'suz UTF-8, --force olmadan üzerine yazmayı reddetme ve --force ile güncelleme
+        with tempfile.TemporaryDirectory() as tmpdir:
+            out_path = Path(tmpdir) / "nested" / "CHARTER.md"
+            buf_create = io.StringIO()
+            with contextlib.redirect_stdout(buf_create):
+                rc_create = kulliyat_cli.main([
+                    "init-charter",
+                    "--project", "Islambol-Open-Cloud",
+                    "--output", str(out_path),
+                ])
+            self.assertEqual(rc_create, 0)
+            self.assertTrue(out_path.exists())
+            raw_bytes = out_path.read_bytes()
+            self.assertIsNone(kulliyat_cli.check_bom(raw_bytes))
+            written_text = raw_bytes.decode("utf-8")
+            self.assertIn("Islambol-Open-Cloud", written_text)
+            self.assertIn("Şûra Meclisi (Belirlenecek)", written_text)
+
+            # Mevcut dosya --force olmadan reddedilmeli ve içerik korunmalı
+            buf_err = io.StringIO()
+            with contextlib.redirect_stderr(buf_err):
+                rc_refuse = kulliyat_cli.main([
+                    "init-charter",
+                    "--project", "Baska-Proje",
+                    "--output", str(out_path),
+                ])
+            self.assertEqual(rc_refuse, 1)
+            self.assertIn("--force", buf_err.getvalue())
+            self.assertIn("Islambol-Open-Cloud", out_path.read_text(encoding="utf-8"))
+
+            # --force ile üzerine yazılabilmeli
+            with contextlib.redirect_stdout(io.StringIO()):
+                rc_force = kulliyat_cli.main([
+                    "init-charter",
+                    "--project", "Baska-Proje",
+                    "--maintainer", "Yeni Mütevelli",
+                    "--output", str(out_path),
+                    "--force",
+                ])
+            self.assertEqual(rc_force, 0)
+            updated_text = out_path.read_text(encoding="utf-8")
+            self.assertIn("Baska-Proje", updated_text)
+            self.assertIn("Yeni Mütevelli", updated_text)
+
+        # 3) Boş proje adı reddedilmeli
+        with contextlib.redirect_stderr(io.StringIO()):
+            rc_empty = kulliyat_cli.main(["init-charter", "--project", "   "])
+        self.assertEqual(rc_empty, 2)
+
     def test_cli_commands_succeed_on_repo(self) -> None:
         self.assertEqual(kulliyat_cli.main(["audit"]), 0)
         self.assertEqual(kulliyat_cli.main(["glossary", "Dijital Vakıf"]), 0)

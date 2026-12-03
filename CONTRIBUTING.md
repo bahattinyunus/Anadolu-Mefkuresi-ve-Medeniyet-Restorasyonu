@@ -14,11 +14,12 @@
 
 ## 2. Teknik Standartlar
 
+* **Sıfır Harici Bağımlılık (Zero External Dependencies):** `tools/kulliyat_cli.py` aracı ve `tests/` birim test paketi yalnızca **Python 3.10+ (CI ortamında Python 3.12) standart kütüphanesi (`stdlib`)** ile çalışır; harici `pip` paketi veya üçüncü parti kütüphane eklenmemelidir.
 * Tüm Markdown (`.md`) ve kaynak dosyalar **UTF-8 (BOM'suz)** kodlamasıyla kaydedilmelidir.
 * Göreli bağlantılar (`[Metin](../Klasör/Dosya.md)`) kontrol edilmeli; kırık link bırakılmamalıdır.
 * Mermaid diyagramlarında parantez `( )` veya özel karakter içeren düğüm etiketleri çift tırnak içine alınmalıdır: `id["Etiket (Detay)"]`.
 
-## 3. Gönderim (Pull Request) Öncesi Kontrol
+## 3. Külliyat CLI Komutları ve Gönderim (Pull Request) Öncesi Kontrol
 
 Değişikliklerinizi göndermeden önce yerel ortamınızda Python CLI aracımızı ve test paketini çalıştırarak bütün kontrollerin geçtiğinden emin olun:
 
@@ -30,4 +31,13 @@ python tools/kulliyat_cli.py stats
 python -m unittest discover -s tests -v
 ```
 
-Yeni bir yapay zekâ aracı veya açık kaynak yönetişim belgesi eklerken [templates/](templates/) altındaki `MODEL_KARTI.md`, `model-card.schema.json` ve `CHARTER.md` şablonlarından yararlanabilirsiniz. Çekme isteği (Pull Request) açarken `.github/PULL_REQUEST_TEMPLATE.md` şablonunu doldurun; GitHub Actions CI hattı otomatik olarak `audit`, `export-data --check`, `stats` ve birim test adımlarını doğrulayacaktır.
+### Sık Kullanılan ve Yeni CLI Komutları
+
+| Komut | Açıklama |
+| :--- | :--- |
+| `python tools/kulliyat_cli.py havzalar [--kanat mavi\|yesil\|tumu] [--json]` | 10 jeopolitik-medeniyet havzasını (**Mavi Zırh** & **Yeşil Ruh**) ve 4 halkalı Kademeli Şûra mimarisini listeler. |
+| `python tools/kulliyat_cli.py validate-model-card <dosya>` | Bir AI Model Kartı JSON dosyasını [templates/model-card.schema.json](templates/model-card.schema.json) şemasına ve 0–20 etik eşiklerine göre doğrular (`--help` ile tüm seçenekleri görebilirsiniz). |
+| `python tools/kulliyat_cli.py init-charter` | Yeni açık kaynak veya kurumsal projeler için [templates/CHARTER.md](templates/CHARTER.md) temelinde özelleştirilmiş bir **Şûra & Yönetişim Tüzüğü** üretir (`--help` ile parametreleri görebilirsiniz). |
+| `python tools/kulliyat_cli.py export-data --check` | `docs/kulliyat-data.json` ve `docs/kulliyat-data.js` dosyalarının güncel külliyat metinleriyle bire bir senkronize olduğunu doğrular (güncellemek için `--check` olmadan çalıştırın). |
+
+Yeni bir yapay zekâ aracı veya açık kaynak yönetişim belgesi eklerken [templates/](templates/) altındaki [MODEL_KARTI.md](templates/MODEL_KARTI.md), [model-card.schema.json](templates/model-card.schema.json) ve [CHARTER.md](templates/CHARTER.md) şablonlarından yararlanabilirsiniz. Çekme isteği (Pull Request) açarken [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) şablonunu doldurun; GitHub Actions CI hattı otomatik olarak `audit`, `export-data --check`, `stats` ve birim test adımlarını doğrulayacaktır. Topluluk adabı için ayrıca [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) belgesini inceleyebilirsiniz.

@@ -1,3 +1,5 @@
+🇹🇷 **Türkçe (Ana Külliyat)** | 🇬🇧 [English (Executive Overview)](README.en.md)
+
 ![Anadolu Mefkuresi ve Medeniyet Restorasyonu — Kızılelma'dan İslambol'a](assets/hero-banner.png)
 
 # Anadolu Mefkuresi ve Medeniyet Restorasyonu
@@ -235,6 +237,10 @@ python tools/kulliyat_cli.py ethics-check --name "Kainat-AI" --adalet 4 --merham
 # 10 havza (Mavi Zırh & Yeşil Ruh) ve 4 Halkalı Şûra Mimarisi özeti (--kanat mavi|yesil|tumu, --json)
 python tools/kulliyat_cli.py havzalar
 
+# Üretilen Model Kartı JSON dosyasını şemaya göre doğrula ve yeni Vakıf/Şûra tüzüğü başlat
+python tools/kulliyat_cli.py validate-model-card model-karti.json
+python tools/kulliyat_cli.py init-charter --project "Kainat-AI" --output CHARTER.md
+
 # Web portalı için JSON/JS veri setini üret ve birim testlerini çalıştır
 python tools/kulliyat_cli.py export-data --check
 python -m unittest discover -s tests -v
@@ -345,9 +351,12 @@ python -m unittest discover -s tests -v
 ```text
 ├── .github/
 │   ├── ISSUE_TEMPLATE/
+│   │   ├── config.yml
+│   │   ├── hata-veya-duzeltme.md
 │   │   └── yeni-calisma.md
 │   ├── workflows/
-│   │   └── ci.yml
+│   │   ├── ci.yml
+│   │   └── pages.yml
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── 01-Fay-Hatti-ve-Kriz/
 │   ├── README.md
@@ -412,9 +421,11 @@ python -m unittest discover -s tests -v
 │   └── test_kulliyat_cli.py
 ├── tools/
 │   └── kulliyat_cli.py
+├── .gitignore
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
+├── README.en.md
 └── README.md
 ```
 

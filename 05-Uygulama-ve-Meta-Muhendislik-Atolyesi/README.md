@@ -26,6 +26,53 @@ Ana manifestomuzun son cümlesi nettir: *"Bu kod, sadece sosyal bilimlerde deği
 
 ---
 
+## ⚡ 5 Dakikada Hızlı Başlangıç: Etik Denetim & Dijital Vakıf Kurulumu
+
+Hiçbir harici paket (`pip`) kurmadan, yalnızca Python 3.10+ standart kütüphanesiyle depo kök dizininden uçtan uca bir yapay zekâ etik kapısı ve *Dijital Vakıf* yönetişim kurulumu çalıştırabilirsiniz:
+
+### 1. Etik Denetim Kapısını Çalıştır ve Model Kartı Üret (`ethics-check`)
+
+Projenizi 4 medeniyet ilkesi (`adalet`, `merhamet`, `emanet`, `onur`) üzerinden `0–5` puanlayarak hem makine okunur JSON hem de Türkçe Markdown Model Kartı üretin (geçer eşik: toplam `>= 14/20` ve her ilke `>= 2`):
+
+```bash
+python tools/kulliyat_cli.py ethics-check \
+  --name "Anadolu-LLM" \
+  --adalet 4 --merhamet 5 --emanet 4 --onur 4 \
+  --write-json build/model-card.json \
+  --write-card build/MODEL_KARTI.md
+```
+
+### 2. Model Kartı JSON'unu CI Hattında Şemaya Göre Doğrula (`validate-model-card`)
+
+Üretilen JSON çıktısının [model-card.schema.json](../templates/model-card.schema.json) sözleşmesine, toplam puan tutarlılığına ve sert taban kurallarına uyduğunu doğrulayın (`--json` ile makine okunur CI raporu alın):
+
+```bash
+python tools/kulliyat_cli.py validate-model-card build/model-card.json
+python tools/kulliyat_cli.py validate-model-card build/model-card.json --json
+```
+
+### 3. Projenin Şûra & Dijital Vakıf Tüzüğünü Başlat (`init-charter`)
+
+[CHARTER.md](../templates/CHARTER.md) şablonundan projenize özel anti-capture (`%33` kurumsal / `%40` coğrafî tavan) ve 4 halkalı *Dijital Vakıf* yönetişim tüzüğünü oluşturun (mevcut dosyanın üzerine yazmak için `--force` ekleyebilirsiniz):
+
+```bash
+python tools/kulliyat_cli.py init-charter \
+  --project "Anadolu-LLM" \
+  --maintainer "Dijital Vakıf Şûra Ekibi" \
+  --output build/CHARTER.md
+```
+
+### 4. 10 Havza ve 4 Halkalı Şûra Mimarisini İncele (`havzalar`)
+
+Projenizin hangi medeniyet havzası (*Mavi Zırh* / *Yeşil Ruh*) ve hangi kademeli Şûra halkasıyla (1. İlim–Dil, 2. İktisat–Dijital Vakıf, 3. Teknoloji–*Sovereign Stack*, 4. Meşveret–Tahkim) hizalandığını terminalden sorgulayın:
+
+```bash
+python tools/kulliyat_cli.py havzalar --kanat tumu
+python tools/kulliyat_cli.py havzalar --kanat mavi --json
+```
+
+---
+
 ## ⚙️ Depodaki Çalışan Araçlar
 
 * **Python Külliyat CLI Aracı ([kulliyat_cli.py](../tools/kulliyat_cli.py)):**
@@ -34,9 +81,12 @@ Ana manifestomuzun son cümlesi nettir: *"Bu kod, sadece sosyal bilimlerde deği
   - `python tools/kulliyat_cli.py search "<terim>"` — Türkçe I/İ duyarlı tam metin araması yapar.
   - `python tools/kulliyat_cli.py quote` — Alıntılar Antolojisi'nden şerhli alıntı getirir (`--no 1-100`).
   - `python tools/kulliyat_cli.py glossary "<terim>"` — 100 kavramlık sözlükte filtreleme ve arama yapar.
-  - `python tools/kulliyat_cli.py ethics-check --name "<ad>" --adalet 4 --merhamet 5 --emanet 4 --onur 4` — 0–20 etik denetim CI kapısını çalıştırır ve Model Kartı üretir.
+  - `python tools/kulliyat_cli.py ethics-check --name "<ad>" --adalet 4 --merhamet 5 --emanet 4 --onur 4` — 0–20 etik denetim CI kapısını çalıştırır ve JSON/Markdown Model Kartı üretir.
+  - `python tools/kulliyat_cli.py validate-model-card <dosya.json>` — Model Kartı JSON dosyasını `templates/model-card.schema.json` şemasına göre doğrular.
+  - `python tools/kulliyat_cli.py init-charter --project "<ad>" --output CHARTER.md` — `templates/CHARTER.md` şablonundan projeye özel Şûra ve Dijital Vakıf tüzüğü üretir.
+  - `python tools/kulliyat_cli.py havzalar [--kanat tumu|mavi|yesil] [--json]` — 10 jeopolitik-medeniyet havzasını ve 4 halkalı Şûra Birliği mimarisini listeler.
   - `python tools/kulliyat_cli.py export-data` — Web portalı için `docs/kulliyat-data.json` ve `docs/kulliyat-data.js` verisini üretir (`--check` ile doğrular).
-* **Hazır Şablonlar ([templates/](../templates/)):** `model-card.schema.json`, `MODEL_KARTI.md` ve `CHARTER.md` şablonları.
+* **Hazır Şablonlar ([templates/](../templates/)):** [model-card.schema.json](../templates/model-card.schema.json), [MODEL_KARTI.md](../templates/MODEL_KARTI.md) ve [CHARTER.md](../templates/CHARTER.md) şablonları.
 * **Etkileşimli Web Portalı ([docs/index.html](../docs/index.html)):** Tarayıcı üzerinden 27 çalışma keşfi, 100 alıntı + 100 kavram sözlüğü arama, 5 okuma rotası ilerleme takibi ve JSON/Markdown dışa aktarımlı **0–20 Meta-Mühendislik Hesaplayıcısı** sunar.
 
 ---

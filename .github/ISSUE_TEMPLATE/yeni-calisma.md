@@ -11,6 +11,7 @@ labels: enhancement
 - [ ] `03-Gelecek-Projeksiyonu-ve-Teknoloji`
 - [ ] `04-Referans-ve-Kulliyat`
 - [ ] `05-Uygulama-ve-Meta-Muhendislik-Atolyesi`
+- [ ] Web Portalı / CLI / Şablonlar (docs/, tools/, templates/)
 
 ## Önerinin Özeti
 Eklemek istediğiniz başlığı, mütefekkiri veya teknik şablonu kısaca açıklayın.

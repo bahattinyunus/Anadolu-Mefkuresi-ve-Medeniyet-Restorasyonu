@@ -1004,6 +1004,48 @@
     padding: 22px;
     box-shadow: 0 18px 48px rgba(0, 0, 0, 0.42);
   }
+  .shura-diagram-card {
+    margin-bottom: 20px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1.5px solid var(--border);
+    background: #040916;
+    box-shadow: 0 16px 44px rgba(0, 0, 0, 0.48);
+  }
+  .shura-diagram-frame {
+    position: relative;
+    background: #040916;
+    cursor: zoom-in;
+    overflow: hidden;
+  }
+  .shura-diagram-frame:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: -2px;
+  }
+  .shura-diagram-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.35s ease;
+  }
+  .shura-diagram-frame:hover img {
+    transform: scale(1.012);
+  }
+  .shura-diagram-bar {
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: linear-gradient(90deg, rgba(8, 19, 42, 0.96), rgba(6, 28, 44, 0.96));
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+  .shura-diagram-bar strong {
+    color: var(--gold-soft);
+  }
   .shura-stepper {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1316,6 +1358,16 @@
           <span>Kılıçla değil; ilim, iktisat, egemen teknoloji ve meşveret hukukuyla yükselen federatif Şahs-ı Manevî</span>
         </div>
         <div class="shura-box">
+          <div class="shura-diagram-card">
+            <div class="shura-diagram-frame" id="suraDiagramTrigger" role="button" tabindex="0" aria-label="4 Halkalı Şûra Birliği Mimarisi şemasını tam ekranda yakınlaştırarak incele" data-lightbox-src="../assets/sura-birligi-mimarisi.jpg" data-lightbox-title="🏛️ 4 Halkalı Şûra Birliği Mimarisi — 10 Havza &amp; Kademeli Konfederasyon">
+              <img src="../assets/sura-birligi-mimarisi.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/sura-birligi-mimarisi.jpg';" alt="Kızılelma'dan İslambol'a Dört Halkalı Kademeli Şûra ve Medeniyet Birliği Mimarisi">
+              <span class="map-hint-pill">🔍 Yakınlaştırmak için şemaya tıklayın</span>
+            </div>
+            <div class="shura-diagram-bar">
+              <span><strong>4 Halkalı Şûra Birliği Mimarisi</strong> — Anadolu–İslambol Kilit Taşı merkezinde 10 medeniyet havzası ve 4 kademeli entegrasyon halkası.</span>
+              <button class="btn-secondary" id="openSuraLightboxBtn" type="button" data-lightbox-src="../assets/sura-birligi-mimarisi.jpg" data-lightbox-title="🏛️ 4 Halkalı Şûra Birliği Mimarisi — 10 Havza &amp; Kademeli Konfederasyon">🔍 Şemayı Tam Ekran İncele</button>
+            </div>
+          </div>
           <div class="shura-stepper" id="shuraStepper" role="tablist" aria-label="4 Halkalı Şûra Mimarisi adımları">
             <button class="shura-step-btn active" type="button" role="tab" aria-selected="true" data-ring="0">
               <span class="shura-step-num">1. Halka • Çekirdek</span>
@@ -1369,7 +1421,7 @@
     <section id="galeri">
       <div class="sec-head">
         <h2>🖼️ Yenilenen ve Yeni Tematik Banner Galerisi</h2>
-        <span>Tüm modül, iktisat, şehircilik ve Meta-Mühendislik kapak tasarımları (12 Görsel)</span>
+        <span id="galleryMetaLabel">Tüm modül, iktisat, şehircilik, Şûra mimarisi ve Meta-Mühendislik kapak tasarımları (13 Görsel)</span>
       </div>
       <div class="banner-gallery">
         <div class="banner-card">
@@ -1384,9 +1436,13 @@
           <img src="../assets/modul-03-dijital-akinci.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/modul-03-dijital-akinci.jpg';" alt="Modül 03: Dijital Akıncı">
           <div class="banner-caption"><strong>Modül 03 — Dijital Akıncı</strong><span>RISC-V, LEO/OISL uzay ağları, kuantum ve Kızılelma ufku</span></div>
         </div>
-        <div class="banner-card zoomable" id="galleryMapTrigger" role="button" tabindex="0" aria-label="İttihad-ı İslâm ve Kızılelma Medeniyet Haritasını yakınlaştır">
+        <div class="banner-card zoomable" id="galleryMapTrigger" role="button" tabindex="0" aria-label="İttihad-ı İslâm ve Kızılelma Medeniyet Haritasını yakınlaştır" data-lightbox-src="../assets/banner.jpg" data-lightbox-title="🌍 Mavi Zırh &amp; Yeşil Ruh — Kıtalararası Medeniyet Haritası">
           <img src="../assets/banner.jpg" style="object-fit: contain; background: #040916;" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/banner.jpg';" alt="Mavi Zırh ve Yeşil Ruh Kıtalararası Medeniyet Haritası">
           <div class="banner-caption"><strong>İttihad-ı İslâm &amp; Kızılelma Haritası 🔍</strong><span>Mavi Zırh (Anadolu, Kırım, İdil-Ural, Kafkasya, Türkistan, Doğu Türkistan) ve Yeşil Ruh (Rumeli, Afrika, Hicaz–İran, Pakistan–Bengal, Nusantarya)</span></div>
+        </div>
+        <div class="banner-card zoomable" id="gallerySuraTrigger" role="button" tabindex="0" aria-label="4 Halkalı Şûra Birliği Mimarisi şemasını yakınlaştır" data-lightbox-src="../assets/sura-birligi-mimarisi.jpg" data-lightbox-title="🏛️ 4 Halkalı Şûra Birliği Mimarisi — 10 Havza &amp; Kademeli Konfederasyon">
+          <img src="../assets/sura-birligi-mimarisi.jpg" style="object-fit: contain; background: #040916;" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/sura-birligi-mimarisi.jpg';" alt="4 Halkalı Şûra Birliği Mimarisi — 10 Havza ve 4 Kademeli Şûra Şeması">
+          <div class="banner-caption"><strong>4 Halkalı Şûra Birliği Mimarisi 🔍</strong><span>Anadolu–İslambol Kilit Taşı merkezinde 10 medeniyet havzası ve 4 kademeli Şûra halkası (İlim, İktisat, Teknoloji, Meşveret)</span></div>
         </div>
         <div class="banner-card">
           <img src="../assets/kavramlar-ve-kronoloji.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/kavramlar-ve-kronoloji.jpg';" alt="Modül 04: Referans ve Külliyat">
@@ -1692,6 +1748,11 @@ if (KDATA) {
     document.getElementById("statGlossary").textContent = KDATA.stats.sozluk_kavrami;
     document.getElementById("modulesMetaLabel").textContent =
       `${(KDATA.studies || []).length} çalışma • ${KDATA.stats.toplam_kelime.toLocaleString("tr-TR")} kelime • canlı okuma süresi`;
+    const galleryMeta = document.getElementById("galleryMetaLabel");
+    if (galleryMeta && KDATA.stats.gorsel_sayisi) {
+      galleryMeta.textContent =
+        `Tüm modül, iktisat, şehircilik, Şûra mimarisi ve Meta-Mühendislik kapak tasarımları (${KDATA.stats.gorsel_sayisi} Görsel)`;
+    }
   }
   (KDATA.studies || []).forEach(s => { STUDY_META[s.path] = s; });
 }
@@ -2099,13 +2160,17 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
   }
 });
 
-// 6. Interactive Zoomable Map Lightbox
+// 6. Interactive Zoomable Map & Diagram Lightbox
 (function initMapLightbox() {
   const modal = document.getElementById("mapLightbox");
   const stage = document.getElementById("lbStage");
   const img = document.getElementById("lbImg");
+  const titleEl = document.getElementById("lbTitle");
   const zoomValEl = document.getElementById("lbZoomVal");
   const presetBtns = Array.from(modal.querySelectorAll("[data-preset]"));
+  const RAW_ASSETS_BASE = "https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/";
+  const DEFAULT_SRC = "../assets/banner.jpg";
+  const DEFAULT_TITLE = "🌍 Mavi Zırh & Yeşil Ruh — Kıtalararası Medeniyet Haritası";
   const MIN_ZOOM = 1;
   const MAX_ZOOM = 4;
 
@@ -2118,6 +2183,11 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
   let origTx = 0;
   let origTy = 0;
   let dragDistance = 0;
+
+  function resolveRawFallback(src) {
+    const match = String(src || "").match(/assets\/([A-Za-z0-9_.-]+)$/);
+    return match ? RAW_ASSETS_BASE + match[1] : RAW_ASSETS_BASE + "banner.jpg";
+  }
 
   function clampPan() {
     if (scale <= 1.005) {
@@ -2153,7 +2223,23 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
     applyTransform();
   }
 
-  function openLightbox(initialZoom, focusKey) {
+  function openLightbox(initialZoom, focusKey, src, title) {
+    const targetSrc = src || DEFAULT_SRC;
+    const targetTitle = title || DEFAULT_TITLE;
+    const fallbackUrl = resolveRawFallback(targetSrc);
+
+    img.onerror = /^https?:\/\//i.test(targetSrc)
+      ? null
+      : function () {
+          img.onerror = null;
+          img.src = fallbackUrl;
+        };
+    if (img.getAttribute("src") !== targetSrc) {
+      img.src = targetSrc;
+    }
+    img.alt = targetTitle;
+    if (titleEl) titleEl.textContent = targetTitle;
+
     modal.classList.add("open");
     document.body.style.overflow = "hidden";
     scale = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, initialZoom || 1));
@@ -2178,6 +2264,10 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
     });
   }
 
+  img.addEventListener("load", () => {
+    if (modal.classList.contains("open")) applyTransform();
+  });
+
   function closeLightbox() {
     modal.classList.remove("open");
     document.body.style.overflow = "";
@@ -2185,26 +2275,57 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
     stage.classList.remove("panning");
   }
 
-  function bindOpenTrigger(el) {
-    if (!el) return;
-    el.addEventListener("click", () => openLightbox(1));
+  function bindOpenTrigger(el, fallbackSrc, fallbackTitle) {
+    if (!el || el.dataset.lbBound === "1") return;
+    el.dataset.lbBound = "1";
+    const triggerOpen = () => {
+      const innerImg = el.querySelector ? el.querySelector("img") : null;
+      const src = el.dataset.lightboxSrc || fallbackSrc || (innerImg && innerImg.getAttribute("src")) || DEFAULT_SRC;
+      const title = el.dataset.lightboxTitle || fallbackTitle || DEFAULT_TITLE;
+      openLightbox(1, "", src, title);
+    };
+    el.addEventListener("click", triggerOpen);
     el.addEventListener("keydown", (ev) => {
       if (ev.key === "Enter" || ev.key === " ") {
         ev.preventDefault();
-        openLightbox(1);
+        triggerOpen();
       }
     });
   }
 
-  bindOpenTrigger(document.getElementById("mapShowcaseTrigger"));
-  bindOpenTrigger(document.getElementById("galleryMapTrigger"));
+  bindOpenTrigger(document.getElementById("mapShowcaseTrigger"), DEFAULT_SRC, DEFAULT_TITLE);
+  bindOpenTrigger(document.getElementById("galleryMapTrigger"), DEFAULT_SRC, DEFAULT_TITLE);
+  bindOpenTrigger(document.getElementById("suraDiagramTrigger"));
+  bindOpenTrigger(document.getElementById("gallerySuraTrigger"));
+
   const openBtn = document.getElementById("openMapLightboxBtn");
-  if (openBtn) openBtn.addEventListener("click", () => openLightbox(1));
+  if (openBtn) openBtn.addEventListener("click", () => openLightbox(1, "", DEFAULT_SRC, DEFAULT_TITLE));
+
+  const openSuraBtn = document.getElementById("openSuraLightboxBtn");
+  if (openSuraBtn) {
+    openSuraBtn.addEventListener("click", () => {
+      openLightbox(1, "", openSuraBtn.dataset.lightboxSrc, openSuraBtn.dataset.lightboxTitle);
+    });
+  }
+
+  // Allow any gallery card to open dynamically in the zoomable lightbox
+  document.querySelectorAll(".banner-gallery .banner-card").forEach(card => {
+    if (card.dataset.lbBound === "1") return;
+    const cardImg = card.querySelector("img");
+    const capStrong = card.querySelector(".banner-caption strong");
+    if (!cardImg) return;
+    card.classList.add("zoomable");
+    if (!card.hasAttribute("role")) card.setAttribute("role", "button");
+    if (!card.hasAttribute("tabindex")) card.setAttribute("tabindex", "0");
+    const cardSrc = cardImg.getAttribute("src") || DEFAULT_SRC;
+    const cardTitle = (capStrong ? capStrong.textContent.trim() : cardImg.alt) || DEFAULT_TITLE;
+    bindOpenTrigger(card, cardSrc, cardTitle);
+  });
 
   document.querySelectorAll("[data-map-zoom]").forEach(btn => {
     btn.addEventListener("click", () => {
       const z = parseFloat(btn.dataset.mapZoom) || 2.25;
-      openLightbox(z, btn.dataset.mapFocus || "");
+      openLightbox(z, btn.dataset.mapFocus || "", DEFAULT_SRC, DEFAULT_TITLE);
     });
   });
 
