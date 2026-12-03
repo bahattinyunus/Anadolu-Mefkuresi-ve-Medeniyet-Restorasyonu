@@ -1,4 +1,6 @@
-🇹🇷 [Türkçe (Ana Külliyat)](README.md) | 🇬🇧 **English (Executive Overview)**
+<div align="center">
+
+🇹🇷 [Türkçe (Ana Külliyat)](README.md) | 🇬🇧 **English (Executive Overview)** · [🌐 Web Portal](docs/index.html) · [🧭 5 Reading Tracks](#-6-five-guided-reading-tracks) · [🛠️ Python CLI](#-5-interactive-web-portal-templates--python-cli) · [🤝 Contribute](CONTRIBUTING.md)
 
 ![Anatolian Ideal and Civilizational Restoration](assets/hero-banner.png)
 
@@ -8,8 +10,11 @@
 [![Corpus CI](https://img.shields.io/github/actions/workflow/status/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/ci.yml?style=for-the-badge&label=Corpus%20CI)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
 ![Modules](https://img.shields.io/badge/Modules-5%20Core%20Modules-0b1c36?style=for-the-badge)
 ![Studies](https://img.shields.io/badge/Studies-27%20Monographs%20%26%20Protocols-0e7490?style=for-the-badge)
+![Volume](https://img.shields.io/badge/Volume-77%2C000%2B%20Words-1d4ed8?style=for-the-badge)
 ![Anthology](https://img.shields.io/badge/Anthology-100%20Curated%20Quotes-7c3aed?style=for-the-badge)
+
 ![Glossary](https://img.shields.io/badge/Glossary-100%20Key%20Concepts-b45309?style=for-the-badge)
+![Horizon](https://img.shields.io/badge/Horizon-10%20Basins%20%26%204%20Shura%20Rings-065f46?style=for-the-badge)
 ![Visuals](https://img.shields.io/badge/Visuals-13%20Visual%20Banners-be185d?style=for-the-badge)
 ![Tooling](https://img.shields.io/badge/Tooling-Python%20CLI%20%26%20Web%20Portal-047857?style=for-the-badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1e293b?style=for-the-badge)](LICENSE)
@@ -17,14 +22,31 @@
 > *"I am a future whose roots lie in the past."* — **Yahya Kemal Beyatlı**  
 > *"Isms are straitjackets forced upon our perception."* — **Cemil Meriç** (*Bu Ülke*)
 
-This repository is an open intellectual, institutional, and engineering corpus dedicated to repairing the two-century civilizational and identity fault line running from the 1839 Tanzimat era to the present. Rather than retreating into nostalgia or surrendering to uncritical imitation, it synthesizes the complementary legacy of Anatolian and Islamic thinkers into a practical framework for the 21st century: uniting the **Blue Armor** (*Mavi Zırh* — the institutional, security, and deep-tech backbone of the Turkic World) with the **Green Soul** (*Yeşil Ruh* — the transcontinental conscience, legal equality, and brotherhood of *İttihad-ı İslâm*) around the **Anatolian Keystone**.
+</div>
 
-Built for thinkers, researchers, educators, policy architects, and software/AI engineers across the Balkans, Africa, the Middle East, Central Asia, South Asia, Southeast Asia, and the West, the primary corpus is written in Turkish and paired with runnable open-source auditing tools, machine-readable schemas, governance charters, and a zero-dependency interactive web portal.
+---
+
+## 🎯 At a Glance: What We Are Building and Why
+
+This repository is an open intellectual, institutional, and engineering corpus dedicated to repairing the two-century civilizational and identity fault line running from the 1839 Tanzimat era to the present. Rather than retreating into nostalgia or surrendering to uncritical imitation, it synthesizes the complementary legacy of Anatolian and Islamic thinkers into a runnable 21st-century architecture: uniting the **Blue Armor** (*Mavi Zırh* — the institutional, security, and deep-tech backbone of the Turkic World across 4 basins) with the **Green Soul** (*Yeşil Ruh* — the transcontinental conscience, legal equality, and brotherhood of *İttihad-ı İslâm* across 6 basins) around the **Anatolian Keystone**.
+
+### 🏛️ The 4 Pillars of the Corpus
+
+| Pillar | Core Question | Corpus Synthesis & Key Concepts | Modules & Tools |
+| :--- | :--- | :--- | :--- |
+| **I. Diagnosis** *(The Fault Line)* | Why did elite vs. public and science vs. ethics fracture over two centuries? | Tanzimat rupture, *müstağrip* alienation, *mektep–medrese* split, *free vs. forced* cultural change, and Said Nursi's *Hutbe-i Şamiye* (6 maladies → 6 cures). | [Module 01](01-Fay-Hatti-ve-Kriz/README.md) *(4 monographs)* |
+| **II. Restoration** *(Anatolian Synthesis)* | How do we synthesize without excluding any authentic vein of our heritage? | Non-exclusionary synthesis of **20 major thinkers**: Gökalp, Akif, Nursi, Meriç, Tanpınar, Güngör, Topçu (*Ethics of Rebellion*), Arvasi, Kemal Tahir (*Kerim Devlet*), Karakoç (*Diriliş*), and *Ahîlik–Waqf* economics. | [Module 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) *(7 monographs)* |
+| **III. Horizon** *(2030–2080 Future)* | How do we design ethical AI, cities, education, and federative unity? | *Digital Akıncı* ethos, **Meta-Engineering** (*Justice, Mercy, Trust/Privacy, Human Dignity*), *Kâinat Okulu* curriculum, Cansever's *Kerim Smart City*, *Digital Waqf*, and **10 Basins + 4-Ring Shura Union**. | [Module 03](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md) *(7 studies)* |
+| **IV. Execution** *(Philosophy to Code)* | How do these principles live inside software, AI governance, and communities? | **0–20 AI Ethics Gate** & JSON Schema Model Card, 6-layer **Sovereign Stack**, Turkish LLM data sovereignty, 12-week seminar handbook, **100 Quotes / 100 Concepts**, **12-command Python CLI**, and zero-dependency **Web Portal**. | [Module 04](04-Referans-ve-Kulliyat/README.md) · [Module 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
+
+> [!TIP]
+> **Three Non-Negotiable Principles:** (1) **Synthesis Without Exclusion** — reading complementary thinkers of the same soil as one organism; (2) **Rejection of Racism (*Unsuriyet*) & Authoritarianism (*Istibdat*)** — affirming equal law and institutional **Meşveret / Shura**; (3) **Actionable Faith & Engineering (*Fiilî Dua*)** — turning philosophy into verifiable code, curricula, and open governance.
 
 ---
 
 ## 🧭 Table of Contents
 
+* [🎯 At a Glance: What We Are Building and Why](#-at-a-glance-what-we-are-building-and-why)
 * [🏛️ 1. Core Vision: The Fault Line, Anatolian Synthesis & Meta-Engineering](#-1-core-vision-the-fault-line-anatolian-synthesis--meta-engineering)
 * [🌐 2. The Transcontinental Map & 10-Basin Overview](#-2-the-transcontinental-map--10-basin-overview)
 * [🏛️ 3. The Four-Ring Gradual Shura Confederation](#-3-the-four-ring-gradual-shura-confederation)
@@ -205,7 +227,7 @@ This repository is designed not merely to be read, but to be **audited, deployed
   * [templates/CHARTER.md](templates/CHARTER.md) — Deployable Open-Source Digital Waqf & Shura governance charter.
 * **Automated Quality Assurance:** Zero-dependency Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)), unit test suite ([tests/test_kulliyat_cli.py](tests/test_kulliyat_cli.py)), and GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
 
-### Python CLI Command Reference (10 Commands)
+### Python CLI Command Reference (12 Commands)
 
 | Command | Purpose |
 | :--- | :--- |
@@ -216,6 +238,8 @@ This repository is designed not merely to be read, but to be **audited, deployed
 | `quote` | Retrieves a specific (`--no`) or theme-filtered (`--tema`) entry from the 100-quote anthology. |
 | `ethics-check` | Executes the 0–20 Meta-Engineering AI ethics CI gate (`--adalet`, `--merhamet`, `--emanet`, `--onur`) and optionally writes Markdown/JSON Model Cards. |
 | `havzalar` | Displays the 10 geo-civilizational basins (Blue Armor & Green Soul) and the 4-Ring Shura Confederation architecture (`--kanat mavi\|yesil\|tumu`, `--json`). |
+| `thinkers` | Lists or filters the 20-Thinker Panorama by name, concept, or discipline with Turkish-aware folding (`--json` supported). |
+| `roadmap` | Displays all 5 Guided Reading Tracks (`A`–`E`) or a single track (`--rota B`, `--json` supported) with ordered study paths. |
 | `validate-model-card` | Validates an AI Model Card JSON file against [templates/model-card.schema.json](templates/model-card.schema.json) and Meta-Engineering ethical thresholds. |
 | `init-charter` | Scaffolds a customized Digital Waqf & Shura `CHARTER.md` from [templates/CHARTER.md](templates/CHARTER.md) for any new open-source project. |
 | `export-data` | Generates or verifies (`--check`) the synchronized portal datasets (`docs/kulliyat-data.json` and `docs/kulliyat-data.js`). |
@@ -227,10 +251,12 @@ python tools/kulliyat_cli.py audit
 # 2. View corpus metrics and module distribution (--json supported)
 python tools/kulliyat_cli.py stats
 
-# 3. Search monographs, glossary concepts, and curated quotes
+# 3. Search monographs, glossary concepts, curated quotes, thinkers, and reading tracks
 python tools/kulliyat_cli.py search "Meta-Mühendislik"
 python tools/kulliyat_cli.py glossary "Dijital Vakıf"
 python tools/kulliyat_cli.py quote --tema İman
+python tools/kulliyat_cli.py thinkers "Topçu"
+python tools/kulliyat_cli.py roadmap --rota B
 
 # 4. Run the 0–20 Meta-Engineering AI Ethics CI gate
 python tools/kulliyat_cli.py ethics-check --name "Kainat-AI" --adalet 4 --merhamet 5 --emanet 4 --onur 4

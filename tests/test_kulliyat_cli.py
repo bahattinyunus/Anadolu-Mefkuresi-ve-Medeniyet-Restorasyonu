@@ -329,11 +329,53 @@ class TestKulliyatCLI(unittest.TestCase):
             rc_empty = kulliyat_cli.main(["init-charter", "--project", "   "])
         self.assertEqual(rc_empty, 2)
 
+    def test_thinkers_command_and_paths(self) -> None:
+        all_t = kulliyat_cli.collect_thinkers()
+        self.assertEqual(all_t["toplam"], 20)
+        self.assertEqual(all_t["eslesen"], 20)
+        for m in all_t["mutefekkirler"]:
+            self.assertTrue((REPO_ROOT / m["calisma"]).exists(), m["calisma"])
+
+        # Türkçe büyük/küçük harf duyarlı filtreleme
+        filtered = kulliyat_cli.collect_thinkers("İSYAN AHLAKI")
+        self.assertEqual(filtered["eslesen"], 1)
+        self.assertEqual(filtered["mutefekkirler"][0]["ad"], "Nurettin Topçu")
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kulliyat_cli.main(["thinkers", "Nursi", "--json"])
+        self.assertEqual(rc, 0)
+        payload = json.loads(buf.getvalue())
+        self.assertEqual(payload["eslesen"], 1)
+        self.assertIn("Said Nursi", payload["mutefekkirler"][0]["ad"])
+
+    def test_roadmap_command_and_paths(self) -> None:
+        all_r = kulliyat_cli.collect_roadmap("tumu")
+        self.assertEqual(all_r["rota_sayisi"], 5)
+        self.assertEqual([r["kod"] for r in all_r["rotalar"]], ["A", "B", "C", "D", "E"])
+        for r in all_r["rotalar"]:
+            for step in r["adimlar"]:
+                self.assertTrue((REPO_ROOT / step).exists(), step)
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kulliyat_cli.main(["roadmap", "--rota", "b", "--json"])
+        self.assertEqual(rc, 0)
+        payload = json.loads(buf.getvalue())
+        self.assertEqual(payload["filtre"], "B")
+        self.assertEqual(payload["rota_sayisi"], 1)
+
+        with contextlib.redirect_stderr(io.StringIO()):
+            rc_bad = kulliyat_cli.main(["roadmap", "--rota", "Z"])
+        self.assertEqual(rc_bad, 2)
+
     def test_cli_commands_succeed_on_repo(self) -> None:
         self.assertEqual(kulliyat_cli.main(["audit"]), 0)
         self.assertEqual(kulliyat_cli.main(["glossary", "Dijital Vakıf"]), 0)
         self.assertEqual(kulliyat_cli.main(["quote", "--no", "100"]), 0)
         self.assertEqual(kulliyat_cli.main(["search", "Turgut Cansever", "--limit", "5"]), 0)
+        self.assertEqual(kulliyat_cli.main(["thinkers", "Cansever"]), 0)
+        self.assertEqual(kulliyat_cli.main(["roadmap", "--rota", "B"]), 0)
         self.assertEqual(kulliyat_cli.main(["export-data", "--check"]), 0)
 
 

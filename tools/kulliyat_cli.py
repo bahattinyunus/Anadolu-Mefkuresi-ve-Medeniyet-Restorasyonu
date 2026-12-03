@@ -164,6 +164,247 @@ SURA_HALKALARI: tuple[dict[str, Any], ...] = (
     },
 )
 
+MUTEFEKKIRLER: tuple[dict[str, str], ...] = (
+    {
+        "id": "ibn-haldun",
+        "ad": "İbn Haldun",
+        "disiplin": "Tarih & Medeniyet Bilimi",
+        "donem": "1332–1406",
+        "kavram": "Asabiyet, Umran",
+        "katki": "Medeniyet döngüleri, toplumsal dayanışma ve devlet sosyolojisinin kurucu teorisyeni.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+    },
+    {
+        "id": "ahmet-cevdet-pasa",
+        "ad": "Ahmet Cevdet Paşa",
+        "disiplin": "Hukuk & Tarih",
+        "donem": "1822–1895",
+        "kavram": "Mecelle, Yerli İhya",
+        "katki": "Kendi fıkıh ve hukuk birikimini taklitçiliğe düşmeden çağdaş kanun sistematiğine kavuşturdu.",
+        "calisma": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md",
+    },
+    {
+        "id": "yusuf-akcura",
+        "ad": "Yusuf Akçura",
+        "disiplin": "Siyaset Düşüncesi",
+        "donem": "1876–1935",
+        "kavram": "Üç Tarz-ı Siyaset",
+        "katki": "Osmanlıcılık, İslamcılık ve Türkçülük siyaset tarzlarını gerçekçi jeopolitik analizle tartıştı.",
+        "calisma": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
+    },
+    {
+        "id": "cemil-meric",
+        "ad": "Cemil Meriç",
+        "disiplin": "Fikir Tarihi & Sosyoloji",
+        "donem": "1916–1987",
+        "kavram": "Müstağrip Aydın, Kamus, İzm'ler",
+        "katki": "İdeolojik yabancılaşmayı, kavramsal sömürgeleşmeyi ve dil namusunu en keskin biçimde teşhis etti.",
+        "calisma": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md",
+    },
+    {
+        "id": "ahmet-hamdi-tanpinar",
+        "ad": "Ahmet Hamdi Tanpınar",
+        "disiplin": "Edebiyat & Estetik",
+        "donem": "1901–1962",
+        "kavram": "Devam ederek değişmek, Beş Şehir",
+        "katki": "Zaman krizi karşısında hafızayı silmeden yenilenmenin tarihî ve estetik dengesini kurdu.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+    },
+    {
+        "id": "ziya-gokalp",
+        "ad": "Ziya Gökalp",
+        "disiplin": "Sosyoloji",
+        "donem": "1876–1924",
+        "kavram": "Hars ve Medeniyet",
+        "katki": "Millî kültürü koruyup evrensel tekniği almanın ilk sistematik sosyolojik çerçevesini önerdi.",
+        "calisma": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md",
+    },
+    {
+        "id": "mumtaz-turhan",
+        "ad": "Mümtaz Turhan",
+        "disiplin": "Sosyal Psikoloji",
+        "donem": "1908–1969",
+        "kavram": "Serbest vs. Mecburi Kültür Değişmesi",
+        "katki": "Tepeden dayatılan zoraki modernleşmenin sınırlarını ve birinci sınıf bilim kadrosu şartını ispatladı.",
+        "calisma": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md",
+    },
+    {
+        "id": "serif-mardin",
+        "ad": "Şerif Mardin",
+        "disiplin": "Siyaset Sosyolojisi",
+        "donem": "1927–2017",
+        "kavram": "Merkez–Çevre Kopukluğu",
+        "katki": "Bürokratik merkez ile Anadolu halkı arasındaki kültürel ve kurumsal güven kırığını çözümledi.",
+        "calisma": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md",
+    },
+    {
+        "id": "mehmet-akif-ersoy",
+        "ad": "Mehmet Akif Ersoy",
+        "disiplin": "Şiir & Ahlak",
+        "donem": "1873–1936",
+        "kavram": "Asım'ın Nesli, Çalışma Ahlakı",
+        "katki": "Atalet, yeis ve yanlış tevekküle karşı bilim, sanat ve Kur'anî aksiyon şuurunu aşıladı.",
+        "calisma": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md",
+    },
+    {
+        "id": "said-nursi",
+        "ad": "Bediüzzaman Said Nursi",
+        "disiplin": "Kelam & Medeniyet İhyası",
+        "donem": "1878–1960",
+        "kavram": "Medresetüzzehra, Meşveret, Şahs-ı Manevî",
+        "katki": "Materyalizme karşı tahkiki iman, din–fen bütünlüğü ve federatif Şûra/İttihad-ı İslâm ufkunu çizdi.",
+        "calisma": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md",
+    },
+    {
+        "id": "erol-gungor",
+        "ad": "Erol Güngör",
+        "disiplin": "Sosyal Psikoloji",
+        "donem": "1938–1983",
+        "kavram": "Anomi, Yerli Münevver",
+        "katki": "İslam'ı Türk kültürünün ayrılmaz kurucu özü olarak bilimsel sosyal psikoloji zeminine oturttu.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
+    },
+    {
+        "id": "nurettin-topcu",
+        "ad": "Nurettin Topçu",
+        "disiplin": "Ahlak Felsefesi",
+        "donem": "1909–1975",
+        "kavram": "İsyan Ahlakı, Maarif Davası",
+        "katki": "Makine ve sermaye tahakkümüne karşı vicdan kıyamı, Anadolu irfanı ve ruh mimarı muallim idealini kurdu.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
+    },
+    {
+        "id": "seyyid-ahmet-arvasi",
+        "ad": "Seyyid Ahmet Arvasi",
+        "disiplin": "Sosyoloji & Felsefe",
+        "donem": "1932–1988",
+        "kavram": "Beden-Ruh Bütünlüğü, Nizam-ı Alem",
+        "katki": "Biyolojik ırkçılığı (unsuriyet) kesin biçimde reddederek Türk-İslam Ülküsü sentezini sistemleştirdi.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
+    },
+    {
+        "id": "kemal-tahir",
+        "ad": "Kemal Tahir",
+        "disiplin": "Tarihsel Sosyoloji & Roman",
+        "donem": "1910–1973",
+        "kavram": "Kerim Devlet, ATÜT, Adalet Dairesi",
+        "katki": "Batı feodalizmi şablonlarını kırarak Anadolu'nun kendine özgü devlet-millet bütünlüğünü ortaya koydu.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+    },
+    {
+        "id": "sabri-ulgener",
+        "ad": "Sabri F. Ülgener",
+        "disiplin": "İktisat Tarihi & Zihniyet",
+        "donem": "1911–1983",
+        "kavram": "İktisat Zihniyeti, Ahîlik Ahlakı",
+        "katki": "İktisadi çözülme ve yükselişi fütüvvet, Ahîlik ve çalışma zihniyeti ekseninde çözümledi.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+    },
+    {
+        "id": "necip-fazil-kisakurek",
+        "ad": "Necip Fazıl Kısakürek",
+        "disiplin": "Edebiyat & Fikir Aksiyonu",
+        "donem": "1904–1983",
+        "kavram": "Büyük Doğu, İdeolocya Örgüsü",
+        "katki": "Zihinsel ezikliği ve korkuyu yırtan özgüvenli aksiyon ve gençlik hamlesini ateşledi.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+    },
+    {
+        "id": "sezai-karakoc",
+        "ad": "Sezai Karakoç",
+        "disiplin": "Medeniyet Metafiziği & Şiir",
+        "donem": "1933–2021",
+        "kavram": "Diriliş, Diriliş Neslinin Amentüsü",
+        "katki": "Uzun nefesli sabır, estetik derinlik ve evrensel İslam medeniyeti diriliş tasavvurunu işledi.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+    },
+    {
+        "id": "yahya-kemal-beyatli",
+        "ad": "Yahya Kemal Beyatlı",
+        "disiplin": "Şiir & Tarih Şuuru",
+        "donem": "1884–1958",
+        "kavram": "Kökü mâzide olan âti, İmtidad",
+        "katki": "Anadolu–Rumeli tarihî sürekliliğini, şehir ruhunu ve akıncı ufkunu estetik hafızaya işledi.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+    },
+    {
+        "id": "turgut-cansever",
+        "ad": "Turgut Cansever",
+        "disiplin": "Mimarlık & Şehircilik",
+        "donem": "1921–2009",
+        "kavram": "Kubbeyi Yere Koymamak, Kerim Akıllı Şehir",
+        "katki": "İnsan ölçekli mahalle, yatay mimari, tevhid estetiği ve gözetimsiz şehir ufkunu inşa etti.",
+        "calisma": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md",
+    },
+    {
+        "id": "saban-teoman-durali",
+        "ad": "Şaban Teoman Duralı",
+        "disiplin": "Bilim & Medeniyet Felsefesi",
+        "donem": "1947–2021",
+        "kavram": "Çağdaş Küresel Medeniyet, Hikmet",
+        "katki": "Küresel sermaye ve teknobilim tahakkümüne karşı hikmet merkezli yeni bilim felsefesini savundu.",
+        "calisma": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md",
+    },
+)
+
+OKUMA_ROTALARI: tuple[dict[str, Any], ...] = (
+    {
+        "kod": "A",
+        "baslik": "Fikir ve Tarih Okuyucusu",
+        "hedef_kitle": "Tanzimat'tan 21. yüzyıla uzanan fikir tarihini bütüncül okumak isteyenler",
+        "ozet": "İki yüz yıllık fay kırığının teşhisinden Anadolu sentezine ve kronolojik büyük resme kesintisiz rota.",
+        "adimlar": [
+            "01-Fay-Hatti-ve-Kriz/README.md",
+            "02-Anadolu-Sentezi-ve-Restorasyon/README.md",
+            "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        ],
+    },
+    {
+        "kod": "B",
+        "baslik": "Mühendis & Yapay Zekâ Araştırmacısı",
+        "hedef_kitle": "Yazılım mimarları, AI araştırmacıları ve siber güvenlik/egemenlik uzmanları",
+        "ozet": "Meta-Mühendislik ahlakından 0–20 etik denetim kapısına, Sovereign Stack ve Türkçe LLM rehberine teknik hat.",
+        "adimlar": [
+            "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md",
+            "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md",
+            "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md",
+            "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
+        ],
+    },
+    {
+        "kod": "C",
+        "baslik": "Fikir Halkası ve Seminer Yöneticisi",
+        "hedef_kitle": "Üniversite toplulukları, vakıf okuma grupları ve kolaylaştırıcılar",
+        "ozet": "12 haftalık seminer föyleri, 52 kanonik eser listesi ve 100 alıntılık müzakere arşivi.",
+        "adimlar": [
+            "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+            "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+            "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        ],
+    },
+    {
+        "kod": "D",
+        "baslik": "Şehircilik, Estetik ve Hafıza Okuyucusu",
+        "hedef_kitle": "Mimarlar, şehir plancıları, sanat ve kültür tarihçileri",
+        "ozet": "Yahya Kemal–Tanpınar hafıza estetiğinden Turgut Cansever'in Kerim Akıllı Şehir vizyonuna uzanan hat.",
+        "adimlar": [
+            "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+            "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md",
+        ],
+    },
+    {
+        "kod": "E",
+        "baslik": "İktisat, Ahîlik ve Dijital Vakıf Okuyucusu",
+        "hedef_kitle": "İktisatçılar, açık kaynak vakıf kurucuları ve adil finans araştırmacıları",
+        "ozet": "Ahîlik ve Vakıf iktisat ahlakından Dijital Vakıf, adil finans ve Şûra yönetişim protokolüne uzanan hat.",
+        "adimlar": [
+            "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+            "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md",
+            "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md",
+        ],
+    },
+)
+
 
 def tr_lower(text: str) -> str:
     """Türkçe I/İ duyarlı küçük harf dönüşümü."""
@@ -401,11 +642,13 @@ def collect_stats() -> dict[str, Any]:
 def build_portal_dataset() -> dict[str, Any]:
     """docs/index.html ve dış araçlar için deterministik külliyat veri seti oluşturur."""
     return {
-        "schema_version": 1,
+        "schema_version": 2,
         "stats": collect_stats(),
         "studies": collect_studies(),
         "quotes": parse_anthology(),
         "glossary": parse_glossary(),
+        "thinkers": list(MUTEFEKKIRLER),
+        "roadmaps": list(OKUMA_ROTALARI),
     }
 
 
@@ -1066,6 +1309,89 @@ def cmd_havzalar(args: argparse.Namespace) -> int:
     return 0
 
 
+def collect_thinkers(query: str = "") -> dict[str, Any]:
+    """20 Büyük Mütefekkir panoramasını isteğe bağlı Türkçe duyarlı filtreyle döndürür."""
+    q = tr_lower(query.strip())
+    if not q:
+        items = list(MUTEFEKKIRLER)
+    else:
+        items = [
+            m
+            for m in MUTEFEKKIRLER
+            if q in tr_lower(f"{m['ad']} {m['disiplin']} {m['kavram']} {m['katki']}")
+        ]
+    return {
+        "filtre": query.strip() or "tumu",
+        "toplam": len(MUTEFEKKIRLER),
+        "eslesen": len(items),
+        "mutefekkirler": items,
+    }
+
+
+def cmd_thinkers(args: argparse.Namespace) -> int:
+    """20 Büyük Mütefekkir panoramasını listeler veya filtreler."""
+    data = collect_thinkers(args.query)
+    if args.json:
+        print(json.dumps(data, ensure_ascii=False, indent=2))
+        return 0
+
+    print("=== ANADOLU MEFKURESİ — 20 BÜYÜK MÜTEFEKKİR PANORAMASI ===")
+    print(f"Filtre: {data['filtre']} | Gösterilen: {data['eslesen']} / {data['toplam']}")
+    if not data["mutefekkirler"]:
+        print("Eşleşen mütefekkir bulunamadı.")
+        return 0
+
+    for idx, m in enumerate(data["mutefekkirler"], start=1):
+        print(f"  {idx:>2}. {m['ad']} ({m['donem']}) — {m['disiplin']}")
+        print(f"      Kilit Kavram : {m['kavram']}")
+        print(f"      Ana Katkı    : {m['katki']}")
+        print(f"      Çalışma      : {m['calisma']}")
+    return 0
+
+
+def collect_roadmap(rota: str = "tumu") -> dict[str, Any]:
+    """5 uzmanlık okuma rotasını (A-E) veya seçili tek rotayı döndürür."""
+    key = rota.strip().upper()
+    if key == "TUMU":
+        selected = list(OKUMA_ROTALARI)
+        norm = "tumu"
+    else:
+        selected = [r for r in OKUMA_ROTALARI if r["kod"] == key]
+        if not selected:
+            raise ValueError(
+                f"Geçersiz rota kodu: '{rota}'. Geçerli değerler: A, B, C, D, E, tumu."
+            )
+        norm = key
+    return {
+        "filtre": norm,
+        "rota_sayisi": len(selected),
+        "rotalar": selected,
+    }
+
+
+def cmd_roadmap(args: argparse.Namespace) -> int:
+    """Okuyucu profillerine göre 5 uzmanlık okuma rotasını (A-E) gösterir."""
+    try:
+        data = collect_roadmap(args.rota)
+    except ValueError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 2
+
+    if args.json:
+        print(json.dumps(data, ensure_ascii=False, indent=2))
+        return 0
+
+    print("=== ANADOLU MEFKURESİ — 5 UZMANLIK OKUMA ROTASI ===")
+    print(f"Filtre: {data['filtre']} | Gösterilen Rota: {data['rota_sayisi']}")
+    for r in data["rotalar"]:
+        print(f"\n  [Rota {r['kod']}] {r['baslik']}")
+        print(f"    Hedef Kitle : {r['hedef_kitle']}")
+        print(f"    Özet        : {r['ozet']}")
+        for step_no, path in enumerate(r["adimlar"], start=1):
+            print(f"    {step_no}. {path}")
+    return 0
+
+
 def cmd_export_data(args: argparse.Namespace) -> int:
     """docs/kulliyat-data.json ve docs/kulliyat-data.js dosyalarını üretir veya doğrular."""
     dataset = build_portal_dataset()
@@ -1239,6 +1565,26 @@ def build_parser() -> argparse.ArgumentParser:
     )
     p_havzalar.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
     p_havzalar.set_defaults(func=cmd_havzalar)
+
+    p_thinkers = sub.add_parser(
+        "thinkers",
+        help="20 Büyük Mütefekkir panoramasını listeler veya isim/kavram/disipline göre filtreler.",
+    )
+    p_thinkers.add_argument("query", nargs="?", default="", help="Mütefekkir adı, kavramı veya disiplini.")
+    p_thinkers.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
+    p_thinkers.set_defaults(func=cmd_thinkers)
+
+    p_roadmap = sub.add_parser(
+        "roadmap",
+        help="Okuyucu profillerine göre 5 uzmanlık okuma rotasını (A-E) gösterir.",
+    )
+    p_roadmap.add_argument(
+        "--rota",
+        default="tumu",
+        help="Rota kodu: A, B, C, D, E veya tumu (varsayılan: tumu).",
+    )
+    p_roadmap.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
+    p_roadmap.set_defaults(func=cmd_roadmap)
 
     return parser
 
