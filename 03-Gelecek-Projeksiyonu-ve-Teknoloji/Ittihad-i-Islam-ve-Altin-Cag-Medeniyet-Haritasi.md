@@ -13,7 +13,7 @@
 
 Bu çalışma, depomuzun önceki modüllerinde teşhis ettiğimiz **Tanzimat'tan bu yana süregelen medeniyet fay hattını**, Bediüzzaman Said Nursi'nin **İttihad-ı İslâm** (İslam Birliği), **Meşveret / Şûra** ve **Müsbet Milliyetçilik** vizyonuyla birleştirerek 21. yüzyılın teknolojik ve jeopolitik dönüşümüne (2030–2080 "Kâinat Okulu" Altın Çağı) tercüme eder.
 
-Haritada görselleştirilen **mavi zırh** (Anadolu, Kafkasya ve Orta Asya Türk dünyası) ile **yeşil ruh** (din kardeşliği etrafında kenetlenen İslam coğrafyası), eski usul kılıç ve istibdada dayalı bir imparatorluk özlemi değil; bilim, teknoloji, ortak akıl (*Şahs-ı Manevî*), adil finans ve kurumsal tahkim üzerine kurulu **modern, federatif bir medeniyet mimarisi**dir.
+Haritada görselleştirilen **mavi zırh** (Anadolu'yu kilit taşı yaparak Kafkasya, Kırım, İdil-Ural, Türkistan ve Doğu Türkistan'a uzanan Türk dünyası) ile **yeşil ruh** (Balkanlar/Rumeli'den Mağrip–Kuzey Afrika'ya, Sahel ve Doğu Afrika'dan Hicaz–Şam–Mezopotamya–İran–Horasan hattına, Güney Asya'daki Pakistan–Bengal havzasından Güneydoğu Asya'daki Nusantarya'ya kadar din kardeşliği etrafında kenetlenen İslam coğrafyası), eski usul kılıç ve istibdada dayalı bir imparatorluk özlemi değil; bilim, teknoloji, ortak akıl (*Şahs-ı Manevî*), adil finans ve kurumsal tahkim üzerine kurulu **modern, federatif bir medeniyet mimarisi**dir.
 
 ---
 
@@ -41,17 +41,31 @@ Said Nursi, *Hutbe-i Şamiye* ve *Münazarat* eserlerinde Asya'nın ve İslam d�
 Depomuzun kapak haritasındaki **mavi** ve **yeşil** katmanlar, Türk-İslam medeniyetinin bin yıllık tarihî dinamiğini modern jeopolitik ve fikrî zeminde bir araya getirir:
 
 ### Gövde / Zırh: Müsbet Milliyetçilik (Mavi ve Hilalli Hat)
-Haritada Anadolu'dan Kafkasya'ya ve Orta Asya'ya uzanan mavi kuşak, bu medeniyet yapısının **öncü kuvveti, zırhı ve kalesidir**. *Mektubat*'ta geçen **müsbet milliyet** anlayışı, ırkçılıktan (*menfî milliyet*) kesin biçimde ayrılır:
+Haritada **Anadolu / İslambol** kilit taşından **Kafkasya (Azerbaycan)**, **Kırım**, **İdil-Ural (Tataristan/Başkurdistan)**, **Türkistan (Kazakistan, Özbekistan, Türkmenistan, Kırgızistan)** ve **Doğu Türkistan**'a uzanan mavi kuşak, bu medeniyet yapısının **öncü kuvveti, zırhı ve kalesidir**. *Mektubat*'ta geçen **müsbet milliyet** anlayışı, ırkçılıktan (*menfî milliyet* / *unsuriyet*) kesin biçimde ayrılır:
 
 > **Eserden Öz (*Mektubat* — Bediüzzaman Said Nursi):** Milliyet fikri ikiye ayrılır: Başkasını yutmakla beslenen ve ırkçılığa dayanan *menfî milliyet* İslam'ca reddedilmiştir ve yıkıcıdır. Buna karşılık iç dayanışmayı, yardımlaşmayı ve kardeşliği güçlendiren, dinin ve adaletin hizmetinde olan **müsbet milliyet** ise İslamî uhuvvetin koruyucu kalesidir.
 
 * Türk milleti bu öncülüğü kendi kavmî üstünlüğü için değil, *Maide Suresi 54. ayet* sırrıyla ve bin yıllık **Hâdimü'l-Haremeyn** (İslam'ın ve mukaddesatın hizmetkârı ve bayraktarı) şuuruyla üstlenir.
-* Anadolu–Kafkasya–Orta Asya ekseni, tarihî devlet aklı (*Kerim Devlet*), teşkilatçılık ve savunma kapasitesiyle tüm birliğin **koruyucu omurgasını** kurar.
+* Anadolu'dan Karadeniz–Kırım ve İdil-Ural'a, Hazar havzasından Türkistan ve Doğu Türkistan'a uzanan bu geniş Avrasya kuşağı; tarihî devlet aklı (*Kerim Devlet*), teşkilatçılık, bilim-sanayi derinliği ve savunma kapasitesiyle tüm birliğin **koruyucu omurgasını** kurar.
 
 ### Ruh: Din Kardeşliği ve İttihad-ı İslâm (Yeşil Motifli Coğrafya)
-Ziya Gökalp sosyolojisinin daraldığı noktada, Said Nursi'nin çizgisi ufku genişletir: Sınırlar yalnızca Türk dünyasıyla (salt kavmî Turan'la) sınırlı kalamaz.
-* Haritadaki yeşil motifli hat, mavi çekirdeğin etrafında **Arapların, Kürtlerin, Farsların ve tüm Müslüman milletlerin** eşit hukuk, ortak inanç ve *uhuvvet* (din kardeşliği) bağıyla bu federatif birliğe entegre oluşunu simgeler.
-* Böylece *Kızılelma* (stratejik, teknolojik ve kurumsal zırh) ile *İslambol* (ümmetin kalbi ve manevî merkezi) birbirini dışlamayan tek bir medeniyet bünyesinde buluşur.
+Ziya Gökalp sosyolojisinin daraldığı noktada, Said Nursi'nin çizgisi ufku kıtalararası ölçeğe genişletir: Sınırlar yalnızca Türk dünyasıyla (salt kavmî Turan'la) sınırlı kalamaz.
+* Haritadaki yeşil motifli hat, mavi çekirdeğin etrafında **Balkanlar/Rumeli (Bosna, Arnavutluk, Kosova)**, **Mağrip–Kuzey Afrika**, **Sahel ve Doğu Afrika**, **Hicaz–Şam–Mezopotamya–İran–Horasan**, **Güney Asya (Pakistan, Bangladeş/Bengal)** ve **Güneydoğu Asya / Nusantarya (Malezya, Endonezya)** havzalarındaki tüm Müslüman milletlerin —Arapların, Kürtlerin, Farsların, Boşnakların, Arnavutların, Afrikalı, Güney Asyalı ve Malay-Endonezyalı kardeşlerin— eşit hukuk, ortak inanç ve *uhuvvet* (din kardeşliği) bağıyla bu federatif birliğe entegre oluşunu simgeler.
+* **Anadolu / İslambol**, Mavi Zırh ile Yeşil Ruh'un kesiştiği **kilit taşı ve merkez köprü**dür; böylece *Kızılelma* (stratejik, teknolojik ve kurumsal zırh) ile *İslambol* (ümmetin kalbi ve manevî merkezi) birbirini dışlamayan tek bir medeniyet bünyesinde buluşur.
+
+### Haritanın Coğrafî Omurgası (Mavi Zırh & Yeşil Ruh Bölgeleri ve Stratejik Rolleri)
+
+| Katman | Bölge / Havza | Kapsanan Ana Coğrafyalar | Stratejik ve Medeniyet Rolü |
+| :--- | :--- | :--- | :--- |
+| **Kilit Taşı** | **Anadolu / İslambol** | İstanbul, Anadolu yarımadası, Boğazlar | Mavi Zırh ile Yeşil Ruh'un kesiştiği merkez köprü; *Meşveret* diplomasisi, savunma-teknoloji ve lojistik kavşağı |
+| **Mavi Zırh** | **Kafkasya & Karadeniz–Kırım** | Azerbaycan, Kırım | Anadolu'yu Hazar'a ve kuzey deniz ticaretine bağlayan enerji, fiber ve deniz güvenliği kapısı |
+| **Mavi Zırh** | **İdil-Ural Havzası** | Tataristan, Başkurdistan | Avrasya'nın kuzey ilim, cedidî maarif ve sanayi hafızası; kültür ve bilim köprüsü |
+| **Mavi Zırh** | **Türkistan & Doğu Türkistan** | Kazakistan, Özbekistan, Türkmenistan, Kırgızistan, Doğu Türkistan | Kadim Semerkant–Buhara–Kaşgar ilim mirası; Orta Koridor, enerji, kritik madenler ve uzay-teknoloji derinliği |
+| **Yeşil Ruh** | **Balkanlar / Rumeli** | Bosna-Hersek, Arnavutluk, Kosova | Avrupa ile barış, çok kültürlü birlikte yaşama ve *hakiki İsevilerle* ahlak diyaloğunun tarihî köprüsü |
+| **Yeşil Ruh** | **Mağrip, Sahel & Doğu Afrika** | Kuzey Afrika, Sahel kuşağı, Doğu Afrika | Akdeniz–Atlantik–Kızıldeniz ve Hint Okyanusu geçişi; genç demografi, tarım, yenilenebilir enerji ve *Dijital Vakıf* kalkınma alanı |
+| **Yeşil Ruh** | **Hicaz–Şam–Mezopotamya–İran–Horasan** | Hicaz, Levant, Irak, İran, Horasan | Vahiy ve *Hâdimü'l-Haremeyn* manevî merkezi; kadim fıkıh-hikmet havzası, enerji ve kara-deniz geçitleri |
+| **Yeşil Ruh** | **Güney Asya (Pakistan–Bengal)** | Pakistan, Bangladeş (Bengal) | Yüksek nüfus, yazılım/mühendislik insan kaynağı, stratejik caydırıcılık ve Hint Okyanusu ticaret bağlantısı |
+| **Yeşil Ruh** | **Güneydoğu Asya / Nusantarya** | Malezya, Endonezya | Malakka Boğazı deniz ticareti, helal ve katılımcı finans öncülüğü, yarı iletken/elektronik üretim ve Pasifik açılımı |
 
 ---
 
@@ -62,7 +76,7 @@ Tarihte pek çok birlik çağrısı, somut kurumsal mekanizmalar kurulmadığı 
 ### A. Ortak İlimler ve Teknoloji Akademisi (*Kâinat Okulu* Üst Şûrası)
 * **Akademik Hareketlilik ve Akreditasyon:** Üye ülkelerin üniversiteleri arasında diploma denkliği, ortak doktora programları ve *Kâinat Okulu* çift kanatlı müfredat uyumu sağlanır.
 * **Dijital Vakıf Destekli Araştırma Merkezleri:** Temel fizik, yapay zekâ hizalaması, tarım biyoteknolojisi, yarı iletken ve uzay teknolojilerinde tek bir ülkenin bütçesini aşan ortak enstitüler kurulur ([Medeniyet İktisadı ve Dijital Vakıf](Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md)).
-* **Ortak Yayın ve Külliyat Standartları:** Türkçe, Arapça, Farsça ve İngilizce arasında çok dilli hakemli bilim dergileri, ortak açık veri havuzları ve tarihî külliyat dijitalleştirme ağları oluşturulur.
+* **Ortak Yayın ve Külliyat Standartları:** Türkçe (ve kardeş lehçeler), Arapça, Farsça, Urduca, Malayca/Endonezce, Boşnakça/Arnavutça ve İngilizce arasında çok dilli hakemli bilim dergileri, ortak açık veri havuzları ve Semerkant'tan Saraybosna'ya, Kazan'dan Kahire ve Açe'ye uzanan tarihî külliyat dijitalleştirme ağları oluşturulur.
 
 ### B. Dijital Standartlar ve Egemen Bulut Konsorsiyumu
 * **Federe Egemen Bulut ve Siber Kalkan:** Üye ülkelerin kritik kamu, sağlık, finans ve savunma verilerini küresel tekellerin yetki alanından çıkaran federe veri merkezleri ile 7/24 ortak siber tehdit istihbaratı (Ortak CERT) kurulur.
@@ -70,7 +84,7 @@ Tarihte pek çok birlik çağrısı, somut kurumsal mekanizmalar kurulmadığı 
 * **Mahremiyet ve *Emanet* Çerçevesi:** Vatandaş verisinin gözetim kapitalizmine veya keyfî devlet takibine açılmasını yasaklayan bağlayıcı veri egemenliği ilkeleri kabul edilir.
 
 ### C. Enerji, Lojistik ve Adil Ticaret Koridorları
-* **Orta Koridor ve Kesintisiz Lojistik:** Anadolu–Hazar–Orta Asya–Basra Körfezi hattını birbirine bağlayan demiryolu, akıllı liman ve gümrük entegrasyonu ile kara-deniz ticaret süreleri düşürülür.
+* **Orta Koridor ve Kesintisiz Lojistik:** Anadolu/İslambol kilit taşından hareketle Karadeniz–Kırım–İdil-Ural ve Hazar–Türkistan–Doğu Türkistan kara hatlarını Balkanlar/Rumeli'ye, Basra Körfezi'ne, Mağrip–Sahel–Doğu Afrika kıyılarına ve Güney Asya (Pakistan–Bengal) üzerinden Güneydoğu Asya / Nusantarya (Malakka) deniz ticaret yollarına bağlayan demiryolu, akıllı liman ve gümrük entegrasyonu ile kıtalararası ticaret süreleri düşürülür.
 * **Enerji ve Kritik Hammadde Havuzu:** Yenilenebilir enerji şebekeleri, küçük modüler nükleer Ar-Ge iş birlikleri, hidrokarbon iletim hatları ve nadir toprak elementlerinin ham ihraç edilmek yerine birlik içinde işlenmesi sağlanır.
 * **Yerel Para ve Katılımcı Takas Mekanizması:** Üye ülkeler arası ticarette tek bir dış rezerv paranın yaptırım şantajına karşı, yerel para ve reel emtia/hizmet sepetine dayalı çok taraflı takas odası ve *müşareke* yatırım bankacılığı işletilir.
 
@@ -122,13 +136,13 @@ Modül 1'de gördüğümüz *mektep–medrese* ve *aydın–halk* fay kırığı
 | Dönem | Stratejik Aşama | Somut Hedefler ve Kurumsal Adımlar |
 | :--- | :--- | :--- |
 | **2030–2040** | **Fikrî & Bilimsel Çekirdek** | [Kâinat Okulu](Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) ağları, Ortak İlimler Akademisi çekirdeği, Türkçe ve İslam külliyatı veri egemenliği, *Dijital Vakıf* fonları |
-| **2040–2060** | **Teknolojik & İktisadî Entegrasyon** | Anadolu–Kafkasya–Orta Asya ortak siber kalkanı ve egemen bulut konsorsiyumu, çip/uzay/enerji koridorları, Tahkim Divanı ve yerel para takas odası |
+| **2040–2060** | **Teknolojik & İktisadî Entegrasyon** | Anadolu/İslambol merkezli Mavi Zırh (Kafkasya–Kırım–İdil-Ural–Türkistan–Doğu Türkistan) ve Yeşil Ruh (Balkanlar–Mağrip/Sahel–Orta Doğu–Bengal–Nusantarya) ortak siber kalkanı, egemen bulut konsorsiyumu, çip/uzay/enerji koridorları, Tahkim Divanı ve yerel para takas odası |
 | **2060–2080** | **Kâinat Okulu ve Küresel Barış** | İslam Cumhuriyetleri Federatif Birliği'nin olgunlaşması, *hakiki İsevilerle* küresel etik antlaşmaları, adalet ve hikmet merkezli insanlık uygarlığı |
 
 ```mermaid
 flowchart TD
-    A["Müsbet Milliyetçilik (Anadolu - Kafkasya - Orta Asya Mavi Zırhı)"] --> D["Federatif İttihad-ı İslâm (Şûra ve Şahs-ı Manevî)"]
-    B["Din Kardeşliği ve Uhuvvet (Yeşil Ruh Coğrafyası)"] --> D
+    A["Müsbet Milliyetçilik (Anadolu - Kırım - İdil-Ural - Türkistan - Doğu Türkistan Mavi Zırhı)"] --> D["Federatif İttihad-ı İslâm (Şûra ve Şahs-ı Manevî)"]
+    B["Din Kardeşliği ve Uhuvvet (Balkanlar - Mağrip/Sahel - Orta Doğu - Bengal - Nusantarya Yeşil Ruhu)"] --> D
     C["Meta-Mühendislik ve Kâinat Okulu (Adalet ve Hikmet Merkezli AI)"] --> D
     D --> E["Hakiki İsevilerle Küresel Ahlak İttifakı"]
     D --> F["Materyalizm ve Teknolojik Deccalizme Karşı Koruma"]
@@ -157,10 +171,10 @@ Büyük medeniyet projeleri iyimser temennilerle değil, en sert risk senaryolar
 
 ---
 
-## 7. Fay Hattının Kapanışı: Anadolu–Kafkasya–Orta Asya Sentezi
+## 7. Fay Hattının Kapanışı: Kızılelma'dan İslambol'a Kıtalararası Sentez
 
 Bu mimari;
-1. **Anadolu, Kafkasya ve Orta Asya** arasındaki fizikî ve zihnî fay hattını hem Türk dünyası dayanışmasıyla hem de ümmet bilinciyle onarır;
+1. **Anadolu / İslambol** kilit taşı üzerinden **Mavi Zırh** (Kafkasya, Kırım, İdil-Ural, Türkistan ve Doğu Türkistan) ile **Yeşil Ruh** (Balkanlar/Rumeli, Mağrip–Kuzey Afrika, Sahel ve Doğu Afrika, Hicaz–Şam–Mezopotamya–İran–Horasan, Pakistan–Bengal ve Nusantarya) arasındaki fizikî ve zihnî fay hattını hem *müsbet milliyetçilik* dayanışmasıyla hem de ümmet bilinciyle onarır;
 2. **Meta-Mühendislik** ahlakıyla yapay zekâyı, uzay teknolojilerini ve siber vatanı insanın fıtratına hizmetkâr kılar;
 3. **Meşveret / Şûra** disipliniyle ne tek adam istibdadına ne de dış güçlerin zihnî vesayetine geçit verir.
 

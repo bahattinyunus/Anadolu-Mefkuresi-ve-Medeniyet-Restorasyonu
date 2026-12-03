@@ -18,8 +18,14 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Külliyat denetimini çalıştır (BOM, link, Mermaid, SVG)
+      - name: Külliyat denetimini çalıştır (BOM, link, Mermaid, SVG, antoloji, portal)
         run: python tools/kulliyat_cli.py audit
+
+      - name: Portal veri setinin güncelliğini doğrula
+        run: python tools/kulliyat_cli.py export-data --check
 
       - name: Külliyat istatistiklerini raporla
         run: python tools/kulliyat_cli.py stats
+
+      - name: Birim testlerini çalıştır
+        run: python -m unittest discover -s tests -v

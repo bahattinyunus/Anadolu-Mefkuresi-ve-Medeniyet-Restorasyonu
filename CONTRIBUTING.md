@@ -20,11 +20,14 @@
 
 ## 3. Gönderim (Pull Request) Öncesi Kontrol
 
-Değişikliklerinizi göndermeden önce yerel ortamınızda Python CLI aracımızı çalıştırarak bütün kontrollerin geçtiğinden emin olun:
+Değişikliklerinizi göndermeden önce yerel ortamınızda Python CLI aracımızı ve test paketini çalıştırarak bütün kontrollerin geçtiğinden emin olun:
 
 ```bash
+python tools/kulliyat_cli.py export-data
 python tools/kulliyat_cli.py audit
+python tools/kulliyat_cli.py export-data --check
 python tools/kulliyat_cli.py stats
+python -m unittest discover -s tests -v
 ```
 
-Çekme isteği (Pull Request) açarken `.github/PULL_REQUEST_TEMPLATE.md` şablonunu doldurun; GitHub Actions CI hattı otomatik olarak `audit` ve `stats` adımlarını doğrulayacaktır.
+Yeni bir yapay zekâ aracı veya açık kaynak yönetişim belgesi eklerken [templates/](templates/) altındaki `MODEL_KARTI.md`, `model-card.schema.json` ve `CHARTER.md` şablonlarından yararlanabilirsiniz. Çekme isteği (Pull Request) açarken `.github/PULL_REQUEST_TEMPLATE.md` şablonunu doldurun; GitHub Actions CI hattı otomatik olarak `audit`, `export-data --check`, `stats` ve birim test adımlarını doğrulayacaktır.

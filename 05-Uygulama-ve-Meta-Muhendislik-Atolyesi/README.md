@@ -29,11 +29,15 @@ Ana manifestomuzun son cümlesi nettir: *"Bu kod, sadece sosyal bilimlerde deği
 ## ⚙️ Depodaki Çalışan Araçlar
 
 * **Python Külliyat CLI Aracı ([kulliyat_cli.py](../tools/kulliyat_cli.py)):**
-  - `python tools/kulliyat_cli.py audit` — Tüm `.md` dosyalarında BOM, kod bloğu dengesi, Mermaid etiketleri ve göreli link denetimi yapar.
+  - `python tools/kulliyat_cli.py audit` — Tüm `.md` dosyaları, BOM, kod bloğu dengesi, Mermaid etiketleri, antoloji sırası, portal bağlantıları ve JSON dosyalarını denetler.
   - `python tools/kulliyat_cli.py stats` — Modül, satır, kelime, kavram ve antoloji istatistiklerini raporlar.
   - `python tools/kulliyat_cli.py search "<terim>"` — Türkçe I/İ duyarlı tam metin araması yapar.
   - `python tools/kulliyat_cli.py quote` — Alıntılar Antolojisi'nden şerhli alıntı getirir (`--no 1-100`).
-* **Etkileşimli Web Portalı ([docs/index.html](../docs/index.html)):** Tarayıcı üzerinden modül keşfi, alıntı arama ve **0–20 Puanlı Meta-Mühendislik Etik Öz-Değerlendirme Hesaplayıcısı** sunar.
+  - `python tools/kulliyat_cli.py glossary "<terim>"` — 100 kavramlık sözlükte filtreleme ve arama yapar.
+  - `python tools/kulliyat_cli.py ethics-check --name "<ad>" --adalet 4 --merhamet 5 --emanet 4 --onur 4` — 0–20 etik denetim CI kapısını çalıştırır ve Model Kartı üretir.
+  - `python tools/kulliyat_cli.py export-data` — Web portalı için `docs/kulliyat-data.json` ve `docs/kulliyat-data.js` verisini üretir (`--check` ile doğrular).
+* **Hazır Şablonlar ([templates/](../templates/)):** `model-card.schema.json`, `MODEL_KARTI.md` ve `CHARTER.md` şablonları.
+* **Etkileşimli Web Portalı ([docs/index.html](../docs/index.html)):** Tarayıcı üzerinden 27 çalışma keşfi, 100 alıntı + 100 kavram sözlüğü arama, 5 okuma rotası ilerleme takibi ve JSON/Markdown dışa aktarımlı **0–20 Meta-Mühendislik Hesaplayıcısı** sunar.
 
 ---
 

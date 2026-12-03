@@ -423,6 +423,439 @@
     font-size: 0.86rem;
     color: var(--muted);
   }
+  .card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
+  }
+  .toolbar-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+  .count-pill {
+    font-size: 0.84rem;
+    color: var(--gold-soft);
+    background: rgba(245, 158, 11, 0.12);
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+  .btn-secondary {
+    display: inline-block;
+    padding: 9px 16px;
+    border-radius: 10px;
+    background: rgba(15, 31, 64, 0.88);
+    color: var(--cyan);
+    font-weight: 700;
+    font-size: 0.86rem;
+    border: 1px solid var(--border-cyan);
+    cursor: pointer;
+  }
+  .btn-secondary:hover {
+    background: rgba(34, 211, 238, 0.16);
+    text-decoration: none;
+  }
+  .glossary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+    gap: 14px;
+  }
+  .glossary-card {
+    background: var(--card);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .glossary-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .glossary-head h4 {
+    color: var(--gold-soft);
+    font-size: 1rem;
+  }
+  .glossary-thinker {
+    font-size: 0.74rem;
+    color: var(--cyan);
+    background: rgba(34, 211, 238, 0.12);
+    border: 1px solid rgba(34, 211, 238, 0.25);
+    padding: 2px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .glossary-card p {
+    font-size: 0.88rem;
+    color: var(--text);
+  }
+  .roadmap-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+  }
+  .progress-wrap {
+    margin: 12px 0 18px;
+  }
+  .progress-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.86rem;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .progress-bar {
+    height: 10px;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.16);
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--gold), var(--cyan), var(--emerald));
+    transition: width 0.2s ease;
+  }
+  .roadmap-list {
+    display: grid;
+    gap: 10px;
+  }
+  .roadmap-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: rgba(5, 11, 26, 0.72);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    flex-wrap: wrap;
+  }
+  .roadmap-item label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--white);
+    flex: 1 1 280px;
+  }
+  .roadmap-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--emerald);
+    cursor: pointer;
+  }
+  .roadmap-item.done label {
+    color: var(--emerald);
+  }
+  .blocker-warn {
+    margin-top: 8px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: rgba(239, 68, 68, 0.16);
+    border: 1px solid rgba(239, 68, 68, 0.45);
+    color: #fca5a5;
+    font-size: 0.84rem;
+    display: none;
+  }
+  .export-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 16px;
+    align-items: center;
+  }
+  .toast-msg {
+    font-size: 0.82rem;
+    color: var(--emerald);
+    font-weight: 600;
+  }
+
+  /* Civilization Map Showcase */
+  .map-showcase {
+    background: var(--bg-soft);
+    border: 1.5px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 22px 64px rgba(0, 0, 0, 0.58);
+  }
+  .map-frame {
+    position: relative;
+    background: #040916;
+    cursor: zoom-in;
+    overflow: hidden;
+  }
+  .map-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.35s ease;
+  }
+  .map-frame:hover img {
+    transform: scale(1.012);
+  }
+  .map-hint-pill {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(4, 9, 22, 0.82);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--border-cyan);
+    color: var(--gold-soft);
+    font-size: 0.78rem;
+    font-weight: 700;
+    pointer-events: none;
+  }
+  .map-bar {
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    background: linear-gradient(90deg, rgba(8, 19, 42, 0.96), rgba(6, 28, 44, 0.96));
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .map-bar p {
+    color: var(--muted);
+    font-size: 0.92rem;
+    max-width: 720px;
+  }
+  .map-bar-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .map-regions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+  }
+  .region-card {
+    background: var(--card);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    border-radius: 14px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+  }
+  .region-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.42);
+  }
+  .region-card.mavi {
+    border-color: rgba(34, 211, 238, 0.4);
+    border-top: 3px solid var(--cyan);
+  }
+  .region-card.kilit {
+    border-color: rgba(245, 158, 11, 0.45);
+    border-top: 3px solid var(--gold);
+  }
+  .region-card.yesil {
+    border-color: rgba(16, 185, 129, 0.42);
+    border-top: 3px solid var(--emerald);
+  }
+  .region-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .region-card.mavi .region-badge { color: var(--cyan); }
+  .region-card.kilit .region-badge { color: var(--gold-soft); }
+  .region-card.yesil .region-badge { color: var(--emerald); }
+  .region-card h3 {
+    font-family: Georgia, serif;
+    font-size: 1.08rem;
+    color: var(--white);
+    margin-bottom: 6px;
+  }
+  .region-card p {
+    font-size: 0.87rem;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .region-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .region-pill {
+    font-size: 0.74rem;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(15, 29, 58, 0.85);
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    color: var(--text);
+    font-weight: 600;
+  }
+  .region-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(148, 163, 184, 0.14);
+    flex-wrap: wrap;
+  }
+  .region-zoom-btn {
+    background: transparent;
+    border: 1px solid var(--border-cyan);
+    color: var(--cyan);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .region-zoom-btn:hover {
+    background: rgba(34, 211, 238, 0.15);
+  }
+  .banner-card.zoomable {
+    cursor: zoom-in;
+  }
+  .banner-card.zoomable:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 2px;
+  }
+
+  /* Interactive Map Lightbox Modal */
+  .map-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(2, 6, 18, 0.94);
+    backdrop-filter: blur(10px);
+    display: none;
+    flex-direction: column;
+  }
+  .map-lightbox.open {
+    display: flex;
+  }
+  .lb-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 12px 20px;
+    background: rgba(8, 19, 42, 0.96);
+    border-bottom: 1px solid rgba(34, 211, 238, 0.24);
+  }
+  .lb-title {
+    font-family: Georgia, serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--gold-soft);
+  }
+  .lb-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .lb-btn {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    background: rgba(15, 31, 64, 0.88);
+    color: var(--text);
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .lb-btn:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+  }
+  .lb-btn.active {
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.28), rgba(34, 211, 238, 0.28));
+    border-color: var(--gold);
+    color: var(--gold-soft);
+  }
+  .lb-btn.close-btn {
+    border-color: rgba(248, 113, 113, 0.45);
+    color: #fca5a5;
+  }
+  .lb-btn.close-btn:hover {
+    background: rgba(239, 68, 68, 0.2);
+    border-color: #f87171;
+    color: #fff;
+  }
+  .lb-zoom-readout {
+    min-width: 54px;
+    text-align: center;
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--cyan);
+    padding: 5px 8px;
+    border-radius: 8px;
+    background: rgba(4, 9, 22, 0.75);
+    border: 1px solid rgba(34, 211, 238, 0.28);
+  }
+  .lb-stage {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    touch-action: none;
+    padding: 16px;
+  }
+  .lb-stage.can-pan { cursor: grab; }
+  .lb-stage.panning { cursor: grabbing; }
+  .lb-img {
+    max-width: 92vw;
+    max-height: 78vh;
+    width: auto;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid rgba(245, 158, 11, 0.32);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.78);
+    transform-origin: center center;
+    will-change: transform;
+    pointer-events: none;
+    transition: transform 0.08s ease-out;
+  }
+  .lb-stage.panning .lb-img {
+    transition: none;
+  }
+  .lb-footer {
+    padding: 9px 20px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--muted);
+    background: rgba(4, 9, 22, 0.92);
+    border-top: 1px solid rgba(148, 163, 184, 0.14);
+  }
 
   footer {
     border-top: 1px solid rgba(148, 163, 184, 0.18);
@@ -438,6 +871,7 @@
   @media (max-width: 860px) {
     .stats-grid { grid-template-columns: repeat(2, 1fr); }
     .calc-grid { grid-template-columns: 1fr; }
+    .map-regions { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -446,12 +880,15 @@
     <div class="topnav-inner">
       <div class="brand">ANADOLU MEFKURESİ • DİJİTAL KÜLLİYAT</div>
       <div class="nav-links">
+        <a href="#harita">Harita</a>
         <a href="#moduller">Modüller</a>
         <a href="#galeri">Banner Galerisi</a>
         <a href="#alintilar">Alıntılar</a>
+        <a href="#sozluk">Sözlük</a>
+        <a href="#rotalar">Rotalar</a>
         <a href="#kronoloji">Kronoloji</a>
-        <a href="#hesaplayici">Meta-Mühendislik Denetimi</a>
-        <a href="https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu" target="_blank" rel="noopener">GitHub Deposu ↗</a>
+        <a href="#hesaplayici">Etik Denetimi</a>
+        <a href="https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </div>
   </nav>
@@ -468,25 +905,109 @@
 
     <!-- Stats -->
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-num">5</div><div class="stat-label">Ana Modül Katmanı</div></div>
-      <div class="stat-card"><div class="stat-num">27</div><div class="stat-label">Monografi &amp; Protokol</div></div>
-      <div class="stat-card"><div class="stat-num">100</div><div class="stat-label">Seçkin Kaynak Alıntı</div></div>
-      <div class="stat-card"><div class="stat-num">100</div><div class="stat-label">Sözlük Kavramı</div></div>
+      <div class="stat-card"><div class="stat-num" id="statModules">5</div><div class="stat-label">Ana Modül Katmanı</div></div>
+      <div class="stat-card"><div class="stat-num" id="statStudies">27</div><div class="stat-label">Monografi &amp; Protokol</div></div>
+      <div class="stat-card"><div class="stat-num" id="statQuotes">100</div><div class="stat-label">Seçkin Kaynak Alıntı</div></div>
+      <div class="stat-card"><div class="stat-num" id="statGlossary">100</div><div class="stat-label">Sözlük Kavramı</div></div>
     </div>
+
+    <!-- Civilization Map Showcase -->
+    <section id="harita">
+      <div class="sec-head">
+        <h2>🌍 Medeniyet Haritası Vitrini — Mavi Zırh &amp; Yeşil Ruh</h2>
+        <span>Anadolu Kilit Taşı merkezinde Kızılelma (Türk Dünyası) ve İslambol (İttihad-ı İslâm) kıtalararası kuşağı</span>
+      </div>
+      <div class="map-showcase">
+        <div class="map-frame" id="mapShowcaseTrigger" role="button" tabindex="0" aria-label="Medeniyet haritasını tam ekranda yakınlaştırarak incele">
+          <img src="../assets/banner.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/banner.jpg';" alt="Mavi Zırh (Kızılelma — Türk Dünyası) ve Yeşil Ruh (İslambol — İttihad-ı İslâm) Kıtalararası Medeniyet Haritası">
+          <span class="map-hint-pill">🔍 Yakınlaştırmak için haritaya tıklayın</span>
+        </div>
+        <div class="map-bar">
+          <p>İdil-Ural ve Doğu Türkistan'dan Rumeli, Mağrip–Sahel–Doğu Afrika, Hicaz–Şam–İran, Pakistan–Bengal ve Nusantarya'ya (Malezya–Endonezya) uzanan iki kanatlı medeniyet mimarisi.</p>
+          <div class="map-bar-actions">
+            <button class="btn-primary" id="openMapLightboxBtn" type="button">🔍 Tam Ekran İncele / Yakınlaştır</button>
+            <a class="btn-secondary" href="https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/blob/main/03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md" target="_blank" rel="noopener">Harita Monografisini Oku ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-regions">
+        <article class="region-card mavi">
+          <div>
+            <span class="region-badge">Kuzey &amp; Avrasya Kanadı</span>
+            <h3>Mavi Zırh • Kızılelma (Türk Dünyası)</h3>
+            <p>Ortak tarih, dil, savunma, uzay ve egemen teknoloji altyapısıyla yükselen Avrasya koruyucu kuşağı.</p>
+            <div class="region-pills">
+              <span class="region-pill">Anadolu</span>
+              <span class="region-pill">Kırım</span>
+              <span class="region-pill">İdil-Ural</span>
+              <span class="region-pill">Kafkasya</span>
+              <span class="region-pill">Türkistan</span>
+              <span class="region-pill">Doğu Türkistan</span>
+            </div>
+          </div>
+          <div class="region-footer">
+            <button class="region-zoom-btn" type="button" data-map-zoom="2.25" data-map-focus="mavi">Haritada Yakınlaştır 🔍</button>
+            <a class="card-link" href="https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/blob/main/03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md" target="_blank" rel="noopener">Monografi ↗</a>
+          </div>
+        </article>
+
+        <article class="region-card kilit">
+          <div>
+            <span class="region-badge">Merkez Eksen &amp; Köprü</span>
+            <h3>Anadolu • İslambol (Kilit Taşı)</h3>
+            <p>Mavi Zırh ile Yeşil Ruh'u birbirine bağlayan merkez eksen; Meşveret/Şûra ve Kâinat Okulu çekirdeği.</p>
+            <div class="region-pills">
+              <span class="region-pill">Anadolu Sentezi</span>
+              <span class="region-pill">İslambol</span>
+              <span class="region-pill">Meşveret / Şûra</span>
+              <span class="region-pill">Kâinat Okulu</span>
+              <span class="region-pill">Sovereign Stack</span>
+            </div>
+          </div>
+          <div class="region-footer">
+            <button class="region-zoom-btn" type="button" data-map-zoom="2.25" data-map-focus="kilit">Merkezi İncele 🔍</button>
+            <a class="card-link" href="https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/blob/main/03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md" target="_blank" rel="noopener">Monografi ↗</a>
+          </div>
+        </article>
+
+        <article class="region-card yesil">
+          <div>
+            <span class="region-badge">Kıtalararası Şûra Kuşağı</span>
+            <h3>Yeşil Ruh • İttihad-ı İslâm</h3>
+            <p>Adalet, merhamet, ilim ve federatif Şûra ilkeleriyle Adriyatik'ten Hint Okyanusu'na uzanan medeniyet birliği.</p>
+            <div class="region-pills">
+              <span class="region-pill">Balkanlar / Rumeli</span>
+              <span class="region-pill">Mağrip–Sahel–Doğu Afrika</span>
+              <span class="region-pill">Hicaz–Şam–İran</span>
+              <span class="region-pill">Pakistan–Bengal</span>
+              <span class="region-pill">Nusantarya (Malezya–Endonezya)</span>
+            </div>
+          </div>
+          <div class="region-footer">
+            <button class="region-zoom-btn" type="button" data-map-zoom="2.25" data-map-focus="yesil">Haritada Yakınlaştır 🔍</button>
+            <a class="card-link" href="https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/blob/main/03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md" target="_blank" rel="noopener">Monografi ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
 
     <!-- Modules Explorer -->
     <section id="moduller">
       <div class="sec-head">
         <h2>📚 Modül Vitrini ve Çalışmalar</h2>
-        <span>Tüm başlıklar doğrudan ilgili çalışma metnine açılır</span>
+        <span id="modulesMetaLabel">27 çalışma metni, okuma süresi ve kelime istatistikleriyle</span>
       </div>
-      <div class="tabs" id="modTabs">
-        <button class="tab-btn active" data-mod="all">Tümü</button>
-        <button class="tab-btn" data-mod="01">01 • Fay Hattı ve Kriz</button>
-        <button class="tab-btn" data-mod="02">02 • Anadolu Sentezi</button>
-        <button class="tab-btn" data-mod="03">03 • Gelecek &amp; Teknoloji</button>
-        <button class="tab-btn" data-mod="04">04 • Referans &amp; Külliyat</button>
-        <button class="tab-btn" data-mod="05">05 • Uygulama Atölyesi</button>
+      <div class="toolbar-row">
+        <div class="tabs" id="modTabs" style="margin-bottom:0;">
+          <button class="tab-btn active" data-mod="all">Tümü</button>
+          <button class="tab-btn" data-mod="01">01 • Fay Hattı ve Kriz</button>
+          <button class="tab-btn" data-mod="02">02 • Anadolu Sentezi</button>
+          <button class="tab-btn" data-mod="03">03 • Gelecek &amp; Teknoloji</button>
+          <button class="tab-btn" data-mod="04">04 • Referans &amp; Külliyat</button>
+          <button class="tab-btn" data-mod="05">05 • Uygulama Atölyesi</button>
+        </div>
+        <input class="search-input" id="moduleSearch" type="search" style="flex:0 1 280px;" placeholder="Çalışmalarda filtrele (ör. Cansever, LLM, PQC)...">
       </div>
       <div class="cards-grid" id="cardsGrid"></div>
     </section>
@@ -510,9 +1031,9 @@
           <img src="../assets/modul-03-dijital-akinci.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/modul-03-dijital-akinci.jpg';" alt="Modül 03: Dijital Akıncı">
           <div class="banner-caption"><strong>Modül 03 — Dijital Akıncı</strong><span>RISC-V, LEO/OISL uzay ağları, kuantum ve Kızılelma ufku</span></div>
         </div>
-        <div class="banner-card">
-          <img src="../assets/banner.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/banner.jpg';" alt="Mavi Zırh ve Yeşil Ruh">
-          <div class="banner-caption"><strong>İttihad-ı İslâm Haritası</strong><span>Mavi Zırh (Türk Dünyası) ve Yeşil Ruh (Şûra Birliği)</span></div>
+        <div class="banner-card zoomable" id="galleryMapTrigger" role="button" tabindex="0" aria-label="İttihad-ı İslâm ve Kızılelma Medeniyet Haritasını yakınlaştır">
+          <img src="../assets/banner.jpg" style="object-fit: contain; background: #040916;" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/banner.jpg';" alt="Mavi Zırh ve Yeşil Ruh Kıtalararası Medeniyet Haritası">
+          <div class="banner-caption"><strong>İttihad-ı İslâm &amp; Kızılelma Haritası 🔍</strong><span>Mavi Zırh (Anadolu, Kırım, İdil-Ural, Kafkasya, Türkistan, Doğu Türkistan) ve Yeşil Ruh (Rumeli, Afrika, Hicaz–İran, Pakistan–Bengal, Nusantarya)</span></div>
         </div>
         <div class="banner-card">
           <img src="../assets/kavramlar-ve-kronoloji.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/kavramlar-ve-kronoloji.jpg';" alt="Modül 04: Referans ve Külliyat">
@@ -548,8 +1069,8 @@
     <!-- Quote Explorer -->
     <section id="alintilar">
       <div class="sec-head">
-        <h2>✨ Etkileşimli Alıntılar Vitrini</h2>
-        <span>100 kayıtlık antolojiden seçkin vecize, mısra ve eserden özler</span>
+        <h2>✨ Etkileşimli Alıntılar Vitrini (100 Kayıt)</h2>
+        <span>Tüm antolojiden canlı Türkçe arama, tematik filtre ve kaynak yönlendirmesi</span>
       </div>
       <div class="quote-featured" id="featuredQuote">
         <blockquote>"Ben, kökü mazide olan atiyim."</blockquote>
@@ -557,19 +1078,72 @@
         <div class="quote-note">Geçmişi nostaljik bir müzeye değil, geleceği besleyen canlı bir köke dönüştürme ilkesi.</div>
       </div>
       <div class="quote-controls">
-        <input class="search-input" id="quoteSearch" type="search" placeholder="Alıntılarda ara (ör. iman, devlet, kamus, isyan, şûra)...">
-        <select class="search-input" id="quoteTheme" style="flex: 0 1 260px;">
-          <option value="all">Tüm Temalar</option>
-          <option value="Kök">Kök, Hafıza ve Dil</option>
-          <option value="İman">İman, Akıl ve Direniş</option>
-          <option value="Ahlak">Ahlak, İrfan ve Maarif</option>
-          <option value="Devlet">Millet, Devlet ve Bütünlük</option>
-          <option value="Diriliş">Diriliş ve İstikbal</option>
-          <option value="Bilim">Bilim Felsefesi ve Şûra</option>
+        <input class="search-input" id="quoteSearch" type="search" placeholder="100 alıntıda ara (ör. iman, devlet, kamus, isyan, şûra, vakıf)...">
+        <select class="search-input" id="quoteTheme" style="flex: 0 1 280px;">
+          <option value="all">Tüm Temalar (6 Bölüm)</option>
+          <option value="1. Kök">1. Kök, Hafıza ve Yabancılaşma</option>
+          <option value="2. İman">2. İman, Akıl ve Direniş</option>
+          <option value="3. Ahlak">3. Ahlak, İrfan, Maarif ve İsyan</option>
+          <option value="4. Millet">4. Millet, Devlet, Ahîlik ve Siyaset</option>
+          <option value="5. Diriliş">5. Diriliş, Şehir, Sanat ve İstikbal</option>
+          <option value="6. Bilim">6. Bilim Felsefesi, İktisat ve Şûra</option>
         </select>
         <button class="btn-primary" id="randomQuoteBtn" type="button">Rastgele Alıntı 🎲</button>
+        <button class="btn-secondary" id="toggleAllQuotesBtn" type="button">Tümünü Göster</button>
+        <span class="count-pill" id="quoteCountBadge">100 / 100</span>
       </div>
       <div class="quotes-list" id="quotesList"></div>
+    </section>
+
+    <!-- Glossary Explorer -->
+    <section id="sozluk">
+      <div class="sec-head">
+        <h2>📖 Etkileşimli Kavramlar Sözlüğü (100 Kavram)</h2>
+        <span>Tarih, sosyoloji, iktisat ve Meta-Mühendislik kavramlarını alfabetik veya anlık arayın</span>
+      </div>
+      <div class="toolbar-row">
+        <div class="tabs" id="glossaryTabs" style="margin-bottom:0;">
+          <button class="tab-btn active" data-group="all">Tümü</button>
+          <button class="tab-btn" data-group="A – D">A – D</button>
+          <button class="tab-btn" data-group="E – K">E – K</button>
+          <button class="tab-btn" data-group="L – R">L – R</button>
+          <button class="tab-btn" data-group="S – Z">S – Z</button>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center; flex:1 1 320px; justify-content:flex-end; flex-wrap:wrap;">
+          <input class="search-input" id="glossarySearch" type="search" style="max-width:320px;" placeholder="Kavram veya düşünür ara (ör. Şûra, Umran, PQC)...">
+          <button class="btn-secondary" id="toggleAllGlossaryBtn" type="button">Tümünü Göster</button>
+          <span class="count-pill" id="glossaryCountBadge">100 / 100</span>
+        </div>
+      </div>
+      <div class="glossary-grid" id="glossaryGrid"></div>
+    </section>
+
+    <!-- Reading Roadmap -->
+    <section id="rotalar">
+      <div class="sec-head">
+        <h2>🧭 5 Uzmanlık Okuma Rotası &amp; İlerleme Takibi</h2>
+        <span>İlerlemeniz tarayıcınızda (localStorage) otomatik olarak saklanır</span>
+      </div>
+      <div class="roadmap-box">
+        <div class="tabs" id="roadmapTabs">
+          <button class="tab-btn active" data-track="A">Rota A • Fikir &amp; Tarih</button>
+          <button class="tab-btn" data-track="B">Rota B • Mühendis &amp; AI</button>
+          <button class="tab-btn" data-track="C">Rota C • Seminer &amp; Fikir Halkası</button>
+          <button class="tab-btn" data-track="D">Rota D • Şehircilik &amp; Estetik</button>
+          <button class="tab-btn" data-track="E">Rota E • İktisat &amp; Dijital Vakıf</button>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-meta">
+            <span id="roadmapDesc">Seçilen rota adımları</span>
+            <span id="roadmapProgressText">0 / 0 (%0)</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" id="roadmapProgressFill"></div></div>
+        </div>
+        <div class="roadmap-list" id="roadmapList"></div>
+        <div style="margin-top:14px; display:flex; justify-content:flex-end;">
+          <button class="btn-secondary" id="resetRoadmapBtn" type="button">Bu Rotayı Sıfırla</button>
+        </div>
+      </div>
     </section>
 
     <!-- Chronology & Thinkers -->
@@ -625,6 +1199,10 @@
       <div class="calc-grid">
         <div class="calc-box">
           <div class="slider-row">
+            <div class="slider-head"><span>Proje / Yapay Zekâ Model Adı</span><span>Model Kartı Başlığı</span></div>
+            <input class="search-input" id="projectName" type="text" style="width:100%;" value="Anadolu-RAG-Asistan" placeholder="Örn. Kainat-Egitim-LLM-v1">
+          </div>
+          <div class="slider-row">
             <div class="slider-head"><span>1. Adalet ve Hakkaniyet (Veri Temsili &amp; Bias)</span><span id="vAdalet">4 / 5</span></div>
             <input type="range" id="sAdalet" min="0" max="5" value="4">
             <div class="slider-desc">Eğitim verisi yerel dili/kültürü doğru temsil ediyor ve önyargı testlerinden geçiyor mu?</div>
@@ -651,11 +1229,19 @@
             <div class="score-big" id="totalScore">15 / 20</div>
             <div class="score-tier" id="scoreTier">Seviye 3: Güçlü İrfan Uyumlu Mimari</div>
             <p class="score-advice" id="scoreAdvice">Sisteminiz güçlü bir ahlakî çekirdeğe sahip. Özellikle Veri Egemenliği ve Emanet katmanını (Model Kartı + Red-Teaming) belgeleyerek üretim aşamasına geçebilirsiniz.</p>
+            <div class="blocker-warn" id="blockerWarn"></div>
           </div>
-          <ul class="score-list" id="scoreTips">
-            <li>Model Kartı ve veri kaynağı şeffaflık dosyasını oluşturun.</li>
-            <li>Yayın öncesi Türkçe kavram hassasiyeti kırmızı takım testi uygulayın.</li>
-          </ul>
+          <div>
+            <ul class="score-list" id="scoreTips">
+              <li>Model Kartı ve veri kaynağı şeffaflık dosyasını oluşturun.</li>
+              <li>Yayın öncesi Türkçe kavram hassasiyeti kırmızı takım testi uygulayın.</li>
+            </ul>
+            <div class="export-row">
+              <button class="btn-primary" id="downloadJsonBtn" type="button">JSON Model Kartı İndir ⬇</button>
+              <button class="btn-secondary" id="copyMdBtn" type="button">Markdown Kopyala 📋</button>
+              <span class="toast-msg" id="exportToast"></span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -666,8 +1252,34 @@
     </footer>
   </main>
 
+  <!-- Interactive Zoomable Map Lightbox Modal -->
+  <div class="map-lightbox" id="mapLightbox" role="dialog" aria-modal="true" aria-label="Medeniyet Haritası Yakınlaştırma Penceresi">
+    <div class="lb-toolbar">
+      <div class="lb-title" id="lbTitle">🌍 Mavi Zırh &amp; Yeşil Ruh — Kıtalararası Medeniyet Haritası</div>
+      <div class="lb-controls">
+        <button class="lb-btn" id="lbZoomOut" type="button" title="Uzaklaştır (-)">−</button>
+        <span class="lb-zoom-readout" id="lbZoomVal">100%</span>
+        <button class="lb-btn" id="lbZoomIn" type="button" title="Yakınlaştır (+)">+</button>
+        <button class="lb-btn active" type="button" data-preset="1">100%</button>
+        <button class="lb-btn" type="button" data-preset="1.5">150%</button>
+        <button class="lb-btn" type="button" data-preset="2.25">225%</button>
+        <button class="lb-btn" type="button" data-preset="3">300%</button>
+        <button class="lb-btn" id="lbReset" type="button">Sıfırla</button>
+        <button class="lb-btn close-btn" id="lbClose" type="button">✕ Kapat</button>
+      </div>
+    </div>
+    <div class="lb-stage" id="lbStage">
+      <img class="lb-img" id="lbImg" src="../assets/banner.jpg" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/assets/banner.jpg';" alt="Mavi Zırh ve Yeşil Ruh Kıtalararası Medeniyet Haritası — Tam Ekran">
+    </div>
+    <div class="lb-footer">
+      Fare tekerleği veya +/− ile yakınlaştırın • Yakınlaştırıldığında sürükleyerek haritada gezinin • Çift tıkla yakınlaştır/sıfırla • ESC veya arka plana tıklayarak kapatın
+    </div>
+  </div>
+
+<script src="kulliyat-data.js"></script>
 <script>
 const REPO_BASE = "https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/blob/main/";
+const KDATA = (typeof window !== "undefined" && window.KULLIYAT_DATA) ? window.KULLIYAT_DATA : null;
 
 const MODULES = [
   { mod:"01", tag:"01 • Fay Hattı ve Kriz", title:"Tanzimat Aydını ve Yabancılaşma Sendromu", desc:"1839 kırılması, Cevdet Paşa/Mecelle, kurumsal ikilik ve Cemil Meriç'in müstağrip tahlili.", path:"01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md" },
@@ -699,97 +1311,122 @@ const MODULES = [
   { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü", desc:"RFC yaşam döngüsü, anti-capture Şûra Meclisi, etik lisanslama ve şeffaf hazine tüzüğü.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md" }
 ];
 
-const QUOTES = [
-  { tema:"Kök", text:"\"Ben, kökü mazide olan atiyim.\"", author:"Yahya Kemal Beyatlı — Eğil Dağlar", note:"Geçmişi nostalji değil, geleceği inşa eden diri kök olarak görmek." },
-  { tema:"Kök", text:"\"Sana dün bir tepeden baktım aziz İstanbul! / Görmedim gezmediğim, sevmediğim hiç bir yer.\"", author:"Yahya Kemal Beyatlı — Kendi Gök Kubbemiz", note:"Şehir ve coğrafyayı yaşayan tarihî bir hafıza mekânı olarak sevme şuuru." },
-  { tema:"Kök", text:"\"İzm'ler, idrakimize giydirilmiş deli gömlekleridir.\"", author:"Cemil Meriç — Bu Ülke", note:"İthal ideolojik kalıplara karşı bağımsız tefekkür çağrısı." },
-  { tema:"Kök", text:"\"Kamus bir milletin namusudur.\"", author:"Cemil Meriç — Bu Ülke", note:"Dilini ve kavram sözlüğünü kaybeden zihin bağımsızlığını da yitirir." },
-  { tema:"Kök", text:"\"Devam ederek değişmek, değişerek devam etmek.\"", author:"Ahmet Hamdi Tanpınar", note:"Hafızayı silmeden yenilenmenin estetik ve tarihî formülü." },
-  { tema:"Kök", text:"\"Türk milletindenim, İslam ümmetindenim, Garb medeniyetindenim.\"", author:"Ziya Gökalp — Türkleşmek, İslamlaşmak, Muasırlaşmak", note:"Hars ile tekniği uzlaştırmaya çalışan ilk büyük sosyolojik sentez." },
-  { tema:"Kök", text:"Eserden Öz: Bir imparatorluk dağılırken önerilen Osmanlıcılık, İslamcılık ve Türkçülük siyasetleri, aynı hayatta kalma sancısının üç farklı jeopolitik cevabıdır.", author:"Yusuf Akçura — Üç Tarz-ı Siyaset", note:"Fikir akımlarını yapay kutuplaşma yerine stratejik sentezle okuma çağrısı." },
-  { tema:"Kök", text:"Eserden Öz: Hukuk ve adalet dili başka kültürlerden tercüme edilerek yaşatılamaz; kendi fıkıh mirasımızı çağın sistematiğiyle güncellemek mümkündür.", author:"Ahmet Cevdet Paşa — Tezâkir & Mecelle", note:"Taklitçi nakilciliğe karşı yerli ıslahat iradesi." },
-  { tema:"Kök", text:"Eserden Öz: Gerçek kalkınma, yüzeysel yaşam tarzı taklidiyle değil; birinci sınıf bilim insanları ve serbest kültür değişmesi ile gerçekleşir.", author:"Mümtaz Turhan — Garplılaşmanın Neresindeyiz?", note:"Zoraki modernleşmenin deneysel ve bilimsel eleştirisi." },
-  { tema:"İman", text:"\"Doğrudan doğruya Kur'an'dan alıp ilhamı, / Asrın idrakine söyletmeliyiz İslam'ı.\"", author:"Mehmet Akif Ersoy — Safahat", note:"Vahyi hurafelerden arındırıp çağın aklıyla buluşturma ideali." },
-  { tema:"İman", text:"\"Alınız ilmini Garb'ın, alınız san'atini; / Veriniz hem de mesâinize son sür'atini.\"", author:"Mehmet Akif Ersoy — Safahat", note:"Bilim ve teknik üretimde azami gayret ve çalışma ahlakı." },
-  { tema:"İman", text:"\"Vicdanın ziyası ulûm-u diniyedir. Aklın nuru fünun-u medeniyedir. İkisinin imtizacıyla hakikat tecelli eder.\"", author:"Bediüzzaman Said Nursi — Münazarat", note:"Medresetüzzehra ve Kâinat Okulu eğitim modelinin çekirdeği." },
-  { tema:"İman", text:"\"Güzel gören güzel düşünür; güzel düşünen hayatından lezzet alır.\"", author:"Bediüzzaman Said Nursi — Mektubat", note:"Kâinata mana-yı harfi ile bakan hikmet nazarı." },
-  { tema:"Ahlak", text:"\"İlim ilim bilmektir, ilim kendin bilmektir; / Sen kendini bilmezsin, ya nice okumaktır.\"", author:"Yunus Emre", note:"Hikmetten kopuk kuru malumatçılığın aşılması." },
-  { tema:"Ahlak", text:"Eserden Öz: Gerçek isyan, nefsin heveslerine uyarak düzeni yıkmak değil; haksızlığa, kitle konformizmine ve sermaye putlarına karşı vicdanın sesi adına ayağa kalkmaktır.", author:"Nurettin Topçu — İsyan Ahlakı", note:"Sürü psikolojisine teslim olmayan mesuliyet ahlakı." },
-  { tema:"Ahlak", text:"Eserden Öz: Mektep yalnızca diploma dağıtan bir memuriyet kapısı değil, nesillerin ruhunu yoğuran bir mabet; muallim ise bir ruh mimarıdır.", author:"Nurettin Topçu — Türkiye'nin Maarif Davası", note:"Eğitimde şahsiyet inşasının önceliği." },
-  { tema:"Ahlak", text:"Eserden Öz: Millî kültürün en köklü unsuru dindir; İslam'ı dışarıda bırakarak Türk kültürünü ve millet psikolojisini anlamak mümkün değildir.", author:"Erol Güngör — Türk Kültürü ve Milliyetçilik", note:"Gökalp sosyolojisinin bilimsel zeminle tashihi." },
-  { tema:"Ahlak", text:"Eserden Öz: Bir toplumun iktisadî yükselişi de çözülmesi de yalnızca maddi kaynaklarla değil, çalışma ve kazanca yüklediği ahlakî zihniyetle belirlenir.", author:"Sabri F. Ülgener — İktisadi Çözülmenin Ahlak ve Zihniyet Dünyası", note:"Ahîlik ve kanaat ahlakının atalete dönüşmeden üretime yönlendirilmesi." },
-  { tema:"Devlet", text:"\"Türklük bedenimiz, İslamiyet ruhumuzdur. Ruhsuz beden ceset olur.\"", author:"Seyyid Ahmet Arvasi — Türk-İslam Ülküsü", note:"Irkçılığı (unsuriyet) reddeden beden–ruh sentezi." },
-  { tema:"Devlet", text:"\"İnsanı yaşat ki devlet yaşasın.\"", author:"Şeyh Edebali", note:"Kerim Devlet ve Adalet Dairesi geleneğinin kurucu ölçüsü." },
-  { tema:"Devlet", text:"Eserden Öz: Osmanlı'yı büyüten maya, kargaşaya karşı Ahîlik dürüstlüğünü ve zayıfı koruyan şefkati birleştiren Kerim Devlet aklıdır.", author:"Kemal Tahir — Devlet Ana", note:"Batı feodalizm şablonlarını aşan yerli sosyoloji." },
-  { tema:"Devlet", text:"Eserden Öz: Umran ve devlet ancak güçlü bir toplumsal dayanışma (asabiyet) ile doğar; adalet ve ilim zayıflayıp israf arttığında medeniyet geriler.", author:"İbn Haldun — Mukaddime", note:"Adalet Dairesi ve dijital kamusal düzen için klasik sosyolojik uyarı." },
-  { tema:"Devlet", text:"Eserden Öz: Merkez (bürokratik elit) ile çevre (halk) arasındaki iletişim ve değer kopukluğu onarılmadıkça siyasal ve kurumsal güven tesis edilemez.", author:"Şerif Mardin — Türk Modernleşmesi", note:"Katılımcı ve yerli meşruiyet inşasının temel şartı." },
-  { tema:"Devlet", text:"Eserden Öz: Erdemli şehir (Medinetü'l-Fâzıla), insanların yalnızca hayatta kalmak için değil, hikmet ve adaleti paylaşarak kemale ermek için yardımlaştığı toplumdur.", author:"Fârâbî — El-Medînetü'l-Fâzıla", note:"Şûra ve ortak iyilik temelli şehir ve yönetişim ideali." },
-  { tema:"Devlet", text:"Eserden Öz: Hükümdar ve yönetici ancak adalet, akıl, doğruluk ve kanaatle devlet düzenini koruyabilir; zulüm mülkü içeriden çürütür.", author:"Yusuf Has Hacib — Kutadgu Bilig", note:"Türk-İslam devlet ahlakının kurucu siyasetnamesi." },
-  { tema:"Diriliş", text:"\"Tohum saç, bitmezse toprak utansın! / Hedefe varmayan mızrak utansın!\"", author:"Necip Fazıl Kısakürek — Çile", note:"Dava uğruna azim, cesaret ve aksiyon heyecanı." },
-  { tema:"Diriliş", text:"\"Onlar sanıyorlar ki, biz sussak mesele kalmayacak. Hâlbuki, biz sussak, tarih susmayacak. Tarih sussa, hakikat susmayacak.\"", author:"Sezai Karakoç", note:"Zor zamanlarda hakikatin sarsılmaz şahitliği ve sabır." },
-  { tema:"Diriliş", text:"Eserden Öz: İnsanın yaşadığı evi ve mahalleyi göğe uzanan kibir kuleleriyle ezmek emanet düzenini bozar; mimari tevazu, insan ölçeğini ve komşuluk hukukunu korur.", author:"Turgut Cansever — Kubbeyi Yere Koymamak", note:"İnsan ölçekli mahalle ve gözetimsiz Kerim Akıllı Şehir ölçüsü." },
-  { tema:"Bilim", text:"Eserden Öz: Hikmetten kopan teknobilim yalnızca kâr ve tahakküm aracıdır; buna karşı ahlak ve hikmet temelli yeni bir bilim felsefesi kurmalıyız.", author:"Şaban Teoman Duralı — Çağdaş Küresel Medeniyet", note:"Küresel sermaye diktatörlüğüne karşı yerli bilim felsefesi." },
-  { tema:"Bilim", text:"\"Eski hal muhal; ya yeni hal veya izmihlal.\"", author:"Bediüzzaman Said Nursi — Hutbe-i Şamiye", note:"İstibdada karşı Meşveret/Şûra ve Federatif İttihad-ı İslâm çağrısı." },
-  { tema:"Bilim", text:"\"Biz muhabbet fedaileriyiz; husumete vaktimiz yoktur.\"", author:"Bediüzzaman Said Nursi — Divan-ı Harb-i Örfî", note:"Müsbet hareket, şûra ve küresel barış cephesi ahlakı." }
+const FALLBACK_QUOTES = [
+  { no:"1", tema:"1. Kök, Hafıza ve Yabancılaşma", metin:"\"Ben, kökü mazide olan atiyim.\" — **Yahya Kemal Beyatlı** (*Eğil Dağlar* Çizgisi)", serh_oz:"Geçmişi nostaljik bir müzeye değil, geleceği besleyen canlı bir köke dönüştürme ilkesi.", link_label:"Dijital Çağda Kızılelma", link_path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md" }
 ];
 
-// Render modules
+function trLower(s) {
+  return String(s || "").replace(/I/g, "ı").replace(/İ/g, "i").toLowerCase();
+}
+function escapeHtml(s) {
+  return String(s || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+function cleanMd(s) {
+  return escapeHtml(String(s || "").replace(/\*\*/g, "").replace(/\*/g, ""));
+}
+
+// Live Stats Sync
+const STUDY_META = {};
+if (KDATA) {
+  if (KDATA.stats) {
+    document.getElementById("statModules").textContent = KDATA.stats.modul_sayisi;
+    document.getElementById("statStudies").textContent = (KDATA.studies || []).length;
+    document.getElementById("statQuotes").textContent = KDATA.stats.antoloji_kaydi;
+    document.getElementById("statGlossary").textContent = KDATA.stats.sozluk_kavrami;
+    document.getElementById("modulesMetaLabel").textContent =
+      `${(KDATA.studies || []).length} çalışma • ${KDATA.stats.toplam_kelime.toLocaleString("tr-TR")} kelime • canlı okuma süresi`;
+  }
+  (KDATA.studies || []).forEach(s => { STUDY_META[s.path] = s; });
+}
+
+// 1. Render Modules
 const cardsGrid = document.getElementById("cardsGrid");
-function renderModules(filterMod) {
+const moduleSearch = document.getElementById("moduleSearch");
+let activeModFilter = "all";
+
+function renderModules() {
+  const q = trLower(moduleSearch.value.trim());
   cardsGrid.innerHTML = "";
-  MODULES.filter(m => filterMod === "all" || m.mod === filterMod).forEach(m => {
+  const list = MODULES.filter(m => {
+    const okMod = activeModFilter === "all" || m.mod === activeModFilter;
+    const okSearch = !q || trLower(m.title + " " + m.desc + " " + m.tag).includes(q);
+    return okMod && okSearch;
+  });
+  list.forEach(m => {
+    const meta = STUDY_META[m.path];
+    const metaHtml = meta
+      ? `<span>~${meta.reading_minutes} dk okuma • ${meta.words.toLocaleString("tr-TR")} kelime</span>`
+      : `<span>Monografi &amp; Protokol</span>`;
     const el = document.createElement("article");
     el.className = "card";
     el.innerHTML = `
       <div>
-        <div class="card-tag">${m.tag}</div>
-        <h3>${m.title}</h3>
-        <p>${m.desc}</p>
+        <div class="card-tag">${escapeHtml(m.tag)}</div>
+        <h3>${escapeHtml(m.title)}</h3>
+        <p>${escapeHtml(m.desc)}</p>
       </div>
-      <a class="card-link" href="${REPO_BASE + m.path}" target="_blank" rel="noopener">Çalışmayı Oku ↗</a>
+      <div class="card-meta">
+        ${metaHtml}
+        <a class="card-link" href="${REPO_BASE + m.path}" target="_blank" rel="noopener">Çalışmayı Oku ↗</a>
+      </div>
     `;
     cardsGrid.appendChild(el);
   });
+  if (list.length === 0) {
+    cardsGrid.innerHTML = `<div style="color:var(--muted);">Aramanızla eşleşen çalışma bulunamadı.</div>`;
+  }
 }
 document.querySelectorAll("#modTabs .tab-btn").forEach(btn => {
   btn.addEventListener("click", () => {
     document.querySelectorAll("#modTabs .tab-btn").forEach(b => b.classList.remove("active"));
     btn.classList.add("active");
-    renderModules(btn.dataset.mod);
+    activeModFilter = btn.dataset.mod;
+    renderModules();
   });
 });
-renderModules("all");
+moduleSearch.addEventListener("input", renderModules);
+renderModules();
 
-// Render quotes
+// 2. Render 100 Quotes
+const ALL_QUOTES = (KDATA && Array.isArray(KDATA.quotes) && KDATA.quotes.length) ? KDATA.quotes : FALLBACK_QUOTES;
 const quotesList = document.getElementById("quotesList");
 const quoteSearch = document.getElementById("quoteSearch");
 const quoteTheme = document.getElementById("quoteTheme");
 const featuredQuote = document.getElementById("featuredQuote");
+const quoteCountBadge = document.getElementById("quoteCountBadge");
+const toggleAllQuotesBtn = document.getElementById("toggleAllQuotesBtn");
+let showAllQuotes = false;
 
-function trLower(s) {
-  return s.replace(/I/g, "ı").replace(/İ/g, "i").toLowerCase();
-}
 function setFeatured(q) {
+  const linkHtml = q.link_path
+    ? ` <a href="${REPO_BASE + q.link_path}" target="_blank" rel="noopener" style="margin-left:8px; font-weight:700;">→ ${escapeHtml(q.link_label || "Çalışmayı Oku")} ↗</a>`
+    : "";
   featuredQuote.innerHTML = `
-    <blockquote>${q.text}</blockquote>
-    <div class="quote-meta">${q.author}</div>
-    <div class="quote-note">${q.note}</div>
+    <blockquote>${cleanMd(q.metin)}</blockquote>
+    <div class="quote-meta">[#${escapeHtml(q.no)}] ${escapeHtml(q.tema)}</div>
+    <div class="quote-note">${cleanMd(q.serh_oz || "")}${linkHtml}</div>
   `;
 }
 function renderQuotes() {
   const qText = trLower(quoteSearch.value.trim());
   const tema = quoteTheme.value;
   quotesList.innerHTML = "";
-  const filtered = QUOTES.filter(item => {
-    const okTema = tema === "all" || item.tema === tema;
-    const hay = trLower(item.text + " " + item.author + " " + item.note);
+  const filtered = ALL_QUOTES.filter(item => {
+    const okTema = tema === "all" || trLower(item.tema).includes(trLower(tema));
+    const hay = trLower((item.metin || "") + " " + (item.serh_oz || "") + " " + (item.tema || ""));
     const okSearch = !qText || hay.includes(qText);
     return okTema && okSearch;
   });
-  filtered.slice(0, 9).forEach(item => {
+  const visible = showAllQuotes ? filtered : filtered.slice(0, 12);
+  quoteCountBadge.textContent = `${visible.length} / ${filtered.length} (Toplam ${ALL_QUOTES.length})`;
+  visible.forEach(item => {
     const div = document.createElement("div");
     div.className = "quote-item";
-    div.innerHTML = `<p>${item.text}</p><small>${item.author}</small>`;
+    div.innerHTML = `<p>${cleanMd(item.metin)}</p><small>#${escapeHtml(item.no)} • ${escapeHtml(item.link_label || item.tema)}</small>`;
     div.style.cursor = "pointer";
     div.addEventListener("click", () => setFeatured(item));
     quotesList.appendChild(div);
@@ -801,14 +1438,191 @@ function renderQuotes() {
 quoteSearch.addEventListener("input", renderQuotes);
 quoteTheme.addEventListener("change", renderQuotes);
 document.getElementById("randomQuoteBtn").addEventListener("click", () => {
-  const q = QUOTES[Math.floor(Math.random() * QUOTES.length)];
+  const q = ALL_QUOTES[Math.floor(Math.random() * ALL_QUOTES.length)];
   setFeatured(q);
 });
+toggleAllQuotesBtn.addEventListener("click", () => {
+  showAllQuotes = !showAllQuotes;
+  toggleAllQuotesBtn.textContent = showAllQuotes ? "İlk 12'yi Göster" : "Tümünü Göster";
+  renderQuotes();
+});
+if (ALL_QUOTES.length) setFeatured(ALL_QUOTES[0]);
 renderQuotes();
 
-// Meta-Engineering Calculator
+// 3. Render 100-Concept Glossary
+const ALL_GLOSSARY = (KDATA && Array.isArray(KDATA.glossary)) ? KDATA.glossary : [];
+const glossaryGrid = document.getElementById("glossaryGrid");
+const glossarySearch = document.getElementById("glossarySearch");
+const glossaryCountBadge = document.getElementById("glossaryCountBadge");
+const toggleAllGlossaryBtn = document.getElementById("toggleAllGlossaryBtn");
+let activeGlossaryGroup = "all";
+let showAllGlossary = false;
+
+function renderGlossary() {
+  const q = trLower(glossarySearch.value.trim());
+  glossaryGrid.innerHTML = "";
+  const filtered = ALL_GLOSSARY.filter(item => {
+    const okGroup = activeGlossaryGroup === "all" || item.grup === activeGlossaryGroup;
+    const hay = trLower(`${item.kavram} ${item.tanim} ${item.dusunur}`);
+    return okGroup && (!q || hay.includes(q));
+  });
+  const visible = showAllGlossary ? filtered : filtered.slice(0, 12);
+  glossaryCountBadge.textContent = `${visible.length} / ${filtered.length} (Toplam ${ALL_GLOSSARY.length})`;
+  visible.forEach(item => {
+    const el = document.createElement("article");
+    el.className = "glossary-card";
+    el.innerHTML = `
+      <div>
+        <div class="glossary-head">
+          <h4>${escapeHtml(item.kavram)}</h4>
+          <span class="glossary-thinker">${escapeHtml(item.dusunur)}</span>
+        </div>
+        <p style="margin-top:8px;">${cleanMd(item.tanim)}</p>
+      </div>
+      <div class="card-meta" style="margin-top:4px; padding-top:8px;">
+        <span>Grup: ${escapeHtml(item.grup)}</span>
+        <a class="card-link" href="${REPO_BASE + item.link_path}" target="_blank" rel="noopener">${escapeHtml(item.link_label)} ↗</a>
+      </div>
+    `;
+    glossaryGrid.appendChild(el);
+  });
+  if (filtered.length === 0) {
+    glossaryGrid.innerHTML = `<div style="color:var(--muted);">Aramanızla eşleşen kavram bulunamadı.</div>`;
+  }
+}
+document.querySelectorAll("#glossaryTabs .tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#glossaryTabs .tab-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeGlossaryGroup = btn.dataset.group;
+    renderGlossary();
+  });
+});
+glossarySearch.addEventListener("input", renderGlossary);
+toggleAllGlossaryBtn.addEventListener("click", () => {
+  showAllGlossary = !showAllGlossary;
+  toggleAllGlossaryBtn.textContent = showAllGlossary ? "İlk 12'yi Göster" : "Tümünü Göster";
+  renderGlossary();
+});
+renderGlossary();
+
+// 4. Interactive 5-Track Reading Roadmap (localStorage)
+const ROADMAPS = {
+  A: {
+    desc: "Fikir ve Tarih Okuyucusu: İki yüz yıllık kırılmadan Anadolu sentezine tam kronolojik hat.",
+    steps: [
+      { id:"a1", title:"Tanzimat Aydını ve Yabancılaşma Sendromu", path:"01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md" },
+      { id:"a2", title:"Gökalp Sosyolojisi ve Pozitivizm Çıkmazı", path:"01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md" },
+      { id:"a3", title:"Nursi-Akif Hattı: Materyalizme Karşı Direniş", path:"01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md" },
+      { id:"a4", title:"Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması", path:"01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md" },
+      { id:"a5", title:"Kemal Tahir: Kerim Devlet ve Yerlilik", path:"02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md" },
+      { id:"a6", title:"Kronoloji ve Fikir Haritası (13. yy–2080)", path:"04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md" }
+    ]
+  },
+  B: {
+    desc: "Mühendis & Yapay Zekâ Araştırmacısı: Hikmet merkezli AI hizalaması, Türkçe LLM ve Sovereign Stack.",
+    steps: [
+      { id:"b1", title:"Dijital Çağda Kızılelma ve Akıncı Ruhu", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md" },
+      { id:"b2", title:"Yapay Zeka ve Meta-Mühendislik Ahlakı", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md" },
+      { id:"b3", title:"AI Hizalama ve Etik Denetim Çerçevesi", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md" },
+      { id:"b4", title:"Egemenlik Yığını (Sovereign Stack) Mimarisi", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md" },
+      { id:"b5", title:"Türkçe Veri Egemenliği ve Külliyat LLM Rehberi", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md" }
+    ]
+  },
+  C: {
+    desc: "Fikir Halkası ve Seminer Yöneticisi: 12 haftalık Kâinat Okulu müfredatı ve okuma rehberi.",
+    steps: [
+      { id:"c1", title:"Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md" },
+      { id:"c2", title:"Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı", path:"02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md" },
+      { id:"c3", title:"Seminer ve Fikir Halkası El Kitabı", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md" },
+      { id:"c4", title:"Okuma Yol Haritası ve Müfredat Rehberi", path:"04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md" },
+      { id:"c5", title:"Alıntılar Antolojisi (100 Kaynak Metin ve Öz)", path:"04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md" }
+    ]
+  },
+  D: {
+    desc: "Şehircilik, Estetik ve Hafıza Rotası: Mekânı, musikiyi ve mahremiyeti koruyan şehir tasarımı.",
+    steps: [
+      { id:"d1", title:"Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza", path:"02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md" },
+      { id:"d2", title:"Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş", path:"02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md" },
+      { id:"d3", title:"Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md" },
+      { id:"d4", title:"Erol Güngör ve Kültürel Psikoloji", path:"02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md" }
+    ]
+  },
+  E: {
+    desc: "İktisat, Ahîlik ve Dijital Vakıf Rotası: Tekno-feodalizme karşı vakıf, şûra ve risk paylaşımlı üretim.",
+    steps: [
+      { id:"e1", title:"Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı", path:"02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md" },
+      { id:"e2", title:"Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md" },
+      { id:"e3", title:"Medeniyet İktisadı, Dijital Vakıf ve Adil Finans", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md" },
+      { id:"e4", title:"Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md" },
+      { id:"e5", title:"İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md" }
+    ]
+  }
+};
+const ROADMAP_KEY = "kulliyat_roadmap_progress_v1";
+let activeTrack = "A";
+function loadRoadmapState() {
+  try { return JSON.parse(localStorage.getItem(ROADMAP_KEY) || "{}"); }
+  catch (_) { return {}; }
+}
+function saveRoadmapState(state) {
+  try { localStorage.setItem(ROADMAP_KEY, JSON.stringify(state)); } catch (_) {}
+}
+function renderRoadmap() {
+  const track = ROADMAPS[activeTrack];
+  const state = loadRoadmapState();
+  document.getElementById("roadmapDesc").textContent = track.desc;
+  const listEl = document.getElementById("roadmapList");
+  listEl.innerHTML = "";
+  let doneCount = 0;
+  track.steps.forEach((step, idx) => {
+    const checked = Boolean(state[step.id]);
+    if (checked) doneCount += 1;
+    const row = document.createElement("div");
+    row.className = "roadmap-item" + (checked ? " done" : "");
+    row.innerHTML = `
+      <label>
+        <input type="checkbox" ${checked ? "checked" : ""} data-step="${step.id}">
+        <span>${idx + 1}. ${escapeHtml(step.title)}</span>
+      </label>
+      <a class="card-link" href="${REPO_BASE + step.path}" target="_blank" rel="noopener">Çalışmaya Git ↗</a>
+    `;
+    row.querySelector("input").addEventListener("change", (ev) => {
+      const st = loadRoadmapState();
+      st[step.id] = ev.target.checked;
+      saveRoadmapState(st);
+      renderRoadmap();
+    });
+    listEl.appendChild(row);
+  });
+  const pct = Math.round((doneCount / track.steps.length) * 100);
+  document.getElementById("roadmapProgressText").textContent = `${doneCount} / ${track.steps.length} (%${pct})`;
+  document.getElementById("roadmapProgressFill").style.width = pct + "%";
+}
+document.querySelectorAll("#roadmapTabs .tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#roadmapTabs .tab-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeTrack = btn.dataset.track;
+    renderRoadmap();
+  });
+});
+document.getElementById("resetRoadmapBtn").addEventListener("click", () => {
+  const st = loadRoadmapState();
+  ROADMAPS[activeTrack].steps.forEach(s => { delete st[s.id]; });
+  saveRoadmapState(st);
+  renderRoadmap();
+});
+renderRoadmap();
+
+// 5. Meta-Engineering Calculator + JSON/Markdown Model Card Export
 const sliders = ["Adalet", "Merhamet", "Emanet", "Onur"];
-function updateCalc() {
+const projectNameInput = document.getElementById("projectName");
+const blockerWarnEl = document.getElementById("blockerWarn");
+const exportToastEl = document.getElementById("exportToast");
+let lastAuditPayload = null;
+
+function computeCalcData() {
   let sum = 0;
   const vals = {};
   sliders.forEach(name => {
@@ -817,23 +1631,26 @@ function updateCalc() {
     sum += v;
     document.getElementById("v" + name).textContent = v + " / 5";
   });
-  document.getElementById("totalScore").textContent = sum + " / 20";
-  const tierEl = document.getElementById("scoreTier");
-  const advEl = document.getElementById("scoreAdvice");
-  const tipsEl = document.getElementById("scoreTips");
+  const blockers = [];
+  if (vals.Adalet < 2) blockers.push("Adalet ve Hakkaniyet");
+  if (vals.Merhamet < 2) blockers.push("Merhamet ve Zarar Önleme");
+  if (vals.Emanet < 2) blockers.push("Emanet ve Mahremiyet");
+  if (vals.Onur < 2) blockers.push("İnsan Onuru (Eşref-i Mahlukat)");
 
-  if (sum >= 17) {
-    tierEl.textContent = "Seviye 4: Altın Çağ / Kâmil Meta-Mühendislik";
-    advEl.textContent = "Sisteminiz yüksek düzeyde epistemolojik bağımsızlık, mahremiyet ve insan onuru uyumu gösteriyor.";
-  } else if (sum >= 13) {
-    tierEl.textContent = "Seviye 3: Güçlü İrfan Uyumlu Mimari";
-    advEl.textContent = "Ahlakî çekirdek sağlam; zayıf kalan eksenlerde Red-Teaming ve yerel veri denetimini güçlendirerek olgunlaştırabilirsiniz.";
+  let seviye = "";
+  let advice = "";
+  if (sum >= 18) {
+    seviye = "Seviye 4: Tam Meta-Mühendislik & İrfan Uyumu";
+    advice = "Sisteminiz yüksek düzeyde epistemolojik bağımsızlık, mahremiyet ve insan onuru uyumu gösteriyor.";
+  } else if (sum >= 14) {
+    seviye = "Seviye 3: Koşullu / Güçlü İrfan Uyumlu Mimari";
+    advice = "Ahlakî çekirdek sağlam; zayıf kalan eksenlerde Red-Teaming ve yerel veri denetimini güçlendirerek olgunlaştırabilirsiniz.";
   } else if (sum >= 8) {
-    tierEl.textContent = "Seviye 2: Gelişim Aşamasında (Kırılganlık Mevcut)";
-    advEl.textContent = "Teknik sistem çalışıyor olabilir ancak veri egemenliği veya insan denetimi katmanlarında kritik açıklar var.";
+    seviye = "Seviye 2: Revizyon Gerekli (Üretim İçin Yetersiz)";
+    advice = "Teknik sistem çalışıyor olabilir ancak veri egemenliği veya insan denetimi katmanlarında kritik açıklar var.";
   } else {
-    tierEl.textContent = "Seviye 1: Yüksek Riskli Teknobilim Odağı";
-    advEl.textContent = "Sistem mevcut hâliyle gözetim, önyargı veya sorumluluk devri riski taşıyor; yayına almadan önce mimari revizyon şarttır.";
+    seviye = "Seviye 1: Red (Yüksek Risk / Köklü Yeniden Tasarım Gerekli)";
+    advice = "Sistem mevcut hâliyle gözetim, önyargı veya sorumluluk devri riski taşıyor; yayına almadan önce mimari revizyon şarttır.";
   }
 
   const tips = [];
@@ -842,10 +1659,284 @@ function updateCalc() {
   if (vals.Emanet < 4) tips.push("Emanet: Yerel/egemen barındırma ve veri minimizasyonu uygulayın.");
   if (vals.Onur < 4) tips.push("İnsan Onuru: Kritik kararlarda zorunlu insan onayı (human-in-the-loop) ekleyin.");
   if (tips.length === 0) tips.push("Tüm boyutlar güçlü: Türkçe Model Kartını yayınlayıp açık denetime açın.");
-  tipsEl.innerHTML = tips.map(t => `<li>${t}</li>`).join("");
+
+  const proj = (projectNameInput.value || "Anadolu-RAG-Asistan").trim();
+  const gecti = sum >= 14 && blockers.length === 0;
+  return {
+    vals, sum, blockers, seviye, advice, tips,
+    json: {
+      proje_adi: proj,
+      surum: "1.0.0",
+      puanlar: {
+        adalet: vals.Adalet,
+        merhamet: vals.Merhamet,
+        emanet: vals.Emanet,
+        onur: vals.Onur
+      },
+      toplam: sum,
+      azami: 20,
+      min_score: 14,
+      min_floor: 2,
+      seviye: blockers.length && sum >= 14 ? seviye + " [Sert Taban İhlali]" : seviye,
+      hard_blockers: blockers,
+      gecti,
+      oneriler: tips
+    }
+  };
+}
+
+function updateCalc() {
+  const res = computeCalcData();
+  lastAuditPayload = res.json;
+  document.getElementById("totalScore").textContent = res.sum + " / 20";
+  document.getElementById("scoreTier").textContent = res.json.seviye;
+  document.getElementById("scoreAdvice").textContent = res.advice;
+  document.getElementById("scoreTips").innerHTML = res.tips.map(t => `<li>${escapeHtml(t)}</li>`).join("");
+  if (res.blockers.length > 0) {
+    blockerWarnEl.style.display = "block";
+    blockerWarnEl.textContent = "Sert Taban İhlali (< 2 puan): " + res.blockers.join(", ") + " — toplam puan yüksek olsa bile yayın kapısı onay vermez.";
+  } else {
+    blockerWarnEl.style.display = "none";
+  }
 }
 sliders.forEach(name => document.getElementById("s" + name).addEventListener("input", updateCalc));
+projectNameInput.addEventListener("input", updateCalc);
 updateCalc();
+
+document.getElementById("downloadJsonBtn").addEventListener("click", () => {
+  if (!lastAuditPayload) return;
+  const slug = lastAuditPayload.proje_adi.toLowerCase().replace(/[^a-z0-9_-]+/g, "-").replace(/^-|-$/g, "") || "model-card";
+  const blob = new Blob([JSON.stringify(lastAuditPayload, null, 2) + "\n"], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `${slug}-model-card.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+  exportToastEl.textContent = "JSON Model Kartı indirildi.";
+});
+
+document.getElementById("copyMdBtn").addEventListener("click", () => {
+  if (!lastAuditPayload) return;
+  const d = lastAuditPayload;
+  const p = d.puanlar;
+  const md = [
+    `# Meta-Mühendislik AI Model Kartı — ${d.proje_adi}`,
+    `- **Durum:** ${d.gecti ? "ONAYLANDI (GEÇTİ)" : "REDDEDİLDİ (REVİZYON GEREKLİ)"} (${d.toplam} / 20)`,
+    `- **Seviye:** ${d.seviye}`,
+    `- **Sert Taban İhlalleri:** ${d.hard_blockers.length ? d.hard_blockers.join(", ") : "Yok"}`,
+    "",
+    "| İlke | Puan |",
+    "| :--- | :---: |",
+    `| Adalet ve Hakkaniyet | ${p.adalet} / 5 |`,
+    `| Merhamet ve Zarar Önleme | ${p.merhamet} / 5 |`,
+    `| Emanet ve Mahremiyet | ${p.emanet} / 5 |`,
+    `| İnsan Onuru (Eşref-i Mahlukat) | ${p.onur} / 5 |`
+  ].join("\n");
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(md).then(() => {
+      exportToastEl.textContent = "Markdown Model Kartı panoya kopyalandı.";
+    }).catch(() => {
+      exportToastEl.textContent = "Pano erişimi engellendi; JSON indirmeyi kullanabilirsiniz.";
+    });
+  } else {
+    exportToastEl.textContent = "Tarayıcı panosu kullanılamıyor.";
+  }
+});
+
+// 6. Interactive Zoomable Map Lightbox
+(function initMapLightbox() {
+  const modal = document.getElementById("mapLightbox");
+  const stage = document.getElementById("lbStage");
+  const img = document.getElementById("lbImg");
+  const zoomValEl = document.getElementById("lbZoomVal");
+  const presetBtns = Array.from(modal.querySelectorAll("[data-preset]"));
+  const MIN_ZOOM = 1;
+  const MAX_ZOOM = 4;
+
+  let scale = 1;
+  let tx = 0;
+  let ty = 0;
+  let isPanning = false;
+  let startX = 0;
+  let startY = 0;
+  let origTx = 0;
+  let origTy = 0;
+  let dragDistance = 0;
+
+  function clampPan() {
+    if (scale <= 1.005) {
+      tx = 0;
+      ty = 0;
+      return;
+    }
+    const baseW = img.offsetWidth || stage.clientWidth * 0.85;
+    const baseH = img.offsetHeight || stage.clientHeight * 0.75;
+    const maxX = Math.max(0, (baseW * scale - stage.clientWidth) / 2 + 64);
+    const maxY = Math.max(0, (baseH * scale - stage.clientHeight) / 2 + 64);
+    tx = Math.max(-maxX, Math.min(maxX, tx));
+    ty = Math.max(-maxY, Math.min(maxY, ty));
+  }
+
+  function applyTransform() {
+    clampPan();
+    img.style.transform = `translate3d(${tx}px, ${ty}px, 0) scale(${scale})`;
+    zoomValEl.textContent = Math.round(scale * 100) + "%";
+    stage.classList.toggle("can-pan", scale > 1.005);
+    presetBtns.forEach(btn => {
+      const p = parseFloat(btn.dataset.preset);
+      btn.classList.toggle("active", Math.abs(scale - p) < 0.04);
+    });
+  }
+
+  function setZoom(nextScale, resetPan) {
+    scale = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, nextScale));
+    if (resetPan || scale <= 1.005) {
+      tx = 0;
+      ty = 0;
+    }
+    applyTransform();
+  }
+
+  function openLightbox(initialZoom, focusKey) {
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+    scale = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, initialZoom || 1));
+    tx = 0;
+    ty = 0;
+    requestAnimationFrame(() => {
+      if (focusKey && scale > 1.05) {
+        const w = img.offsetWidth || 900;
+        const h = img.offsetHeight || 500;
+        if (focusKey === "mavi") {
+          tx = -w * 0.08;
+          ty = h * 0.16;
+        } else if (focusKey === "kilit") {
+          tx = w * 0.12;
+          ty = h * 0.02;
+        } else if (focusKey === "yesil") {
+          tx = -w * 0.04;
+          ty = -h * 0.14;
+        }
+      }
+      applyTransform();
+    });
+  }
+
+  function closeLightbox() {
+    modal.classList.remove("open");
+    document.body.style.overflow = "";
+    isPanning = false;
+    stage.classList.remove("panning");
+  }
+
+  function bindOpenTrigger(el) {
+    if (!el) return;
+    el.addEventListener("click", () => openLightbox(1));
+    el.addEventListener("keydown", (ev) => {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault();
+        openLightbox(1);
+      }
+    });
+  }
+
+  bindOpenTrigger(document.getElementById("mapShowcaseTrigger"));
+  bindOpenTrigger(document.getElementById("galleryMapTrigger"));
+  const openBtn = document.getElementById("openMapLightboxBtn");
+  if (openBtn) openBtn.addEventListener("click", () => openLightbox(1));
+
+  document.querySelectorAll("[data-map-zoom]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const z = parseFloat(btn.dataset.mapZoom) || 2.25;
+      openLightbox(z, btn.dataset.mapFocus || "");
+    });
+  });
+
+  presetBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const target = parseFloat(btn.dataset.preset) || 1;
+      setZoom(target, target <= 1.01);
+    });
+  });
+
+  document.getElementById("lbZoomIn").addEventListener("click", () => setZoom(scale + 0.35, false));
+  document.getElementById("lbZoomOut").addEventListener("click", () => setZoom(scale - 0.35, false));
+  document.getElementById("lbReset").addEventListener("click", () => setZoom(1, true));
+  document.getElementById("lbClose").addEventListener("click", closeLightbox);
+
+  stage.addEventListener("wheel", (ev) => {
+    if (!modal.classList.contains("open")) return;
+    ev.preventDefault();
+    const factor = ev.deltaY < 0 ? 1.18 : 1 / 1.18;
+    setZoom(scale * factor, false);
+  }, { passive: false });
+
+  stage.addEventListener("pointerdown", (ev) => {
+    if (ev.button !== 0 && ev.pointerType === "mouse") return;
+    dragDistance = 0;
+    startX = ev.clientX;
+    startY = ev.clientY;
+    origTx = tx;
+    origTy = ty;
+    if (scale > 1.005) {
+      isPanning = true;
+      stage.classList.add("panning");
+      if (stage.setPointerCapture) stage.setPointerCapture(ev.pointerId);
+    }
+  });
+
+  stage.addEventListener("pointermove", (ev) => {
+    if (!isPanning) return;
+    const dx = ev.clientX - startX;
+    const dy = ev.clientY - startY;
+    dragDistance = Math.hypot(dx, dy);
+    tx = origTx + dx;
+    ty = origTy + dy;
+    applyTransform();
+  });
+
+  function endPan(ev) {
+    if (!isPanning) return;
+    isPanning = false;
+    stage.classList.remove("panning");
+    if (stage.releasePointerCapture && ev && ev.pointerId !== undefined) {
+      try { stage.releasePointerCapture(ev.pointerId); } catch (_) {}
+    }
+  }
+  stage.addEventListener("pointerup", endPan);
+  stage.addEventListener("pointercancel", endPan);
+
+  stage.addEventListener("click", (ev) => {
+    if (ev.target === stage && dragDistance < 6) {
+      closeLightbox();
+    }
+  });
+
+  stage.addEventListener("dblclick", () => {
+    if (scale > 1.05) setZoom(1, true);
+    else setZoom(2.25, false);
+  });
+
+  document.addEventListener("keydown", (ev) => {
+    if (!modal.classList.contains("open")) return;
+    if (ev.key === "Escape") {
+      closeLightbox();
+    } else if (ev.key === "+" || ev.key === "=") {
+      setZoom(scale + 0.35, false);
+    } else if (ev.key === "-") {
+      setZoom(scale - 0.35, false);
+    } else if (ev.key === "0") {
+      setZoom(1, true);
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (modal.classList.contains("open")) applyTransform();
+  });
+})();
 </script>
 </body>
 </html>

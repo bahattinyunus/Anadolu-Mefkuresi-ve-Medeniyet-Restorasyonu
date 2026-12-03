@@ -105,7 +105,7 @@ Kâinat Okulu yalnızca teorik bir ilkokul-lise hayali değildir; üniversite ve
 
 * **Çift Kanatlı Araştırma Grupları:** Her yapay zekâ, biyoteknoloji veya uzay projesi ekibinde mühendislerin yanında bir bilim felsefecisi, hukukçu ve kültür/etik uzmanı yer alır (*Meta-Mühendislik Şûrası*).
 * **Türkçe Bilim ve Külliyat Laboratuvarları:** Kendi tarihî ve edebî metinlerimizi dijitalleştiren, Türkçe yüksek nitelikli açık veri setleri üreten ve yerli kavram sözlükleri geliştiren merkezler kurulur.
-* **Anadolu–Kafkasya–Orta Asya Ortak Öğrenci ve Ar-Ge Ağı:** Mavi Zırh coğrafyasının ve İslam dünyasının genç zihinlerini ortak projelerde buluşturan değişim, burs (*vakıf*) ve araştırma koridorları açılır.
+* **Kıtalararası Mavi Zırh & Yeşil Ruh Ortak Öğrenci ve Ar-Ge Ağı:** Anadolu merkez olmak üzere Kafkasya, Kırım, İdil-Ural, Türkistan ve Doğu Türkistan'ı kapsayan Mavi Zırh ile Balkanlar/Rumeli, Mağrip–Sahel–Doğu Afrika, Orta Doğu–Horasan, Güney Asya (Pakistan–Bengal) ve Nusantarya'yı (Malezya–Endonezya) kucaklayan Yeşil Ruh coğrafyasının genç zihinlerini ortak projelerde buluşturan değişim, burs (*vakıf*) ve araştırma koridorları açılır.
 
 ---
 

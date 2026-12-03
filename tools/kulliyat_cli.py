@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Anadolu Mefkuresi ve Medeniyet Restorasyonu — Külliyat Denetim, Arama ve İstatistik CLI Aracı."""
+"""Anadolu Mefkuresi ve Medeniyet Restorasyonu — Külliyat Denetim, Arama, Sözlük, Etik Kapısı ve Veri CLI Aracı."""
 
 from __future__ import annotations
 
 import argparse
-import io
 import json
 import os
 import random
@@ -24,6 +23,13 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 IGNORED_DIRS = {".git", "__pycache__", "node_modules"}
 
 TR_LOWER_MAP = str.maketrans("Iİ", "ıi")
+
+ETHICS_PRINCIPLES = (
+    ("adalet", "Adalet ve Hakkaniyet"),
+    ("merhamet", "Merhamet ve Zarar Önleme"),
+    ("emanet", "Emanet ve Mahremiyet"),
+    ("onur", "İnsan Onuru (Eşref-i Mahlukat)"),
+)
 
 
 def tr_lower(text: str) -> str:
@@ -61,8 +67,307 @@ def check_bom(raw: bytes) -> str | None:
     return None
 
 
+def _resolve_repo_relative(base_dir: Path, rel_target: str) -> str:
+    """Göreli Markdown bağlantısını depo köküne göre POSIX yoluna çevirir."""
+    clean = rel_target.split("#", 1)[0].strip()
+    if not clean or re.match(r"^(https?://|mailto:)", clean, re.IGNORECASE):
+        return clean
+    resolved = (base_dir / clean).resolve()
+    try:
+        return resolved.relative_to(REPO_ROOT.resolve()).as_posix()
+    except ValueError:
+        return clean
+
+
+def parse_anthology() -> list[dict[str, str]]:
+    """Alintilar-Antolojisi.md dosyasından numaralı alıntıları ayrıştırır."""
+    anthology = REPO_ROOT / "04-Referans-ve-Kulliyat" / "Alintilar-Antolojisi.md"
+    if not anthology.exists():
+        return []
+    text = anthology.read_text(encoding="utf-8")
+    entries: list[dict[str, str]] = []
+    current_theme = "Genel"
+    lines = text.splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith("## "):
+            current_theme = line.lstrip("# ").strip()
+        m = re.match(r"^(\d+)\.\s*>\s*(.+)$", line)
+        if m:
+            num = m.group(1)
+            quote_line = m.group(2).strip()
+            comment = ""
+            serh_plain = ""
+            link_label = ""
+            link_path = ""
+            if i + 1 < len(lines) and "**Şerh:**" in lines[i + 1]:
+                comment = lines[i + 1].strip()
+                i += 1
+                lm = re.search(r"\[([^\]]+)\]\(([^)]+)\)\s*$", comment)
+                if lm:
+                    link_label = lm.group(1).strip()
+                    link_path = _resolve_repo_relative(anthology.parent, lm.group(2))
+                    serh_plain = re.sub(r"\s*→\s*\[[^\]]+\]\([^)]+\)\s*$", "", comment)
+                else:
+                    serh_plain = comment
+                serh_plain = serh_plain.replace("**Şerh:**", "").strip()
+            entries.append(
+                {
+                    "no": num,
+                    "tema": current_theme,
+                    "metin": quote_line,
+                    "serh": comment,
+                    "serh_oz": serh_plain,
+                    "link_label": link_label,
+                    "link_path": link_path,
+                }
+            )
+        i += 1
+    return entries
+
+
+def parse_glossary() -> list[dict[str, str]]:
+    """Kavramlar-Sozlugu.md dosyasından alfabetik kavramları ayrıştırır."""
+    glossary = REPO_ROOT / "04-Referans-ve-Kulliyat" / "Kavramlar-Sozlugu.md"
+    if not glossary.exists():
+        return []
+    text = glossary.read_text(encoding="utf-8")
+    entries: list[dict[str, str]] = []
+    current_group = "Genel"
+    for line in text.splitlines():
+        if line.startswith("## "):
+            current_group = line.lstrip("# ").strip()
+            continue
+        if not re.match(r"^\|\s*\*\*[^*]+\*\*\s*\|", line):
+            continue
+        cols = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cols) < 4:
+            continue
+        kavram = re.sub(r"^\*\*|\*\*$", "", cols[0]).strip()
+        tanim = cols[1]
+        dusunur = cols[2]
+        link_col = cols[3]
+        lm = re.search(r"\[([^\]]+)\]\(([^)]+)\)", link_col)
+        link_label = lm.group(1).strip() if lm else link_col
+        link_path = _resolve_repo_relative(glossary.parent, lm.group(2)) if lm else ""
+        entries.append(
+            {
+                "grup": current_group,
+                "kavram": kavram,
+                "tanim": tanim,
+                "dusunur": dusunur,
+                "link_label": link_label,
+                "link_path": link_path,
+            }
+        )
+    return entries
+
+
+def _strip_md_inline(text: str) -> str:
+    """Basit satır içi Markdown biçimlendirmesini düz metne temizler."""
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    text = text.replace("**", "").replace("*", "").replace("`", "")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _extract_study_summary(text: str) -> str:
+    """Çalışma dosyasından kısa özet/odak metnini çıkarır."""
+    m = re.search(r"\*\*Odak ve Anahtar Kavramlar:\*\*\s*(.+)", text)
+    if m:
+        return _strip_md_inline(m.group(1))
+    for line in text.splitlines():
+        s = line.strip()
+        if not s or s.startswith(("#", "[", "!", ">", "---", "|", "```")):
+            continue
+        plain = _strip_md_inline(s)
+        if len(plain) > 200:
+            return plain[:197].rstrip() + "..."
+        return plain
+    return ""
+
+
+def collect_studies(root: Path = REPO_ROOT) -> list[dict[str, Any]]:
+    """01-..05- modüllerindeki tüm çalışma dosyalarının yapılandırılmış listesini çıkarır."""
+    studies: list[dict[str, Any]] = []
+    module_dirs = sorted(
+        p for p in root.iterdir() if p.is_dir() and re.match(r"^\d{2}-", p.name)
+    )
+    for mod_dir in module_dirs:
+        mod_num = mod_dir.name.split("-", 1)[0]
+        for md in sorted(mod_dir.glob("*.md")):
+            if md.name == "README.md":
+                continue
+            text = md.read_text(encoding="utf-8")
+            title_m = re.search(r"(?m)^#\s+(.+)$", text)
+            title = title_m.group(1).strip() if title_m else md.stem.replace("-", " ")
+            words = len(re.findall(r"\S+", text))
+            banner_m = re.search(r"!\[[^\]]*\]\((?:\.\./)?(assets/[^)]+)\)", text)
+            banner = banner_m.group(1) if banner_m else ""
+            studies.append(
+                {
+                    "mod": mod_num,
+                    "dir": mod_dir.name,
+                    "path": md.relative_to(root).as_posix(),
+                    "title": title,
+                    "words": words,
+                    "reading_minutes": max(1, round(words / 200)),
+                    "banner": banner,
+                    "summary": _extract_study_summary(text),
+                }
+            )
+    return studies
+
+
+def collect_stats() -> dict[str, Any]:
+    """Külliyat istatistiklerini hesaplar."""
+    md_files = iter_markdown_files()
+    assets = iter_asset_files()
+    module_dirs = sorted(
+        p.name for p in REPO_ROOT.iterdir() if p.is_dir() and re.match(r"^\d{2}-", p.name)
+    )
+
+    total_lines = 0
+    total_words = 0
+    total_quotes = 0
+    per_module: dict[str, dict[str, int]] = {}
+
+    for md in md_files:
+        text = md.read_text(encoding="utf-8")
+        lines = len(text.splitlines())
+        words = len(re.findall(r"\S+", text))
+        quotes = len(re.findall(r"(?m)^\s*(?:\d+\.\s*)?>\s", text))
+        total_lines += lines
+        total_words += words
+        total_quotes += quotes
+
+        rel_parts = md.relative_to(REPO_ROOT).parts
+        bucket = rel_parts[0] if len(rel_parts) > 1 else "Kök / Topluluk"
+        info = per_module.setdefault(bucket, {"dosya": 0, "satir": 0, "kelime": 0})
+        info["dosya"] += 1
+        info["satir"] += lines
+        info["kelime"] += words
+
+    glossary_entries = parse_glossary()
+    anthology_entries = parse_anthology()
+
+    return {
+        "modul_sayisi": len(module_dirs),
+        "moduller": module_dirs,
+        "markdown_dosyasi": len(md_files),
+        "gorsel_sayisi": len(assets),
+        "toplam_satir": total_lines,
+        "toplam_kelime": total_words,
+        "alinti_oz_satiri": total_quotes,
+        "antoloji_kaydi": len(anthology_entries),
+        "sozluk_kavrami": len(glossary_entries),
+        "bolum_detaylari": per_module,
+    }
+
+
+def build_portal_dataset() -> dict[str, Any]:
+    """docs/index.html ve dış araçlar için deterministik külliyat veri seti oluşturur."""
+    return {
+        "schema_version": 1,
+        "stats": collect_stats(),
+        "studies": collect_studies(),
+        "quotes": parse_anthology(),
+        "glossary": parse_glossary(),
+    }
+
+
+def evaluate_ethics(
+    name: str,
+    adalet: int,
+    merhamet: int,
+    emanet: int,
+    onur: int,
+    min_score: int = 14,
+    min_floor: int = 2,
+) -> dict[str, Any]:
+    """Modül 05 0–20 Meta-Mühendislik Etik Rubriğini değerlendirir."""
+    scores = {
+        "adalet": adalet,
+        "merhamet": merhamet,
+        "emanet": emanet,
+        "onur": onur,
+    }
+    for key, val in scores.items():
+        if not isinstance(val, int) or val < 0 or val > 5:
+            raise ValueError(f"'{key}' puanı 0 ile 5 arasında tam sayı olmalıdır (verilen: {val}).")
+
+    toplam = sum(scores.values())
+    hard_blockers = [
+        label for key, label in ETHICS_PRINCIPLES if scores[key] < min_floor
+    ]
+
+    if toplam <= 7:
+        seviye = "Seviye 1: Red (Yüksek Risk / Köklü Yeniden Tasarım Gerekli)"
+    elif toplam <= 13:
+        seviye = "Seviye 2: Revizyon Gerekli (Üretim İçin Yetersiz)"
+    elif toplam <= 17:
+        seviye = "Seviye 3: Koşullu / Güçlü İrfan Uyumlu Mimari"
+    else:
+        seviye = "Seviye 4: Tam Meta-Mühendislik & İrfan Uyumu"
+
+    if hard_blockers and toplam >= min_score:
+        seviye += " [Sert Taban İhlali]"
+
+    gecti = (toplam >= min_score) and (len(hard_blockers) == 0)
+
+    recommendations: list[str] = []
+    if scores["adalet"] < 4:
+        recommendations.append("Türkçe ve kültürel temsil önyargı testlerini genişletin (Adalet >= 4 hedefleyin).")
+    if scores["merhamet"] < 4:
+        recommendations.append("Çocuk, yaşlı ve kırılgan gruplar için yaş/bağlam güvenlik bariyerleri ekleyin.")
+    if scores["emanet"] < 4:
+        recommendations.append("Veri minimizasyonu, yerel/egemen barındırma ve şeffaf rıza katmanını güçlendirin.")
+    if scores["onur"] < 4:
+        recommendations.append("Kritik kararlarda human-in-the-loop ve insan itiraz mekanizmasını zorunlu kılın.")
+    if not recommendations:
+        recommendations.append("Tüm ilkeler güçlü düzeyde; Model Kartı ve üç aylık Red-Teaming döngüsünü sürdürün.")
+
+    return {
+        "proje_adi": name,
+        "surum": "1.0.0",
+        "puanlar": scores,
+        "toplam": toplam,
+        "azami": 20,
+        "min_score": min_score,
+        "min_floor": min_floor,
+        "seviye": seviye,
+        "hard_blockers": hard_blockers,
+        "gecti": gecti,
+        "oneriler": recommendations,
+    }
+
+
+def render_model_card_markdown(result: dict[str, Any]) -> str:
+    """Değerlendirme sonucundan Türkçe Model Kartı Markdown belgesi üretir."""
+    p = result["puanlar"]
+    durum = "ONAYLANDI (GEÇTİ)" if result["gecti"] else "REDDEDİLDİ (REVİZYON GEREKLİ)"
+    blockers = ", ".join(result["hard_blockers"]) if result["hard_blockers"] else "Yok"
+    rec_lines = "\n".join(f"- {r}" for r in result["oneriler"])
+    return (
+        f"# Meta-Mühendislik AI Model Kartı — {result['proje_adi']}\n\n"
+        f"- **Sürüm:** `{result['surum']}`\n"
+        f"- **Denetim Sonucu:** **{durum}** ({result['toplam']} / {result['azami']})\n"
+        f"- **Olgunluk Seviyesi:** {result['seviye']}\n"
+        f"- **Sert Taban İhlalleri (< {result['min_floor']}):** {blockers}\n\n"
+        f"## 4 İlke Puan Tablosu\n\n"
+        f"| İlke | Puan | Eşik Tabanı |\n"
+        f"| :--- | :---: | :---: |\n"
+        f"| Adalet ve Hakkaniyet | {p['adalet']} / 5 | >= {result['min_floor']} |\n"
+        f"| Merhamet ve Zarar Önleme | {p['merhamet']} / 5 | >= {result['min_floor']} |\n"
+        f"| Emanet ve Mahremiyet | {p['emanet']} / 5 | >= {result['min_floor']} |\n"
+        f"| İnsan Onuru (*Eşref-i Mahlukat*) | {p['onur']} / 5 | >= {result['min_floor']} |\n\n"
+        f"## Eylem Önerileri\n\n"
+        f"{rec_lines}\n"
+    )
+
+
 def cmd_audit(_args: argparse.Namespace) -> int:
-    """Tüm Markdown ve görsel varlıklarını yapısal olarak denetler."""
+    """Tüm Markdown, görsel, antoloji, portal ve şablon varlıklarını denetler."""
     md_files = iter_markdown_files()
     assets = iter_asset_files()
     errors: list[str] = []
@@ -117,6 +422,51 @@ def cmd_audit(_args: argparse.Namespace) -> int:
             except ET.ParseError as exc:
                 errors.append(f"[SVG] {asset.relative_to(REPO_ROOT).as_posix()}: XML ayrıştırma hatası ({exc}).")
 
+    # Antoloji sıra ve şerh bütünlüğü kontrolü
+    anthology_entries = parse_anthology()
+    if anthology_entries:
+        nums = [int(e["no"]) for e in anthology_entries]
+        expected_nums = list(range(1, len(anthology_entries) + 1))
+        if nums != expected_nums:
+            errors.append("[ANTOLOJİ] Numaralandırma 1..N ardışık sırada değil veya mükerrer kayıt var.")
+        missing_serh = [e["no"] for e in anthology_entries if not e["serh"]]
+        if missing_serh:
+            errors.append(f"[ANTOLOJİ] Şerh satırı eksik kayıtlar: {', '.join(missing_serh)}")
+
+    # Web portalı (docs/index.html) varlık ve çalışma yolu denetimi
+    portal_html = REPO_ROOT / "docs" / "index.html"
+    if portal_html.exists():
+        html_raw = portal_html.read_bytes()
+        if check_bom(html_raw):
+            errors.append("[BOM] docs/index.html: UTF-8 BOM tespit edildi.")
+        html_text = html_raw.decode("utf-8", errors="replace")
+        for asset_ref in sorted(set(re.findall(r"\.\./(assets/[A-Za-z0-9_.-]+)", html_text))):
+            total_links += 1
+            if not (REPO_ROOT / asset_ref).exists():
+                errors.append(f"[PORTAL] docs/index.html: Eksik görsel -> {asset_ref}")
+        for study_path in re.findall(r'path:"([^"]+)"', html_text):
+            total_links += 1
+            if not (REPO_ROOT / study_path).exists():
+                errors.append(f"[PORTAL] docs/index.html: Eksik çalışma yolu -> {study_path}")
+
+    # JSON dosyaları doğrulaması (docs/kulliyat-data.json ve templates/*.json)
+    json_targets: list[Path] = []
+    data_json = REPO_ROOT / "docs" / "kulliyat-data.json"
+    if data_json.exists():
+        json_targets.append(data_json)
+    templates_dir = REPO_ROOT / "templates"
+    if templates_dir.exists():
+        json_targets.extend(sorted(templates_dir.glob("*.json")))
+    for jp in json_targets:
+        rel_j = jp.relative_to(REPO_ROOT).as_posix()
+        raw_j = jp.read_bytes()
+        if check_bom(raw_j):
+            errors.append(f"[BOM] {rel_j}: UTF-8 BOM tespit edildi.")
+        try:
+            json.loads(raw_j.decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            errors.append(f"[JSON] {rel_j}: Geçersiz JSON ({exc}).")
+
     print(f"Denetlenen Markdown dosyası : {len(md_files)}")
     print(f"Denetlenen görsel varlık    : {len(assets)}")
     print(f"Denetlenen göreli bağlantı  : {total_links}")
@@ -130,63 +480,8 @@ def cmd_audit(_args: argparse.Namespace) -> int:
 
     if errors:
         return 1
-    print("SONUÇ: Tüm yapısal kontroller, kod blokları, BOM ve bağlantılar temiz.")
+    print("SONUÇ: Tüm yapısal kontroller, kod blokları, BOM, bağlantılar, antoloji ve portal temiz.")
     return 0
-
-
-def collect_stats() -> dict[str, Any]:
-    """Külliyat istatistiklerini hesaplar."""
-    md_files = iter_markdown_files()
-    assets = iter_asset_files()
-    module_dirs = sorted(
-        p.name for p in REPO_ROOT.iterdir() if p.is_dir() and re.match(r"^\d{2}-", p.name)
-    )
-
-    total_lines = 0
-    total_words = 0
-    total_quotes = 0
-    per_module: dict[str, dict[str, int]] = {}
-
-    for md in md_files:
-        text = md.read_text(encoding="utf-8")
-        lines = len(text.splitlines())
-        words = len(re.findall(r"\S+", text))
-        quotes = len(re.findall(r"(?m)^\s*(?:\d+\.\s*)?>\s", text))
-        total_lines += lines
-        total_words += words
-        total_quotes += quotes
-
-        rel_parts = md.relative_to(REPO_ROOT).parts
-        bucket = rel_parts[0] if len(rel_parts) > 1 else "Kök / Topluluk"
-        info = per_module.setdefault(bucket, {"dosya": 0, "satir": 0, "kelime": 0})
-        info["dosya"] += 1
-        info["satir"] += lines
-        info["kelime"] += words
-
-    glossary_path = REPO_ROOT / "04-Referans-ve-Kulliyat" / "Kavramlar-Sozlugu.md"
-    glossary_terms = 0
-    if glossary_path.exists():
-        g_text = glossary_path.read_text(encoding="utf-8")
-        glossary_terms = len(re.findall(r"(?m)^\|\s*\*\*[^*]+\*\*\s*\|", g_text))
-
-    anthology_path = REPO_ROOT / "04-Referans-ve-Kulliyat" / "Alintilar-Antolojisi.md"
-    anthology_entries = 0
-    if anthology_path.exists():
-        a_text = anthology_path.read_text(encoding="utf-8")
-        anthology_entries = len(re.findall(r"(?m)^\d+\.\s*>", a_text))
-
-    return {
-        "modul_sayisi": len(module_dirs),
-        "moduller": module_dirs,
-        "markdown_dosyasi": len(md_files),
-        "gorsel_sayisi": len(assets),
-        "toplam_satir": total_lines,
-        "toplam_kelime": total_words,
-        "alinti_oz_satiri": total_quotes,
-        "antoloji_kaydi": anthology_entries,
-        "sozluk_kavrami": glossary_terms,
-        "bolum_detaylari": per_module,
-    }
 
 
 def cmd_stats(args: argparse.Namespace) -> int:
@@ -238,40 +533,6 @@ def cmd_search(args: argparse.Namespace) -> int:
     return 0
 
 
-def parse_anthology() -> list[dict[str, str]]:
-    """Alintilar-Antolojisi.md dosyasından numaralı alıntıları ayrıştırır."""
-    anthology = REPO_ROOT / "04-Referans-ve-Kulliyat" / "Alintilar-Antolojisi.md"
-    if not anthology.exists():
-        return []
-    text = anthology.read_text(encoding="utf-8")
-    entries: list[dict[str, str]] = []
-    current_theme = "Genel"
-    lines = text.splitlines()
-    i = 0
-    while i < len(lines):
-        line = lines[i]
-        if line.startswith("## "):
-            current_theme = line.lstrip("# ").strip()
-        m = re.match(r"^(\d+)\.\s*>\s*(.+)$", line)
-        if m:
-            num = m.group(1)
-            quote_line = m.group(2).strip()
-            comment = ""
-            if i + 1 < len(lines) and "**Şerh:**" in lines[i + 1]:
-                comment = lines[i + 1].strip()
-                i += 1
-            entries.append(
-                {
-                    "no": num,
-                    "tema": current_theme,
-                    "metin": quote_line,
-                    "serh": comment,
-                }
-            )
-        i += 1
-    return entries
-
-
 def cmd_quote(args: argparse.Namespace) -> int:
     """Antolojiden rastgele veya numaralı/temalı alıntı gösterir."""
     entries = parse_anthology()
@@ -298,6 +559,131 @@ def cmd_quote(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_glossary(args: argparse.Namespace) -> int:
+    """Kavramlar Sözlüğünde arama veya listeleme yapar."""
+    entries = parse_glossary()
+    if not entries:
+        print("Kavramlar sözlüğü bulunamadı veya boş.", file=sys.stderr)
+        return 1
+
+    filtered = entries
+    if args.grup:
+        g_low = tr_lower(args.grup.strip())
+        filtered = [e for e in filtered if g_low in tr_lower(e["grup"])]
+    if args.query:
+        q_low = tr_lower(args.query.strip())
+        filtered = [
+            e for e in filtered
+            if q_low in tr_lower(f"{e['kavram']} {e['tanim']} {e['dusunur']}")
+        ]
+
+    total = len(filtered)
+    if args.limit and args.limit > 0:
+        shown = filtered[: args.limit]
+    else:
+        shown = filtered
+
+    if args.json:
+        print(json.dumps({"toplam": total, "kavramlar": shown}, ensure_ascii=False, indent=2))
+        return 0 if total > 0 else 1
+
+    if not shown:
+        print("Belirtilen ölçüte uygun kavram bulunamadı.", file=sys.stderr)
+        return 1
+
+    for e in shown:
+        print(f"[{e['grup']}] {e['kavram']} ({e['dusunur']})")
+        print(f"  Tanım : {e['tanim']}")
+        print(f"  Kaynak: {e['link_path']}")
+    print(f"\nGösterilen: {len(shown)} / Toplam eşleşme: {total}")
+    return 0
+
+
+def cmd_ethics_check(args: argparse.Namespace) -> int:
+    """Modül 05 Etik Denetim Rubriğini çalıştırır ve isteğe bağlı Model Kartı üretir."""
+    try:
+        result = evaluate_ethics(
+            name=args.name,
+            adalet=args.adalet,
+            merhamet=args.merhamet,
+            emanet=args.emanet,
+            onur=args.onur,
+            min_score=args.min_score,
+            min_floor=args.min_floor,
+        )
+    except ValueError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 2
+
+    if args.write_json:
+        out_json = Path(args.write_json)
+        out_json.parent.mkdir(parents=True, exist_ok=True)
+        out_json.write_text(
+            json.dumps(result, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+
+    if args.write_card:
+        out_card = Path(args.write_card)
+        out_card.parent.mkdir(parents=True, exist_ok=True)
+        out_card.write_text(render_model_card_markdown(result), encoding="utf-8")
+
+    if args.json:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        durum = "GEÇTİ" if result["gecti"] else "KALDI"
+        print(f"=== META-MÜHENDİSLİK ETİK DENETİM KAPISI: {result['proje_adi']} ===")
+        print(f"Durum        : {durum} ({result['toplam']} / {result['azami']}, eşik >= {result['min_score']})")
+        print(f"Seviye       : {result['seviye']}")
+        p = result["puanlar"]
+        print(f"Puan Dağılımı: Adalet={p['adalet']}/5, Merhamet={p['merhamet']}/5, Emanet={p['emanet']}/5, İnsan Onuru={p['onur']}/5")
+        if result["hard_blockers"]:
+            print(f"Sert Engel   : {', '.join(result['hard_blockers'])} (< {result['min_floor']})")
+        for rec in result["oneriler"]:
+            print(f"  - {rec}")
+
+    return 0 if result["gecti"] else 1
+
+
+def cmd_export_data(args: argparse.Namespace) -> int:
+    """docs/kulliyat-data.json ve docs/kulliyat-data.js dosyalarını üretir veya doğrular."""
+    dataset = build_portal_dataset()
+    json_payload = json.dumps(dataset, ensure_ascii=False, indent=2) + "\n"
+    js_payload = "window.KULLIYAT_DATA = " + json.dumps(dataset, ensure_ascii=False, separators=(",", ":")) + ";\n"
+
+    json_path = REPO_ROOT / "docs" / "kulliyat-data.json"
+    js_path = REPO_ROOT / "docs" / "kulliyat-data.js"
+
+    if args.check:
+        stale: list[str] = []
+        if not json_path.exists() or json_path.read_text(encoding="utf-8") != json_payload:
+            stale.append(json_path.relative_to(REPO_ROOT).as_posix())
+        if not js_path.exists() or js_path.read_text(encoding="utf-8") != js_payload:
+            stale.append(js_path.relative_to(REPO_ROOT).as_posix())
+        if stale:
+            print(
+                f"HATA: Portal veri dosyaları güncel değil ({', '.join(stale)}). "
+                "Lütfen `python tools/kulliyat_cli.py export-data` çalıştırın.",
+                file=sys.stderr,
+            )
+            return 1
+        print(
+            f"GÜNCEL: {len(dataset['studies'])} çalışma, {len(dataset['quotes'])} alıntı, "
+            f"{len(dataset['glossary'])} kavram portal verisiyle senkronize."
+        )
+        return 0
+
+    json_path.parent.mkdir(parents=True, exist_ok=True)
+    json_path.write_text(json_payload, encoding="utf-8")
+    js_path.write_text(js_payload, encoding="utf-8")
+    print(
+        f"ÜRETİLDİ: docs/kulliyat-data.json ({len(json_payload)} karakter) & "
+        f"docs/kulliyat-data.js ({len(js_payload)} karakter) — "
+        f"{len(dataset['studies'])} çalışma, {len(dataset['quotes'])} alıntı, {len(dataset['glossary'])} kavram."
+    )
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="kulliyat_cli.py",
@@ -305,7 +691,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
-    p_audit = sub.add_parser("audit", help="BOM, kod blokları, Mermaid, SVG ve göreli bağlantıları denetler.")
+    p_audit = sub.add_parser("audit", help="BOM, kod blokları, Mermaid, SVG, antoloji, portal ve linkleri denetler.")
     p_audit.set_defaults(func=cmd_audit)
 
     p_stats = sub.add_parser("stats", help="Külliyat dosya, satır, kelime ve kavram istatistiklerini gösterir.")
@@ -322,6 +708,30 @@ def build_parser() -> argparse.ArgumentParser:
     p_quote.add_argument("--no", type=int, help="Belirli alıntı numarası (1-100).")
     p_quote.add_argument("--tema", type=str, help="Tema başlığına göre filtrele.")
     p_quote.set_defaults(func=cmd_quote)
+
+    p_glossary = sub.add_parser("glossary", help="Kavramlar Sözlüğünde arama yapar veya listeler.")
+    p_glossary.add_argument("query", nargs="?", default="", help="Kavram, tanım veya düşünür içinde arama terimi.")
+    p_glossary.add_argument("--grup", type=str, help="Alfabetik gruba göre filtrele (ör. 'A – D').")
+    p_glossary.add_argument("--limit", type=int, default=20, help="Azami sonuç sayısı (varsayılan: 20, 0=sınırsız).")
+    p_glossary.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
+    p_glossary.set_defaults(func=cmd_glossary)
+
+    p_ethics = sub.add_parser("ethics-check", help="0–20 Meta-Mühendislik AI etik rubriği CI kapısını çalıştırır.")
+    p_ethics.add_argument("--name", required=True, help="Denetlenen proje veya model adı.")
+    p_ethics.add_argument("--adalet", required=True, type=int, help="Adalet ve Hakkaniyet puanı (0-5).")
+    p_ethics.add_argument("--merhamet", required=True, type=int, help="Merhamet ve Zarar Önleme puanı (0-5).")
+    p_ethics.add_argument("--emanet", required=True, type=int, help="Emanet ve Mahremiyet puanı (0-5).")
+    p_ethics.add_argument("--onur", required=True, type=int, help="İnsan Onuru puanı (0-5).")
+    p_ethics.add_argument("--min-score", type=int, default=14, help="Geçer toplam puan eşiği (varsayılan: 14).")
+    p_ethics.add_argument("--min-floor", type=int, default=2, help="Tekil ilke sert taban puanı (varsayılan: 2).")
+    p_ethics.add_argument("--write-card", type=str, help="Üretilen Türkçe Model Kartı Markdown dosya yolu.")
+    p_ethics.add_argument("--write-json", type=str, help="Üretilen JSON denetim raporu dosya yolu.")
+    p_ethics.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
+    p_ethics.set_defaults(func=cmd_ethics_check)
+
+    p_export = sub.add_parser("export-data", help="Web portalı için docs/kulliyat-data.json ve .js dosyalarını üretir.")
+    p_export.add_argument("--check", action="store_true", help="Mevcut portal veri dosyalarının güncelliğini doğrula.")
+    p_export.set_defaults(func=cmd_export_data)
 
     return parser
 

@@ -1,4 +1,4 @@
-![Anadolu Mefkuresi ve Medeniyet Restorasyonu](assets/hero-banner.png)
+![Anadolu Mefkuresi ve Medeniyet Restorasyonu — Kızılelma'dan İslambol'a](assets/hero-banner.png)
 
 # Anadolu Mefkuresi ve Medeniyet Restorasyonu
 
@@ -13,7 +13,7 @@
 > *"Ben, kökü mazide olan atiyim."* — Yahya Kemal Beyatlı  
 > *"İzm'ler, idrakimize giydirilmiş deli gömlekleridir."* — Cemil Meriç (*Bu Ülke*)
 
-Bu depo (repository), Türk milletinin Tanzimat'tan bu yana yaşadığı medeniyet ve kimlik krizini anlama, Batı'nın teknolojik üstünlüğü karşısında yitirilen "özgüveni" yeniden inşa etme ve 21. yüzyılın dijital/teknolojik çağında **Anadolu İrfanı** ile şekillenmiş yeni bir medeniyet tasavvuru kurma projesidir.
+Bu depo (repository), Türk milletinin Tanzimat'tan bu yana yaşadığı medeniyet ve kimlik krizini onarma, Batı'nın teknolojik üstünlüğü karşısında yitirilen "özgüveni" yeniden inşa etme ve **Kızılelma'dan İslambol'a** uzanan kıtalararası ufukta **Mavi Zırh** (Türk dünyasının teşkilat, güvenlik ve teknolojik omurgası) ile **Yeşil Ruh**u (*İttihad-ı İslâm*'ın vicdan, hukuk ve kardeşlik kuşağı) **Anadolu İrfanı** merkezinde buluşturan yeni bir medeniyet tasavvuru kurma projesidir.
 
 Amacımız; bu toprağın hiçbir değerini dışlamadan, birbirini tamamlayan fikir devlerimizin (Gökalp'ten Nursi'ye, Akif'ten Topçu'ya, Kemal Tahir'den Sezai Karakoç ve Teoman Duralı'ya) tezlerini sentezleyerek, geleceğin "Akıncı/Siber" ruhuna felsefî, kurumsal ve mühendislik temelli bir altyapı sunmaktır. Bu külliyat dört büyük eksen üzerinde yükselir: **Fay Hattının Teşhisi**, **Anadolu Sentezinin İnşası**, **2030–2080 Kâinat Okulu Altın Çağı Projeksiyonu** ve **Uygulamalı Meta-Mühendislik Atölyesi**.
 
@@ -144,7 +144,7 @@ Klasik mühendislik *"sistem en hızlı ve en ucuza nasıl çalışır?"* sorusu
 | Dönem | Aşama | Stratejik ve Teknolojik Çıktılar |
 | :--- | :--- | :--- |
 | **2030–2040** | **Fikrî & Bilimsel Çekirdek** | Kâinat Okulu eğitim ağları, Türkçe ve medeniyet külliyatı veri egemenliği, Meta-Mühendislik okulları |
-| **2040–2060** | **Teknolojik & İktisadî Entegrasyon** | Anadolu–Kafkasya–Orta Asya ortak siber kalkanı, çip/uzay/enerji konsorsiyumları, yeşil kuşakla ortak Şûra ekonomisi |
+| **2040–2060** | **Teknolojik & İktisadî Entegrasyon** | Mavi Zırh hattında (Anadolu–Kırım–İdil-Ural–Kafkasya–Türkistan–Doğu Türkistan) ortak siber kalkan, çip/uzay/enerji konsorsiyumları; Yeşil Ruh koridorlarıyla (Balkanlar'dan Mağrip–Sahel–Doğu Afrika'ya, Hicaz–Horasan'dan Güney Asya ve Nusantarya'ya) ortak Şûra ekonomisi |
 | **2060–2080** | **Kâinat Okulu ve Küresel Barış** | Federatif İslam Cumhuriyetleri Birliği'nin olgunlaşması, *hakiki İsevilerle* küresel etik antlaşmaları |
 
 ---
@@ -155,9 +155,17 @@ Klasik mühendislik *"sistem en hızlı ve en ucuza nasıl çalışır?"* sorusu
 
 Said Nursi'nin vizyonunda ve 2030–2080 projeksiyonumuzda **İttihad-ı İslâm**, tek bir şahsın kılıcına dayalı eski bir imparatorluk özlemi değil; **Meşveret (Şûra)** ve **Şahs-ı Manevî** (ortak akıl) üzerine kurulu federatif bir medeniyet birliğidir:
 
-1. **Mavi Zırh (Müsbet Milliyetçilik — Türk Dünyası):** Anadolu, Kafkasya ve Orta Asya hattı; ırkçılık (*unsuriyet*) için değil, *Maide 54* ve *Hâdimü'l-Haremeyn* şuuruyla bu medeniyet birliğinin kurumsal omurgası, savunması ve zırhıdır.
-2. **Yeşil Ruh (Din Kardeşliği — İttihad-ı İslâm):** Gökalp sosyolojisinin sınırlarını aşan nokta burasıdır; mavi çekirdek etrafında Araplar, Kürtler, Farslar ve bütün Müslüman halklar eşit hukuk ve *uhuvvet* bağıyla federatif İslam Cumhuriyetleri Birliği içinde kenetlenir.
+1. **Mavi Zırh (Müsbet Milliyetçilik — Kızılelma / Türk Dünyası):** Ay-Yıldız merkezi **Anadolu**'dan başlayarak **Kırım**, **İdil-Ural (Tataristan ve Başkurdistan)**, **Kafkasya (Azerbaycan)**, **Türkistan (Kazakistan, Özbekistan, Türkmenistan, Kırgızistan)** ve **Doğu Türkistan**'a uzanan geniş Avrasya hattı; ırkçılık (*unsuriyet*) için değil, *Maide 54* ve *Hâdimü'l-Haremeyn* şuuruyla bu medeniyet birliğinin kurumsal omurgası, savunması ve teknolojik zırhıdır.
+2. **Yeşil Ruh (Din Kardeşliği — İslambol / İttihad-ı İslâm):** Gökalp sosyolojisinin sınırlarını aşan kıtalararası vicdan ve kardeşlik kuşağıdır; **Balkanlar/Rumeli (Bosna, Arnavutluk, Kosova)**'den **Mağrip–Kuzey Afrika**, **Sahel ve Doğu Afrika**'ya; **Hicaz–Şam–Mezopotamya–İran–Horasan** kalbinden **Güney Asya (Pakistan, Bangladeş/Bengal)** ve **Güneydoğu Asya / Nusantarya (Malezya, Endonezya)**'ya kadar bütün Müslüman halklar eşit hukuk ve *uhuvvet* bağıyla federatif İslam Cumhuriyetleri Birliği içinde kenetlenir.
 3. **Hakiki İsevilerle Stratejik Barış İttifakı:** Koyu materyalizme, insan fıtratını bozan teknolojik deccalizme (kontrolsüz transhümanizm vb.) ve küresel anarşiye karşı hurafelerden arınmış *hakiki İsevilerle* omuz omuza küresel adalet ve tevhid cephesi kurulur.
+
+### Haritanın Stratejik Eksenleri ve Coğrafî Omurgası
+
+| Eksen | Kapsanan Coğrafyalar | Medeniyet Rolü | 2030–2080 Dijital ve Kurumsal Ufuk |
+| :--- | :--- | :--- | :--- |
+| **Mavi Zırh (Kızılelma)** | Anadolu (Ay-Yıldız merkezi), Kırım, İdil-Ural (Tataristan/Başkurdistan), Kafkasya (Azerbaycan), Türkistan (Kazakistan, Özbekistan, Türkmenistan, Kırgızistan), Doğu Türkistan | Kurumsal omurga, stratejik caydırıcılık, mühendislik ve *Hâdimü'l-Haremeyn* sorumluluğuyla güvenlik zırhı | Ortak siber kalkan, egemen çip/RISC-V ve LEO uzay ağı konsorsiyumları, Türk dünyası yüksek teknoloji ve veri egemenliği hattı |
+| **Anadolu–İslambol (Kilit Taşı)** | İstanbul–Anadolu havzası (Boğazlar, Karadeniz–Akdeniz–Avrasya düğümü) | Mavi Zırh ile Yeşil Ruh'un kesiştiği tarihî, stratejik, kültürel ve dijital köprü; sentez ve meşveret merkezi | *Kâinat Okulu* ana akademileri, *Sovereign Stack* referans mimarisi, *Dijital Vakıf* ve Şûra koordinasyon düğümü |
+| **Yeşil Ruh (İttihad-ı İslâm)** | Balkanlar/Rumeli (Bosna, Arnavutluk, Kosova), Mağrip–Kuzey Afrika, Sahel ve Doğu Afrika, Hicaz–Şam–Mezopotamya–İran–Horasan, Güney Asya (Pakistan, Bangladeş/Bengal), Güneydoğu Asya / Nusantarya (Malezya, Endonezya) | Eşit hukuk, *uhuvvet*, adil paylaşım ve hikmet merkezli küresel vicdan kuşağı | Federatif *Şûra* ekonomisi, katılım finansı ve *Dijital Vakıf* ağları, çok dilli etik yapay zekâ ve ortak bilim-eğitim koridorları |
 
 ---
 
@@ -166,21 +174,30 @@ Said Nursi'nin vizyonunda ve 2030–2080 projeksiyonumuzda **İttihad-ı İslâm
 Bu külliyat yalnızca okunmak için değil; uygulanmak, denetlenmek ve geliştirilmek üzere tasarlanmıştır:
 
 * **Modül 05 Uygulama Protokolleri:** [AI Hizalama ve Etik Denetim Çerçevesi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) (0–20 puanlık rubrik + YAML/JSON Model Kartı + 12 Türkçe Red-Teaming vakası), [Egemenlik Yığını Mimarisi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) (6 katmanlı mimari + air-gapped bulut + PQC), [Seminer El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) (12 haftalık kolaylaştırıcı föyleri + 8 proje), [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) ve [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md).
-* **Etkileşimli Web Portalı ([docs/index.html](docs/index.html)):** GitHub Pages uyumlu, sıfır dış bağımlılıklı portal; modül keşfi, canlı alıntı arama ve **0–20 Puanlı Meta-Mühendislik Etik Öz-Değerlendirme Hesaplayıcısı** içerir.
-* **Python Külliyat CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)) & CI ([ci.yml](.github/workflows/ci.yml)):**
+* **Etkileşimli Web Portalı ([docs/index.html](docs/index.html)):** GitHub Pages uyumlu, sıfır dış bağımlılıklı portal; 27 çalışma kartı (canlı okuma süresiyle), 100 alıntı vitrini, 100 kavramlık etkileşimli sözlük, `localStorage` destekli 5 okuma rotası takibi ve JSON/Markdown Model Kartı üreten **0–20 Puanlı Meta-Mühendislik Etik Öz-Değerlendirme Hesaplayıcısı** içerir.
+* **Hazır Uygulama Şablonları:** [templates/MODEL_KARTI.md](templates/MODEL_KARTI.md), [templates/model-card.schema.json](templates/model-card.schema.json) ve [templates/CHARTER.md](templates/CHARTER.md).
+* **Python Külliyat CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)), Testler ([tests/](tests/test_kulliyat_cli.py)) & CI ([ci.yml](.github/workflows/ci.yml)):**
 
 ```bash
-# Tüm Markdown dosyalarında BOM, kod bloğu, Mermaid ve göreli link denetimi
+# Tüm Markdown, antoloji, portal ve JSON dosyalarında yapısal denetim
 python tools/kulliyat_cli.py audit
 
 # Külliyat istatistiklerini ve bölüm dağılımını görüntüle (--json destekli)
 python tools/kulliyat_cli.py stats
 
-# Tüm çalışmalarda Türkçe duyarlı tam metin araması yap
+# Tüm çalışmalarda Türkçe duyarlı tam metin araması ve sözlük taraması
 python tools/kulliyat_cli.py search "Meta-Mühendislik"
+python tools/kulliyat_cli.py glossary "Dijital Vakıf"
 
-# Alıntılar Antolojisinden rastgele veya temalı alıntı getir
+# Alıntılar Antolojisinden numaralı veya temalı alıntı getir
 python tools/kulliyat_cli.py quote --tema İman
+
+# 0–20 Meta-Mühendislik AI etik denetim kapısını çalıştır ve Model Kartı üret
+python tools/kulliyat_cli.py ethics-check --name "Kainat-AI" --adalet 4 --merhamet 5 --emanet 4 --onur 4
+
+# Web portalı için JSON/JS veri setini üret ve birim testlerini çalıştır
+python tools/kulliyat_cli.py export-data --check
+python -m unittest discover -s tests -v
 ```
 
 ---
@@ -343,7 +360,15 @@ python tools/kulliyat_cli.py quote --tema İman
 │   ├── medeniyet-ekonomisi-banner.jpg
 │   └── alintilar-antolojisi-banner.jpg
 ├── docs/
-│   └── index.html
+│   ├── index.html
+│   ├── kulliyat-data.js
+│   └── kulliyat-data.json
+├── templates/
+│   ├── CHARTER.md
+│   ├── MODEL_KARTI.md
+│   └── model-card.schema.json
+├── tests/
+│   └── test_kulliyat_cli.py
 ├── tools/
 │   └── kulliyat_cli.py
 ├── CODE_OF_CONDUCT.md
@@ -360,7 +385,7 @@ python tools/kulliyat_cli.py quote --tema İman
 Geçmişe dönüş nostaljisi değildir. Yahya Kemal'in *"Ben, kökü mazide olan atiyim"* sözünde ifade ettiği üzere mazi, atiyi (geleceği) inşa etmek için bir enerji ve hafıza kaynağıdır. Bu yüzden deponun üçüncü ve beşinci modülleri doğrudan **yapay zekâ hizalaması (alignment), egemenlik yığını (sovereign stack), kuantum bilişim, uzay ağları, Kâinat Okulu eğitim mimarisi ve çalışan denetim/portal araçlarına** ayrılmıştır.
 
 ### 2. "Mavi Zırh (Müsbet Milliyetçilik)" kavramı etnik bir üstünlük veya ırkçılık iddiası taşır mı?
-Hayır. Hem Seyyid Ahmet Arvasi'nin *unsuriyet* (biyolojik ırkçılık) reddi hem de Said Nursi'nin *menfî milliyet – müsbet milliyet* ayrımı bu kapıyı kesin biçimde kapatır. Haritadaki Mavi Zırh (Anadolu–Kafkasya–Orta Asya), başka milletleri ezmek için değil; *Maide 54* ve *Hâdimü'l-Haremeyn* şuuruyla Yeşil Ruh'un (ümmet ve insanlık kardeşliğinin) güvenliğini, teşkilatını ve teknolojik zırhını sağlamak için sorumluluk üstlenir.
+Hayır. Hem Seyyid Ahmet Arvasi'nin *unsuriyet* (biyolojik ırkçılık) reddi hem de Said Nursi'nin *menfî milliyet – müsbet milliyet* ayrımı bu kapıyı kesin biçimde kapatır. Haritadaki Mavi Zırh (Anadolu, Kırım, İdil-Ural, Kafkasya, Türkistan ve Doğu Türkistan hattı), başka milletleri ezmek için değil; *Maide 54* ve *Hâdimü'l-Haremeyn* şuuruyla Yeşil Ruh'un (ümmet ve insanlık kardeşliğinin) güvenliğini, teşkilatını ve teknolojik zırhını sağlamak için sorumluluk üstlenir.
 
 ### 3. Millî ve epistemolojik bağımsızlık hedefi, küresel bilim ve açık kaynak ekosistemiyle çelişir mi?
 Çelişmez; bilakis gerçek bir iş birliği için **özne olmayı** şart koşar. Açık kaynak araçlardan ve evrensel bilim birikiminden yararlanmak doğaldır; ancak kritik dil modellerinde, veri egemenliğinde, kamu karar sistemlerinde ve savunma/haberleşme katmanlarında tek bir dış gücün *kill-switch* kontrolüne veya değer dayatmasına mahkûm kalmamak hayatîdir.

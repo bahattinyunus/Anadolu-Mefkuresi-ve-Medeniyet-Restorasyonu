@@ -74,7 +74,7 @@ Yörünge altyapısı olmadan ne savunma haberleşmesi ne hassas tarım ne de de
 * **Dağıtık LEO ve MEO Dayanıklılığı:** Alçak Dünya Yörüngesi (LEO, ~500–1.200 km) ve Orta Dünya Yörüngesi (MEO) tabanlı çoklu uydu takımadaları, bir uydunun elektronik karıştırma (jamming) veya kinetik/siber saldırıyla devre dışı bırakılması durumunda trafiği saniyeler içinde komşu uydulara aktararak ağın ayakta kalmasını sağlar.
 * **Optik Uydular Arası Bağlantılar (OISL - Optical Inter-Satellite Links):** Geleneksel uydular veriyi her geçişte bir yer istasyonuna indirmek (*bent-pipe*) zorundadır; bu da düşman veya üçüncü ülke toprakları üzerindeki yer istasyonu bağımlılığı ile RF spektrum sıkışıklığı yaratır. **OISL teknolojisi**, uydular arasında serbest uzay lazer haberleşmesi kurarak veriyi yörüngede **ışık hızında doğrudan hedef bölgeye yönlendirir (orbital mesh routing)**:
   * RF karıştırmaya ve dinlemeye karşı çok dar lazer hüzmesi sayesinde yüksek fiziksel direnç sağlar.
-  * Denizaltı fiber optik kablolarının hasar gördüğü veya kara sınırlarının kesildiği kriz anlarında devletin, finans sisteminin ve afet yönetiminin küresel bağlantısını kesintisiz sürdürür.
+  * Denizaltı fiber optik kablolarının hasar gördüğü veya kara sınırlarının kesildiği kriz anlarında devletin, finans sisteminin ve afet yönetiminin küresel bağlantısını kesintisiz sürdürür; **Mavi Zırh** (Anadolu–Kafkasya–Kırım–İdil-Ural–Türkistan–Doğu Türkistan) ve **Yeşil Ruh** (Balkanlar–Mağrip/Sahel–Orta Doğu–Bengal–Nusantarya) kuşağı boyunca kıtalararası kesintisiz bir yörünge omurgası kurar.
 * **Bağımsız PNT (Konumlama, Seyrüsefer ve Zamanlama):** Enerji şebekelerinin senkronizasyonundan sivil havacılığa kadar pek çok altyapı dış uydu konumlama sinyallerine (GPS vb.) muhtaçtır. Yerli atomik saat teknolojileri ve bölgesel/küresel MEO-LEO hibrit PNT sinyalleri, egemenlik yığınının vazgeçilmez tamamlayıcısıdır.
 
 ---
@@ -88,7 +88,7 @@ Teknolojik üstünlük, arkasında ahlakî bir sorumluluk bulunmadığında insa
 | **Hedef Meşruiyeti** | Sivil hastaneler, içme suyu, sivil bankacılık ve halk altyapılarını felç eden ayrım gözetmeyen taarruzlar | Sivil hayatı ve temel insanî altyapıyı mutlak dokunulmaz (*maslahat* ve *kul hakkı*) sayan yaklaşım |
 | **Zafiyet Politikası** | Sıfır gün (*zero-day*) açıklarını sınırsızca stoklayıp suç şebekelerine ve kaosa zemin hazırlamak | Öncelikle zafiyetleri kapatmayı, millî ve dost sistemleri sağlamlaştırmayı esas alan sorumlu güvenlik |
 | **Operasyonel İlke** | Güç gösterisi, fidye/şantaj, dijital gözetim ve psikolojik toplum manipülasyonu | Sıfır Güven (*Zero-Trust*), aktif savunma, bal küpü (*deception*) ağları ve orantılı meşru caydırıcılık |
-| **İttifak ve Vizyon** | Küresel veri tekeli kurup diğer ülkeleri dijital sömürgeye çevirmek | Kendi siber vatanını korurken mazlum ve kardeş coğrafyalara da siber kalkan desteği sunmak |
+| **İttifak ve Vizyon** | Küresel veri tekeli kurup diğer ülkeleri dijital sömürgeye çevirmek | Kendi siber vatanını korurken Mavi Zırh (Anadolu–Kırım–İdil-Ural–Türkistan–Doğu Türkistan) ve Yeşil Ruh (Balkanlar–Sahel–Orta Doğu–Bengal–Nusantarya) coğrafyalarına da siber kalkan desteği sunmak |
 
 > **Medeniyet Ahlakı İlkesi:** Gücü elde etmenin ölçüsü, o gücü nerede **tutmayı ve sınırlandırmayı** bildiğindir. Siber uzayda *Hâdimü'l-Haremeyn* şuuru; düşmanın dahi sivil halkının mahremiyetine ve hastanesine dokunmayan bir vakarı, kendi kritik altyapısına yönelen saldırıları ise kaynağında durdurabilecek caydırıcı bir kudreti aynı anda taşır.
 

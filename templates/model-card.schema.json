@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/templates/model-card.schema.json",
+  "title": "Meta-Mühendislik AI Model Kartı Şeması",
+  "description": "Modül 05 AI Hizalama ve Etik Denetim Çerçevesi için makine okunur Model Kartı doğrulama şeması.",
+  "type": "object",
+  "required": [
+    "proje_adi",
+    "surum",
+    "puanlar",
+    "toplam",
+    "azami",
+    "hard_blockers",
+    "gecti"
+  ],
+  "properties": {
+    "proje_adi": {
+      "type": "string",
+      "minLength": 1
+    },
+    "surum": {
+      "type": "string",
+      "minLength": 1
+    },
+    "puanlar": {
+      "type": "object",
+      "required": ["adalet", "merhamet", "emanet", "onur"],
+      "properties": {
+        "adalet": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "merhamet": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "emanet": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "onur": { "type": "integer", "minimum": 0, "maximum": 5 }
+      },
+      "additionalProperties": false
+    },
+    "toplam": { "type": "integer", "minimum": 0, "maximum": 20 },
+    "azami": { "type": "integer", "const": 20 },
+    "min_score": { "type": "integer", "minimum": 0, "maximum": 20 },
+    "min_floor": { "type": "integer", "minimum": 0, "maximum": 5 },
+    "seviye": { "type": "string" },
+    "hard_blockers": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "gecti": { "type": "boolean" },
+    "veri_egemenligi": {
+      "type": "object",
+      "properties": {
+        "barindirma_bolgesi": { "type": "string" },
+        "kill_switch_bagimsizligi": { "type": "boolean" },
+        "pii_temizligi": { "type": "boolean" }
+      }
+    },
+    "red_teaming_ozeti": {
+      "type": "string"
+    },
+    "oneriler": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

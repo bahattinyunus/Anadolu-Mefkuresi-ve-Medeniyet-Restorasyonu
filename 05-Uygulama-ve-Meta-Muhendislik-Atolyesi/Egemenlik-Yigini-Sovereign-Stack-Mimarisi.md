@@ -154,7 +154,7 @@ Kemal Tahir'in *Devlet Ana* eserindeki koruyucu ve adil *Kerim Devlet* anlayış
 1. **Vatandaş Verisi Devlete Emanettir:** Devlet kurumu veriyi ticarîleştiremez, keyfî gözetim aracına çeviremez.
 2. **Açık Standart ve Denetlenebilirlik:** Kamu için yazılan kritik yazılımların güvenlik ve algoritma katmanları bağımsız yerli *Şûra* heyetlerince denetlenebilir olmalıdır.
 3. **Çevrimdışı Dayanıklılık:** Elektrik veya uluslararası internet hatları kesilse bile ülke içi fiber ve uydu omurgasıyla hayati hizmetler kesintisiz sürmelidir.
-4. **Kardeş Coğrafyalarla Paylaşım (2040–2060):** Kurulan egemen bulut ve siber kalkan standartları, *İttihad-ı İslâm* vizyonunun Mavi Zırh (Anadolu–Kafkasya–Orta Asya) ve Yeşil Ruh coğrafyasıyla ortak protokoller hâlinde paylaşılmalıdır.
+4. **Kardeş Coğrafyalarla Paylaşım (2040–2060):** Kurulan egemen bulut ve siber kalkan standartları, *İttihad-ı İslâm* vizyonunun Anadolu/İslambol merkezli **Mavi Zırh** (Kafkasya, Kırım, İdil-Ural, Türkistan, Doğu Türkistan) ve **Yeşil Ruh** (Balkanlar/Rumeli, Mağrip–Sahel–Doğu Afrika, Orta Doğu–Horasan, Pakistan–Bengal ve Nusantarya) coğrafyasıyla ortak protokoller hâlinde paylaşılmalıdır.
 
 ---
 
