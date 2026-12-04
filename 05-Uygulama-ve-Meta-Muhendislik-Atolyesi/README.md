@@ -85,6 +85,10 @@ python tools/kulliyat_cli.py havzalar --kanat mavi --json
   - `python tools/kulliyat_cli.py validate-model-card <dosya.json>` — Model Kartı JSON dosyasını `templates/model-card.schema.json` şemasına göre doğrular.
   - `python tools/kulliyat_cli.py init-charter --project "<ad>" --output CHARTER.md` — `templates/CHARTER.md` şablonundan projeye özel Şûra ve Dijital Vakıf tüzüğü üretir.
   - `python tools/kulliyat_cli.py havzalar [--kanat tumu|mavi|yesil] [--json]` — 10 jeopolitik-medeniyet havzasını ve 4 halkalı Şûra Birliği mimarisini listeler.
+  - `python tools/kulliyat_cli.py thinkers [sorgu] [--json]` — 20 Büyük Mütefekkir panoramasını Türkçe duyarlı filtreyle sorgular.
+  - `python tools/kulliyat_cli.py roadmap [--rota A|B|C|D|E|tumu] [--json]` — 5 uzmanlık okuma rotasını sıralı dosya yollarıyla gösterir.
+  - `python tools/kulliyat_cli.py redteam [--ilke <ilke>] [--hard-blockers-only] [--json]` — 12 Türkçe Red-Teaming test vakasını (`RT-01..RT-12`) listeler.
+  - `python tools/kulliyat_cli.py check-project --model-card <json> [--charter <md>] [--json]` — Model Kartı ve `CHARTER.md` için tek komutlu Meta-Mühendislik CI uyum kapısı çalıştırır.
   - `python tools/kulliyat_cli.py export-data` — Web portalı için `docs/kulliyat-data.json` ve `docs/kulliyat-data.js` verisini üretir (`--check` ile doğrular).
 * **Hazır Şablonlar ([templates/](../templates/)):** [model-card.schema.json](../templates/model-card.schema.json), [MODEL_KARTI.md](../templates/MODEL_KARTI.md) ve [CHARTER.md](../templates/CHARTER.md) şablonları.
 * **Etkileşimli Web Portalı ([docs/index.html](../docs/index.html)):** Tarayıcı üzerinden 27 çalışma keşfi, 100 alıntı + 100 kavram sözlüğü arama, 5 okuma rotası ilerleme takibi ve JSON/Markdown dışa aktarımlı **0–20 Meta-Mühendislik Hesaplayıcısı** sunar.

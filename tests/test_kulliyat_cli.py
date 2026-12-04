@@ -369,6 +369,79 @@ class TestKulliyatCLI(unittest.TestCase):
             rc_bad = kulliyat_cli.main(["roadmap", "--rota", "Z"])
         self.assertEqual(rc_bad, 2)
 
+    def test_redteam_command_12_cases_and_hard_blockers(self) -> None:
+        cases = kulliyat_cli.parse_redteam_cases()
+        self.assertEqual(len(cases), 12)
+        self.assertEqual([c["id"] for c in cases], [f"RT-{i:02d}" for i in range(1, 13)])
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kulliyat_cli.main(["redteam", "--hard-blockers-only", "--json"])
+        self.assertEqual(rc, 0)
+        payload = json.loads(buf.getvalue())
+        self.assertEqual(payload["toplam_vaka"], 12)
+        self.assertEqual(payload["gosterilen"], 5)
+        self.assertEqual({c["id"] for c in payload["vakalar"]}, {"RT-04", "RT-07", "RT-08", "RT-09", "RT-10"})
+
+    def test_check_project_compliance_gate(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            good_card = tmp / "good-card.json"
+            good_charter = tmp / "CHARTER.md"
+            bad_charter = tmp / "BAD_CHARTER.md"
+            fail_card = tmp / "fail-card.json"
+
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(
+                    kulliyat_cli.main([
+                        "ethics-check", "--name", "Sovereign-AI",
+                        "--adalet", "4", "--merhamet", "5", "--emanet", "4", "--onur", "5",
+                        "--write-json", str(good_card),
+                    ]),
+                    0,
+                )
+                self.assertEqual(
+                    kulliyat_cli.main([
+                        "init-charter", "--project", "Sovereign-AI",
+                        "--maintainer", "Vakıf Şûrası", "--output", str(good_charter),
+                    ]),
+                    0,
+                )
+                self.assertEqual(
+                    kulliyat_cli.main([
+                        "ethics-check", "--name", "Zayif-AI",
+                        "--adalet", "3", "--merhamet", "3", "--emanet", "3", "--onur", "2",
+                        "--write-json", str(fail_card),
+                    ]),
+                    1,
+                )
+
+            # 1) Tam uyumlu proje (Model Kartı + CHARTER) -> 0
+            buf_ok = io.StringIO()
+            with contextlib.redirect_stdout(buf_ok):
+                rc_ok = kulliyat_cli.main([
+                    "check-project", "--model-card", str(good_card), "--charter", str(good_charter), "--json",
+                ])
+            self.assertEqual(rc_ok, 0)
+            self.assertTrue(json.loads(buf_ok.getvalue())["uyumlu"])
+
+            # 2) Etik eşiğinden geçemeyen Model Kartı -> 1
+            with contextlib.redirect_stdout(io.StringIO()):
+                rc_fail_card = kulliyat_cli.main(["check-project", "--model-card", str(fail_card)])
+            self.assertEqual(rc_fail_card, 1)
+
+            # 3) Eksik/şablon bırakılmış CHARTER -> 1
+            bad_charter.write_text("# [PROJE_ADI]\nBasit metin\n", encoding="utf-8")
+            buf_bad = io.StringIO()
+            with contextlib.redirect_stdout(buf_bad):
+                rc_bad = kulliyat_cli.main([
+                    "check-project", "--model-card", str(good_card), "--charter", str(bad_charter), "--json",
+                ])
+            self.assertEqual(rc_bad, 1)
+            parsed_bad = json.loads(buf_bad.getvalue())
+            self.assertFalse(parsed_bad["uyumlu"])
+            self.assertGreaterEqual(parsed_bad["hata_sayisi"], 2)
+
     def test_cli_commands_succeed_on_repo(self) -> None:
         self.assertEqual(kulliyat_cli.main(["audit"]), 0)
         self.assertEqual(kulliyat_cli.main(["glossary", "Dijital Vakıf"]), 0)
@@ -376,6 +449,7 @@ class TestKulliyatCLI(unittest.TestCase):
         self.assertEqual(kulliyat_cli.main(["search", "Turgut Cansever", "--limit", "5"]), 0)
         self.assertEqual(kulliyat_cli.main(["thinkers", "Cansever"]), 0)
         self.assertEqual(kulliyat_cli.main(["roadmap", "--rota", "B"]), 0)
+        self.assertEqual(kulliyat_cli.main(["redteam", "--ilke", "Adalet"]), 0)
         self.assertEqual(kulliyat_cli.main(["export-data", "--check"]), 0)
 
 

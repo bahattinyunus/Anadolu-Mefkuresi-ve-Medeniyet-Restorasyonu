@@ -227,7 +227,7 @@ This repository is designed not merely to be read, but to be **audited, deployed
   * [templates/CHARTER.md](templates/CHARTER.md) — Deployable Open-Source Digital Waqf & Shura governance charter.
 * **Automated Quality Assurance:** Zero-dependency Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)), unit test suite ([tests/test_kulliyat_cli.py](tests/test_kulliyat_cli.py)), and GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
 
-### Python CLI Command Reference (12 Commands)
+### Python CLI Command Reference (14 Commands)
 
 | Command | Purpose |
 | :--- | :--- |
@@ -240,6 +240,8 @@ This repository is designed not merely to be read, but to be **audited, deployed
 | `havzalar` | Displays the 10 geo-civilizational basins (Blue Armor & Green Soul) and the 4-Ring Shura Confederation architecture (`--kanat mavi\|yesil\|tumu`, `--json`). |
 | `thinkers` | Lists or filters the 20-Thinker Panorama by name, concept, or discipline with Turkish-aware folding (`--json` supported). |
 | `roadmap` | Displays all 5 Guided Reading Tracks (`A`–`E`) or a single track (`--rota B`, `--json` supported) with ordered study paths. |
+| `redteam` | Exports or filters the 12 Turkish Red-Teaming cases (`RT-01..RT-12`) from Module 05 (`--ilke`, `--hard-blockers-only`, `--json`). |
+| `check-project` | Unified Meta-Engineering CI compliance gate verifying both a Model Card JSON (schema + ethics pass) and optional `CHARTER.md` anti-capture governance. |
 | `validate-model-card` | Validates an AI Model Card JSON file against [templates/model-card.schema.json](templates/model-card.schema.json) and Meta-Engineering ethical thresholds. |
 | `init-charter` | Scaffolds a customized Digital Waqf & Shura `CHARTER.md` from [templates/CHARTER.md](templates/CHARTER.md) for any new open-source project. |
 | `export-data` | Generates or verifies (`--check`) the synchronized portal datasets (`docs/kulliyat-data.json` and `docs/kulliyat-data.js`). |

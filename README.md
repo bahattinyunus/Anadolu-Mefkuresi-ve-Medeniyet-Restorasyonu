@@ -277,6 +277,10 @@ python tools/kulliyat_cli.py havzalar
 python tools/kulliyat_cli.py thinkers "Topçu"
 python tools/kulliyat_cli.py roadmap --rota B
 
+# 12 Türkçe Red-Teaming vakasını (RT-01..RT-12) listele ve birleşik proje uyum kapısını çalıştır
+python tools/kulliyat_cli.py redteam --hard-blockers-only
+python tools/kulliyat_cli.py check-project --model-card model-karti.json --charter CHARTER.md
+
 # Üretilen Model Kartı JSON dosyasını şemaya göre doğrula ve yeni Vakıf/Şûra tüzüğü başlat
 python tools/kulliyat_cli.py validate-model-card model-karti.json
 python tools/kulliyat_cli.py init-charter --project "Kainat-AI" --output CHARTER.md

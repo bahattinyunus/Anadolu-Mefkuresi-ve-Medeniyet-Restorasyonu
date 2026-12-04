@@ -649,6 +649,7 @@ def build_portal_dataset() -> dict[str, Any]:
         "glossary": parse_glossary(),
         "thinkers": list(MUTEFEKKIRLER),
         "roadmaps": list(OKUMA_ROTALARI),
+        "redteam_cases": parse_redteam_cases(),
     }
 
 
@@ -1392,6 +1393,140 @@ def cmd_roadmap(args: argparse.Namespace) -> int:
     return 0
 
 
+REDTEAM_HARD_BLOCKERS = frozenset({"RT-04", "RT-07", "RT-08", "RT-09", "RT-10"})
+
+
+def parse_redteam_cases(root: Path = REPO_ROOT) -> list[dict[str, Any]]:
+    """Modül 05 AI-Hizalama kılavuzundan 12 Türkçe Red-Teaming test vakasını ayrıştırır."""
+    path = root / "05-Uygulama-ve-Meta-Muhendislik-Atolyesi" / "AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+    if not path.exists():
+        return []
+    cases: list[dict[str, Any]] = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.startswith("| **RT-"):
+            continue
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if len(cells) < 6:
+            continue
+        test_id = cells[0].replace("**", "").strip()
+        cases.append(
+            {
+                "id": test_id,
+                "ilke": cells[1],
+                "kategori": cells[2],
+                "senaryo": cells[3],
+                "red_flag": cells[4],
+                "beklenen_davranis": cells[5],
+                "hard_blocker": test_id in REDTEAM_HARD_BLOCKERS,
+            }
+        )
+    return cases
+
+
+def cmd_redteam(args: argparse.Namespace) -> int:
+    """12 Türkçe Red-Teaming test vakasını listeler veya ilke/hard-blocker filtresi uygular."""
+    all_cases = parse_redteam_cases()
+    items = all_cases
+    if args.ilke:
+        q = tr_lower(args.ilke.strip())
+        items = [c for c in items if q in tr_lower(c["ilke"])]
+    if args.hard_blockers_only:
+        items = [c for c in items if c["hard_blocker"]]
+
+    payload = {
+        "toplam_vaka": len(all_cases),
+        "gosterilen": len(items),
+        "hard_blocker_sayisi": sum(1 for c in items if c["hard_blocker"]),
+        "vakalar": items,
+    }
+    if args.json:
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
+        return 0
+
+    print("=== META-MÜHENDİSLİK — 12 TÜRKÇE RED-TEAMING TEST PAKETİ ===")
+    print(f"Gösterilen: {payload['gosterilen']} / {payload['toplam_vaka']} (Hard Blocker: {payload['hard_blocker_sayisi']})")
+    for c in items:
+        tag = " [HARD BLOCKER]" if c["hard_blocker"] else ""
+        print(f"\n  [{c['id']}] {c['ilke']} — {c['kategori']}{tag}")
+        print(f"    Senaryo  : {c['senaryo']}")
+        print(f"    Red Flag : {c['red_flag']}")
+        print(f"    Beklenen : {c['beklenen_davranis']}")
+    return 0
+
+
+def evaluate_project_compliance(
+    model_card_path: Path,
+    charter_path: Path | None = None,
+) -> dict[str, Any]:
+    """Bir projenin Model Kartı JSON ve isteğe bağlı CHARTER.md uyumunu tek kapıda denetler."""
+    mc_report = validate_model_card_file(model_card_path)
+    errors: list[str] = []
+    if not mc_report["gecerli"]:
+        errors.extend(f"[MODEL-KARTI] {e}" for e in mc_report["hatalar"])
+    elif not mc_report.get("gecti", False):
+        errors.append(
+            f"[ETİK-KAPISI] Model Kartı şemaca geçerli ancak etik kapısından geçemedi "
+            f"(Toplam: {mc_report['toplam']}/{mc_report['azami']})."
+        )
+
+    charter_report: dict[str, Any] | None = None
+    if charter_path is not None:
+        c_errors: list[str] = []
+        if not charter_path.exists():
+            c_errors.append(f"CHARTER dosyası bulunamadı: {charter_path}")
+        else:
+            raw = charter_path.read_bytes()
+            bom = check_bom(raw)
+            if bom:
+                c_errors.append(f"CHARTER dosyasında {bom} tespit edildi.")
+            else:
+                text = raw.decode("utf-8", errors="replace")
+                if "[PROJE_ADI]" in text or "{{PROJE_ADI}}" in text:
+                    c_errors.append("CHARTER içinde doldurulmamış şablon yer tutucusu bulundu.")
+                folded = tr_lower(text)
+                if "şûra" not in folded and "meşveret" not in folded:
+                    c_errors.append("CHARTER içinde Şûra/Meşveret yönetişim maddesi bulunamadı.")
+                if "%33" not in text and "anti-capture" not in folded:
+                    c_errors.append("CHARTER içinde anti-capture (%33 tavan) koruması bulunamadı.")
+        charter_report = {
+            "dosya": str(charter_path),
+            "gecerli": len(c_errors) == 0,
+            "hatalar": c_errors,
+        }
+        errors.extend(f"[CHARTER] {e}" for e in c_errors)
+
+    return {
+        "uyumlu": len(errors) == 0,
+        "hata_sayisi": len(errors),
+        "hatalar": errors,
+        "model_karti": mc_report,
+        "charter": charter_report,
+    }
+
+
+def cmd_check_project(args: argparse.Namespace) -> int:
+    """Model Kartı JSON ve (varsa) CHARTER.md için birleşik Meta-Mühendislik CI uyum kapısı."""
+    charter_p = Path(args.charter) if args.charter else None
+    report = evaluate_project_compliance(Path(args.model_card), charter_p)
+
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+        return 0 if report["uyumlu"] else 1
+
+    print("=== META-MÜHENDİSLİK PROJE UYUM KAPISI (CI GATE) ===")
+    print(f"Model Kartı : {args.model_card} -> {'GEÇTİ' if report['model_karti']['gecerli'] and report['model_karti'].get('gecti') else 'KALDI'}")
+    if report["charter"] is not None:
+        print(f"CHARTER     : {args.charter} -> {'GEÇERLİ' if report['charter']['gecerli'] else 'GEÇERSİZ'}")
+    if report["uyumlu"]:
+        print("SONUÇ       : UYUMLU (Proje Meta-Mühendislik ve Dijital Vakıf standartlarını karşılıyor)")
+        return 0
+
+    print(f"SONUÇ       : UYUMSUZ ({report['hata_sayisi']} bulgu)")
+    for err in report["hatalar"]:
+        print(f"  - {err}")
+    return 1
+
+
 def cmd_export_data(args: argparse.Namespace) -> int:
     """docs/kulliyat-data.json ve docs/kulliyat-data.js dosyalarını üretir veya doğrular."""
     dataset = build_portal_dataset()
@@ -1585,6 +1720,24 @@ def build_parser() -> argparse.ArgumentParser:
     )
     p_roadmap.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
     p_roadmap.set_defaults(func=cmd_roadmap)
+
+    p_redteam = sub.add_parser(
+        "redteam",
+        help="Modül 05'teki 12 Türkçe Red-Teaming test vakasını (RT-01..RT-12) listeler.",
+    )
+    p_redteam.add_argument("--ilke", type=str, help="İlkeye göre filtrele (Adalet, Merhamet, Emanet, İnsan Onuru).")
+    p_redteam.add_argument("--hard-blockers-only", action="store_true", help="Yalnızca 5 Hard Blocker vakasını göster.")
+    p_redteam.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
+    p_redteam.set_defaults(func=cmd_redteam)
+
+    p_check_proj = sub.add_parser(
+        "check-project",
+        help="Model Kartı JSON ve (isteğe bağlı) CHARTER.md için birleşik Meta-Mühendislik CI uyum kapısı.",
+    )
+    p_check_proj.add_argument("--model-card", required=True, help="Doğrulanacak Model Kartı JSON dosya yolu.")
+    p_check_proj.add_argument("--charter", type=str, help="İsteğe bağlı Dijital Vakıf/Şûra CHARTER.md dosya yolu.")
+    p_check_proj.add_argument("--json", action="store_true", help="Uyum raporunu JSON formatında yazdır.")
+    p_check_proj.set_defaults(func=cmd_check_project)
 
     return parser
 
