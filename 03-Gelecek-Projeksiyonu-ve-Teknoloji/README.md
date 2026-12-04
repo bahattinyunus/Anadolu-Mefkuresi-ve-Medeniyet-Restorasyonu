@@ -33,6 +33,7 @@ Geçmişi tahlil etmek ve restorasyon mimarlarını anlamak yalnızca tarihî bi
 | **16** | [İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası](Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) | Federatif Şûra birliği, kıtalararası Mavi Zırh & Yeşil Ruh omurgası, 2030–2080 yol haritası | Anadolu/İslambol kilit taşı + Mavi Zırh + Yeşil Ruh + *hakiki İsevilerle* barış cephesi |
 | **17** | [Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği](Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) | İnsan ölçekli *mahalle*, yatay mimari, ekolojik emanet, *Kerim Akıllı Şehir* | *Kubbeyi Yere Koymamak* ve gözetimsiz mahremiyet şehirciliği |
 | **18** | [Medeniyet İktisadı, Dijital Vakıf ve Adil Finans](Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) | Katılımcı finans (*mudarebe/müşareke*), *Dijital Vakıf*, Ahîlik kooperatifleri | Platform tekellerine ve borç ekonomisine karşı kamusal dijital mallar |
+| **19** | [Siber Vatan, Uzay Ekosistemi ve Kuantum Egemenliği](Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md) | RISC-V/fotonik silikon, federatif CERT, LEO/OISL uydu ağı, NIST PQC & QKD | *Kill-switch* bağımsızlığı ve *Hâdimü'l-Haremeyn* etik sınırları |
 
 ---
 

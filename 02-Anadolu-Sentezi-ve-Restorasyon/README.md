@@ -27,6 +27,7 @@ Bir medeniyet krizini teşhis etmek tek başına yetmez; hastalığın ardından
 | **09** | [Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş](Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) | Metafizik diriliş ve ideolocya: Heyecanla sabrı, sanatla medeniyet şuurunu birleştirmek | Ruh sönüklüğü, tarihî kopuş ve nesil bunalımı |
 | **10** | [Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza](Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) | Süreklilik estetiği: *Kökü mâzide olan âti*, *imtidad*, musiki, mimari ve *Beş Şehir* hafızası | Zaman kopuşu, şehir ruhunun kaybı ve dijital tek-tipleşme |
 | **11** | [Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı](Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) | İktisat zihniyeti: *Sabri Ülgener*, *Fütüvvetnameler*, *Orta Sandığı*, Vakıf ve helal kazanç disiplini | Orta çağlaşmış atalet ile sömürücü kapitalizm ikilemi |
+| **12** | [Aliya İzzetbegoviç ve Doğu-Batı Arasında İslam](Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md) | Medeniyet felsefesi: *Üçüncü Yol*, kültür–uygarlık ayrımı, ahlak–hukuk dengesi ve Balkan–Anadolu köprüsü | Saf ruhçuluk ile materyalist teknokrasi çatışması |
 
 ---
 
@@ -66,6 +67,7 @@ Modül 02'deki yedi restorasyon sütunu yalnızca tarihî bir fikir mirası değ
 | **[Necip Fazıl & Sezai Karakoç](Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)** | Günübirlik sloganları aşan *Diriliş Nesli* ve uzun soluklu külliyat inşası | Medeniyet dirilişinin maddî zemini olarak adil paylaşım ve vakıf iradesi | *Büyük Doğu* heyecanı ile *Diriliş* sabrını birleştiren yerli Ar-Ge azmi | Şiir, poetika ve metafizik şuurla kıtalararası hafıza ve *İslam'ın Dirilişi* |
 | **[Yahya Kemal & Tanpınar](Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)** | *Kökü mâzide olan âti* ve *imtidad* bilinciyle dil, tarih ve kültür eğitimi | Şehir ekonomisi, zanaat estetiği ve mekânı koruyan vakıf–imar geleneği | Dijital tek-tipleşmeye karşı yazılım, arayüz ve medyada estetik bağışıklık | *Beş Şehir* ve *Aziz İstanbul* hafızasıyla mimari, musiki ve insan ölçekli şehir |
 | **[Ahîlik, Vakıf & Sabri Ülgener](Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md)** | *Fütüvvet* usta–çırak disiplini; *orta çağlaşma* ataletine karşı ilim dinamizmi | *Orta Sandığı*, faizsiz katılım finansı, helal kazanç ve açık kaynak için **Dijital Vakıf** | *"Pabucun dama atılması"* standardıyla kalite güvencesi ve planlı eskitme reddi | Lonca ve vakıf özerkliğiyle yerelden yükselen sivil meşveret ve adalet kültürü |
+| **[Aliya İzzetbegoviç](Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)** | *Kültür (terbiye)* ile *uygarlık (talim)* dengesini kuran özgürlük ve mesuliyet pedagojisi | İnsan onurunu koruyan, sömürge ve tekno-kapitalizme karşı adil kalkınma ve Balkan–Anadolu iş birliği | İnsanı istatistiksel nesneye indirgeyen gözetim ve manipülasyon tasarımlarına karşı *Üçüncü Yol* etiği | Savaşta bile insan kalabilen hukuk-ahlak standardı ve Avrupa ile adil medeniyet diyaloğu |
 
 ---
 

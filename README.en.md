@@ -9,8 +9,8 @@
 
 [![Corpus CI](https://img.shields.io/github/actions/workflow/status/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/ci.yml?style=for-the-badge&label=Corpus%20CI)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
 ![Modules](https://img.shields.io/badge/Modules-5%20Core%20Modules-0b1c36?style=for-the-badge)
-![Studies](https://img.shields.io/badge/Studies-27%20Monographs%20%26%20Protocols-0e7490?style=for-the-badge)
-![Volume](https://img.shields.io/badge/Volume-77%2C000%2B%20Words-1d4ed8?style=for-the-badge)
+![Studies](https://img.shields.io/badge/Studies-29%20Monographs%20%26%20Protocols-0e7490?style=for-the-badge)
+![Volume](https://img.shields.io/badge/Volume-80%2C000%2B%20Words-1d4ed8?style=for-the-badge)
 ![Anthology](https://img.shields.io/badge/Anthology-100%20Curated%20Quotes-7c3aed?style=for-the-badge)
 
 ![Glossary](https://img.shields.io/badge/Glossary-100%20Key%20Concepts-b45309?style=for-the-badge)
@@ -35,8 +35,8 @@ This repository is an open intellectual, institutional, and engineering corpus d
 | Pillar | Core Question | Corpus Synthesis & Key Concepts | Modules & Tools |
 | :--- | :--- | :--- | :--- |
 | **I. Diagnosis** *(The Fault Line)* | Why did elite vs. public and science vs. ethics fracture over two centuries? | Tanzimat rupture, *müstağrip* alienation, *mektep–medrese* split, *free vs. forced* cultural change, and Said Nursi's *Hutbe-i Şamiye* (6 maladies → 6 cures). | [Module 01](01-Fay-Hatti-ve-Kriz/README.md) *(4 monographs)* |
-| **II. Restoration** *(Anatolian Synthesis)* | How do we synthesize without excluding any authentic vein of our heritage? | Non-exclusionary synthesis of **20 major thinkers**: Gökalp, Akif, Nursi, Meriç, Tanpınar, Güngör, Topçu (*Ethics of Rebellion*), Arvasi, Kemal Tahir (*Kerim Devlet*), Karakoç (*Diriliş*), and *Ahîlik–Waqf* economics. | [Module 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) *(7 monographs)* |
-| **III. Horizon** *(2030–2080 Future)* | How do we design ethical AI, cities, education, and federative unity? | *Digital Akıncı* ethos, **Meta-Engineering** (*Justice, Mercy, Trust/Privacy, Human Dignity*), *Kâinat Okulu* curriculum, Cansever's *Kerim Smart City*, *Digital Waqf*, and **10 Basins + 4-Ring Shura Union**. | [Module 03](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md) *(7 studies)* |
+| **II. Restoration** *(Anatolian Synthesis)* | How do we synthesize without excluding any authentic vein of our heritage? | Non-exclusionary synthesis of **20 major thinkers**: Gökalp, Akif, Nursi, Meriç, Tanpınar, Güngör, Topçu (*Ethics of Rebellion*), Arvasi, Kemal Tahir (*Kerim Devlet*), Karakoç (*Diriliş*), *Ahîlik–Waqf*, and Alija Izetbegović (*The Third Way*). | [Module 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) *(8 monographs)* |
+| **III. Horizon** *(2030–2080 Future)* | How do we design ethical AI, cities, education, and federative unity? | *Digital Akıncı* ethos, **Meta-Engineering** (*Justice, Mercy, Trust/Privacy, Human Dignity*), *Kâinat Okulu* curriculum, Cansever's *Kerim Smart City*, *Digital Waqf*, **Cyber–Space–Quantum Sovereignty**, and **10 Basins + 4-Ring Shura Union**. | [Module 03](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md) *(8 studies)* |
 | **IV. Execution** *(Philosophy to Code)* | How do these principles live inside software, AI governance, and communities? | **0–20 AI Ethics Gate** & JSON Schema Model Card, 6-layer **Sovereign Stack**, Turkish LLM data sovereignty, 12-week seminar handbook, **100 Quotes / 100 Concepts**, **12-command Python CLI**, and zero-dependency **Web Portal**. | [Module 04](04-Referans-ve-Kulliyat/README.md) · [Module 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
 
 > [!TIP]

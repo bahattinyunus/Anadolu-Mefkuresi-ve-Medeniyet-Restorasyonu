@@ -9,11 +9,11 @@
       "04-Referans-ve-Kulliyat",
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi"
     ],
-    "markdown_dosyasi": 41,
+    "markdown_dosyasi": 43,
     "gorsel_sayisi": 13,
-    "toplam_satir": 6118,
-    "toplam_kelime": 78085,
-    "alinti_oz_satiri": 346,
+    "toplam_satir": 6386,
+    "toplam_kelime": 81530,
+    "alinti_oz_satiri": 350,
     "antoloji_kaydi": 100,
     "sozluk_kavrami": 100,
     "bolum_detaylari": {
@@ -28,14 +28,14 @@
         "kelime": 9212
       },
       "02-Anadolu-Sentezi-ve-Restorasyon": {
-        "dosya": 8,
-        "satir": 1077,
-        "kelime": 13442
+        "dosya": 9,
+        "satir": 1164,
+        "kelime": 14420
       },
       "03-Gelecek-Projeksiyonu-ve-Teknoloji": {
-        "dosya": 8,
-        "satir": 1226,
-        "kelime": 16787
+        "dosya": 9,
+        "satir": 1309,
+        "kelime": 17790
       },
       "04-Referans-ve-Kulliyat": {
         "dosya": 5,
@@ -49,8 +49,8 @@
       },
       "Kök / Topluluk": {
         "dosya": 4,
-        "satir": 874,
-        "kelime": 10459
+        "satir": 972,
+        "kelime": 11923
       },
       "templates": {
         "dosya": 2,
@@ -109,6 +109,16 @@
       "reading_minutes": 8,
       "banner": "assets/medeniyet-ekonomisi-banner.jpg",
       "summary": "Sabri Ülgener • İktisat Zihniyeti ve Orta Çağlaşma • Ahî Evran ve Fütüvvetnameler • Kalite Disiplini ve Orta Sandığı • Vakıf Medeniyeti (Waqf) • Kanaat ve Helal Kazanç • Sömürücü Kapitalizm ve Planlı Eskitmeye Karşı Direnç"
+    },
+    {
+      "mod": "02",
+      "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
+      "path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+      "title": "Aliya İzzetbegoviç ve Doğu-Batı Arasında İslam: Üçüncü Yol ve Balkan–Anadolu Köprüsü",
+      "words": 893,
+      "reading_minutes": 4,
+      "banner": "",
+      "summary": "Anadolu Sentezi yalnızca Anadolu yarımadasının içine kapanan dar bir yerel tepki değildir; tarihî Rumeli ve Balkanlar'dan Türkistan'a, Mağrip'ten Nusantarya'ya uzanan büyük bir medeniyet havzasının..."
     },
     {
       "mod": "02",
@@ -219,6 +229,16 @@
       "reading_minutes": 9,
       "banner": "assets/medeniyet-ekonomisi-banner.jpg",
       "summary": "Katılımcı ve Faizsiz Risk Paylaşımı (Mudarebe & Müşareke) • Dijital Vakıf • Kamusal Dijital Mallar (Açık Veri, Açık Ağırlık, Külliyat) • Ahîlik Üretim Ağları • Tekno-Feodalizm Eleştirisi • Emanet Mülkiyet"
+    },
+    {
+      "mod": "03",
+      "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
+      "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
+      "title": "Siber Vatan, Uzay Ekosistemi ve Kuantum Egemenliği (2030–2080 Teknik Yol Haritası)",
+      "words": 973,
+      "reading_minutes": 5,
+      "banner": "",
+      "summary": "21. yüzyılda bir medeniyetin bağımsızlığı yalnızca kara sınırlarıyla veya konvansiyonel ordularla korunamaz. Finansal takas sistemleri, enerji şebekeleri, uydu konumlama (GNSS), bulut veri merkezle..."
     },
     {
       "mod": "03",
