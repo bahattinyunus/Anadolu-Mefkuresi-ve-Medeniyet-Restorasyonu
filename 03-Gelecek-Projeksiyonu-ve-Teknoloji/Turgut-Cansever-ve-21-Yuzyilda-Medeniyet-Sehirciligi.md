@@ -2,7 +2,7 @@
 
 # Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği
 
-![Medeniyet Şehirciliği ve İnsan Ölçekli Tasarım](../assets/medeniyet-ekonomisi-banner.jpg)
+![Medeniyet Şehirciliği ve İnsan Ölçekli Tasarım](../assets/kerim-sehir-mimari-banner.jpg)
 
 > **Eserden Öz (*İslam'da Şehir ve Mimari* — Turgut Cansever):** Şehir ve mimari yalnızca barınma veya mühendislik tekniği değildir; insanın varlıkla, tabiatla, komşusuyla ve Yaradan'la kurduğu ilişkinin taşta, ahşapta ve mekânda tecessüm etmiş hâlidir. İslam şehri, insanı ezen anıtsal kibir yapıları yerine, fıtrata saygılı, tevazu sahibi ve cennet bahçesini hatırlatan bir denge mekânı kurar.  
 > **Eserden Öz (*Kubbeyi Yere Koymamak* — Turgut Cansever):** İnsanın yaşadığı evi ve mahalleyi göğe uzanan kibir kuleleriyle veya tekdüze beton kalıplarla ezmek, dünyadaki emanet düzenini bozmaktır. Mimari sorumluluk, kubbenin ve gökyüzünün yüceliğini yere indirip sıradanlaştırarak tahakküm kurmak değil; yeryüzünde insan ölçeğini, ışığı, ağacı ve komşuluk hukukunu muhafaza etmektir.

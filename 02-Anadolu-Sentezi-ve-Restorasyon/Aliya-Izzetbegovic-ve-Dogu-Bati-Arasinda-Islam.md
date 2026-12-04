@@ -2,6 +2,8 @@
 
 # Aliya İzzetbegoviç ve Doğu-Batı Arasında İslam: Üçüncü Yol ve Balkan–Anadolu Köprüsü
 
+![Aliya İzzetbegoviç: Doğu-Batı Arasında Üçüncü Yol ve Balkan–Anadolu Köprüsü](../assets/aliya-ucuncu-yol-banner.jpg)
+
 > **Anahtar Kavramlar:** `Üçüncü Yol`, `Kültür ve Uygarlık Ayrımı`, `Ahlak–Hukuk Dengesi`, `İnsan Onuru`, `Doğu–Batı Sentezi`, `Balkan–Anadolu Kardeşliği`, `Özgürlük ve Sorumluluk`
 
 ---

@@ -2,7 +2,7 @@
 
 # Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza
 
-![Modül 02: Anadolu Sentezi ve Restorasyon](../assets/modul-02-anadolu-sentezi.jpg)
+![Estetik, Şehir ve Medeniyet Hafızası](../assets/kerim-sehir-mimari-banner.jpg)
 
 > *"Sana dün bir tepeden baktım aziz İstanbul!  
 > Görmedim gezmediğim, sevmediğim hiç bir yer."* — Yahya Kemal Beyatlı (*Bir Başka Tepeden* / *Kendi Gök Kubbemiz*)  

@@ -15,7 +15,7 @@
 
 ![Glossary](https://img.shields.io/badge/Glossary-100%20Key%20Concepts-b45309?style=for-the-badge)
 ![Horizon](https://img.shields.io/badge/Horizon-10%20Basins%20%26%204%20Shura%20Rings-065f46?style=for-the-badge)
-![Visuals](https://img.shields.io/badge/Visuals-13%20Visual%20Banners-be185d?style=for-the-badge)
+![Visuals](https://img.shields.io/badge/Visuals-16%20Visual%20Banners-be185d?style=for-the-badge)
 ![Tooling](https://img.shields.io/badge/Tooling-Python%20CLI%20%26%20Web%20Portal-047857?style=for-the-badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1e293b?style=for-the-badge)](LICENSE)
 
@@ -215,6 +215,12 @@ Uniting such a vast transcontinental geography cannot succeed through 19th-centu
 27. [Seminar & Study-Circle Facilitator Handbook](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) — *12-week facilitator worksheets and 8 capstone/hackathon briefs with evaluation rubrics.*
 28. [Turkish Data Sovereignty & Corpus LLM Guide](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) — *Agglutinative morphology, tokenizer-tax mitigation, classical OCR normalization, Emanet PII scrubbing, and citation-verified RAG.*
 29. [Open-Source Waqf & Shura Governance Protocol](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) — *RFC lifecycle, anti-capture Shura council design, ethical licensing, transparent treasury, and deployable charter templates.*
+
+### 🎨 New Thematic Banner Showcase
+
+| Alija Izetbegović & The Third Way | Cyber Homeland, Space & Quantum Sovereignty | Kerim City & Horizontal Urbanism |
+| :---: | :---: | :---: |
+| ![Alija Izetbegović: The Third Way](assets/aliya-ucuncu-yol-banner.jpg) | ![Cyber Homeland, Space & Quantum Sovereignty](assets/siber-uzay-kuantum-banner.jpg) | ![Kerim City & Horizontal Urbanism](assets/kerim-sehir-mimari-banner.jpg) |
 
 ---
 

@@ -2,6 +2,8 @@
 
 # Siber Vatan, Uzay Ekosistemi ve Kuantum Egemenliği (2030–2080 Teknik Yol Haritası)
 
+![Siber Vatan, Uzay Ekosistemi ve Kuantum Egemenliği](../assets/siber-uzay-kuantum-banner.jpg)
+
 > **Anahtar Kavramlar:** `Siber Vatan`, `Kuantum Sonrası Kriptografi (PQC)`, `LEO / OISL Uydu Ağı`, `RISC-V ve Fotonik Çip Konsorsiyumu`, `Kill-Switch Bağımsızlığı`, `Ortak CERT`, `Hâdimü'l-Haremeyn Etiği`
 
 ---

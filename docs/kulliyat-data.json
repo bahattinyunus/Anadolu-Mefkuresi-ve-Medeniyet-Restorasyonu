@@ -10,9 +10,9 @@
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi"
     ],
     "markdown_dosyasi": 43,
-    "gorsel_sayisi": 13,
-    "toplam_satir": 6388,
-    "toplam_kelime": 81588,
+    "gorsel_sayisi": 16,
+    "toplam_satir": 6405,
+    "toplam_kelime": 81712,
     "alinti_oz_satiri": 350,
     "antoloji_kaydi": 100,
     "sozluk_kavrami": 100,
@@ -29,13 +29,13 @@
       },
       "02-Anadolu-Sentezi-ve-Restorasyon": {
         "dosya": 9,
-        "satir": 1164,
-        "kelime": 14420
+        "satir": 1166,
+        "kelime": 14428
       },
       "03-Gelecek-Projeksiyonu-ve-Teknoloji": {
         "dosya": 9,
-        "satir": 1309,
-        "kelime": 17790
+        "satir": 1311,
+        "kelime": 17797
       },
       "04-Referans-ve-Kulliyat": {
         "dosya": 5,
@@ -49,8 +49,8 @@
       },
       "Kök / Topluluk": {
         "dosya": 4,
-        "satir": 974,
-        "kelime": 11981
+        "satir": 987,
+        "kelime": 12090
       },
       "templates": {
         "dosya": 2,
@@ -115,9 +115,9 @@
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
       "title": "Aliya İzzetbegoviç ve Doğu-Batı Arasında İslam: Üçüncü Yol ve Balkan–Anadolu Köprüsü",
-      "words": 893,
-      "reading_minutes": 4,
-      "banner": "",
+      "words": 902,
+      "reading_minutes": 5,
+      "banner": "assets/aliya-ucuncu-yol-banner.jpg",
       "summary": "Anadolu Sentezi yalnızca Anadolu yarımadasının içine kapanan dar bir yerel tepki değildir; tarihî Rumeli ve Balkanlar'dan Türkistan'a, Mağrip'ten Nusantarya'ya uzanan büyük bir medeniyet havzasının..."
     },
     {
@@ -175,9 +175,9 @@
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
       "title": "Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza",
-      "words": 1759,
+      "words": 1758,
       "reading_minutes": 9,
-      "banner": "assets/modul-02-anadolu-sentezi.jpg",
+      "banner": "assets/kerim-sehir-mimari-banner.jpg",
       "summary": "Kökü Mâzide Olan Âti • İmtidad (Süreklilik) • Devam Ederek Değişmek • Aziz İstanbul ve Eğil Dağlar • Beş Şehir ve Huzur • İhsan, Mümtaz ve Nuran • Kültürel Hafıza Olarak Musiki, Mimari ve Dil • Dijital Tek-Tipleşmeye Karşı Estetik Savunma"
     },
     {
@@ -235,9 +235,9 @@
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
       "title": "Siber Vatan, Uzay Ekosistemi ve Kuantum Egemenliği (2030–2080 Teknik Yol Haritası)",
-      "words": 973,
+      "words": 980,
       "reading_minutes": 5,
-      "banner": "",
+      "banner": "assets/siber-uzay-kuantum-banner.jpg",
       "summary": "21. yüzyılda bir medeniyetin bağımsızlığı yalnızca kara sınırlarıyla veya konvansiyonel ordularla korunamaz. Finansal takas sistemleri, enerji şebekeleri, uydu konumlama (GNSS), bulut veri merkezle..."
     },
     {
@@ -247,7 +247,7 @@
       "title": "Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği",
       "words": 1723,
       "reading_minutes": 9,
-      "banner": "assets/medeniyet-ekonomisi-banner.jpg",
+      "banner": "assets/kerim-sehir-mimari-banner.jpg",
       "summary": "İnsan Ölçekli Mahalle • Yatay Mimari vs. Dikey Beton Yabancılaşması • Kubbeyi Yere Koymamak • Tevazu ve Mahremiyet • Ekolojik Emanet Şehirciliği • Kerim Akıllı Şehir (Gözetimsiz Akıllılık)"
     },
     {

@@ -15,7 +15,7 @@
 
 ![Kavramlar](https://img.shields.io/badge/S%C3%B6zl%C3%BCk-100%20Kavram-b45309?style=for-the-badge)
 ![Coğrafya](https://img.shields.io/badge/Ufuk-10%20Havza%20%26%204%20%C5%9E%C3%BBra%20Halkas%C4%B1-065f46?style=for-the-badge)
-![Bannerlar](https://img.shields.io/badge/G%C3%B6rseller-13%20Tema%20Banner-be185d?style=for-the-badge)
+![Bannerlar](https://img.shields.io/badge/G%C3%B6rseller-16%20Tema%20Banner-be185d?style=for-the-badge)
 ![Araçlar](https://img.shields.io/badge/Ara%C3%A7lar-Python%20CLI%20%26%20Web%20Portal-047857?style=for-the-badge)
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-1e293b?style=for-the-badge)](LICENSE)
 
@@ -464,7 +464,7 @@ Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirket
 28. [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) — *Eklemeli morfoloji, tokenizer vergisi, klasik metin OCR/normalizasyonu, Emanet PII temizliği ve atıf doğrulamalı RAG.*
 29. [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) — *RFC yaşam döngüsü, anti-capture Şûra Meclisi, etik lisanslama, şeffaf hazine ve hazır `CHARTER.md` şablonları.*
 
-### 🎨 Tematik Alt Banner Vitrini (5 Yeni Banner)
+### 🎨 Tematik Alt Banner Vitrini (8 Tematik Banner)
 
 | Kâinat Okulu & Eğitim | Meta-Mühendislik & AI Etik Mizanı |
 | :---: | :---: |
@@ -473,6 +473,10 @@ Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirket
 | Sovereign Stack & Türkçe Veri Egemenliği | Medeniyet İktisadı, Şehircilik & Dijital Vakıf | Alıntılar Antolojisi (100 Metin) |
 | :---: | :---: | :---: |
 | ![Egemenlik Yığını](assets/sovereign-stack-banner.jpg) | ![Medeniyet Ekonomisi ve Şehircilik](assets/medeniyet-ekonomisi-banner.jpg) | ![Alıntılar Antolojisi](assets/alintilar-antolojisi-banner.jpg) |
+
+| Aliya İzzetbegoviç & Üçüncü Yol | Siber Vatan, Uzay & Kuantum Egemenliği | Kerim Şehir & Yatay Mimari |
+| :---: | :---: | :---: |
+| ![Aliya İzzetbegoviç: Üçüncü Yol](assets/aliya-ucuncu-yol-banner.jpg) | ![Siber Vatan, Uzay ve Kuantum Egemenliği](assets/siber-uzay-kuantum-banner.jpg) | ![Kerim Şehir ve Yatay Mimari](assets/kerim-sehir-mimari-banner.jpg) |
 
 ---
 
@@ -550,7 +554,10 @@ Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirket
 │   ├── sovereign-stack-banner.jpg
 │   ├── medeniyet-ekonomisi-banner.jpg
 │   ├── alintilar-antolojisi-banner.jpg
-│   └── sura-birligi-mimarisi.jpg
+│   ├── sura-birligi-mimarisi.jpg
+│   ├── aliya-ucuncu-yol-banner.jpg
+│   ├── siber-uzay-kuantum-banner.jpg
+│   └── kerim-sehir-mimari-banner.jpg
 ├── docs/
 │   ├── index.html
 │   ├── kulliyat-data.js
