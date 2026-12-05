@@ -11,8 +11,8 @@
     ],
     "markdown_dosyasi": 49,
     "gorsel_sayisi": 16,
-    "toplam_satir": 7980,
-    "toplam_kelime": 102658,
+    "toplam_satir": 8004,
+    "toplam_kelime": 102939,
     "alinti_oz_satiri": 371,
     "antoloji_kaydi": 100,
     "sozluk_kavrami": 100,
@@ -44,13 +44,13 @@
       },
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi": {
         "dosya": 6,
-        "satir": 1377,
-        "kelime": 16503
+        "satir": 1380,
+        "kelime": 16567
       },
       "Kök / Topluluk": {
         "dosya": 6,
-        "satir": 1248,
-        "kelime": 15140
+        "satir": 1269,
+        "kelime": 15357
       },
       "templates": {
         "dosya": 4,

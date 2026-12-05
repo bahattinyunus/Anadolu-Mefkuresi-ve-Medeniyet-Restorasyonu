@@ -92,8 +92,11 @@ python tools/kulliyat_cli.py havzalar --kanat mavi --json
   - `python tools/kulliyat_cli.py redteam [--ilke <ilke>] [--hard-blockers-only] [--json]` — 12 Türkçe Red-Teaming test vakasını (`RT-01..RT-12`) listeler.
   - `python tools/kulliyat_cli.py check-project --model-card <json> [--charter <md>] [--json]` — Model Kartı ve `CHARTER.md` için tek komutlu Meta-Mühendislik CI uyum kapısı çalıştırır.
   - `python tools/kulliyat_cli.py export-data` — Web portalı için `docs/kulliyat-data.json` ve `docs/kulliyat-data.js` verisini üretir (`--check` ile doğrular).
-* **Hazır Şablonlar ([templates/](../templates/)):** [model-card.schema.json](../templates/model-card.schema.json), [MODEL_KARTI.md](../templates/MODEL_KARTI.md), [CHARTER.md](../templates/CHARTER.md) ve [RFC_SABLONU.md](../templates/RFC_SABLONU.md) şablonları.
-* **Etkileşimli Web Portalı ([docs/index.html](../docs/index.html)):** Tarayıcı üzerinden `Ctrl+K` evrensel arama, 29 çalışma keşfi, 100 alıntı + 100 kavram sözlüğü arama, 5 okuma rotası + 12 haftalık seminer ilerleme takibi, 12 vakalı Red-Teaming matrisi ve JSON/Markdown dışa aktarımlı **0–20 Meta-Mühendislik Hesaplayıcısı** sunar.
+  - `python tools/kulliyat_cli.py sitemap [--write|--check] [--json]` — `docs/sitemap.xml` dosyasını üretir veya tüm görsel varlıklarla uyumluluğunu doğrular.
+  - `python tools/kulliyat_cli.py site-check [--json]` — Canlı dağıtım öncesi statik portal bütünlüğünü, BOM/JSON geçerliliğini ve dış CDN sıfırlığını denetler.
+  - `python tools/kulliyat_cli.py links-report [--top N] [--orphans] [--json]` — Göreli Markdown bağlantı yoğunluğunu raporlar ve yetim modül dosyalarını tespit eder.
+* **Hazır Şablonlar ([templates/](../templates/)):** [model-card.schema.json](../templates/model-card.schema.json), [MODEL_KARTI.md](../templates/MODEL_KARTI.md), [CHARTER.md](../templates/CHARTER.md), [RFC_SABLONU.md](../templates/RFC_SABLONU.md) ve [SEMINER_KATILIM_FORMU.md](../templates/SEMINER_KATILIM_FORMU.md) şablonları.
+* **Etkileşimli Web Portalı ([Canlı Site](https://anadolu-mefkuresi.netlify.app) · [docs/index.html](../docs/index.html)):** Tarayıcı üzerinden `Ctrl+K` evrensel arama, Light/Dark tema, yıldızlı Okuma Listem, 29 çalışma keşfi, 100 alıntı + 100 kavram sözlüğü arama, 5 okuma rotası + 12 haftalık seminer ilerleme takibi, 12 vakalı Red-Teaming matrisi ve JSON/Markdown dışa aktarımlı **0–20 Meta-Mühendislik Hesaplayıcısı** sunar.
 
 ---
 

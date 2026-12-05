@@ -4,13 +4,17 @@ Bu dosya, **Anadolu Mefkuresi ve Medeniyet Restorasyonu** külliyatındaki kayda
 
 Biçim, [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) ilkelerini esas alır ve bu deponun `git log` geçmişine bire bir sadık kalır.
 
-## [Yayınlanmamış]
+## [2026-12-05] — 100.000+ Kelimelik Külliyat, 19 Komutlu CLI, Canlı Netlify Yayını & CI Güncellemeleri
 
 ### Eklendi
-- Güvenlik politikası ([SECURITY.md](SECURITY.md)), akademik atıf üstverisi (`CITATION.cff`) ve değişiklik günlüğü (`CHANGELOG.md`).
-- Haftalık GitHub Actions bağımlılık takibi (`.github/dependabot.yml`) ve haftalık bağlantı/portal bütünlük iş akışı (`.github/workflows/link-check.yml`).
-- Görsel/banner önerisi (`.github/ISSUE_TEMPLATE/yeni-banner-veya-gorsel.md`) ve çok dilli çeviri talebi (`.github/ISSUE_TEMPLATE/ceviri-talebi.md`) şablonları.
-- 12 haftalık Kâinat Okulu katılım, okuma teemmülü ve bitirme projesi takip şablonu (`templates/SEMINER_KATILIM_FORMU.md`).
+- **10 paralel ajanla külliyat derinleştirmesi (`233a0d4`):** Modül 01–05 altındaki 22 monografi/referans çalışması dijital çağ karşılaştırma tabloları, KPI/risk matrisleri, Mermaid diyagramları, müzakere soruları ve uygulama görevleriyle genişletilerek külliyat **102.500+ kelime** hacmine ulaştı.
+- **Canlı Web Portalı (`18663ac`):** [netlify.toml](netlify.toml) yapılandırmasıyla portal **https://anadolu-mefkuresi.netlify.app** adresinde canlıya alındı; SEO/Open Graph/JSON-LD, Light/Dark tema, yıldızlı **Okuma Listem**, mobil menü, scroll-spy, `404.html`, `robots.txt`, `sitemap.xml`, `manifest.webmanifest` ve `favicon.svg` eklendi.
+- **3 yeni Python CLI komutu (19 komut) & 21 birim testi:** `sitemap`, `site-check` ve `links-report` komutları ile izole birim testleri eklendi.
+- **Topluluk & depo sağlığı:** Güvenlik politikası ([SECURITY.md](SECURITY.md)), akademik atıf üstverisi ([CITATION.cff](CITATION.cff)), değişiklik günlüğü (`CHANGELOG.md`), haftalık Dependabot (`.github/dependabot.yml`), haftalık bağlantı/portal bütünlük akışı (`.github/workflows/link-check.yml`), 2 yeni Issue şablonu ve [SEMINER_KATILIM_FORMU.md](templates/SEMINER_KATILIM_FORMU.md) eklendi.
+- **İngilizce dokümantasyon:** [README.en.md](README.en.md) 60 saniyede hızlı başlangıç, 25 kavramlık TR↔EN sözlük, BibTeX/atıf, SSS ve çeviri yol haritasıyla zenginleştirildi.
+
+### Güncellendi
+- Bekleyen 5 Dependabot PR'ı (#1–#5) birleştirilerek GitHub Actions sürümleri güncellendi: `actions/checkout@v7`, `actions/setup-python@v7`, `actions/configure-pages@v6`, `actions/upload-pages-artifact@v5`, `actions/deploy-pages@v5`.
 
 ## [2026-12-05] — Seminer, RFC Şablonu ve 16 Görsellik Külliyat Genişlemesi
 

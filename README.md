@@ -503,12 +503,16 @@ Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirket
 ```text
 ├── .github/
 │   ├── ISSUE_TEMPLATE/
+│   │   ├── ceviri-talebi.md
 │   │   ├── config.yml
 │   │   ├── hata-veya-duzeltme.md
+│   │   ├── yeni-banner-veya-gorsel.md
 │   │   └── yeni-calisma.md
 │   ├── workflows/
 │   │   ├── ci.yml
+│   │   ├── link-check.yml
 │   │   └── pages.yml
+│   ├── dependabot.yml
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── 01-Fay-Hatti-ve-Kriz/
 │   ├── README.md
@@ -567,22 +571,32 @@ Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirket
 │   ├── siber-uzay-kuantum-banner.jpg
 │   └── kerim-sehir-mimari-banner.jpg
 ├── docs/
+│   ├── 404.html
+│   ├── favicon.svg
 │   ├── index.html
 │   ├── kulliyat-data.js
-│   └── kulliyat-data.json
+│   ├── kulliyat-data.json
+│   ├── manifest.webmanifest
+│   ├── robots.txt
+│   └── sitemap.xml
 ├── templates/
 │   ├── CHARTER.md
 │   ├── MODEL_KARTI.md
 │   ├── RFC_SABLONU.md
+│   ├── SEMINER_KATILIM_FORMU.md
 │   └── model-card.schema.json
 ├── tests/
 │   └── test_kulliyat_cli.py
 ├── tools/
 │   └── kulliyat_cli.py
 ├── .gitignore
+├── CHANGELOG.md
+├── CITATION.cff
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
+├── SECURITY.md
+├── netlify.toml
 ├── README.en.md
 └── README.md
 ```
