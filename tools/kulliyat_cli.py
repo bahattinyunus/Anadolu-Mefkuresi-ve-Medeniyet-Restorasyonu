@@ -4,7 +4,7 @@
 from __future__ import annotations
 
 import argparse
-from datetime import date
+from datetime import date, timedelta
 import json
 import os
 import random
@@ -561,6 +561,15 @@ def _extract_study_summary(text: str) -> str:
     return ""
 
 
+MODULE_LABELS: dict[str, str] = {
+    "01": "01 • Fay Hattı ve Kriz",
+    "02": "02 • Anadolu Sentezi",
+    "03": "03 • Gelecek & Teknoloji",
+    "04": "04 • Referans & Külliyat",
+    "05": "05 • Uygulama Atölyesi",
+}
+
+
 def collect_studies(root: Path = REPO_ROOT) -> list[dict[str, Any]]:
     """01-..05- modüllerindeki tüm çalışma dosyalarının yapılandırılmış listesini çıkarır."""
     studies: list[dict[str, Any]] = []
@@ -581,6 +590,7 @@ def collect_studies(root: Path = REPO_ROOT) -> list[dict[str, Any]]:
             studies.append(
                 {
                     "mod": mod_num,
+                    "module_label": MODULE_LABELS.get(mod_num, mod_dir.name),
                     "dir": mod_dir.name,
                     "path": md.relative_to(root).as_posix(),
                     "title": title,
@@ -639,10 +649,95 @@ def collect_stats() -> dict[str, Any]:
     }
 
 
+def parse_seminar(root: Path = REPO_ROOT) -> dict[str, list[dict[str, Any]]]:
+    """Modül 05 Seminer El Kitabından 12 haftalık föyü ve 8 bitirme projesini ayrıştırır."""
+    seminar_path = root / "05-Uygulama-ve-Meta-Muhendislik-Atolyesi" / "Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+    if not seminar_path.exists():
+        return {"weeks": [], "projects": []}
+
+    text = seminar_path.read_text(encoding="utf-8")
+    lines = text.splitlines()
+
+    weeks: list[dict[str, Any]] = []
+    current_week: dict[str, Any] | None = None
+    in_questions = False
+
+    for line in lines:
+        wm = re.match(r"^###\s+Hafta\s+(\d+)\s+—\s+(.+)$", line)
+        if wm:
+            if current_week is not None:
+                weeks.append(current_week)
+            current_week = {
+                "week": int(wm.group(1)),
+                "title": wm.group(2).strip(),
+                "readings": [],
+                "questions": [],
+                "mini_lab": "",
+            }
+            in_questions = False
+            continue
+
+        if line.startswith("## ") or line.startswith("---"):
+            if current_week is not None and line.startswith("## "):
+                weeks.append(current_week)
+                current_week = None
+                in_questions = False
+
+        if current_week is None:
+            continue
+
+        if line.startswith("* **Ön Okuma:**"):
+            in_questions = False
+            for lm in re.finditer(r"\[([^\]]+)\]\(([^)]+)\)", line):
+                raw_path = lm.group(2)
+                resolved = (seminar_path.parent / raw_path.split("#", 1)[0]).resolve()
+                try:
+                    repo_rel = resolved.relative_to(root.resolve()).as_posix()
+                except ValueError:
+                    repo_rel = _resolve_repo_relative(seminar_path.parent, raw_path)
+                current_week["readings"].append({"label": lm.group(1).strip(), "path": repo_rel})
+        elif line.startswith("* **Yapılandırılmış Müzakere Soruları:**"):
+            in_questions = True
+        elif line.startswith("* **Pratik Mini-Atölye"):
+            in_questions = False
+            lab_m = re.match(r"^\*\s+\*\*Pratik Mini-Atölye[^:]*:\*\*\s*(.+)$", line)
+            current_week["mini_lab"] = lab_m.group(1).strip() if lab_m else line.strip()
+        elif in_questions:
+            qm = re.match(r"^\s+\d+\.\s+(.+)$", line)
+            if qm:
+                current_week["questions"].append(qm.group(1).strip())
+
+    if current_week is not None:
+        weeks.append(current_week)
+
+    gates_by_no: dict[int, str] = {}
+    for line in lines:
+        gm = re.match(r"^\|\s*\*\*Proje\s+(\d+)[^*]*\*\*\s*\|\s*(.+?)\s*\|$", line)
+        if gm:
+            gates_by_no[int(gm.group(1))] = gm.group(2).strip()
+
+    projects: list[dict[str, Any]] = []
+    for line in lines:
+        pm = re.match(r"^\d+\.\s+\*\*Proje\s+(\d+)\s+—\s+(.+?):\*\*\s*(.+)$", line)
+        if pm:
+            pno = int(pm.group(1))
+            projects.append(
+                {
+                    "no": pno,
+                    "title": pm.group(2).replace("*", "").strip(),
+                    "summary": pm.group(3).strip(),
+                    "acceptance_gate": gates_by_no.get(pno, ""),
+                }
+            )
+
+    return {"weeks": weeks, "projects": projects}
+
+
 def build_portal_dataset() -> dict[str, Any]:
     """docs/index.html ve dış araçlar için deterministik külliyat veri seti oluşturur."""
+    seminar = parse_seminar()
     return {
-        "schema_version": 2,
+        "schema_version": 3,
         "stats": collect_stats(),
         "studies": collect_studies(),
         "quotes": parse_anthology(),
@@ -650,6 +745,8 @@ def build_portal_dataset() -> dict[str, Any]:
         "thinkers": list(MUTEFEKKIRLER),
         "roadmaps": list(OKUMA_ROTALARI),
         "redteam_cases": parse_redteam_cases(),
+        "seminar_weeks": seminar["weeks"],
+        "capstone_projects": seminar["projects"],
     }
 
 
@@ -989,6 +1086,62 @@ def render_charter(
     return text.rstrip("\n") + "\n"
 
 
+def render_rfc(
+    no: str,
+    title: str,
+    author: str | None = None,
+    domain: str | None = None,
+    today: str | None = None,
+    template_path: Path | None = None,
+) -> str:
+    """templates/RFC_SABLONU.md şablonundan yeni bir Şûra RFC belgesi üretir."""
+    raw_no = str(no).strip()
+    if not raw_no:
+        raise ValueError("RFC numarası boş olamaz.")
+    if raw_no.isdigit():
+        clean_no = raw_no.zfill(3)
+    elif re.match(r"^[A-Za-z0-9-]+$", raw_no):
+        clean_no = raw_no
+    else:
+        raise ValueError(f"Geçersiz RFC numarası: '{raw_no}'. Sayısal (ör. 001) veya alfanümerik olmalıdır.")
+
+    clean_title = title.strip()
+    if not clean_title:
+        raise ValueError("RFC başlığı boş olamaz.")
+
+    clean_author = (author or "").strip() or "Şûra Çalışma Grubu"
+    clean_domain = (domain or "").strip() or "Mimari"
+
+    if today and today.strip():
+        start_date = date.fromisoformat(today.strip())
+    else:
+        start_date = date.today()
+    iso_date = start_date.isoformat()
+    review_end_date = (start_date + timedelta(days=14)).isoformat()
+
+    src = template_path if template_path is not None else (REPO_ROOT / "templates" / "RFC_SABLONU.md")
+    if not src.exists():
+        raise FileNotFoundError(f"RFC şablonu bulunamadı: {src}")
+
+    text = src.read_text(encoding="utf-8").replace("\r\n", "\n")
+    for token, value in (
+        ("{{NO}}", clean_no),
+        ("{{TITLE}}", clean_title),
+        ("{{AUTHOR}}", clean_author),
+        ("{{DOMAIN}}", clean_domain),
+        ("{{DATE}}", iso_date),
+        ("{{REVIEW_END_DATE}}", review_end_date),
+    ):
+        text = text.replace(token, value)
+
+    text = text.replace(
+        "> Bu Şûra İstişare Teklifi (RFC),",
+        "> Bu Şûra İstişare Teklifi (RFC) yürürlükteki istişare kaydı olarak",
+        1,
+    )
+    return text.rstrip("\n") + "\n"
+
+
 def cmd_audit(_args: argparse.Namespace) -> int:
     """Tüm Markdown, görsel, antoloji, portal ve şablon varlıklarını denetler."""
     md_files = iter_markdown_files()
@@ -1089,6 +1242,21 @@ def cmd_audit(_args: argparse.Namespace) -> int:
             json.loads(raw_j.decode("utf-8"))
         except (UnicodeDecodeError, json.JSONDecodeError) as exc:
             errors.append(f"[JSON] {rel_j}: Geçersiz JSON ({exc}).")
+
+    # Çalışma bannerı ve 12 hafta / 8 proje seminer bütünlüğü kontrolü
+    for study in collect_studies():
+        if not study["banner"]:
+            errors.append(f"[BANNER] {study['path']}: Çalışmada banner görseli tanımlı değil.")
+
+    seminar_data = parse_seminar()
+    if len(seminar_data["weeks"]) != 12:
+        errors.append(
+            f"[SEMİNER] 12 haftalık föy bekleniyordu, bulunan: {len(seminar_data['weeks'])}."
+        )
+    if len(seminar_data["projects"]) != 8:
+        errors.append(
+            f"[SEMİNER] 8 bitirme projesi bekleniyordu, bulunan: {len(seminar_data['projects'])}."
+        )
 
     print(f"Denetlenen Markdown dosyası : {len(md_files)}")
     print(f"Denetlenen görsel varlık    : {len(assets)}")
@@ -1621,6 +1789,99 @@ def cmd_init_charter(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_seminar(args: argparse.Namespace) -> int:
+    """12 haftalık Kâinat Okulu seminer föylerini ve 8 bitirme projesini görüntüler."""
+    data = parse_seminar()
+    weeks = data["weeks"]
+    projects = data["projects"]
+
+    if args.week is not None:
+        matched = [w for w in weeks if w["week"] == args.week]
+        if not matched:
+            print(
+                f"HATA: Geçersiz hafta numarası ({args.week}). 1 ile 12 arasında bir değer girin.",
+                file=sys.stderr,
+            )
+            return 2
+        if args.json:
+            print(json.dumps({"hafta": matched[0]}, ensure_ascii=False, indent=2))
+            return 0
+        w = matched[0]
+        print(f"=== HAFTA {w['week']} — {w['title']} ===")
+        print("Ön Okumalar:")
+        for r in w["readings"]:
+            print(f"  - {r['label']} -> {r['path']}")
+        print("Müzakere Soruları:")
+        for idx, q in enumerate(w["questions"], start=1):
+            print(f"  {idx}. {q}")
+        print(f"Pratik Mini-Atölye: {w['mini_lab']}")
+        return 0
+
+    if args.projects:
+        if args.json:
+            print(json.dumps({"proje_sayisi": len(projects), "projeler": projects}, ensure_ascii=False, indent=2))
+            return 0
+        print("=== KÂİNAT OKULU — 8 BİTİRME / HACKATHON PROJESİ ===")
+        for p in projects:
+            print(f"\n  [Proje {p['no']}] {p['title']}")
+            print(f"    Kapsam     : {p['summary']}")
+            print(f"    Kabul Kapısı: {p['acceptance_gate']}")
+        return 0
+
+    payload = {
+        "hafta_sayisi": len(weeks),
+        "proje_sayisi": len(projects),
+        "haftalar": weeks,
+        "projeler": projects,
+    }
+    if args.json:
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
+        return 0
+
+    print("=== KÂİNAT OKULU — 12 HAFTALIK SEMİNER VE 8 PROJE ÖZETİ ===")
+    print(f"Toplam Hafta: {len(weeks)} | Toplam Bitirme Projesi: {len(projects)}\n")
+    for w in weeks:
+        print(f"  Hafta {w['week']:>2}: {w['title']} ({len(w['readings'])} okuma, {len(w['questions'])} soru)")
+    print("\n--- Bitirme Projeleri ---")
+    for p in projects:
+        print(f"  Proje {p['no']}: {p['title']}")
+    return 0
+
+
+def cmd_init_rfc(args: argparse.Namespace) -> int:
+    """templates/RFC_SABLONU.md şablonundan yeni bir Şûra RFC önerisi üretir."""
+    try:
+        rendered = render_rfc(
+            no=args.no,
+            title=args.title,
+            author=args.author,
+            domain=args.domain,
+        )
+    except ValueError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 2
+    except FileNotFoundError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 1
+
+    if not args.output:
+        sys.stdout.write(rendered)
+        return 0
+
+    out_path = Path(args.output)
+    if out_path.exists() and not args.force:
+        print(
+            f"HATA: Hedef dosya zaten mevcut: {out_path}. Üzerine yazmak için `--force` bayrağını kullanın.",
+            file=sys.stderr,
+        )
+        return 1
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(rendered, encoding="utf-8", newline="\n")
+    print(f"OLUŞTURULDU: {out_path} (RFC-{args.no.strip().zfill(3) if args.no.strip().isdigit() else args.no.strip()})")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="kulliyat_cli.py",
@@ -1738,6 +1999,27 @@ def build_parser() -> argparse.ArgumentParser:
     p_check_proj.add_argument("--charter", type=str, help="İsteğe bağlı Dijital Vakıf/Şûra CHARTER.md dosya yolu.")
     p_check_proj.add_argument("--json", action="store_true", help="Uyum raporunu JSON formatında yazdır.")
     p_check_proj.set_defaults(func=cmd_check_project)
+
+    p_seminar = sub.add_parser(
+        "seminar",
+        help="12 haftalık Kâinat Okulu seminer föylerini ve 8 bitirme projesini listeler.",
+    )
+    p_seminar.add_argument("--week", type=int, help="Belirli bir haftayı detaylı göster (1-12).")
+    p_seminar.add_argument("--projects", action="store_true", help="8 bitirme/hackathon projesini ve kabul kapılarını göster.")
+    p_seminar.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
+    p_seminar.set_defaults(func=cmd_seminar)
+
+    p_rfc = sub.add_parser(
+        "init-rfc",
+        help="templates/RFC_SABLONU.md şablonundan yeni bir Şûra RFC istişare teklifi üretir.",
+    )
+    p_rfc.add_argument("--no", required=True, help="RFC numarası (ör. 1 veya 001).")
+    p_rfc.add_argument("--title", required=True, help="RFC teklif başlığı.")
+    p_rfc.add_argument("--author", type=str, help="Yazar veya çalışma grubu adı.")
+    p_rfc.add_argument("--domain", type=str, help="İlgili alan (ör. Mimari, Veri, Güvenlik, Lisans, Hazine).")
+    p_rfc.add_argument("--output", type=str, help="Çıktı Markdown dosya yolu (boş bırakılırsa stdout'a yazdırılır).")
+    p_rfc.add_argument("--force", action="store_true", help="Hedef dosya zaten varsa üzerine yaz.")
+    p_rfc.set_defaults(func=cmd_init_rfc)
 
     return parser
 

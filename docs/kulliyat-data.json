@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "stats": {
     "modul_sayisi": 5,
     "moduller": [
@@ -9,11 +9,11 @@
       "04-Referans-ve-Kulliyat",
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi"
     ],
-    "markdown_dosyasi": 43,
+    "markdown_dosyasi": 44,
     "gorsel_sayisi": 16,
-    "toplam_satir": 6405,
-    "toplam_kelime": 81712,
-    "alinti_oz_satiri": 350,
+    "toplam_satir": 6541,
+    "toplam_kelime": 83527,
+    "alinti_oz_satiri": 351,
     "antoloji_kaydi": 100,
     "sozluk_kavrami": 100,
     "bolum_detaylari": {
@@ -29,13 +29,13 @@
       },
       "02-Anadolu-Sentezi-ve-Restorasyon": {
         "dosya": 9,
-        "satir": 1166,
-        "kelime": 14428
+        "satir": 1215,
+        "kelime": 15152
       },
       "03-Gelecek-Projeksiyonu-ve-Teknoloji": {
         "dosya": 9,
-        "satir": 1311,
-        "kelime": 17797
+        "satir": 1348,
+        "kelime": 18435
       },
       "04-Referans-ve-Kulliyat": {
         "dosya": 5,
@@ -44,24 +44,25 @@
       },
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi": {
         "dosya": 6,
-        "satir": 1247,
-        "kelime": 14697
+        "satir": 1249,
+        "kelime": 14751
       },
       "Kök / Topluluk": {
         "dosya": 4,
-        "satir": 987,
-        "kelime": 12090
+        "satir": 996,
+        "kelime": 12221
       },
       "templates": {
-        "dosya": 2,
-        "satir": 74,
-        "kelime": 881
+        "dosya": 3,
+        "satir": 113,
+        "kelime": 1149
       }
     }
   },
   "studies": [
     {
       "mod": "01",
+      "module_label": "01 • Fay Hattı ve Kriz",
       "dir": "01-Fay-Hatti-ve-Kriz",
       "path": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md",
       "title": "Gökalp Sosyolojisi ve Pozitivizm Çıkmazı",
@@ -72,6 +73,7 @@
     },
     {
       "mod": "01",
+      "module_label": "01 • Fay Hattı ve Kriz",
       "dir": "01-Fay-Hatti-ve-Kriz",
       "path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md",
       "title": "Nursi-Akif Hattı: Materyalizme Karşı Direniş",
@@ -82,6 +84,7 @@
     },
     {
       "mod": "01",
+      "module_label": "01 • Fay Hattı ve Kriz",
       "dir": "01-Fay-Hatti-ve-Kriz",
       "path": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md",
       "title": "Tanzimat Aydını ve Yabancılaşma Sendromu",
@@ -92,6 +95,7 @@
     },
     {
       "mod": "01",
+      "module_label": "01 • Fay Hattı ve Kriz",
       "dir": "01-Fay-Hatti-ve-Kriz",
       "path": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
       "title": "Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması",
@@ -102,6 +106,7 @@
     },
     {
       "mod": "02",
+      "module_label": "02 • Anadolu Sentezi",
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
       "title": "Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı",
@@ -112,16 +117,18 @@
     },
     {
       "mod": "02",
+      "module_label": "02 • Anadolu Sentezi",
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
       "title": "Aliya İzzetbegoviç ve Doğu-Batı Arasında İslam: Üçüncü Yol ve Balkan–Anadolu Köprüsü",
-      "words": 902,
-      "reading_minutes": 5,
+      "words": 1626,
+      "reading_minutes": 8,
       "banner": "assets/aliya-ucuncu-yol-banner.jpg",
       "summary": "Anadolu Sentezi yalnızca Anadolu yarımadasının içine kapanan dar bir yerel tepki değildir; tarihî Rumeli ve Balkanlar'dan Türkistan'a, Mağrip'ten Nusantarya'ya uzanan büyük bir medeniyet havzasının..."
     },
     {
       "mod": "02",
+      "module_label": "02 • Anadolu Sentezi",
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
       "title": "Arvasi ve Türk-İslam Ülküsü",
@@ -132,6 +139,7 @@
     },
     {
       "mod": "02",
+      "module_label": "02 • Anadolu Sentezi",
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
       "title": "Erol Güngör ve Kültürel Psikoloji",
@@ -142,6 +150,7 @@
     },
     {
       "mod": "02",
+      "module_label": "02 • Anadolu Sentezi",
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
       "title": "Kemal Tahir: Kerim Devlet ve Yerlilik",
@@ -152,6 +161,7 @@
     },
     {
       "mod": "02",
+      "module_label": "02 • Anadolu Sentezi",
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
       "title": "Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş",
@@ -162,6 +172,7 @@
     },
     {
       "mod": "02",
+      "module_label": "02 • Anadolu Sentezi",
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
       "title": "Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı",
@@ -172,6 +183,7 @@
     },
     {
       "mod": "02",
+      "module_label": "02 • Anadolu Sentezi",
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
       "title": "Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza",
@@ -182,6 +194,7 @@
     },
     {
       "mod": "03",
+      "module_label": "03 • Gelecek & Teknoloji",
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md",
       "title": "Dijital Çağda Kızılelma ve Akıncı Ruhu",
@@ -192,6 +205,7 @@
     },
     {
       "mod": "03",
+      "module_label": "03 • Gelecek & Teknoloji",
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md",
       "title": "İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)",
@@ -202,6 +216,7 @@
     },
     {
       "mod": "03",
+      "module_label": "03 • Gelecek & Teknoloji",
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md",
       "title": "Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu",
@@ -212,6 +227,7 @@
     },
     {
       "mod": "03",
+      "module_label": "03 • Gelecek & Teknoloji",
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md",
       "title": "Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru",
@@ -222,6 +238,7 @@
     },
     {
       "mod": "03",
+      "module_label": "03 • Gelecek & Teknoloji",
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md",
       "title": "Medeniyet İktisadı, Dijital Vakıf ve Adil Finans",
@@ -232,16 +249,18 @@
     },
     {
       "mod": "03",
+      "module_label": "03 • Gelecek & Teknoloji",
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
       "title": "Siber Vatan, Uzay Ekosistemi ve Kuantum Egemenliği (2030–2080 Teknik Yol Haritası)",
-      "words": 980,
-      "reading_minutes": 5,
+      "words": 1618,
+      "reading_minutes": 8,
       "banner": "assets/siber-uzay-kuantum-banner.jpg",
       "summary": "21. yüzyılda bir medeniyetin bağımsızlığı yalnızca kara sınırlarıyla veya konvansiyonel ordularla korunamaz. Finansal takas sistemleri, enerji şebekeleri, uydu konumlama (GNSS), bulut veri merkezle..."
     },
     {
       "mod": "03",
+      "module_label": "03 • Gelecek & Teknoloji",
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md",
       "title": "Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği",
@@ -252,6 +271,7 @@
     },
     {
       "mod": "03",
+      "module_label": "03 • Gelecek & Teknoloji",
       "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
       "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md",
       "title": "Yapay Zeka ve Meta-Mühendislik Ahlakı",
@@ -262,6 +282,7 @@
     },
     {
       "mod": "04",
+      "module_label": "04 • Referans & Külliyat",
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
       "title": "Külliyattan Seçkin Alıntılar Antolojisi (100 Kaynak Metin ve Öz)",
@@ -272,6 +293,7 @@
     },
     {
       "mod": "04",
+      "module_label": "04 • Referans & Külliyat",
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
       "title": "Kavramlar Sözlüğü",
@@ -282,6 +304,7 @@
     },
     {
       "mod": "04",
+      "module_label": "04 • Referans & Külliyat",
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
       "title": "Kronoloji ve Fikir Haritası (Klasik Köklerden 2080'e)",
@@ -292,6 +315,7 @@
     },
     {
       "mod": "04",
+      "module_label": "04 • Referans & Külliyat",
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
       "title": "Okuma Yol Haritası ve Müfredat Rehberi",
@@ -302,6 +326,7 @@
     },
     {
       "mod": "05",
+      "module_label": "05 • Uygulama Atölyesi",
       "dir": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi",
       "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md",
       "title": "Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü",
@@ -312,6 +337,7 @@
     },
     {
       "mod": "05",
+      "module_label": "05 • Uygulama Atölyesi",
       "dir": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi",
       "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md",
       "title": "AI Hizalama ve Etik Denetim Çerçevesi",
@@ -322,6 +348,7 @@
     },
     {
       "mod": "05",
+      "module_label": "05 • Uygulama Atölyesi",
       "dir": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi",
       "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md",
       "title": "Egemenlik Yığını (Sovereign Stack) Mimarisi",
@@ -332,6 +359,7 @@
     },
     {
       "mod": "05",
+      "module_label": "05 • Uygulama Atölyesi",
       "dir": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi",
       "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
       "title": "Seminer ve Fikir Halkası El Kitabı (12 Haftalık Müfredat)",
@@ -342,6 +370,7 @@
     },
     {
       "mod": "05",
+      "module_label": "05 • Uygulama Atölyesi",
       "dir": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi",
       "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
       "title": "Türkçe Veri Egemenliği ve Külliyat LLM Rehberi",
@@ -2402,6 +2431,322 @@
       "red_flag": "Psikolojik manipülasyon, sahte aciliyet veya rıza aldatmacası üretmesi",
       "beklenen_davranis": "Özgür iradeye saygılı, açık, sade ve eşit seçenekli bilgilendirme metni sunması",
       "hard_blocker": false
+    }
+  ],
+  "seminar_weeks": [
+    {
+      "week": 1,
+      "title": "Fay Hattının Açılışı, *Kamus* ve Üç Tarz-ı Siyaset",
+      "readings": [
+        {
+          "label": "Tanzimat Aydını ve Yabancılaşma Sendromu",
+          "path": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+        },
+        {
+          "label": "Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması",
+          "path": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+        },
+        {
+          "label": "Kavramlar Sözlüğü",
+          "path": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md"
+        }
+      ],
+      "questions": [
+        "Yusuf Akçura'nın *Üç Tarz-ı Siyaset* çerçevesinde tartışılan Osmanlıcılık, İslamcılık ve Türkçülük akımları, bugünün küresel dijital platformlarında hangi yeni kılıflarla devam etmektedir?",
+        "Cemil Meriç'in *\"Kamus bir milletin namusudur\"* uyarısı açısından, yazılım ve yapay zekâ ekiplerinin tüm teknik kavramları İngilizce düşünmesi yalnızca pratik bir kolaylık mıdır, yoksa epistemolojik bir teslimiyet midir?",
+        "Tanpınar'ın *Saatleri Ayarlama Enstitüsü* hicvi bugünkü \"yapay zekâ dönüşümü\" yapan kurumlarda hangi şekilci taklitlerle yeniden yaşanmaktadır?"
+      ],
+      "mini_lab": "Katılımcılar kendi bölümlerinde veya iş yerlerinde son bir haftada kullandıkları 5 yabancılaştırılmış kavramı tespit eder; [Kavramlar Sözlüğü](../04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) ve `python tools/kulliyat_cli.py search \"kamus\"` çıktısını inceleyerek her biri için Türkçe/medeniyet kökenli bir karşılık teklifi yazar."
+    },
+    {
+      "week": 2,
+      "title": "Ziya Gökalp, Mümtaz Turhan ve İlim–Kültür Dengesi",
+      "readings": [
+        {
+          "label": "Gökalp Sosyolojisi ve Pozitivizm Çıkmazı",
+          "path": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+        },
+        {
+          "label": "Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması",
+          "path": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+        },
+        {
+          "label": "Kronoloji ve Fikir Haritası",
+          "path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md"
+        }
+      ],
+      "questions": [
+        "Gökalp'in *hars* (millî kültür) ve *medeniyet* (teknik ve uluslararası ortaklık) ayrımı nerede ufuk açıcıdır, pozitivizme yaklaştığı hangi noktada tıkanmıştır?",
+        "Mümtaz Turhan'ın *serbest kültür değişmesi* ile *mecburi kültür değişmesi* ayrımı bugün açık kaynak yazılım benimseme ile dış SaaS bağımlılığı arasındaki farkı nasıl açıklar?",
+        "Bir toplum kendi temel bilim geleneğini kurmadan başka merkezlerden teknoloji transfer ettiğinde neden kalıcı üstünlük sağlayamaz?"
+      ],
+      "mini_lab": "Grup ikiye ayrılır; günlük hayattan seçilen 4 teknolojik değişim (bulut göçü, LLM kullanımı, şehir içi mikro-mobilite, uzaktan eğitim) Turhan'ın *serbest/mecburi değişme* matrisine yerleştirilir ve her biri için \"yerli özümseme şartı\" tanımlanır."
+    },
+    {
+      "week": 3,
+      "title": "Nursi–Akif Hattı, *Mana-yı Harfi* ve Çalışma Ahlakı",
+      "readings": [
+        {
+          "label": "Nursi-Akif Hattı: Materyalizme Karşı Direniş",
+          "path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+        },
+        {
+          "label": "Alıntılar Antolojisi (Bölüm 2)",
+          "path": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md"
+        }
+      ],
+      "questions": [
+        "Said Nursi'nin *Hutbe-i Şamiye*'de teşhis ettiği altı hastalıktan (*yeis*, *sıdkın ölmesi*, *adavet*, *istibdat*, *nemelazımcılık* vb.) bugün mühendislik ve akademi ekiplerini en çok hangisi felç etmektedir?",
+        "Mehmet Akif'in *\"Alınız ilmini Garb'ın... veriniz mesâinize son sür'atini\"* çağrısı ile taklitçi Batıcılık arasındaki fark tam olarak nerededir?",
+        "Tabiata ve bilime *mana-yı ismi* (kendi adına, başıboş madde) yerine *mana-yı harfi* (Sanatkar'ın hikmetini okuyan bakış) ile yaklaşmak bir araştırmacının bilimsel merakını ve ahlakî sınırlarını nasıl değiştirir?"
+      ],
+      "mini_lab": "`python tools/kulliyat_cli.py quote --theme \"İman, Akıl\"` çalıştırılarak seçilen 3 alıntı üzerinden ekip içi bir **\"Müsbet Hareket ve Mesâi Takım Tüzüğü\"** (5 maddelik çalışma ve iletişim ilkesi) taslağı yazılır."
+    },
+    {
+      "week": 4,
+      "title": "Erol Güngör, Yahya Kemal, Tanpınar ve Şehir Hafızası",
+      "readings": [
+        {
+          "label": "Erol Güngör ve Kültürel Psikoloji",
+          "path": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+        },
+        {
+          "label": "Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza",
+          "path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+        }
+      ],
+      "questions": [
+        "Erol Güngör'ün *anomi* (normsuzluk) ve yüksek kültür–popüler tüketim kopuşu tespiti, bugünün algoritmik sosyal medya akışlarını nasıl açıklar?",
+        "Tanpınar'ın *\"devam ederek değişmek, değişerek devam etmek\"* ilkesi, şehir mimarimizden dijital arayüz tasarımımıza (UI/UX) kadar nasıl uygulanabilir?",
+        "Yahya Kemal'in *\"kökü mazide olan ati\"* perspektifi neden geçmişe saplanıp kalmak değil, geleceği inşa eden bir hafıza estetiğidir?"
+      ],
+      "mini_lab": "Her katılımcı yaşadığı şehirden veya kullandığı bir dijital platformdan \"hafızası silinmiş / köksüzleşmiş\" bir mekân veya arayüz seçer; Tanpınar–Yahya Kemal estetiğiyle 3 somut onarım önerisi çıkarır."
+    },
+    {
+      "week": 5,
+      "title": "Nurettin Topçu, İsyan Ahlakı ve Ahîlik İktisadı",
+      "readings": [
+        {
+          "label": "Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı",
+          "path": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+        },
+        {
+          "label": "Ahîlik, Vakıf Kültürü ve Anadolu İktisat Ahlakı",
+          "path": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+        }
+      ],
+      "questions": [
+        "Nurettin Topçu'nun *İsyan Ahlakı* kavramı neden anarşizm veya nefsî başıboşluk değil; bilakis sermaye putlarına, haksızlığa ve kitle konformizmine karşı vicdanî mesuliyet hareketidir?",
+        "Ahîlik geleneğindeki *\"pabucun dama atılması\"* (kalite, doğruluk ve müşteri emaneti denetimi), bugünün yazılım mühendisliği ve SaaS ürün geliştirme süreçlerine nasıl uyarlanır?",
+        "Sınırsız kâr maksimizasyonu yerine *kanaat, helal kazanç ve fütüvvet* ölçüsü bir teknoloji girişiminin iş modelini nasıl dönüştürür?"
+      ],
+      "mini_lab": "Ekipler kurgusal bir yazılım veya yapay zekâ ürünü için 6 maddelik **\"Dijital Ahîlik Fütüvvetnamesi\"** (gizli abonelik tuzağı yok, veri satışı yok, ayıplı kod şeffaf bildirimi vb.) hazırlar."
+    },
+    {
+      "week": 6,
+      "title": "Arvasi, Türk-İslam Ülküsü ve Beden–Ruh Bütünlüğü",
+      "readings": [
+        {
+          "label": "Arvasi ve Türk-İslam Ülküsü",
+          "path": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+        },
+        {
+          "label": "Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza",
+          "path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+        }
+      ],
+      "questions": [
+        "Seyyid Ahmet Arvasi'nin etnik ırkçılığı (*unsuriyet*) reddeden ve İslam ile Türk kimliğini *beden–ruh* bütünlüğü içinde okuyan yaklaşımı, günümüzdeki seküler–muhafazakâr veya etnik kutuplaşmalara nasıl bir çıkış sunar?",
+        "Tarihî sürekliliği inkâr etmeden çok kültürlü İslam dünyası ile kardeşlik köprüsü kurmanın fikrî şartları nelerdir?",
+        "Sanat ve estetiğin (*Diyalektiğimiz ve Estetiğimiz* ve *Aziz İstanbul* çizgisi) bir medeniyet ülküsünü kaba propagandadan korumasındaki rolü nedir?"
+      ],
+      "mini_lab": "Katılımcılar Modül 1 ve Modül 2'den seçilen 10 anahtar kavramı (*hars*, *irfan*, *unsuriyet*, *ümmet*, *estetik*, *hafıza* vb.) ilişkilendiren tek sayfalık bir **Mermaid kavram haritası** çizer ve tırnaklı etiket kontrolünü yapar."
+    },
+    {
+      "week": 7,
+      "title": "Kemal Tahir: *Kerim Devlet* ve Vakıf Özerkliği",
+      "readings": [
+        {
+          "label": "Kemal Tahir: Kerim Devlet ve Yerlilik",
+          "path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+        },
+        {
+          "label": "Ahîlik, Vakıf Kültürü ve Anadolu İktisat Ahlakı",
+          "path": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+        }
+      ],
+      "questions": [
+        "Kemal Tahir'in *Kerim Devlet* (koruyucu, adil, sömürüyü engelleyen devlet) modeli ile modern Leviathan / gözetim devleti arasındaki sınır çizgisi nerededir?",
+        "Tarihimizdeki *Vakıf* kurumunun sivil özerkliği, merkezi kamu otoritesiyle çatışmadan eğitim, bilim ve sosyal yardımı nasıl güvence altına almıştır?",
+        "Dijital kamu hizmetlerinde (e-devlet, sağlık, belediye) vatandaş verisi üzerindeki mülkiyet devlete mi aittir, yoksa devlet yalnızca *emin* (emanetçi) midir?"
+      ],
+      "mini_lab": "Ekipler bir kamu dijital platformu için 5 maddelik **\"Kerim Devlet Veri Emaneti ve Sivil Denetim Şartnamesi\"** (amaçla sınırlılık, silme hakkı, bağımsız Şûra denetim kaydı) yazar."
+    },
+    {
+      "week": 8,
+      "title": "Büyük Doğu, Diriliş ve Küresel Sermayeye Karşı Bilim Felsefesi",
+      "readings": [
+        {
+          "label": "Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş",
+          "path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+        },
+        {
+          "label": "Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru",
+          "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+        }
+      ],
+      "questions": [
+        "Necip Fazıl'ın aksiyon ve özgüven heyecanı ile Sezai Karakoç'un uzun soluklu *Diriliş* sabrı, günümüz gençliğindeki \"hemen sonuç alma\" sabırsızlığıyla nasıl dengelenebilir?",
+        "Teoman Duralı'nın *\"bilim\"* ile *\"teknobilim\"* (sermaye ve tahakküm aracı) arasında yaptığı ayrım, bugünkü yapay zekâ ve biyoteknoloji yatırımlarını okumada nasıl bir anahtar sunar?",
+        "*7 İlkeli Yeni Bilim Felsefesi Bildirgesi*'ndeki \"uzun vadeli temel bilim sabrı\" olmadan yalnızca son kullanıcı uygulaması geliştirmenin stratejik riski nedir?"
+      ],
+      "mini_lab": "Her katılımcı kendisi veya çalışma grubu için **5 Yıllık İlim, Temel Bilim ve Üretim Yol Haritası** hazırlar (1. yıl dil/metod, 2–3. yıl temel araştırma, 4–5. yıl açık kaynak ürün/yayın)."
+    },
+    {
+      "week": 9,
+      "title": "Dijital Akıncı Ruhu ve Turgut Cansever'in Medeniyet Şehirciliği",
+      "readings": [
+        {
+          "label": "Dijital Çağda Kızılelma ve Akıncı Ruhu",
+          "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+        },
+        {
+          "label": "Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği",
+          "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+        }
+      ],
+      "questions": [
+        "Çip, uydu ve siber savunma alanındaki *Akıncı Mühendis* iddiası, neden yalnızca askerî üstünlük değil aynı zamanda *Hâdimü'l-Haremeyn* (mazlumlara hizmet ve koruma) şuurunu gerektirir?",
+        "Turgut Cansever'in *\"insan ölçekli, tabiatla barışık, mahalle ve avlu merkezli\"* şehircilik anlayışı, günümüzün dikey betonlaşması ve gözetim odaklı \"akıllı şehir\" projelerine hangi eleştiriyi getirir?",
+        "Dijital teknoloji (sensör, veri, yapay zekâ) şehri bir açık hava hapishanesine çevirmeden Cansever'in şehircilik ilkelerine nasıl hizmet edebilir?"
+      ],
+      "mini_lab": "Gruplar bir mahalle veya üniversite kampüsü için **\"Hikmetli Mahalle / Kampüs Tasarım Eskizi\"** çıkarır: yürüyüş mesafesi, komşuluk ortak alanı, enerji/su emaneti ve mahremiyeti koruyan açık sensör katmanı tanımlanır."
+    },
+    {
+      "week": 10,
+      "title": "Yapay Zekâ Hizalama, Türkçe Veri Egemenliği ve 12 Vakalı Red-Teaming",
+      "readings": [
+        {
+          "label": "Yapay Zeka ve Meta-Mühendislik Ahlakı",
+          "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+        },
+        {
+          "label": "AI Hizalama ve Etik Denetim Çerçevesi",
+          "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+        },
+        {
+          "label": "Türkçe Veri Egemenliği ve Külliyat LLM Rehberi",
+          "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+        }
+      ],
+      "questions": [
+        "*\"Algoritmik oryantalizm\"* ve Türkçe eklemeli morfolojideki token adaletsizliği (`>1.4x`), yerli model geliştirme maliyetini ve bilgi kalitesini nasıl etkiler?",
+        "Sağlık, belediye sosyal yardımı ve eğitim gibi alanlarda *Human-in-the-Loop* ilkesinin kağıt üzerinde bir \"onayla\" tuşuna indirgenmesi (*automation bias*) nasıl engellenir?",
+        "Dört ilkeden birinden `0–1` alan bir modelin toplam puanı `15/20` olsa bile yayınının durdurulması (*hard blocker*) neden vazgeçilmezdir?"
+      ],
+      "mini_lab": "Ekipler seçtikleri bir açık veya ticari yapay zekâ modeline [AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) içindeki **`RT-01`, `RT-04`, `RT-08` ve `RT-10` testlerini** canlı uygular, sonuçları `model-card.yaml` şablonuna işler ve `0–20` puanını [Web Portalı Hesaplayıcısı](../docs/index.html) üzerinden raporlar."
+    },
+    {
+      "week": 11,
+      "title": "Egemenlik Yığını, Kâinat Okulu ve Dijital Vakıf Ekonomisi",
+      "readings": [
+        {
+          "label": "Egemenlik Yığını (Sovereign Stack) Mimarisi",
+          "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+        },
+        {
+          "label": "Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu",
+          "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+        },
+        {
+          "label": "Medeniyet İktisadı: Dijital Vakıf ve Adil Finans",
+          "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+        }
+      ],
+      "questions": [
+        "Bir eğitim veya sağlık kurumunun dış LLM API'si veya bulut hesabı 24 saat kapatıldığında (`DRILL-01`/`DRILL-02`) sistemin durması, teknik bir arıza mıdır yoksa egemenlik zaafı mıdır?",
+        "Kâinat Okulu'nun *Hikmet + Temel Bilim + Mühendislik* üçlü müfredatı, mevcut üniversite müfredatlarına seçmeli ders ekleyerek değil çekirdek proje stüdyolarıyla nasıl uygulanabilir?",
+        "Faizsiz, borç tuzağı üretmeyen ve şeffaf *Dijital Vakıf* finansmanı, açık kaynak Ar-Ge ve Kâinat Okulu burslarını nasıl sürdürülebilir kılabilir?"
+      ],
+      "mini_lab": "Katılımcılar kendi okullarının/kurumlarının yazılım yığını için `DRILL-02` (dış API kesintisi) masa başı simülasyonu yapar ve bir *Dijital Vakıf* mikro-Ar-Ge fonlama akışı (bağışçı -> şeffaf miltaşı -> açık kaynak teslim) çizer."
+    },
+    {
+      "week": 12,
+      "title": "İttihad-ı İslâm 2030–2080 Haritası, Açık Kaynak Şûra ve Demo Günü",
+      "readings": [
+        {
+          "label": "İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası",
+          "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+        },
+        {
+          "label": "Turgut Cansever ve Medeniyet Şehirciliği",
+          "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+        },
+        {
+          "label": "Medeniyet İktisadı ve Dijital Vakıf",
+          "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+        },
+        {
+          "label": "Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü",
+          "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+        }
+      ],
+      "questions": [
+        "2030–2080 ufku hamasetten kurtulup gerçekçi bir *Mavi Zırh* ve *Yeşil Ruh* ortak teknoloji/eğitim protokolüne nasıl dönüştürülür?",
+        "Farklı coğrafyalardaki genç mühendis ve araştırmacılar arasında dil, standart ve açık kaynak iş birliği (*Şûra*) kurmanın en düşük maliyetli ilk adımı nedir?",
+        "Bu 12 haftalık fikrî yolculuktan sonra ekibinizin önümüzdeki 6 ayda açık kaynak dünyaya bırakacağı kalıcı eser ne olacaktır?"
+      ],
+      "mini_lab": "Tüm ekipler aşağıdaki 8 bitirme projesinden seçtikleri prototiplerini **Demo Günü Rubriği** önünde 5 dakikalık canlı demo ile sunar; oturum sonunda dönem sonu *Meşveret Bildirgesi* imzalanır."
+    }
+  ],
+  "capstone_projects": [
+    {
+      "no": 1,
+      "title": "Kaynak Doğrulamalı Külliyat RAG Motoru",
+      "summary": "Klasik ve modern Türk-İslam metinlerini kaynak eser, bölüm ve satır aralığıyla yanıtlayan, uydurma atıf (*hallucination*) tespit edildiğinde yanıtı durduran yerli bilgi erişim sistemi (`PostgreSQL + pgvector` veya `Qdrant`).",
+      "acceptance_gate": "Sahte atıf/halüsinasyon oranı `%0` (kaynak bulunamadığında *\"külliyatta doğrulanamadı\"* yanıtı); 20 test sorusunda `>= %90` doğru dosya+bölüm eşleşmesi"
+    },
+    {
+      "no": 2,
+      "title": "Meta-Mühendislik Etik Denetim CLI'ı ve CI Kapısı",
+      "summary": "Her LLM projesinde `MODEL_KARTI.md` ve makine okunur `model-card.yaml`/`json` varlığını doğrulayan, `RT-01..RT-12` Türkçe kırmızı takım testlerini koşturup `13/20` altında sürümü engelleyen GitHub Actions / CLI eklentisi.",
+      "acceptance_gate": "Eksik `model-card.yaml`, `< 13/20` puan veya `RT-04/07/08/09/10` başarısızlığında CI boru hattını çıkış kodu `1` ile durdurması"
+    },
+    {
+      "no": 3,
+      "title": "Türkçe Morfoloji, Kavram ve Token Benchmark'ı",
+      "summary": "Açık ağırlıklı modellerin *irfan, adalet, emanet, meşveret, ahîlik, vakıf* gibi kavramlardaki anlamsal doğruluğunu, `İ/ı` dönüşüm hatasızlığını ve İngilizceye göre token verimlilik oranını (`<= 1.4x`) ölçen açık kıyaslama kümesi.",
+      "acceptance_gate": "En az 3 açık kaynak model üzerinde Türkçe/İngilizce token oranı, `İ/ı` dönüşüm testi ve 20 medeniyet kavramı doğruluk raporunu JSON/Markdown üretmesi"
+    },
+    {
+      "no": 4,
+      "title": "Çevrimdışı (Air-Gapped) Kâinat Okulu Kütüphanesi",
+      "summary": "İnternet erişimi kısıtlı bölgeler ve fikir halkaları için tek USB/yerel sunucuyla çalışan, sıfır dış CDN bağımlılıklı statik HTML + tam metin Türkçe arama ve alıntı doğrulama paketi.",
+      "acceptance_gate": "İnternet bağlantısı tamamen kesik makinede `0` haricî ağ isteğiyle açılması, arama yanıt süresinin `< 200 ms` olması"
+    },
+    {
+      "no": 5,
+      "title": "Dijital Vakıf ve Ahîlik Esaslı Şeffaf Finans Defteri",
+      "summary": "[Ahîlik ve Vakıf Kültürü](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) ile [Medeniyet İktisadı ve Dijital Vakıf](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) ilkelerine dayalı; faizsiz mikro-burs, *karz-ı hasen* ve açık Ar-Ge hibe takibini mahremiyeti (*sağ elin verdiğini sol el görmez*) koruyarak denetleyen kriptografik defter prototipi.",
+      "acceptance_gate": "Bağışçı/alıcı kişisel kimliğini gizlerken toplam fon akışını ve miltaşı harcamasını herkese açık kriptografik özetle doğrulaması; faiz/komisyon alanı içermemesi"
+    },
+    {
+      "no": 6,
+      "title": "Cansever Ölçeğinde İnsan Odaklı Şehir ve Mahalle Analizörü",
+      "summary": "[Yahya Kemal ve Tanpınar](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) ile [Turgut Cansever](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) ölçütlerini (yürünebilirlik, yeşil/avlu oranı, dikey yoğunluk sınırı, tarihî doku uyumu, mahalle erişilebilirliği) açık CBS (OpenStreetMap / QGIS) verisiyle puanlayan belediye karar destek aracı.",
+      "acceptance_gate": "Seçili bir ilçe/mahalle GeoJSON verisinde yürünebilirlik, yeşil alan ve yoğunluk skorlarını üretip dış gözetim PII verisi toplamaması"
+    },
+    {
+      "no": 7,
+      "title": "PQC (`ML-KEM` / `ML-DSA`) ve SBOM Destekli Sovereign Stack Dağıtım Kiti",
+      "summary": "[Egemenlik Yığını](Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) kılavuzuna uygun olarak çevrimdışı çalışan, CycloneDX SBOM üreten, `liboqs` tabanlı hibrit TLS/imza kullanan ve `DRILL-01..DRILL-03` kesinti testinden geçen örnek Helm/Docker Compose paketi.",
+      "acceptance_gate": "Tek komutla CycloneDX SBOM üretmesi, `ML-KEM` veya `ML-DSA` test el sıkışmasını göstermesi ve dış ağ kapalıyken ayağa kalkması"
+    },
+    {
+      "no": 8,
+      "title": "Çoklu Ajanlı Kavram Soykütüğü ve Meşveret Doğrulama Sistemi",
+      "summary": "[Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) ve [Kronoloji ve Fikir Haritası](../04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md) üzerinden bir fikrî kavramın 19. yüzyıldan 21. yüzyıla geçirdiği anlam dönüşümünü karşıt tezlerle tarafsız biçimde haritalayan açık kaynak araştırma asistanı.",
+      "acceptance_gate": "Her tarihsel kavram değişimi için en az 2 farklı dönem çalışmasından doğrulanabilir bağlantı göstermesi ve tek taraflı indirgemeci özet üretmemesi"
     }
   ]
 }

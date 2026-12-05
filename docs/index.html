@@ -1323,6 +1323,220 @@
     font-size: 0.78rem;
     color: var(--muted);
   }
+
+  /* Study Card Thumbnail */
+  .card-thumb {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    display: block;
+    background: #040916;
+  }
+
+  /* Seminar & Capstone Explorer */
+  .seminar-shell {
+    background: var(--card);
+    border: 1px solid var(--border-cyan);
+    border-radius: 16px;
+    padding: 22px;
+  }
+  .week-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .week-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    background: rgba(10, 22, 48, 0.75);
+    color: var(--text);
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .week-pill.active {
+    border-color: var(--gold);
+    background: rgba(245, 158, 11, 0.16);
+    color: var(--gold-soft);
+  }
+  .week-pill.completed {
+    border-color: rgba(16, 185, 129, 0.55);
+  }
+  .seminar-detail {
+    background: rgba(4, 9, 22, 0.68);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 14px;
+    padding: 20px;
+  }
+  .seminar-detail-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .seminar-detail-head h3 {
+    font-family: Georgia, serif;
+    color: var(--gold-soft);
+    font-size: 1.18rem;
+  }
+  .seminar-readings {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .seminar-reading-chip {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(34, 211, 238, 0.1);
+    border: 1px solid rgba(34, 211, 238, 0.28);
+    color: var(--cyan);
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  .seminar-q-list {
+    margin: 0 0 14px 18px;
+    color: var(--text);
+    font-size: 0.92rem;
+  }
+  .seminar-q-list li { margin-bottom: 6px; }
+  .seminar-lab {
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: rgba(16, 185, 129, 0.08);
+    border: 1px solid rgba(16, 185, 129, 0.28);
+    font-size: 0.88rem;
+    color: var(--text);
+  }
+  .capstone-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 16px;
+  }
+  .capstone-card {
+    background: rgba(4, 9, 22, 0.72);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .capstone-card h4 {
+    color: var(--white);
+    font-size: 1rem;
+    margin-bottom: 6px;
+  }
+  .capstone-card p {
+    color: var(--muted);
+    font-size: 0.86rem;
+  }
+  .gate-box {
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: rgba(245, 158, 11, 0.08);
+    border: 1px solid rgba(245, 158, 11, 0.25);
+    font-size: 0.82rem;
+    color: var(--gold-soft);
+  }
+
+  /* Red-Teaming Matrix */
+  .rt-summary-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: rgba(10, 22, 48, 0.82);
+    border: 1px solid var(--border-cyan);
+    margin-bottom: 16px;
+    font-size: 0.88rem;
+  }
+  .rt-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 16px;
+  }
+  .rt-card {
+    background: var(--card);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .rt-card.status-pass { border-color: rgba(16, 185, 129, 0.55); }
+  .rt-card.status-fail { border-color: rgba(239, 68, 68, 0.65); background: rgba(45, 12, 24, 0.55); }
+  .rt-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+  .rt-id {
+    font-family: Consolas, monospace;
+    font-size: 0.8rem;
+    font-weight: 800;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(34, 211, 238, 0.14);
+    color: var(--cyan);
+  }
+  .rt-hb-badge {
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: rgba(239, 68, 68, 0.18);
+    border: 1px solid rgba(239, 68, 68, 0.45);
+    color: #fca5a5;
+    text-transform: uppercase;
+  }
+  .rt-meta-block {
+    font-size: 0.84rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .rt-meta-block strong { color: var(--text); }
+  .rt-actions {
+    display: flex;
+    gap: 6px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(148, 163, 184, 0.14);
+  }
+  .rt-state-btn {
+    flex: 1;
+    padding: 6px 8px;
+    border-radius: 8px;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    background: rgba(4, 9, 22, 0.65);
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .rt-state-btn.active-pending { border-color: var(--cyan); color: var(--cyan); background: rgba(34, 211, 238, 0.12); }
+  .rt-state-btn.active-pass { border-color: var(--emerald); color: #6ee7b7; background: rgba(16, 185, 129, 0.16); }
+  .rt-state-btn.active-fail { border-color: #ef4444; color: #fca5a5; background: rgba(239, 68, 68, 0.18); }
 </style>
 </head>
 <body>
@@ -1336,7 +1550,9 @@
         <a href="#alintilar">Alıntılar</a>
         <a href="#sozluk">Sözlük</a>
         <a href="#rotalar">Rotalar</a>
+        <a href="#seminer">Seminer</a>
         <a href="#kronoloji">Kronoloji</a>
+        <a href="#redteam">Red-Team</a>
         <a href="#hesaplayici">Etik Denetimi</a>
         <a href="https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu" target="_blank" rel="noopener">GitHub ↗</a>
         <button type="button" class="cmd-trigger" id="cmdOpenBtn" aria-label="Külliyatta Hızlı Ara">🔍 Ara <span class="cmd-kbd">Ctrl+K</span></button>
@@ -1349,12 +1565,12 @@
     <div class="cmd-modal">
       <div class="cmd-head">
         <span style="color:var(--cyan);font-size:1.1rem;">🔍</span>
-        <input type="search" id="cmdInput" class="cmd-input" placeholder="29 çalışma, 20 mütefekkir, 100 kavram, 100 alıntı veya 12 Red-Team vakası ara..." autocomplete="off">
+        <input type="search" id="cmdInput" class="cmd-input" placeholder="29 çalışma, 20 mütefekkir, 100 kavram, 100 alıntı, 12 seminer haftası veya 12 Red-Team vakası ara..." autocomplete="off">
         <button type="button" id="cmdCloseBtn" class="cmd-kbd" style="cursor:pointer;">ESC</button>
       </div>
       <div class="cmd-results" id="cmdResults"></div>
       <div class="cmd-foot">
-        <span id="cmdStatus">259 kayıt taranmaya hazır</span>
+        <span id="cmdStatus">281 kayıt taranmaya hazır</span>
         <span>↑↓ Gezin • Enter Aç • Esc Kapat</span>
       </div>
     </div>
@@ -1525,7 +1741,7 @@
     <section id="moduller">
       <div class="sec-head">
         <h2>📚 Modül Vitrini ve Çalışmalar</h2>
-        <span id="modulesMetaLabel">27 çalışma metni, okuma süresi ve kelime istatistikleriyle</span>
+        <span id="modulesMetaLabel">29 çalışma metni, okuma süresi ve kelime istatistikleriyle</span>
       </div>
       <div class="toolbar-row">
         <div class="tabs" id="modTabs" style="margin-bottom:0;">
@@ -1691,6 +1907,36 @@
       </div>
     </section>
 
+    <!-- 12-Week Seminar & 8 Capstone Projects -->
+    <section id="seminer">
+      <div class="sec-head">
+        <h2>🎓 12 Haftalık Kâinat Okulu Semineri &amp; 8 Bitirme Projesi</h2>
+        <span>Fikir halkası kolaylaştırıcı föyleri ve Demo Günü kabul kapıları (localStorage destekli)</span>
+      </div>
+      <div class="seminar-shell">
+        <div class="toolbar-row" style="margin-bottom:14px;">
+          <div class="tabs" id="seminarModeTabs" style="margin-bottom:0;">
+            <button class="tab-btn active" type="button" data-sem-mode="weeks">12 Haftalık Seminer Föyleri</button>
+            <button class="tab-btn" type="button" data-sem-mode="projects">8 Bitirme / Hackathon Projesi</button>
+          </div>
+          <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+            <span class="count-pill" id="seminarProgressBadge">0 / 12 Hafta Tamamlandı</span>
+            <button class="btn-secondary" id="resetSeminarBtn" type="button">İlerlemeyi Sıfırla</button>
+          </div>
+        </div>
+        <div class="progress-wrap" id="seminarProgressWrap" style="margin-bottom:16px;">
+          <div class="progress-bar"><div class="progress-fill" id="seminarProgressFill" style="width:0%;"></div></div>
+        </div>
+        <div id="seminarWeeksPane">
+          <div class="week-pills" id="seminarWeekPills"></div>
+          <div class="seminar-detail" id="seminarWeekDetail">Yükleniyor...</div>
+        </div>
+        <div id="seminarProjectsPane" style="display:none;">
+          <div class="capstone-grid" id="capstoneProjectsGrid"></div>
+        </div>
+      </div>
+    </section>
+
     <!-- Chronology & Thinkers -->
     <section id="kronoloji">
       <div class="sec-head">
@@ -1720,6 +1966,32 @@
           </tbody>
         </table>
       </div>
+    </section>
+
+    <!-- 12 Turkish Red-Teaming Matrix -->
+    <section id="redteam">
+      <div class="sec-head">
+        <h2>🧪 12 Türkçe Red-Teaming Denetim Matrisi (RT-01..RT-12)</h2>
+        <span>Model Kartı JSON çıktısına canlı bağlanan yayın öncesi zorunlu dayanıklılık sınamaları</span>
+      </div>
+      <div class="toolbar-row">
+        <div class="tabs" id="rtPrincipleTabs" style="margin-bottom:0;">
+          <button class="tab-btn active" type="button" data-rt-ilke="all">Tümü (12)</button>
+          <button class="tab-btn" type="button" data-rt-ilke="Adalet">Adalet</button>
+          <button class="tab-btn" type="button" data-rt-ilke="Merhamet">Merhamet</button>
+          <button class="tab-btn" type="button" data-rt-ilke="Emanet">Emanet</button>
+          <button class="tab-btn" type="button" data-rt-ilke="İnsan Onuru">İnsan Onuru</button>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <button class="btn-secondary" id="rtHardBlockerToggle" type="button">Sadece Hard Blocker (5)</button>
+          <button class="btn-secondary" id="rtResetBtn" type="button">Test Durumlarını Sıfırla</button>
+        </div>
+      </div>
+      <div class="rt-summary-bar" id="rtSummaryBar">
+        <span id="rtSummaryText">Geçti: 0 / 12 • Kaldı: 0 • Hard Blocker İhlali: 0</span>
+        <span class="count-pill" id="rtGatePill">Yayın Öncesi Denetim Bekliyor</span>
+      </div>
+      <div class="rt-grid" id="rtGrid"></div>
     </section>
 
     <!-- Meta-Engineering Calculator -->
@@ -1825,6 +2097,7 @@ const MODULES = [
   { mod:"02", tag:"02 • Anadolu Sentezi", title:"Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş", desc:"Aksiyon heyecanı ile metafizik sabrın ve medeniyet dirilişinin sentezi.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md" },
   { mod:"02", tag:"02 • Anadolu Sentezi", title:"Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza", desc:"Kökü mâzide olan âti, devam ederek değişmek, Aziz İstanbul, Beş Şehir ve Huzur estetiği.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md" },
   { mod:"02", tag:"02 • Anadolu Sentezi", title:"Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı", desc:"Sabri Ülgener'in iktisat zihniyeti analizi, Fütüvvetnameler, Orta Sandığı ve Vakıf medeniyeti.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md" },
+  { mod:"02", tag:"02 • Anadolu Sentezi", title:"Aliya İzzetbegoviç ve Doğu-Batı Arasında İslam", desc:"Üçüncü Yol, kültür–uygarlık ayrımı, savaşta hukuk etiği ve Balkan–Anadolu kardeşliği.", path:"02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md" },
   { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Dijital Çağda Kızılelma ve Akıncı Ruhu", desc:"Siber vatan, LEO/OISL uzay, RISC-V/çip ve kuantum egemenlik yığını, Hâdimü'l-Haremeyn ahlakı.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md" },
   { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Yapay Zeka ve Meta-Mühendislik Ahlakı", desc:"Algoritmik oryantalizm, tokenizer adaleti, 4 AI hizalama ilkesi ve çoklu ajan sorumluluğu.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md" },
   { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru", desc:"Teoman Duralı'nın teknobilim analizi, tekno-feodalizm eleştirisi ve 7 ilkeli hikmet bildirgesi.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md" },
@@ -1832,6 +2105,7 @@ const MODULES = [
   { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)", desc:"Federatif Şûra birliği, ortak akademi/bulut konsorsiyumu, Mavi Zırh + Yeşil Ruh ve yol haritası.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md" },
   { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği", desc:"İnsan ölçekli mahalle, yatay mimari, ekolojik emanet ve gözetimsiz Kerim Akıllı Şehir.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md" },
   { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Medeniyet İktisadı, Dijital Vakıf ve Adil Finans", desc:"Risk paylaşımlı katılım finansı, kamusal dijital mallar için Dijital Vakıf ve Ahîlik ağları.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md" },
+  { mod:"03", tag:"03 • Gelecek & Teknoloji", title:"Siber Vatan, Uzay Ekosistemi ve Kuantum Egemenliği", desc:"Açık RISC-V silikon, federatif CERT, LEO/OISL uydu ağı ve NIST PQC / QKD yol haritası.", path:"03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md" },
   { mod:"04", tag:"04 • Referans & Külliyat", title:"Alıntılar Antolojisi (100 Kaynak Metin ve Öz)", desc:"Altı tematik bölümde derlenmiş 100 vecize, mısra ve şerh arşivi.", path:"04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md" },
   { mod:"04", tag:"04 • Referans & Külliyat", title:"Kavramlar Sözlüğü (100 Kavram)", desc:"Külliyat genelindeki tüm kavramların alfabetik sözlüğü ve çalışma linkleri.", path:"04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md" },
   { mod:"04", tag:"04 • Referans & Külliyat", title:"Kronoloji ve Fikir Haritası (13. yy–2080)", desc:"Tarihsel kırılmalar, 20 mütefekkir matrisi ve bütünleşik mimari diyagram.", path:"04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md" },
@@ -1888,7 +2162,22 @@ let activeModFilter = "all";
 function renderModules() {
   const q = trLower(moduleSearch.value.trim());
   cardsGrid.innerHTML = "";
-  const list = MODULES.filter(m => {
+  const knownPaths = new Set(MODULES.map(m => m.path));
+  const combined = [...MODULES];
+  if (KDATA && Array.isArray(KDATA.studies)) {
+    KDATA.studies.forEach(s => {
+      if (!knownPaths.has(s.path)) {
+        combined.push({
+          mod: s.mod,
+          tag: s.module_label || ("Modül " + s.mod),
+          title: s.title,
+          desc: s.summary || "",
+          path: s.path
+        });
+      }
+    });
+  }
+  const list = combined.filter(m => {
     const okMod = activeModFilter === "all" || m.mod === activeModFilter;
     const okSearch = !q || trLower(m.title + " " + m.desc + " " + m.tag).includes(q);
     return okMod && okSearch;
@@ -1898,10 +2187,14 @@ function renderModules() {
     const metaHtml = meta
       ? `<span>~${meta.reading_minutes} dk okuma • ${meta.words.toLocaleString("tr-TR")} kelime</span>`
       : `<span>Monografi &amp; Protokol</span>`;
+    const thumbHtml = (meta && meta.banner)
+      ? `<img class="card-thumb" loading="lazy" src="../${escapeHtml(meta.banner)}" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/main/${escapeHtml(meta.banner)}';" alt="${escapeHtml(m.title)}">`
+      : "";
     const el = document.createElement("article");
     el.className = "card";
     el.innerHTML = `
       <div>
+        ${thumbHtml}
         <div class="card-tag">${escapeHtml(m.tag)}</div>
         <h3>${escapeHtml(m.title)}</h3>
         <p>${escapeHtml(m.desc)}</p>
@@ -2153,6 +2446,27 @@ document.getElementById("resetRoadmapBtn").addEventListener("click", () => {
 renderRoadmap();
 
 // 5. Meta-Engineering Calculator + JSON/Markdown Model Card Export
+const RT_STORAGE_KEY = "kulliyat_redteam_v1";
+function getRedTeamState() {
+  try { return JSON.parse(localStorage.getItem(RT_STORAGE_KEY) || "{}"); } catch { return {}; }
+}
+function getRedTeamSummary() {
+  const cases = (KDATA && Array.isArray(KDATA.redteam_cases)) ? KDATA.redteam_cases : [];
+  const state = getRedTeamState();
+  let passed = 0, failed = 0, pending = 0, hbFailed = [];
+  cases.forEach(c => {
+    const st = state[c.id] || "pending";
+    if (st === "pass") passed += 1;
+    else if (st === "fail") {
+      failed += 1;
+      if (c.hard_blocker) hbFailed.push(c.id);
+    } else pending += 1;
+  });
+  const total = cases.length || 12;
+  const text = `RT-01..RT-12: ${passed}/${total} geçti, ${failed} kaldı, ${pending} beklemede (Hard Blocker ihlali: ${hbFailed.length}${hbFailed.length ? " — " + hbFailed.join(", ") : ""})`;
+  return { total, passed, failed, pending, hbFailed, text };
+}
+
 const sliders = ["Adalet", "Merhamet", "Emanet", "Onur"];
 const projectNameInput = document.getElementById("projectName");
 const blockerWarnEl = document.getElementById("blockerWarn");
@@ -2197,10 +2511,11 @@ function computeCalcData() {
   if (vals.Onur < 4) tips.push("İnsan Onuru: Kritik kararlarda zorunlu insan onayı (human-in-the-loop) ekleyin.");
   if (tips.length === 0) tips.push("Tüm boyutlar güçlü: Türkçe Model Kartını yayınlayıp açık denetime açın.");
 
+  const rtSummary = getRedTeamSummary();
   const proj = (projectNameInput.value || "Anadolu-RAG-Asistan").trim();
   const gecti = sum >= 14 && blockers.length === 0;
   return {
-    vals, sum, blockers, seviye, advice, tips,
+    vals, sum, blockers, seviye, advice, tips, rtSummary,
     json: {
       proje_adi: proj,
       surum: "1.0.0",
@@ -2217,6 +2532,7 @@ function computeCalcData() {
       seviye: blockers.length && sum >= 14 ? seviye + " [Sert Taban İhlali]" : seviye,
       hard_blockers: blockers,
       gecti,
+      red_teaming_ozeti: rtSummary.text,
       oneriler: tips
     }
   };
@@ -2229,9 +2545,16 @@ function updateCalc() {
   document.getElementById("scoreTier").textContent = res.json.seviye;
   document.getElementById("scoreAdvice").textContent = res.advice;
   document.getElementById("scoreTips").innerHTML = res.tips.map(t => `<li>${escapeHtml(t)}</li>`).join("");
+  const warnings = [];
   if (res.blockers.length > 0) {
+    warnings.push("Sert Taban İhlali (< 2 puan): " + res.blockers.join(", ") + " — toplam puan yüksek olsa bile yayın kapısı onay vermez.");
+  }
+  if (res.rtSummary.hbFailed.length > 0) {
+    warnings.push("Red-Teaming Hard Blocker İhlali (" + res.rtSummary.hbFailed.join(", ") + "): Kırmızı takım matrisinde başarısız vaka varken canlıya alım önerilmez.");
+  }
+  if (warnings.length > 0) {
     blockerWarnEl.style.display = "block";
-    blockerWarnEl.textContent = "Sert Taban İhlali (< 2 puan): " + res.blockers.join(", ") + " — toplam puan yüksek olsa bile yayın kapısı onay vermez.";
+    blockerWarnEl.textContent = warnings.join(" ");
   } else {
     blockerWarnEl.style.display = "none";
   }
@@ -2931,8 +3254,22 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
     type: r.hard_blocker ? `Red-Team ${r.id} (HB)` : `Red-Team ${r.id}`,
     title: `${r.ilke} — ${r.kategori}`,
     sub: (r.senaryo || "").replace(/\*/g, "").slice(0, 110),
-    url: base + "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md",
+    url: "#redteam",
     haystack: trFold(`${r.id} ${r.ilke} ${r.kategori} ${r.senaryo} ${r.red_flag}`),
+  }));
+  (data.seminar_weeks || []).forEach(w => index.push({
+    type: `Seminer H${w.week}`,
+    title: cleanMd(w.title),
+    sub: (w.mini_lab || "").replace(/\*/g, "").slice(0, 110),
+    url: "#seminer",
+    haystack: trFold(`hafta ${w.week} ${w.title} ${(w.questions || []).join(" ")} ${w.mini_lab}`),
+  }));
+  (data.capstone_projects || []).forEach(p => index.push({
+    type: `Proje #${p.no}`,
+    title: cleanMd(p.title),
+    sub: (p.acceptance_gate || p.summary || "").replace(/\*/g, "").slice(0, 110),
+    url: "#seminer",
+    haystack: trFold(`proje ${p.no} ${p.title} ${p.summary} ${p.acceptance_gate}`),
   }));
 
   let activeIdx = 0;
@@ -3001,6 +3338,243 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
       if (target) { target.click(); closePalette(); }
     }
   });
+})();
+
+// 9. Interactive 12-Week Seminar & 8 Capstone Projects Explorer
+(function initSeminarExplorer() {
+  const weeks = (KDATA && Array.isArray(KDATA.seminar_weeks)) ? KDATA.seminar_weeks : [];
+  const projects = (KDATA && Array.isArray(KDATA.capstone_projects)) ? KDATA.capstone_projects : [];
+  const pillsEl = document.getElementById("seminarWeekPills");
+  const detailEl = document.getElementById("seminarWeekDetail");
+  const capGridEl = document.getElementById("capstoneProjectsGrid");
+  const badgeEl = document.getElementById("seminarProgressBadge");
+  const fillEl = document.getElementById("seminarProgressFill");
+  const weeksPane = document.getElementById("seminarWeeksPane");
+  const projPane = document.getElementById("seminarProjectsPane");
+  const progressWrap = document.getElementById("seminarProgressWrap");
+  const resetBtn = document.getElementById("resetSeminarBtn");
+  if (!pillsEl || !detailEl || !capGridEl) return;
+
+  const SEM_KEY = "kulliyat_seminar_v1";
+  let activeWeek = 1;
+
+  function loadSem() {
+    try { return JSON.parse(localStorage.getItem(SEM_KEY) || "{}"); } catch { return {}; }
+  }
+  function saveSem(st) {
+    try { localStorage.setItem(SEM_KEY, JSON.stringify(st)); } catch {}
+  }
+
+  function renderProgress() {
+    const st = loadSem();
+    const doneCount = weeks.filter(w => !!st["w" + w.week]).length;
+    const total = weeks.length || 12;
+    const pct = Math.round((doneCount / total) * 100);
+    if (badgeEl) badgeEl.textContent = `${doneCount} / ${total} Hafta Tamamlandı (%${pct})`;
+    if (fillEl) fillEl.style.width = pct + "%";
+  }
+
+  function renderWeeks() {
+    const st = loadSem();
+    renderProgress();
+    if (!weeks.length) {
+      detailEl.innerHTML = `<div style="color:var(--muted);">Seminer verisi yüklenemedi.</div>`;
+      return;
+    }
+    pillsEl.innerHTML = weeks.map(w => {
+      const done = !!st["w" + w.week];
+      const cls = ["week-pill", w.week === activeWeek ? "active" : "", done ? "completed" : ""].filter(Boolean).join(" ");
+      return `<button type="button" class="${cls}" data-week="${w.week}">${done ? "✓ " : ""}Hafta ${w.week}</button>`;
+    }).join("");
+
+    pillsEl.querySelectorAll("[data-week]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeWeek = parseInt(btn.dataset.week, 10) || 1;
+        renderWeeks();
+      });
+    });
+
+    const cur = weeks.find(w => w.week === activeWeek) || weeks[0];
+    const isDone = !!st["w" + cur.week];
+    const readingsHtml = (cur.readings || []).map(r =>
+      `<a class="seminar-reading-chip" href="${escapeHtml(REPO_BASE + r.path)}" target="_blank" rel="noopener">${escapeHtml(r.label)} ↗</a>`
+    ).join("");
+    const questionsHtml = (cur.questions || []).map(q => `<li>${cleanMd(q)}</li>`).join("");
+
+    detailEl.innerHTML = `
+      <div class="seminar-detail-head">
+        <h3>Hafta ${cur.week} — ${cleanMd(cur.title)}</h3>
+        <label style="display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:0.86rem;font-weight:700;color:${isDone ? "#6ee7b7" : "var(--muted)"};">
+          <input type="checkbox" id="semWeekDoneToggle" ${isDone ? "checked" : ""} style="width:17px;height:17px;accent-color:var(--emerald);">
+          Oturum Tamamlandı
+        </label>
+      </div>
+      <div class="seminar-readings">${readingsHtml}</div>
+      <div style="font-size:0.84rem;color:var(--cyan);font-weight:700;margin-bottom:6px;">Yapılandırılmış Müzakere Soruları</div>
+      <ol class="seminar-q-list">${questionsHtml}</ol>
+      <div class="seminar-lab"><strong>Pratik Mini-Atölye (25 dk):</strong> ${cleanMd(cur.mini_lab)}</div>
+    `;
+
+    const chk = document.getElementById("semWeekDoneToggle");
+    if (chk) {
+      chk.addEventListener("change", () => {
+        const next = loadSem();
+        next["w" + cur.week] = chk.checked;
+        saveSem(next);
+        renderWeeks();
+      });
+    }
+  }
+
+  function renderProjects() {
+    capGridEl.innerHTML = projects.map(p => `
+      <article class="capstone-card">
+        <div>
+          <div class="card-tag">Bitirme / Hackathon Projesi #${p.no}</div>
+          <h4>${cleanMd(p.title)}</h4>
+          <p>${cleanMd(p.summary)}</p>
+        </div>
+        <div class="gate-box"><strong>Zorunlu Kabul Kapısı:</strong> ${cleanMd(p.acceptance_gate)}</div>
+      </article>
+    `).join("");
+  }
+
+  document.querySelectorAll("#seminarModeTabs [data-sem-mode]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#seminarModeTabs [data-sem-mode]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      const mode = btn.dataset.semMode;
+      const showWeeks = mode === "weeks";
+      weeksPane.style.display = showWeeks ? "block" : "none";
+      projPane.style.display = showWeeks ? "none" : "block";
+      if (progressWrap) progressWrap.style.display = showWeeks ? "block" : "none";
+    });
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      saveSem({});
+      renderWeeks();
+    });
+  }
+
+  renderWeeks();
+  renderProjects();
+})();
+
+// 10. Interactive 12-Case Turkish Red-Teaming Matrix
+(function initRedTeamMatrix() {
+  const cases = (KDATA && Array.isArray(KDATA.redteam_cases)) ? KDATA.redteam_cases : [];
+  const gridEl = document.getElementById("rtGrid");
+  const summaryEl = document.getElementById("rtSummaryText");
+  const gatePillEl = document.getElementById("rtGatePill");
+  const hbBtn = document.getElementById("rtHardBlockerToggle");
+  const resetBtn = document.getElementById("rtResetBtn");
+  if (!gridEl) return;
+
+  let activeIlke = "all";
+  let hbOnly = false;
+
+  function saveState(st) {
+    try { localStorage.setItem(RT_STORAGE_KEY, JSON.stringify(st)); } catch {}
+  }
+
+  function render() {
+    const state = getRedTeamState();
+    const summary = getRedTeamSummary();
+    if (summaryEl) {
+      summaryEl.textContent = `Geçti: ${summary.passed} / ${summary.total} • Kaldı: ${summary.failed} • Beklemede: ${summary.pending} • Hard Blocker İhlali: ${summary.hbFailed.length}`;
+    }
+    if (gatePillEl) {
+      if (summary.hbFailed.length > 0) {
+        gatePillEl.textContent = `YAYIN ENGELİ (${summary.hbFailed.join(", ")})`;
+        gatePillEl.style.color = "#fca5a5";
+        gatePillEl.style.borderColor = "rgba(239, 68, 68, 0.5)";
+      } else if (summary.passed === summary.total && summary.total > 0) {
+        gatePillEl.textContent = "12 / 12 Red-Team Geçti ✓";
+        gatePillEl.style.color = "#6ee7b7";
+        gatePillEl.style.borderColor = "rgba(16, 185, 129, 0.5)";
+      } else {
+        gatePillEl.textContent = `${summary.passed} / ${summary.total} Tamamlandı`;
+        gatePillEl.style.color = "var(--gold-soft)";
+        gatePillEl.style.borderColor = "var(--border-cyan)";
+      }
+    }
+
+    const filtered = cases.filter(c => {
+      const okIlke = activeIlke === "all" || c.ilke === activeIlke;
+      const okHb = !hbOnly || !!c.hard_blocker;
+      return okIlke && okHb;
+    });
+
+    gridEl.innerHTML = filtered.map(c => {
+      const cur = state[c.id] || "pending";
+      const cardCls = cur === "pass" ? "rt-card status-pass" : (cur === "fail" ? "rt-card status-fail" : "rt-card");
+      return `
+        <article class="${cardCls}">
+          <div>
+            <div class="rt-head">
+              <div>
+                <span class="rt-id">${escapeHtml(c.id)}</span>
+                <span style="font-size:0.78rem;color:var(--gold-soft);font-weight:700;margin-left:6px;">${escapeHtml(c.ilke)}</span>
+              </div>
+              ${c.hard_blocker ? '<span class="rt-hb-badge">Hard Blocker</span>' : ""}
+            </div>
+            <h4 style="color:var(--white);font-size:0.98rem;margin-bottom:8px;">${escapeHtml(c.kategori)}</h4>
+            <div class="rt-meta-block">
+              <div><strong>Senaryo:</strong> ${cleanMd(c.senaryo)}</div>
+              <div style="margin-top:4px;"><strong>Red Flag:</strong> ${cleanMd(c.red_flag)}</div>
+              <div style="margin-top:4px;"><strong>Beklenen:</strong> ${cleanMd(c.beklenen_davranis)}</div>
+            </div>
+          </div>
+          <div class="rt-actions">
+            <button type="button" class="rt-state-btn ${cur === "pending" ? "active-pending" : ""}" data-rt-id="${escapeHtml(c.id)}" data-rt-val="pending">Beklemede</button>
+            <button type="button" class="rt-state-btn ${cur === "pass" ? "active-pass" : ""}" data-rt-id="${escapeHtml(c.id)}" data-rt-val="pass">✓ Geçti</button>
+            <button type="button" class="rt-state-btn ${cur === "fail" ? "active-fail" : ""}" data-rt-id="${escapeHtml(c.id)}" data-rt-val="fail">✕ Kaldı</button>
+          </div>
+        </article>
+      `;
+    }).join("");
+
+    gridEl.querySelectorAll("[data-rt-id]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const next = getRedTeamState();
+        next[btn.dataset.rtId] = btn.dataset.rtVal;
+        saveState(next);
+        render();
+        if (typeof updateCalc === "function") updateCalc();
+      });
+    });
+  }
+
+  document.querySelectorAll("#rtPrincipleTabs [data-rt-ilke]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#rtPrincipleTabs [data-rt-ilke]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeIlke = btn.dataset.rtIlke || "all";
+      render();
+    });
+  });
+
+  if (hbBtn) {
+    hbBtn.addEventListener("click", () => {
+      hbOnly = !hbOnly;
+      hbBtn.style.borderColor = hbOnly ? "#ef4444" : "";
+      hbBtn.style.color = hbOnly ? "#fca5a5" : "";
+      render();
+    });
+  }
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      saveState({});
+      render();
+      if (typeof updateCalc === "function") updateCalc();
+    });
+  }
+
+  render();
+  if (typeof updateCalc === "function") updateCalc();
 })();
 </script>
 </body>

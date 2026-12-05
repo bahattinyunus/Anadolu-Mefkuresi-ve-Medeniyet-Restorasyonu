@@ -10,7 +10,7 @@
 [![Corpus CI](https://img.shields.io/github/actions/workflow/status/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/ci.yml?style=for-the-badge&label=Corpus%20CI)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
 ![Modules](https://img.shields.io/badge/Modules-5%20Core%20Modules-0b1c36?style=for-the-badge)
 ![Studies](https://img.shields.io/badge/Studies-29%20Monographs%20%26%20Protocols-0e7490?style=for-the-badge)
-![Volume](https://img.shields.io/badge/Volume-80%2C000%2B%20Words-1d4ed8?style=for-the-badge)
+![Volume](https://img.shields.io/badge/Volume-83%2C000%2B%20Words-1d4ed8?style=for-the-badge)
 ![Anthology](https://img.shields.io/badge/Anthology-100%20Curated%20Quotes-7c3aed?style=for-the-badge)
 
 ![Glossary](https://img.shields.io/badge/Glossary-100%20Key%20Concepts-b45309?style=for-the-badge)
@@ -37,7 +37,7 @@ This repository is an open intellectual, institutional, and engineering corpus d
 | **I. Diagnosis** *(The Fault Line)* | Why did elite vs. public and science vs. ethics fracture over two centuries? | Tanzimat rupture, *müstağrip* alienation, *mektep–medrese* split, *free vs. forced* cultural change, and Said Nursi's *Hutbe-i Şamiye* (6 maladies → 6 cures). | [Module 01](01-Fay-Hatti-ve-Kriz/README.md) *(4 monographs)* |
 | **II. Restoration** *(Anatolian Synthesis)* | How do we synthesize without excluding any authentic vein of our heritage? | Non-exclusionary synthesis of **20 major thinkers**: Gökalp, Akif, Nursi, Meriç, Tanpınar, Güngör, Topçu (*Ethics of Rebellion*), Arvasi, Kemal Tahir (*Kerim Devlet*), Karakoç (*Diriliş*), *Ahîlik–Waqf*, and Alija Izetbegović (*The Third Way*). | [Module 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) *(8 monographs)* |
 | **III. Horizon** *(2030–2080 Future)* | How do we design ethical AI, cities, education, and federative unity? | *Digital Akıncı* ethos, **Meta-Engineering** (*Justice, Mercy, Trust/Privacy, Human Dignity*), *Kâinat Okulu* curriculum, Cansever's *Kerim Smart City*, *Digital Waqf*, **Cyber–Space–Quantum Sovereignty**, and **10 Basins + 4-Ring Shura Union**. | [Module 03](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md) *(8 studies)* |
-| **IV. Execution** *(Philosophy to Code)* | How do these principles live inside software, AI governance, and communities? | **0–20 AI Ethics Gate** & JSON Schema Model Card, 6-layer **Sovereign Stack**, Turkish LLM data sovereignty, 12-week seminar handbook, **100 Quotes / 100 Concepts**, **12-command Python CLI**, and zero-dependency **Web Portal**. | [Module 04](04-Referans-ve-Kulliyat/README.md) · [Module 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
+| **IV. Execution** *(Philosophy to Code)* | How do these principles live inside software, AI governance, and communities? | **0–20 AI Ethics Gate** & JSON Schema Model Card, 6-layer **Sovereign Stack**, Turkish LLM data sovereignty, 12-week seminar handbook, **100 Quotes / 100 Concepts**, **16-command Python CLI**, and zero-dependency **Web Portal**. | [Module 04](04-Referans-ve-Kulliyat/README.md) · [Module 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
 
 > [!TIP]
 > **Three Non-Negotiable Principles:** (1) **Synthesis Without Exclusion** — reading complementary thinkers of the same soil as one organism; (2) **Rejection of Racism (*Unsuriyet*) & Authoritarianism (*Istibdat*)** — affirming equal law and institutional **Meşveret / Shura**; (3) **Actionable Faith & Engineering (*Fiilî Dua*)** — turning philosophy into verifiable code, curricula, and open governance.
@@ -50,7 +50,7 @@ This repository is an open intellectual, institutional, and engineering corpus d
 * [🏛️ 1. Core Vision: The Fault Line, Anatolian Synthesis & Meta-Engineering](#-1-core-vision-the-fault-line-anatolian-synthesis--meta-engineering)
 * [🌐 2. The Transcontinental Map & 10-Basin Overview](#-2-the-transcontinental-map--10-basin-overview)
 * [🏛️ 3. The Four-Ring Gradual Shura Confederation](#-3-the-four-ring-gradual-shura-confederation)
-* [📚 4. Complete 5-Module Directory (27 Monographs & Protocols)](#-4-complete-5-module-directory-27-monographs--protocols)
+* [📚 4. Complete 5-Module Directory (29 Monographs & Protocols)](#-4-complete-5-module-directory-29-monographs--protocols)
 * [🛠️ 5. Interactive Web Portal, Templates & Python CLI](#-5-interactive-web-portal-templates--python-cli)
 * [🧭 6. Five Guided Reading Tracks](#-6-five-guided-reading-tracks)
 * [🤝 7. Contribution Ethos & Open Shura](#-7-contribution-ethos--open-shura)
@@ -165,7 +165,7 @@ Uniting such a vast transcontinental geography cannot succeed through 19th-centu
 
 ## 📚 4. Complete 5-Module Directory (29 Monographs & Protocols)
 
-> **Language note:** All 29 monographs, protocols, and reference files below are authored in Turkish (`tr`) to preserve primary philosophical terminology (*kamus*), while their structural metadata, schemas, 14-command CLI tooling, and this executive guide make the entire architecture accessible to international teams.
+> **Language note:** All 29 monographs, protocols, and reference files below are authored in Turkish (`tr`) to preserve primary philosophical terminology (*kamus*), while their structural metadata, schemas, 16-command CLI tooling, and this executive guide make the entire architecture accessible to international teams.
 
 ### Module 01 — Fault Line & Crisis ([Module Overview](01-Fay-Hatti-ve-Kriz/README.md))
 ![Module 01: Fault Line and Crisis](assets/modul-01-fay-hatti.jpg)
@@ -228,14 +228,15 @@ Uniting such a vast transcontinental geography cannot succeed through 19th-centu
 
 This repository is designed not merely to be read, but to be **audited, deployed, and extended**:
 
-* **Interactive Web Portal ([docs/index.html](docs/index.html)):** A zero-dependency, GitHub Pages–ready portal featuring a **`Ctrl+K` Universal Command Palette**, 29 study cards with live reading-time estimates, a filterable 20-thinker panorama, a searchable 100-quote anthology, an interactive 100-concept glossary, `localStorage`-backed tracking for all 5 reading tracks, and a **0–20 Meta-Engineering AI Ethics Self-Assessment Calculator** that exports JSON & Markdown Model Cards.
+* **Interactive Web Portal ([docs/index.html](docs/index.html)):** A zero-dependency, GitHub Pages–ready portal featuring a **`Ctrl+K` Universal Command Palette**, 29 study cards with thumbnails and live reading-time estimates, a filterable 20-thinker panorama, a searchable 100-quote anthology, an interactive 100-concept glossary, `localStorage`-backed tracking for all 5 reading tracks, an interactive **12-Week Seminar & 8 Capstone Tracker**, a **12-Case Turkish Red-Teaming Matrix**, and a **0–20 Meta-Engineering AI Ethics Self-Assessment Calculator** that exports JSON & Markdown Model Cards.
 * **Ready-to-Use Engineering & Governance Templates:**
   * [templates/MODEL_KARTI.md](templates/MODEL_KARTI.md) — Printable/Markdown AI Ethics Model Card template.
   * [templates/model-card.schema.json](templates/model-card.schema.json) — Machine-verifiable JSON Schema for automated CI/CD model-card checks.
   * [templates/CHARTER.md](templates/CHARTER.md) — Deployable Open-Source Digital Waqf & Shura governance charter.
+  * [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) — Deployable Shura consultation proposal (RFC) template with 14-day review window.
 * **Automated Quality Assurance:** Zero-dependency Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)), unit test suite ([tests/test_kulliyat_cli.py](tests/test_kulliyat_cli.py)), and GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
 
-### Python CLI Command Reference (14 Commands)
+### Python CLI Command Reference (16 Commands)
 
 | Command | Purpose |
 | :--- | :--- |
@@ -252,6 +253,8 @@ This repository is designed not merely to be read, but to be **audited, deployed
 | `check-project` | Unified Meta-Engineering CI compliance gate verifying both a Model Card JSON (schema + ethics pass) and optional `CHARTER.md` anti-capture governance. |
 | `validate-model-card` | Validates an AI Model Card JSON file against [templates/model-card.schema.json](templates/model-card.schema.json) and Meta-Engineering ethical thresholds. |
 | `init-charter` | Scaffolds a customized Digital Waqf & Shura `CHARTER.md` from [templates/CHARTER.md](templates/CHARTER.md) for any new open-source project. |
+| `init-rfc` | Scaffolds a Shura RFC consultation document from [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) with a 14-day consultation deadline. |
+| `seminar` | Displays the 12-week *Kâinat Okulu* seminar sheets (`--week 1..12`) and 8 capstone projects with acceptance gates (`--projects`, `--json`). |
 | `export-data` | Generates or verifies (`--check`) the synchronized portal datasets (`docs/kulliyat-data.json` and `docs/kulliyat-data.js`). |
 
 ```bash

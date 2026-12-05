@@ -442,6 +442,109 @@ class TestKulliyatCLI(unittest.TestCase):
             self.assertFalse(parsed_bad["uyumlu"])
             self.assertGreaterEqual(parsed_bad["hata_sayisi"], 2)
 
+    def test_seminar_command_12_weeks_and_8_projects(self) -> None:
+        sem = kulliyat_cli.parse_seminar()
+        self.assertEqual(len(sem["weeks"]), 12)
+        self.assertEqual([w["week"] for w in sem["weeks"]], list(range(1, 13)))
+        self.assertEqual(len(sem["projects"]), 8)
+        self.assertEqual([p["no"] for p in sem["projects"]], list(range(1, 9)))
+
+        for w in sem["weeks"]:
+            self.assertTrue(w["title"])
+            self.assertGreaterEqual(len(w["questions"]), 3)
+            self.assertTrue(w["mini_lab"])
+            self.assertGreaterEqual(len(w["readings"]), 1)
+            for r in w["readings"]:
+                self.assertTrue((REPO_ROOT / r["path"]).exists(), r["path"])
+
+        for p in sem["projects"]:
+            self.assertTrue(p["title"])
+            self.assertTrue(p["summary"])
+            self.assertTrue(p["acceptance_gate"])
+
+        buf_w = io.StringIO()
+        with contextlib.redirect_stdout(buf_w):
+            rc_w = kulliyat_cli.main(["seminar", "--week", "10", "--json"])
+        self.assertEqual(rc_w, 0)
+        self.assertEqual(json.loads(buf_w.getvalue())["hafta"]["week"], 10)
+
+        buf_p = io.StringIO()
+        with contextlib.redirect_stdout(buf_p):
+            rc_p = kulliyat_cli.main(["seminar", "--projects", "--json"])
+        self.assertEqual(rc_p, 0)
+        self.assertEqual(json.loads(buf_p.getvalue())["proje_sayisi"], 8)
+
+        with contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(kulliyat_cli.main(["seminar", "--week", "99"]), 2)
+
+    def test_init_rfc_stdout_and_file_output(self) -> None:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kulliyat_cli.main([
+                "init-rfc",
+                "--no", "7",
+                "--title", "Türkçe Morfoloji Kıyaslama Ölçütü",
+                "--author", "Külliyat Çalışma Grubu",
+                "--domain", "Veri",
+            ])
+        self.assertEqual(rc, 0)
+        text = buf.getvalue()
+        self.assertIn("# RFC-007: Türkçe Morfoloji Kıyaslama Ölçütü", text)
+        self.assertIn("**Yazar(lar):** Külliyat Çalışma Grubu", text)
+        self.assertIn("**İlgili Alanlar:** Veri", text)
+        self.assertIn("## 6. Şûra Kararı ve Azınlık Şerhi", text)
+
+        rendered_dated = kulliyat_cli.render_rfc(
+            no="12",
+            title="Sabit Tarih Testi",
+            today="2026-12-05",
+        )
+        self.assertIn("**Oluşturulma Tarihi:** 2026-12-05", rendered_dated)
+        self.assertIn("**İstişare Bitiş Tarihi:** 2026-12-19", rendered_dated)
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            out_path = Path(tmpdir) / "rfc-007.md"
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(
+                    kulliyat_cli.main([
+                        "init-rfc", "--no", "7", "--title", "İlk Teklif", "--output", str(out_path)
+                    ]),
+                    0,
+                )
+            self.assertIsNone(kulliyat_cli.check_bom(out_path.read_bytes()))
+
+            # --force olmadan üzerine yazmayı reddet
+            with contextlib.redirect_stderr(io.StringIO()):
+                self.assertEqual(
+                    kulliyat_cli.main([
+                        "init-rfc", "--no", "7", "--title", "İkinci Teklif", "--output", str(out_path)
+                    ]),
+                    1,
+                )
+            self.assertIn("İlk Teklif", out_path.read_text(encoding="utf-8"))
+
+            # --force ile güncelle
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(
+                    kulliyat_cli.main([
+                        "init-rfc", "--no", "7", "--title", "İkinci Teklif", "--output", str(out_path), "--force"
+                    ]),
+                    0,
+                )
+            self.assertIn("İkinci Teklif", out_path.read_text(encoding="utf-8"))
+
+        with contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(kulliyat_cli.main(["init-rfc", "--no", "1", "--title", "   "]), 2)
+
+    def test_portal_dataset_completeness(self) -> None:
+        dataset = kulliyat_cli.build_portal_dataset()
+        self.assertEqual(len(dataset["studies"]), 29)
+        for study in dataset["studies"]:
+            self.assertTrue(study["banner"], study["path"])
+            self.assertTrue(study["module_label"], study["path"])
+        self.assertEqual(len(dataset["seminar_weeks"]), 12)
+        self.assertEqual(len(dataset["capstone_projects"]), 8)
+
     def test_cli_commands_succeed_on_repo(self) -> None:
         self.assertEqual(kulliyat_cli.main(["audit"]), 0)
         self.assertEqual(kulliyat_cli.main(["glossary", "Dijital Vakıf"]), 0)
@@ -450,6 +553,8 @@ class TestKulliyatCLI(unittest.TestCase):
         self.assertEqual(kulliyat_cli.main(["thinkers", "Cansever"]), 0)
         self.assertEqual(kulliyat_cli.main(["roadmap", "--rota", "B"]), 0)
         self.assertEqual(kulliyat_cli.main(["redteam", "--ilke", "Adalet"]), 0)
+        self.assertEqual(kulliyat_cli.main(["seminar"]), 0)
+        self.assertEqual(kulliyat_cli.main(["seminar", "--projects"]), 0)
         self.assertEqual(kulliyat_cli.main(["export-data", "--check"]), 0)
 
 

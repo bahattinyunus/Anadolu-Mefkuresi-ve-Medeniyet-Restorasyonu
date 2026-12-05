@@ -39,6 +39,7 @@ jobs:
           python tools/kulliyat_cli.py thinkers --json > /dev/null
           python tools/kulliyat_cli.py roadmap --json > /dev/null
           python tools/kulliyat_cli.py redteam --hard-blockers-only --json > /dev/null
+          python tools/kulliyat_cli.py seminar --json > /dev/null
 
       - name: Birim testlerini çalıştır
         run: python -m unittest discover -s tests -v
