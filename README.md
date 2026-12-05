@@ -1,6 +1,6 @@
 <div align="center">
 
-🇹🇷 **Türkçe (Ana Külliyat)** | 🇬🇧 [English (Executive Overview)](README.en.md) · [🌐 Canlı Web Portalı](https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/) · [🧭 5 Okuma Rotası](#-okuyucu-profillerine-göre-5-okuma-rotası) · [🛠️ Python CLI](#-5-uygulama-atölyesi-web-portalı-ve-python-cli) · [🤝 Katkı](CONTRIBUTING.md)
+🇹🇷 **Türkçe (Ana Külliyat)** | 🇬🇧 [English (Executive Overview)](README.en.md) · [🌐 Canlı Web Portalı (Netlify)](https://anadolu-mefkuresi.netlify.app) · [🧭 5 Okuma Rotası](#-okuyucu-profillerine-göre-5-okuma-rotası) · [🛠️ Python CLI](#-5-uygulama-atölyesi-web-portalı-ve-python-cli) · [🤝 Katkı](CONTRIBUTING.md)
 
 ![Anadolu Mefkuresi ve Medeniyet Restorasyonu — Kızılelma'dan İslambol'a](assets/hero-banner.png)
 

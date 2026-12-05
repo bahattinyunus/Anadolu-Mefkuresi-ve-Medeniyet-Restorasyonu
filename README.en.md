@@ -1,6 +1,6 @@
 <div align="center">
 
-🇹🇷 [Türkçe (Ana Külliyat)](README.md) | 🇬🇧 **English (Executive Overview)** · [🌐 Web Portal](docs/index.html) · [🧭 5 Reading Tracks](#-6-five-guided-reading-tracks) · [🛠️ Python CLI](#-5-interactive-web-portal-templates--python-cli) · [🤝 Contribute](CONTRIBUTING.md)
+🇹🇷 [Türkçe (Ana Külliyat)](README.md) | 🇬🇧 **English (Executive Overview)** · [🌐 Live Portal (Netlify)](https://anadolu-mefkuresi.netlify.app) · [🧭 5 Reading Tracks](#-6-five-guided-reading-tracks) · [🛠️ Python CLI](#-5-interactive-web-portal-templates--python-cli) · [🤝 Contribute](CONTRIBUTING.md)
 
 ![Anatolian Ideal and Civilizational Restoration](assets/hero-banner.png)
 
