@@ -26,7 +26,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: GitHub Pages yapılandır
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Portal ve görsel varlıklarını _site içine hazırla
         run: |
