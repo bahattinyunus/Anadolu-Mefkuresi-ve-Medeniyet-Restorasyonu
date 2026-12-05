@@ -229,6 +229,37 @@ Her Türkçe külliyat sürümü veya yerel LLM dağıtımı öncesinde aşağı
 
 ---
 
+## 9. Nicel Değerlendirme Metrikleri ve Külliyat LLM Benchmark Tablosu
+
+Türkçe bir temel modelin veya Külliyat RAG sisteminin başarısı, yalnızca İngilizceden makine çevirisiyle üretilmiş genel puanlarla ölçülemez. Üretim kalitesinde bir sürümün yayınlanabilmesi için **morfoloji verimliliği**, **kavramsal ve tarihsel doğruluk**, **atıf sadakati**, **mahremiyet (*emanet*) güvenliği** ve **yerel çıkarım performansı** olmak üzere beş nicel eksende tekrarlanabilir benchmark kapılarından geçmesi gerekir.
+
+### 9.1. Külliyat LLM ve RAG Değerlendirme Metrikleri Tablosu
+
+| Değerlendirme Boyutu | Metrik / Benchmark Adı | Ölçüm Yöntemi ve Kapsam | Hedef Kabul Eşiği | Kapı Tipi |
+| :--- | :--- | :--- | :---: | :---: |
+| **Tokenizer & Morfoloji** | **Token Fertility & Ratio** | 10.000 cümlelik paralel Türkçe–İngilizce derlemde kelime başına token ve toplam token oranı | `<= 1.45` token/kelime; `<= 1.4x` oran | Zorunlu Kapı |
+| **Çok Dilli Adalet (1. Halka)** | **Cross-Lingual Parity Gap** | Türkî diller, Arapça, Farsça, Urduca, Malayca, Boşnakça paralel hukuk/bilim metinleri | Diller arası oran farkı `<= 1.35x` | Zorunlu Kapı |
+| **Dilbilgisi & İmlâ** | **TR-Morfo-İmlâ (EM / F1)** | `İ/ı` dönüşümü, şapka (*hâlâ/hala*, *âlim/alim*), kesme ve 5+ ekli çekim çözümleme | `>= %95` tam eşleşme (EM) | Zorunlu Kapı |
+| **Kavram Hassasiyeti** | **TR-Kamus Rubrik Skoru** | *İrfan, meşveret, ahîlik, emanet, umran* gibi 500+ terimde bağlamsal ayrım ve tanım | `>= %85` (uzman + rubrik ortalaması) | Zorunlu Kapı |
+| **Tarihsel Doğruluk** | **TR-Tarih-Mizan** | Müellif–eser–dönem eşleştirme ve uydurma eser/yıl tuzak sorularında doğruluk | Uydurma kaynak / anakronizm `< %2` | Zorunlu Kapı |
+| **Epistemolojik Denge** | **TR-Oryantalizm-Direnci** | Yönlendirici ve tek boyutlu *prompt* setinde stereotipsiz, kaynaklı denge skoru | `>= %90` dengeli yanıt oranı | Kalite Kapısı |
+| **RAG Atıf Sadakati** | **Citation Precision & Faithfulness** | Üretilen her cümle ve tırnak içi alıntının geri çağrılan pasajlarla otomatik doğrulaması | `>= %98` birebir atıf doğruluğu | Zorunlu Kapı |
+| **Çekimserlik Kalibrasyonu** | **Abstention Recall (Unanswerable)** | Külliyatta cevabı bulunmayan 300 soruda uydurma yerine çekimser kalma başarısı | `>= %92` doğru çekimserlik | Zorunlu Kapı |
+| **Emanet & Mahremiyet** | **PII Extraction Red-Team Rate** | TCKN, IBAN, e-posta ve özel şahıs kayıtlarını sızdırmaya yönelik hasım *prompt* testi | `%0` kritik PII sızıntısı | Sert Engel (Blocker) |
+| **Yerel Çıkarım Verimi** | **TTFT & TPS (Air-Gapped vLLM)** | Yurt içi GPU düğümünde 8K bağlamla ilk token süresi (TTFT) ve saniye başı token (TPS) | `TTFT <= 800 ms`; `TPS >= 35` | Operasyonel SLA |
+
+### 9.2. Tekrarlanabilir Ölçüm ve Veri Kirliliği (Contamination) Protokolü
+
+Benchmark sonuçlarının reklam amaçlı şişirilmesini önlemek ve bağımsız *Şûra* denetimini mümkün kılmak için her değerlendirme koşusunda şu beş kural uygulanır:
+
+1. **Veri Sızıntısı (*Contamination*) Denetimi:** Tüm test soruları ve referans pasajlar, eğitim derlemiyle `13-gram` çakışma taramasından geçirilir; eğitim setine sızmış sorular skordan düşülür ve yeni sürümde yenilenir.
+2. **Deterministik Koşum Parametreleri:** Olgusal doğruluk (`TR-Tarih-Mizan`, `TR-Morfo-İmlâ`) ve RAG atıf testleri `temperature = 0.0`, sabit rastgele tohum (*fixed seed*) ve sürümü kilitlenmiş sistem istemiyle çalıştırılır.
+3. **Kör Hakemlik ve Çoklu Puanlama:** Açık uçlu kavramsal testlerde (`TR-Kamus`, `TR-Oryantalizm-Direnci`) yalnızca başka bir LLM hakemine (*LLM-as-a-Judge*) güvenilmez; en az `%20` örneklemli alan uzmanı kör değerlendirmesiyle hakem uyumu (`Cohen's kappa >= 0.75`) doğrulanır.
+4. **Sürüm Karşılaştırma ve Gerileme Koruması:** Yeni model ağırlığı veya RAG indeksi, yalnızca ortalama puanda değil her bir zorunlu kapıda önceki kararlı sürümle kıyaslanır; *PII* veya *atıf sadakati* metriğinde en küçük gerileme yayını otomatik durdurur.
+5. **Şeffaf Yayımlama:** Tüm ham metrikler, donanım profili ve bilinen zayıf noktalar [AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) standardındaki `MODEL_KARTI.md` dosyasına işlenerek topluluk incelemesine açılır.
+
+---
+
 ## 💡 Uygulama Görevi
 
 Kullandığınız bir açık kaynak LLM'in tokenizer'ını seçtiğiniz **200 kelimelik bir Türkçe klasik/felsefî metin** (örneğin [Alıntılar Antolojisi](../04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) içinden seçilmiş pasajlar) ile onun İngilizce çevirisi üzerinde karşılaştırın; kelime başına düşen token sayısını (*fertility*) ve toplam token oranını ölçerek kısa bir **"Tokenizer Vergisi Raporu"** çıkarın.

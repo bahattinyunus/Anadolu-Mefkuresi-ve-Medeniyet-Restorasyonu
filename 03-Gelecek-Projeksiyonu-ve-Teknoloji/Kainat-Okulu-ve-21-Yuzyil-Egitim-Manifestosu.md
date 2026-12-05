@@ -155,4 +155,58 @@ Fabrikalar, sunucu çiftlikleri ve uydu fırlatma rampaları tek başına medeni
 
 ---
 
+## 9. Kâinat Okulu Müfredat ve Ölçme Rubrikleri
+
+Üçlü müfredatın derslikte ve atölyede somutlaşabilmesi için muallimin, öğrencinin ve kör jürinin aynı ölçüt dilini konuşması gerekir. Aşağıdaki rubrik matrisi, Kâinat Okulu'nun dört temel değerlendirme ayağını ağırlıklandırarak "ezber başarısı" yerine **izlenebilir kavrayış, üretken yetkinlik ve ahlakî mizan**ı ölçer. Her öğrencinin dönem sonu değerlendirmesi tek bir sınav puanına değil, bu beş boyutun dengeli profiline dayanır; herhangi bir sütunda "Başlangıç" düzeyinde kalan öğrenci teknik puanı yüksek olsa dahi üst kademe sertifikasyonuna geçmeden tamamlama atölyesine alınır.
+
+| Değerlendirme Boyutu (Ağırlık) | Başlangıç (1) | Gelişen (2) | Yetkin (3) | Öncü (4) | Doğrulama Kanıtı |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Hikmet, Kamus ve Metin Derinliği (%20)** | Kavramları yüzeysel tanımlar; metinler arası bağ kuramaz | Temel klasik ve çağdaş kavramları doğru kullanır; bağlamı kısmen açıklar | Kavramları özgün kök anlamıyla kurar; tarihî ve güncel meseleleri tutarlı biçimde karşılaştırır | Özgün kavram sentezi üretir; çağdaş bir soruna medeniyet perspektifinden çözüm çerçevesi sunar | Türkçe kavram denemesi, okuma günlüğü ve şifahî münazara kaydı |
+| **Temel Bilim ve Araştırma Usulü (%20)** | Formül veya tanımı ezberler; deney ve varsayım ilişkisini kuramaz | Verilen bir deneyi uygular; temel hata kaynaklarını raporlar | Bağımsız hipotez kurar; veri toplar, istatistiksel doğrulama yapar ve sınırları dürüstçe yazar | Disiplinler arası yeni bir model veya tekrarlanabilir deney düzeneği geliştirir | Laboratuvar defteri, ham veri seti ve yöntem raporu |
+| **Mühendislik, Üretim ve Ahîlik Disiplini (%25)** | Hazır şablonu değiştirmeden çalıştırır; hata ayıklama süreci belirsizdir | Çalışan temel bir prototip üretir; sürüm geçmişi kısmen düzenlidir | Gerçek bir problemi çözen, belgelenmiş, test edilmiş ve yeniden üretilebilir eser ortaya koyar | Açık kaynak veya yerel kamu faydası üreten, ölçeklenebilir ve yüksek kaliteli mimari teslim eder | Zaman damgalı depo (*commit*) geçmişi, teknik belge ve çalışan prototip |
+| **Şifahî Müdafaa ve Yapay Zekâ Şeffaflığı (%20)** | Eserindeki temel kararları açıklayamaz; yapay zekâ çıktısını sorgulamadan kullanır | Kullandığı araçları beyan eder; temel teknik soruları yanıtlar | Ekransız jüri önünde alternatif tasarımları savunur; yapay zekâ katkısı ile kendi muhakemesini net ayırır | Çapraz sorularda varsayımlarını canlı olarak sınar; karşı argümanları yapıcı biçimde cevaplar | Kör jüri tutanağı, yapay zekâ kullanım beyanı ve savunma kaydı |
+| **Saha İmecesi ve Meta-Mühendislik Etiği (%15)** | Yalnızca kendi görevine odaklanır; toplumsal ve çevresel etkiyi göz ardı eder | Ekip içi görev dağılımına uyar; temel mahremiyet ve güvenlik risklerini listeler | Ekip arkadaşlarının eksiklerini tamamlar; projenin dışlayıcılık, mahremiyet ve sürdürülebilirlik analizini yapar | Yerel toplumla birlikte çalışan, kırılgan grupları koruyan ve hesap verebilir bir uygulama kültürü kurar | Akran değerlendirmesi, saha raporu ve etik etki değerlendirme formu |
+
+> **Eserden Öz (*İslam'ın Bugünkü Meseleleri* — Erol Güngör):** Eğitim kurumları yalnızca meslekî beceri aktaran teknik istasyonlara indirgendiğinde, toplumun kültürel devamlılığını ve ahlakî ölçütlerini taşıyacak münevver kadro kurur; hakiki yetişme, zihnî disiplin ile değer dünyasının bütünleşmesiyle mümkündür.
+
+### Rubrik Uygulama ve Kör Jüri Doğrulama Akışı
+
+Ölçme reformunun kayırmacılığa veya keyfî puanlamaya sapmaması için Kâinat Okulu, süreç içi üretim kanıtlarını bağımsız kör jüri mekanizmasıyla birleştirir:
+
+```mermaid
+flowchart LR
+    A["Dönem İçi Üretim (Portfolyo ve Laboratuvar Defteri)"] --> B["Yapay Zekâ Beyanı (Araç Kullanım ve Kaynak İzleri)"]
+    B --> C["Muallim Ön İncelemesi (Rubrik Eksiklerinin Tespiti)"]
+    C --> D["Kör Şifahî Jüri (Dış Değerlendiricilerle Ekransız Müdafaa)"]
+    D --> E{"Mizan Eşiği (Tüm Sütunlarda En Az Gelişen Düzey)"}
+    E -->|"Eşik Sağlandı"| F["Eser Karnesi Onayı (Doğrulanabilir Dijital Sertifika)"]
+    E -->|"Eksik Sütun Var"| G["Tamamlama Atölyesi (Usta-Çırak Rehberliğinde Telafi)"]
+    G --> D
+```
+
+Bu akışta yapay zekâ kullanımı yasaklanmaz; aksine **şeffaf beyan ve ekransız şifahî müdafaa** ile disiplin altına alınır. Öğrenci, makinenin ürettiği taslağı kendi akıl ve vicdan süzgecinden geçirmedikçe jürinin çapraz sorularından geçemez.
+
+---
+
+## Fikir Halkası Müzakere Soruları
+
+1. Rubrik tablosunda herhangi bir sütunda "Başlangıç" düzeyinde kalan öğrencinin teknik puanı çok yüksek olsa bile tamamlama atölyesine yönlendirilmesi, "üstün yetenekli fakat tek yönlü" öğrencileri kısıtlar mı yoksa uzun vadede daha sağlam bilim insanları mı yetiştirir?
+2. Kırsal bölgelerdeki veya imkânı kısıtlı okullardaki öğrencilerin zaman damgalı üretim portfolyosu ve kör jüri sisteminde dezavantaj yaşamaması için *Dijital Vakıf* ve ortak atölye ağları nasıl yapılandırılmalıdır?
+3. Öğrencilerin yapay zekâ asistanlarını "kopya aracı" değil "kişiselleştirilmiş alıştırma ve karşıt fikir sınayıcısı" olarak kullanma alışkanlığını kazanması için lise ve lisans düzeyinde hangi sınıf içi kurallar etkili olur?
+
+---
+
+## Uygulama Görevi
+
+**Görev: Kâinat Okulu Mini Ders ve Rubrik Tasarımı (4 Haftalık Pilot Modül)**
+
+Bir eğitimci, öğrenci kulübü veya fikir halkası olarak kendi uzmanlık veya ilgi alanınızdan tek bir konu seçin (örneğin *Şehir İçi Su Tasarrufu*, *Türkçe Doğal Dil İşleme* veya *Yerel Enerji Verimliliği*) ve şu dört çıktıyı tek bir dosyada hazırlayın:
+
+1. **Üçlü Müfredat Planı:** Seçtiğiniz konunun 4 haftalık akışında *Hikmet/Kamus*, *Temel Bilim/Yöntem* ve *Mühendislik/Üretim* sütunlarının her hafta nasıl iç içe geçeceğini 1 sayfalık tablo hâlinde yazın.
+2. **Yapay Zekâ Sınır Protokolü:** Öğrencinin yapay zekâ asistanını hangi aşamalarda kullanabileceğini, hangi aşamalarda ekransız çalışacağını ve araç kullanım beyanını nasıl dolduracağını 5 maddede tanımlayın.
+3. **5 Soruluk Şifahî Müdafaa Senaryosu:** Öğrencinin projeyi gerçekten kavrayıp kavramadığını ve etik sonuçlarını düşünüp düşünmediğini ölçecek 5 açık uçlu jüri sorusu hazırlayın.
+4. **Pilot Uygulama Özeti:** Tasarladığınız modülü en az üç kişilik bir çalışma grubunda 45 dakikalık örnek oturumla deneyin ve rubrikte hangi ölçütün en zor uygulandığını 1 paragrafla raporlayın.
+
+---
+
 [← Önceki: Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru](Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md) | [Modül 3 Dizini](README.md) | [Sonraki: Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği →](Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md)

@@ -123,4 +123,57 @@ Günümüzün küresel platform ekonomisi üç büyük hastalık üretmektedir: 
 
 ---
 
+## 7. Külliyat Mütefekkirleriyle Karşılaştırmalı Sentez ve Mühendislik İktisadı
+
+Anadolu iktisat ahlakı yalnızca tarihsel bir lonca hatırası değil, modern sistem mühendisliği açısından **kendi kendini düzelten (self-correcting) bir yönetişim mimarisidir**. Sabri Ülgener'in çözümlediği zihniyet dünyası ile Ahîlik ve Vakıf kurumları birlikte okunduğunda üç temel mühendislik ilkesi ortaya çıkar: **kalite geri besleme döngüsü** (hatalı üretimin sistemden dışlanması), **risk paylaşım tamponu** (Orta Sandığı ile esnafın şoklara karşı dayanıklılığı) ve **çıkar çatışmasından arındırılmış kamu finansmanı** (Vakıf gelirleriyle bağımsız eğitim ve Ar-Ge). Günümüzün yüksek teknoloji ekosistemlerinde bu üç ilke; açık standartlar, modüler donanım tasarımı, bağımsız güvenlik denetimi ve kâr maksimizasyonu baskısına teslim olmayan araştırma fonlarıyla doğrudan örtüşür.
+
+> **Eserden Öz (*Zihniyet ve Din* — Sabri F. Ülgener):** İktisadi kurumlar, kendilerini ayakta tutan ahlakî ve manevî zihniyetten koptuklarında yalnızca kabuk hâline gelirler; üretkenliği yeniden kazanmanın yolu, şeklî taklitçilik değil, çalışma disiplinini ve mesuliyet duygusunu çağın şartları içinde yeniden ihya etmektir.
+
+Bu kurumsal zemin, külliyattaki diğer Anadolu restorasyon düşünürleriyle tamamlayıcı bir bütün oluşturur:
+
+| Düşünür / Gelenek | Temel İktisat ve Kurum İlkesi | Kriz ve Çözülme Teşhisi | Mülkiyet ve Kamu Yararı | 21. Yüzyıl Mühendislik Karşılığı |
+| :--- | :--- | :--- | :--- | :--- |
+| **Ahî Evran & Sabri Ülgener** | Fütüvvet, kalite disiplini, Orta Sandığı ve dinamik iş zihniyeti | *Orta çağlaşma*: kanaatin atalete, loncanın kapalı tekele dönüşmesi | Helal kazanç, israf yasağı ve Vakıf yoluyla servetin kamuya dönüşü | Planlı eskitmeye karşı onarılabilir tasarım ve Dijital Vakıf finansmanı |
+| **[Nurettin Topçu](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)** | Hareket felsefesi, emeğin kutsallığı ve Anadolu Toplumculuğu | Makineleşmenin ve materyalizmin insan iradesini köleleştirmesi | Özel teşebbüsü ezmeden sömürüyü engelleyen ahlakî toplumculuk | İnsan onurunu merkeze alan etik otomasyon ve kooperatif Ar-Ge yapıları |
+| **[Kemal Tahir](Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)** | *Kerim Devlet*, *mirî* düzen ve *Adalet Dairesi* dengesi | Batı feodal şablonlarının dayatılması ve ayanlaşma/rüşvet | Toprağın ve stratejik kaynağın tekel oluşumuna karşı kamu koruması | Veri egemenliği ve kamu yararı odaklı Dijital Kamu Altyapısı (DPI) |
+| **[Turgut Cansever](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md)** | İmar ahlakı, insan ölçekli şehir ve mekânın emanet bilinci | Rant odaklı betonlaşma ve komşuluk dokusunun parçalanması | Mekânı spekülatif meta değil, nesiller arası emanet sayan şehircilik | Düşük enerjili, sürdürülebilir akıllı şehir ve yerel kaynak mimarisi |
+| **[Erol Güngör](Erol-Gungor-ve-Kulturel-Psikoloji.md)** | Kültürel psikoloji, millî şahsiyet ve değerler hiyerarşisi | Kökünden kopan modernleşmenin ürettiği normsuzluk ve kimlik bunalımı | Toplumsal güven sermayesini besleyen canlı ahlak ve hukuk uyumu | Yüksek güvene dayalı mühendislik kültürü ve kurum içi etik normlar |
+
+```mermaid
+flowchart LR
+    A["Fütüvvet ve Sabri Ülgener (Zihniyet Temeli)"] --> B["Ahîlik Kalite Döngüsü (Sıfır Hata ve Şeffaflık)"]
+    A --> C["Vakıf ve Orta Sandığı (Sivil Dayanışma Fonu)"]
+    B --> D["Onarılabilir Modüler Mühendislik (Right to Repair)"]
+    C --> E["Dijital Vakıf (Açık Kaynak ve Temel Bilim Fonu)"]
+    D --> F["Tekel ve Planlı Eskitme Direnci"]
+    E --> F
+    F --> G["Sürdürülebilir Medeniyet İktisadı (21. Yüzyıl)"]
+```
+
+---
+
+## 🗣️ Fikir Halkası Müzakere Soruları
+
+*(Bu sorular, [Seminer ve Fikir Halkası El Kitabı](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) esas alınarak 60–90 dakikalık müzakere oturumları için hazırlanmıştır.)*
+
+1. Sabri Ülgener'in teşhis ettiği **"orta çağlaşma"** (dinamik iş ahlakının kapalı zümre korumacılığına dönüşmesi) riski, günümüzde lisanslama duvarları, kapalı yazılım ekosistemleri ve akademik karteller biçiminde nasıl yeniden ortaya çıkmaktadır?
+2. Ahîlikteki **Orta Sandığı** mekanizması, yüksek riskli derin teknoloji girişimleri veya bağımsız açık kaynak geliştiricileri için faizsiz, dayanışmacı ve adil bir finansman modeline dönüştürülürken hangi yönetişim güvenceleri şarttır?
+3. Bir mühendislik ekibi, ticari rekabet baskısı altında **"pabucun dama atılması"** ilkesini (ayıplı veya kasten kısa ömürlü ürünü piyasaya sürmeme iradesini) ölçülebilir bir kalite ve etik denetim standardına nasıl bağlayabilir?
+
+---
+
+## 🛠️ Uygulama Görevi
+
+**Görev Başlığı:** *Ahîlik Mühendislik Standardı ve Dijital Vakıf Tüzük Taslağı*
+
+* **Bağlam:** Seçtiğiniz bir açık kaynak yazılım, donanım veya yerel yapay zekâ altyapı projesi için planlı eskitmeyi reddeden ve sürdürülebilir kamu yararını güvence altına alan bir yönetişim tüzüğü hazırlayın.
+* **Referans Çerçeveler:** [Tüzük Şablonu (CHARTER.md)](../templates/CHARTER.md) ve [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md).
+* **Beklenen Çıktılar (4 Bölüm):**
+  1. **Kalite ve Onarılabilirlik Taahhüdü:** Ürünün minimum bakım ömrü, açık belgeleme şartı ve kullanıcıyı tekelleştirici aboneliklere kilitlememe maddeleri.
+  2. **Dijital Orta Sandığı Finansman Modeli:** Bakım geliştiricilerini destekleyen şeffaf fon yapısı, gelir dağıtım oranları ve çıkar çatışması beyanı.
+  3. **Denetim ve Şûra Mekanizması:** Kusurlu sürüm veya etik ihlal durumunda işleyecek topluluk denetimi ve yaptırım süreci.
+  4. **Başarı Metrikleri:** Hata giderme süresi, dokümantasyon bütünlüğü ve topluluk katkı çeşitliliği için ölçülebilir göstergeler.
+
+---
+
 [← Önceki: Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza](Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) | [Modül 2 Dizini](README.md) | [Sonraki Modül: Dijital Çağda Kızılelma ve Akıncı Ruhu →](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md)

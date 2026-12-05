@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Bu külliyatı, protokolleri veya CLI aracını akademik ya da teknik çalışmalarınızda kullanırsanız lütfen aşağıdaki şekilde atıf yapın."
+type: dataset
+title: "Anadolu Mefkuresi ve Medeniyet Restorasyonu"
+authors:
+  - family-names: "Yunus"
+    given-names: "Bahattin"
+date-released: "2026-12-05"
+license: MIT
+repository-code: "https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu"
+url: "https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/"
+abstract: >-
+  Anadolu Mefkuresi ve Medeniyet Restorasyonu; 19. yüzyıldan 21. yüzyıla
+  Türk-İslam tefekkürünü, medeniyet restorasyonu perspektifini ve Meta-Mühendislik
+  uygulama protokollerini (AI hizalama, Türkçe veri egemenliği, egemenlik yığını,
+  açık kaynak şûra yönetişimi ve Kâinat Okulu seminer müfredatı) bir araya getiren
+  açık kaynaklı külliyat, etkileşimli web portalı ve Python CLI denetim paketidir.
+keywords:
+  - Anadolu Mefkuresi
+  - Medeniyet Restorasyonu
+  - Türk-İslam Tefekkürü
+  - Meta-Mühendislik
+  - AI Ethics
+  - Sovereign Stack
+  - Turkish NLP
+  - Open Source Governance

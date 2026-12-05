@@ -158,4 +158,46 @@ Bugün küresel algoritmaların, sosyal medya akışlarının ve tek tipleştiri
 
 ---
 
+## 8. Külliyat İçi Mukayese ve Dijital Kültür Mühendisliği
+
+Erol Güngör'ün sosyal psikoloji yaklaşımı, medeniyet restorasyonunu yalnızca hamasî temennilere bırakmayan, onu **ölçülebilir tutumlar, değer hiyerarşileri ve kurumsal öğrenme süreçleri** üzerinden inceleyen analitik bir köprüdür. Bugün dijital platformların toplumsal güven, dikkat süresi ve dil derinliği üzerindeki etkileri tam da Güngör'ün *anomi* ve *kültür değişmesi* kavramlarıyla teşhis edilebilir. Yüksek kültür üretimi durduğunda dijital ekosistemin boşluğunu yüzeysel enformasyon ve taklitçi içerik doldurur; bunun doğrudan teknik sonucu ise Türkçe büyük dil modellerinin (LLM) ve dijital bilgi tabanlarının sığ, çeviri kokan ve değer bağlamından kopuk metinlerle beslenmesidir. Bu nedenle [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) kapsamında yüksek nitelikli külliyat derlemek, doğrudan Güngör'ün "yüksek kültür inşası" çağrısının mühendislik karşılığıdır.
+
+> **Eserden Öz (*Sosyal Meseleler ve Aydınlar* — Erol Güngör):** Bir toplumun aydınları kendi kültür kaynaklarını çağdaş bilim yöntemleriyle işleyip canlı bir yüksek kültür üretemediği sürece, genç kuşakların zihnî ve ahlakî boşluğunu dışarıdan ithal edilen yüzeysel akımlar doldurur.
+
+Külliyattaki diğer düşünce çizgileriyle karşılaştırıldığında Güngör'ün metodolojik katkısı belirginleşir:
+
+| Mütefekkir / Hat | Temel Metodoloji | Kültür–Medeniyet İlişkisi | Aydın Tipolojisi | Dijital Çağ Stratejisi |
+| :--- | :--- | :--- | :--- | :--- |
+| **Erol Güngör** | Sosyal psikoloji, kültür değişmesi analizi ve değer araştırması | Din merkezli dinamik değer bütünü; teknik ile kültür etkileşimlidir | *İki kanatlı yerli münevver* (miras + modern bilim) | Anomi ölçümü, dikkat hijyeni ve Türkçe yüksek kültür veri üretimi |
+| **[Ziya Gökalp](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md)** | Durkheimcı pozitivist sosyoloji ve kavramsal tasnif | Millî *hars* ile uluslararası *medeniyet* arasında keskin ayrım | Halktan hars alıp halka medeniyet götüren seçkin aydın | Kurumsal aktarım odaklı modernleşme (değer geçişkenliği riski taşır) |
+| **[Nurettin Topçu](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)** | Hareket felsefesi ve metafizik ahlak tenkidi | Kültürün ruhuna tabi kılınmış teknik medeniyet | *Ruh mimarı muallim* ve konformizme direnen şahsiyet | Algoritmik otomasyona karşı vicdan ve mesuliyet denetimi |
+| **[Seyyid Ahmet Arvasi](Arvasi-ve-Turk-Islam-Ulkusu.md)** | Ontoloji, bilgi sosyolojisi ve estetik diyalektik | Organik beden–ruh bütünlüğü içinde değer-yüklü bilim | İlim, sanat ve iman derinliğini birleştiren ülkücü aydın | Egemen teknoloji yığını ile medeniyet estetiğini birleştirme |
+| **[Yahya Kemal ve Tanpınar](Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)** | Estetik tarih felsefesi, şehir ve hafıza okuması | *İmtidad* (devam ederek değişmek) içinde canlı medeniyet | Geçmişle bugünü terkip eden sanatkâr ve mütefekkir (*İhsan*) | Şehir, musiki ve edebî Türkçe üzerinden estetik bağışıklık |
+
+```mermaid
+flowchart LR
+    A["Sosyal Psikoloji ve Anomi Teşhisi (Saha Verisi)"] --> B["İki Kanatlı Yerli Münevver Ekibi (Sosyal Bilim + Mühendislik)"]
+    C["Klasik Miras ve Tasavvufî İç Terbiye (Değer Çekirdeği)"] --> B
+    B --> D["Yüksek Kültür ve Edebî Türkçe Külliyatı (Veri Egemenliği)"]
+    B --> E["Dikkat Hijyeni ve İçselleştirilmiş Ahlak Tasarımı (Ürün İlkeleri)"]
+    D --> F["Kültürel Bağışıklığı Güçlü Dijital Ekosistem (Sağlıklı Sanayileşme)"]
+    E --> F
+```
+
+### Fikir Halkası Müzakere Soruları
+
+1. Erol Güngör'ün *Ahlak Psikolojisi ve Sosyal Ahlak* eserindeki "dışsal ceza yetmez, içselleştirilmiş vicdan gerekir" ilkesi, çevrimiçi topluluklarda yalnızca otomatik moderasyon ve yasaklara dayanan yaklaşımların neden başarısız olduğunu nasıl açıklar?
+2. "İki kanatlı yerli münevver" idealini bugünün üniversite ve Ar-Ge ekosisteminde somutlaştırmak için bilgisayar mühendisliği, sosyal psikoloji ve klasik Türk-İslam düşüncesi disiplinleri ortak bir proje stüdyosunda nasıl buluşturulabilir?
+3. Kitle dijital tüketimciliğinin hız ve anlık haz döngüsüne karşı, gençlerin kendi yüksek kültürleriyle (klasik metinler, musiki, tarih ve felsefe) canlı bağ kurmasını sağlayacak etkileşimli dijital mecralar nasıl tasarlanmalıdır?
+
+### Uygulama Görevi
+
+**Görev: Dijital Anomi Teşhisi ve Yüksek Kültür Külliyatı Pilot Tasarımı (120 Dakika)**  
+[Seminer ve Fikir Halkası El Kitabı](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) rehberliğinde küçük bir araştırma grubu oluşturarak gençlerin yoğun kullandığı bir dijital platformu Güngör'ün kültürel psikoloji kavramlarıyla inceleyin ve şu 3 çıktıyı hazırlayın:
+1. **Anomi ve Değer Erozyonu Göstergeleri:** Platformda dışsal beğeni arayışını, dikkat parçalanmasını ve ortak normların aşınmasını tetikleyen 5 somut tasarım mekanizmasını (örneğin sonsuz kaydırma, öfke odaklı sıralama, yüzeysel etiketleme) belgeleyin.
+2. **Yüksek Kültür Müdahale Tasarımı:** Bu mekanizmaların yerine derin okuma, sabır, kavram berraklığı ve içselleştirilmiş sorumluluk üreten 5 karşı-tasarım ilkesi önerin.
+3. **Külliyat Veri Paketi Taslağı:** [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) ilkelerine uygun olarak, seçtiğiniz bir alanda (ahlak psikolojisi, kültür sosyolojisi veya tasavvuf düşüncesi) 10 temel eserden oluşan, kavram haritalı ve kaynak doğrulamalı bir mini derlem şeması çıkarın.
+
+---
+
 [← Önceki Modül: Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) | [Modül 2 Dizini](README.md) | [Sonraki: Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı →](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)

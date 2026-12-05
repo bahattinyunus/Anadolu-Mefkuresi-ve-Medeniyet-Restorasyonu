@@ -156,4 +156,50 @@ Oysa 21. yüzyılın **Akıncı Mühendis** ve **Kurucu Münevver** kuşağı bu
 
 ---
 
+## Günümüze Yansımalar (Dijital Çağ)
+
+II. Meşrutiyet döneminde *Sebilürreşad*, *Türk Yurdu* ve *İçtihad* sayfalarında yürüyen fikir tartışmaları, bugün algoritmik hızla çalışan **sosyal medya yankı odalarında** yeniden sahnelenmektedir. Aradaki kritik fark şudur: 20. yüzyıl başında dergiler arasında en azından uzun metinlere dayalı kavramsal bir muhataplık vardı; 21. yüzyılın etkileşim odaklı platformları ise öfke ve kimlik çatışmasını ödüllendirerek yapay kutuplaşmayı (*tefrika*) kalıcı bir iş modeline dönüştürmektedir.
+
+> **Eserden Öz (*Buhranlarımız* — Said Halim Paşa):** Said Halim Paşa, toplumsal buhranın ne körü körüne dış taklitçilikle ne de çağın gereklerini görmezden gelen katı savunmacılıkla aşılabileceğini belirtir; çıkış yolu, kendi medeniyet ilkelerimizi berrak bir akılla çağın kurumlarına tercüme etmektir.
+
+Bu nedenle Yusuf Akçura'nın 1904'te birbirinin rakibi gibi tarttığı eksenleri ve ardından eklenen Batıcılık tartışmasını bugün **Dışlamadan Sentez** bakışıyla okumak, yalnızca tarihî bir barış değil, dijital çağda stratejik bir hayatta kalma şartıdır.
+
+### 20. Yüzyıl Fikir Akımlarından 21. Yüzyıl Dijital Karşılıklarına
+
+| 20. Yüzyıl Akımı / Mecrası | 21. Yüzyıl Dijital ve Yapay Zekâ Karşılığı | Sentez Katkısı ve Risk Uyarısı |
+| :--- | :--- | :--- |
+| **Osmanlıcılık (*Adalet Dairesi* ve Hukuk)** | Çok taraflı dijital yönetişim, kapsayıcı veri hukuku ve adil tahkim mekanizmaları | Farklı toplumları hakkaniyetle birleştiren hukukî zemin sunar |
+| **İslamcılık (*Sebilürreşad* / *Uhuvvet*)** | Kıtalararası etik teknoloji dayanışması, *Dijital Vakıf* ve ahlakî hizalama ağı | Teknolojiye ruh, merhamet ve *emanet* ölçüsü kazandırır |
+| **Türkçülük (*Türk Yurdu* / *Yeni Lisan*)** | Türkçe Büyük Dil Modelleri, açık kaynak dil mirası ve Türk dünyası Ar-Ge iş birliği | Dil egemenliğini ve yerel sosyolojik özgüveni diri tutar |
+| **Batıcılık (*İçtihad* — Radikal vs. Teknik)** | Tekno-ütopyacı küresel teslimiyetçilik (radikal) vs. seçici mühendislik yetkinliği (teknik) | Materyalist ideoloji elenmeli, yüksek mühendislik disiplini alınmalıdır |
+| **II. Meşrutiyet Dergi Polemikleri** | Sosyal medya yankı odaları, mikro-kimlik kavgaları ve algoritmik kutuplaşma | Etkileşim ekonomisinin *tefrika* tuzağına düşmeden müzakere kültürü kurmak gerekir |
+| ***Dışlamadan Sentez* İradesi** | Ahlak, dil, adil hukuk ve egemen teknoloji yığınını bütünleştiren kurucu ekosistem | Dört sağlıklı çekirdeği tek bir medeniyet mimarisinde birleştirir |
+
+```mermaid
+flowchart TD
+    A["Dört Tarihî Eksen (1904 - 1918)"] --> B["Algoritmik Yankı Odaları (Sosyal Medya Etkileşimi)"]
+    B --> C["Dijital Tefrika (Kimlik ve Teknoloji Kutuplaşması)"]
+    A --> D["Dışlamadan Sentez (Kurucu Şûra Aklı)"]
+    D --> E["Hukuk ve Kapsayıcılık (Adalet Dairesi)"]
+    D --> F["Vahiy ve Ahlak Omurgası (Dijital Vakıf)"]
+    D --> G["Dil ve Veri Egemenliği (Türkçe Yapay Zekâ)"]
+    D --> H["Seçici Teknik Yetkinlik (Egemen Mühendislik)"]
+    E --> I["21. Yüzyıl Bütüncül Medeniyet Mimarisi"]
+    F --> I
+    G --> I
+    H --> I
+```
+
+### Fikir Halkası Müzakere Soruları
+
+1. Sosyal medya algoritmalarının kimlik çatışmalarını büyütme biçimi, 1908–1918 yılları arasında dört fikir akımının yapay kamplara bölünmesiyle hangi mekanizmalar üzerinden benzeşmektedir?
+2. Günümüzde Batı merkezli "tekno-ütopyacı" söylem ile Abdullah Cevdet çizgisindeki radikal *İçtihad* anlayışı arasındaki zihniyet sürekliliği nasıl tespit edilebilir?
+3. *Dışlamadan Sentez* ilkesini temel alarak, hem Türkçe veri egemenliğini hem ümmet içi etik iş birliğini hem de evrensel mühendislik standartlarını gözeten bir açık kaynak projesi nasıl tasarlanabilir?
+
+### Uygulama Görevi
+
+**Yankı Odasından Sentez Masasına Atölyesi:** Türkiye'de son dönemde tartışılan bir teknoloji veya kültür gündemini (örneğin yapay zekâ düzenlemeleri, dijital eğitim veya sosyal medya politikaları) seçin. Bu tartışmada ortaya çıkan tepkileri dört tarihî refleks (kapsayıcı hukuk, ahlakî direnç, dil-kültür hassasiyeti, teknik çağdaşlaşma) açısından tek sayfalık bir matriste sınıflandırın. Ardından, kutuplaştırıcı uçları ayıklayıp dört sağlıklı çekirdeği birleştiren bir **"Dışlamadan Sentez Politika Özeti"** hazırlayın.
+
+---
+
 [← Önceki: Nursi-Akif Hattı: Materyalizme Karşı Direniş](Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md) | [Modül 1 Dizini](README.md) | [Sonraki Modül: Anadolu Sentezi ve Restorasyon →](../02-Anadolu-Sentezi-ve-Restorasyon/README.md)

@@ -1,6 +1,6 @@
 <div align="center">
 
-🇹🇷 **Türkçe (Ana Külliyat)** | 🇬🇧 [English (Executive Overview)](README.en.md) · [🌐 Web Portalı](docs/index.html) · [🧭 5 Okuma Rotası](#-okuyucu-profillerine-göre-5-okuma-rotası) · [🛠️ Python CLI](#-5-uygulama-atölyesi-web-portalı-ve-python-cli) · [🤝 Katkı](CONTRIBUTING.md)
+🇹🇷 **Türkçe (Ana Külliyat)** | 🇬🇧 [English (Executive Overview)](README.en.md) · [🌐 Canlı Web Portalı](https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/) · [🧭 5 Okuma Rotası](#-okuyucu-profillerine-göre-5-okuma-rotası) · [🛠️ Python CLI](#-5-uygulama-atölyesi-web-portalı-ve-python-cli) · [🤝 Katkı](CONTRIBUTING.md)
 
 ![Anadolu Mefkuresi ve Medeniyet Restorasyonu — Kızılelma'dan İslambol'a](assets/hero-banner.png)
 
@@ -10,7 +10,7 @@
 [![Külliyat CI](https://img.shields.io/github/actions/workflow/status/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/ci.yml?style=for-the-badge&label=K%C3%BClliyat%20CI)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
 ![Modüller](https://img.shields.io/badge/Mod%C3%BCller-5%20Ana%20Mod%C3%BCl-0b1c36?style=for-the-badge)
 ![Çalışmalar](https://img.shields.io/badge/%C3%87al%C4%B1%C5%9Fmalar-29%20Monografi%20%26%20Protokol-0e7490?style=for-the-badge)
-![Hacim](https://img.shields.io/badge/Hacim-83.000%2B%20Kelime-1d4ed8?style=for-the-badge)
+![Hacim](https://img.shields.io/badge/Hacim-100.000%2B%20Kelime-1d4ed8?style=for-the-badge)
 ![Alıntılar](https://img.shields.io/badge/Al%C4%B1nt%C4%B1lar-100%20Se%C3%A7kin%20Metin-7c3aed?style=for-the-badge)
 
 ![Kavramlar](https://img.shields.io/badge/S%C3%B6zl%C3%BCk-100%20Kavram-b45309?style=for-the-badge)
@@ -253,9 +253,9 @@ Böylesine geniş bir coğrafyanın birliği, 19. yüzyıl tarzı tek merkezli b
 Bu külliyat yalnızca okunmak için değil; uygulanmak, denetlenmek ve geliştirilmek üzere tasarlanmıştır:
 
 * **Modül 05 Uygulama Protokolleri:** [AI Hizalama ve Etik Denetim Çerçevesi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) (0–20 puanlık rubrik + YAML/JSON Model Kartı + 12 Türkçe Red-Teaming vakası), [Egemenlik Yığını Mimarisi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) (6 katmanlı mimari + air-gapped bulut + PQC), [Seminer El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) (12 haftalık kolaylaştırıcı föyleri + 8 proje), [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) ve [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md).
-* **Etkileşimli Web Portalı ([docs/index.html](docs/index.html)):** GitHub Pages uyumlu, sıfır bağımlılıklı portal; **`Ctrl+K` Evrensel Arama Paleti**, küçük kapak görselli 29 çalışma kartı (canlı okuma süresiyle), 100 alıntı vitrini, 100 kavramlık etkileşimli sözlük, `localStorage` destekli 5 okuma rotası ve **12 Haftalık Kâinat Okulu Semineri / 8 Bitirme Projesi** takipçisi, **12 Vakalı Türkçe Red-Teaming Denetim Matrisi** ve JSON/Markdown Model Kartı üreten **0–20 Puanlı Meta-Mühendislik Etik Öz-Değerlendirme Hesaplayıcısı** içerir.
-* **Hazır Uygulama Şablonları:** [templates/MODEL_KARTI.md](templates/MODEL_KARTI.md), [templates/model-card.schema.json](templates/model-card.schema.json), [templates/CHARTER.md](templates/CHARTER.md) ve [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md).
-* **Python Külliyat CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)) — 16 Komut, Testler ([tests/](tests/test_kulliyat_cli.py)) & CI ([ci.yml](.github/workflows/ci.yml)):**
+* **Etkileşimli Web Portalı ([Canlı Site](https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/) · [docs/index.html](docs/index.html)):** GitHub Pages uyumlu, sıfır bağımlılıklı portal; **`Ctrl+K` Evrensel Arama Paleti**, Light/Dark tema, yıldızlı **Okuma Listem**, küçük kapak görselli 29 çalışma kartı (canlı okuma süresiyle), 100 alıntı vitrini, 100 kavramlık etkileşimli sözlük, `localStorage` destekli 5 okuma rotası ve **12 Haftalık Kâinat Okulu Semineri / 8 Bitirme Projesi** takipçisi, **12 Vakalı Türkçe Red-Teaming Denetim Matrisi** ve JSON/Markdown Model Kartı üreten **0–20 Puanlı Meta-Mühendislik Etik Öz-Değerlendirme Hesaplayıcısı** içerir.
+* **Hazır Uygulama Şablonları:** [templates/MODEL_KARTI.md](templates/MODEL_KARTI.md), [templates/model-card.schema.json](templates/model-card.schema.json), [templates/CHARTER.md](templates/CHARTER.md), [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) ve [templates/SEMINER_KATILIM_FORMU.md](templates/SEMINER_KATILIM_FORMU.md).
+* **Python Külliyat CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)) — 19 Komut, Testler ([tests/](tests/test_kulliyat_cli.py)) & CI ([ci.yml](.github/workflows/ci.yml)):**
 
 ```bash
 # Tüm Markdown, antoloji, portal ve JSON dosyalarında yapısal denetim
@@ -294,8 +294,11 @@ python tools/kulliyat_cli.py init-rfc --no 1 --title "Türkçe Token Adaleti" --
 python tools/kulliyat_cli.py seminar --week 1
 python tools/kulliyat_cli.py seminar --projects
 
-# Web portalı için JSON/JS veri setini üret ve birim testlerini çalıştır
+# Web portalı için JSON/JS veri setini üret, statik siteyi & sitemap'i doğrula ve birim testlerini çalıştır
 python tools/kulliyat_cli.py export-data --check
+python tools/kulliyat_cli.py site-check
+python tools/kulliyat_cli.py sitemap --check
+python tools/kulliyat_cli.py links-report --orphans
 python -m unittest discover -s tests -v
 ```
 

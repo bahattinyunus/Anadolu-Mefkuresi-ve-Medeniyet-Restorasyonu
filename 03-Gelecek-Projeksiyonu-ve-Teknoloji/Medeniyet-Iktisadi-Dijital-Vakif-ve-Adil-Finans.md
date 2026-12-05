@@ -134,4 +134,59 @@ Bu üçlü köprü sayesinde Körfez ve Malezya'nın katılım finansı derinli�
 
 ---
 
+## 7. Kurumsal Mühendislik: Dijital Vakıf Finansman Modelleri ve KPI Çerçevesi
+
+Dijital Vakıf fikrinin teorik bir temenniden çıkıp küresel bulut ve yapay zekâ tekellerine karşı dirençli bir kuruma dönüşebilmesi için **sermaye mimarisinin, gelir dağıtım kurallarının ve performans göstergelerinin (KPI)** mühendislik kesinliğiyle tanımlanması gerekir. Tarihî vakıflarda *vakfiye* (kuruluş senedi) nasıl ki gelirin hangi hayır alanına hangi oranla harcanacağını yüzyıllar boyu koruma altına almışsa, 21. yüzyıl Dijital Vakfı da bu güvenceyi **hukukî vakfiye + şeffaf muhasebe defteri + açık kaynak lisans güvencesi** üçlüsüyle sağlar.
+
+### A. Dört Katmanlı Dijital Vakıf Finansman Modeli
+
+1. **Asl-ı Vakıf ve Enerji-Sanayi Çıpası (Sabit Getirili Reel Taban):** Vakfın ana sermayesi enflasyona karşı eriyen nakit mevduatta değil; güneş/rüzgâr enerji santralleri, lojistik depolar ve düşük karbonlu veri merkezi gayrimenkulleri gibi reel varlıklarda konumlandırılır. Üretilen temiz elektrik hem vakfa ait egemen hesaplama kümelerini (GPU/CPU) düşük maliyetle besler hem de şebekeye satılan fazla enerjiyle sürekli *meşruta* nakit akışı oluşturur.
+2. **Müşareke-i Mütenakısa (Azalan Ortaklık) ile Hesaplama Loncaları:** Üniversite laboratuvarları, KOBİ'ler ve bağımsız geliştirici kooperatifleri kendi egemen sunucu altyapılarını kurarken vakıf ortak sermaye koyar. İşletme gelirleri arttıkça geliştirici kooperatifi vakfın hissesini kademeli olarak devralır; vakıf ise serbest kalan anaparayı yeni bir Anadolu veya Türkistan teknoloji loncasına aktarır.
+3. **Sukuk-ı İstisna ve Açık Donanım/Yazılım İmalat Fonu:** Açık kaynak çip tasarım araçları (EDA), RISC-V çekirdekleri veya Türkçe temel dil modeli eğitim süreçleri gibi yüksek ön maliyetli projeler, eser sözleşmesine dayalı *istisna sukuku* ile finanse edilir. Çıktı kamusal açık lisansla (Apache 2.0 / GPL / Açık Külliyat Lisansı) yayımlanır; kurumsal destek, bakım ve entegrasyon hizmetlerinden elde edilen helal kârın belirli bir oranı vakıf havuzuna döner.
+4. **Kitle Vakfı ve Programlanabilir Mikro-İnfak Defteri:** Bireysel bağışçılar, yazılımcılar ve hayırseverler küçük tutarlarla belirli dijital kamu mallarına (örneğin bir tarihî külliyatın sayısallaştırılması veya bir açık eğitim aracının sunucu gideri) doğrudan *meşruta* tahsis yapabilir; harcama kalemleri kriptografik olarak doğrulanabilir açık mali raporlarla takip edilir.
+
+### B. Dijital Vakıf Performans ve Yönetişim KPI Tablosu
+
+| KPI Kategorisi | Ölçülebilir Gösterge | Ölçüm Yöntemi | 2030 Hedefi | 2035 Hedefi | Denetim Makamı |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Sermaye Dayanıklılığı** | Asl-ı Vakıf Reel Değer Koruma Oranı | Enflasyondan arındırılmış net varlık değeri (NAV) | ≥ %100 | ≥ %108 | Bağımsız Mali ve Fıkhî Denetim |
+| **Meşruta Verimliliği** | Net Gelirin Dijital Kamu Malına Aktarım Payı | Yıllık toplam harcama içinde Ar-Ge/altyapı oranı | ≥ %75 | ≥ %85 | Mütevelli Heyeti |
+| **İdarî Tevazu** | Genel Yönetim ve Bürokrasi Gider Tavanı | İdarî gider / toplam yıllık dağıtım | ≤ %10 | ≤ %7 | Açık Mali Defter |
+| **Hesaplama Egemenliği** | Compute Guild Maliyet Avantajı | Küresel bulut muadiline göre GPU-saat maliyeti | %25 daha düşük | %40 daha düşük | Teknik Hakem Kurulu |
+| **Açık Erişim Sürekliliği** | Külliyat ve Açık Model API/Depo Erişim SLA | Yıllık kesintisiz hizmet ve yedeklilik oranı | %99,5 | %99,9 | Açık Kaynak Topluluğu |
+| **Adil Risk Paylaşımı** | Mudarebe/Müşareke Payı (Şeklî Borca Karşı) | Toplam fonlama içinde gerçek ortaklık ağırlığı | ≥ %50 | ≥ %75 | Şer'î-Ahlakî Denetim Kurulu |
+
+```mermaid
+flowchart TD
+    A["Kurucu Bağışçılar ve Kitle Vakfı (Asl-ı Vakıf)"] --> B["Reel Varlık Havuzu (Temiz Enerji, Veri Merkezi, Sanayi)"]
+    B --> C["Yıllık Meşruta Geliri (En Az %75 Kamu Malı)"]
+    C --> D["Açık Külliyat ve Veri Setleri (Türkçe ve Medeniyet Mirası)"]
+    C --> E["Müşareke-i Mütenakısa Fonu (Hesaplama Loncaları)"]
+    C --> F["Sukuk-ı İstisna Ar-Ge Havuzu (RISC-V, Açık EDA, Yerli AI)"]
+    D --> G["Açık Mali Defter ve KPI Denetimi (Mütevelli ve Teknik Hakem)"]
+    E --> G
+    F --> G
+    G -->|"Dönen Anapara ve Kurumsal Destek Payı"| B
+```
+
+---
+
+## Fikir Halkası Müzakere Soruları
+
+1. Dijital Vakıf'ta idarî gider tavanının %7–10 bandında tutulması ve gelirlerin en az %75'inin doğrudan açık dijital kamu mallarına aktarılması için *vakfiye* sözleşmesine hangi bağlayıcı teknik ve hukukî güvenceler eklenmelidir?
+2. *Müşareke-i mütenakısa* (azalan ortaklık) modeliyle kurulan bir hesaplama loncasında, kâr etmeden önce birkaç yıl temel araştırma yapması gereken bir ekibin sermaye baskısıyla kapalı ticarî yazılıma kayması nasıl önlenir?
+3. Açık kaynak yazılımcıların ve araştırmacıların geçim güvenliğini sağlamak için sabit maaş mı, yoksa çıktı ve topluluk faydasına bağlı *mudarebe* + vakıf bursu karması mı daha adil ve verimlidir?
+
+---
+
+## Uygulama Görevi
+
+**Görev: Mikro Dijital Vakıf Vakfiyesi ve 5 Yıllık Finansman Tasarımı**  
+Bulunduğunuz şehirdeki bir üniversite topluluğu, meslek odası veya yerel KOBİ grubu için somut bir **Dijital Vakıf Pilot Tasarımı** hazırlayın:
+1. Tek bir kamusal dijital mal seçin (örneğin: açık Türkçe mühendislik terimleri külliyatı, yerel tarım verisi platformu veya KOBİ'ler için açık kaynak muhasebe/ERP katmanı).
+2. Başlangıç *asl-ı vakıf* sermayesinin nasıl oluşturulacağını (bağış, kooperatif hissesi, enerji/donanım paylaşımı) ve yıllık işletme giderlerinin nasıl karşılanacağını tek sayfalık bir bütçe tablosunda gösterin.
+3. Yukarıdaki KPI tablosundan en az dört gösterge seçerek pilotunuz için 1., 3. ve 5. yıl başarı eşiklerini ve şeffaf denetim takvimini yazın.
+
+---
+
 [← Önceki: Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği](Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) | [Modül 3 Dizini](README.md) | [Sonraki: İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası →](Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)

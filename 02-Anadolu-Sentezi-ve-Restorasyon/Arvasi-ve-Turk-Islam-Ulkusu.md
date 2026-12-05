@@ -145,4 +145,49 @@ Küreselleşen dijital çağda bir yanda yerel kimlikleri eritip tek tip tüketi
 
 ---
 
+## 7. Külliyat İçi Mukayese ve Sosyo-Teknik Sistem Mimarisi
+
+Arvasi'nin *beden–ruh bütünlüğü* ve *bilgi sosyolojisi* tahlili, çağdaş mühendislik ve sistem mimarisi literatüründe **sosyo-teknik hizalama** meselesine doğrudan karşılık gelir. Nasıl ki bir bilgi işlem altyapısı yalnızca donanım ve işlem gücünden (*beden*) ibaret bırakıldığında yönetişim ve etik pusuladan yoksun kalıyorsa, yalnızca soyut ahlak beyanlarıyla (*bedensiz ruh*) yetinen bir toplum da kritik altyapı, yarı iletken, veri merkezi ve yapay zekâ egemenliği üretemez. Arvasi'nin *İnsan ve İnsan Ötesi* eserinde ortaya koyduğu "değerden bağımsız bilim yoktur" ilkesi, bugünün veri mühendisliğinde model hedeflerinin, optimizasyon fonksiyonlarının ve arayüz tasarımının zorunlu olarak bir medeniyet ontolojisi taşıdığını hatırlatır.
+
+> **Eserden Öz (*Eğitim Sosyolojisi* — Seyyid Ahmet Arvasi):** Eğitim ve ilim kurumları yalnızca teknik beceri aktaran mekanik atölyeler değildir; genç nesli millî kültür, ahlakî mesuliyet ve estetik şuurla yoğurarak teknik kudreti hikmetle dengeleyen kurucu organizmalardır.
+
+Külliyat içindeki diğer kurucu mütefekkirlerle yan yana okunduğunda Arvasi'nin özgün konumu daha berrak biçimde görülür:
+
+| Mütefekkir / Hat | Temel Kriz Teşhisi | Millet–İslam İlişkisi | Bilim, Teknik ve Estetik Ölçüsü | Sosyo-Teknik Mimari Karşılığı |
+| :--- | :--- | :--- | :--- | :--- |
+| **Seyyid Ahmet Arvasi** | Madde–ruh kopuşu, *unsuriyet* ve kozmopolit savrulma | Organik beden–ruh bütünlüğü (*Türk-İslam Ülküsü*) | Değer-yüklü bilim, *tenasüp* ve özgün estetik diyalektik | Egemen altyapı (*beden*) + etik hizalama (*ruh*) + yerli tasarım dili |
+| **[Nurettin Topçu](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)** | Konformizm, makine tahakkümü ve ruh buhranı | Anadolu irfanı ve mesuliyet ahlakı merkezli sentez | Tekniği vicdan ve *Ahlak Nizamı* emrine verme | Algoritmik otomasyona karşı insan vicdanı ve denetim yetkisi |
+| **[Erol Güngör](Erol-Gungor-ve-Kulturel-Psikoloji.md)** | Hızlı kültür değişmesi, *anomi* ve yüksek kültür kaybı | İslam'ın kurucu merkeziyetinde sosyal-psikolojik bütünlük | Deneysel sosyal bilim disiplini ve iki kanatlı aydın | Kültürel bağışıklık ve Türkçe yüksek kültür veri egemenliği |
+| **[Kemal Tahir](Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)** | Batı feodal şablonlarının yerli tarih gerçekliğine dayatılması | Tarihî devlet geleneği ve *Kerim Devlet* adalet ekseni | Yerli toplumsal yapıya uygun kurumsal ve iktisadî akıl | Kamu yararını gözeten koruyucu dijital egemenlik ve regülasyon |
+| **[Aliya İzzetbegoviç](Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)** | Materyalizm ile dünyadan kopuk ruhçuluk ikilemi | Evrensel İslam medeniyeti içinde ahlakî ve tarihî özne | Doğu–Batı arası "üçüncü yol" ve ahlakî özgürlük | İnsan onurunu merkeze alan çok-kültürlü adalet protokolleri |
+
+```mermaid
+flowchart LR
+    A["Altyapı ve Egemen Yığın (Beden)"] --> D["Bütüncül Sosyo-Teknik Sistem (Türk-İslam Ülküsü Sentezi)"]
+    B["Hikmet, Adalet ve Etik Hizalama (Ruh)"] --> D
+    C["Özgün Tasarım ve Tenasüp (Diyalektik ve Estetik)"] --> D
+    D --> E["Unsuriyet ve Kozmopolitizmden Arınmış Yönetişim (Nizam-ı Alem)"]
+    D --> F["Değer-Yüklü Ar-Ge ve Eğitim Ekosistemi (Bilgi Sosyolojisi)"]
+    E --> G["İnsan Onuru ve Mazlumun Kalkanı Olan Teknoloji (21. Yüzyıl Çıktısı)"]
+    F --> G
+```
+
+Bu mimaride *müsbet milliyet* ile *Nizam-ı Alem* ilişkisi, teknolojik egemenliğin dar bir şovenizme kaymadan küresel adalet standartları üretmesini sağlar. [Egemenlik Yığını (Sovereign Stack) Mimarisi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) bu çerçevenin *beden* katmanını, [AI Hizalama ve Etik Denetim Çerçevesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) ise *ruh* katmanını somutlaştırır.
+
+### Fikir Halkası Müzakere Soruları
+
+1. Arvasi'nin "değerden bağımsız bilim yoktur" tezini esas aldığımızda, açık kaynaklı bir yapay zekâ modelinin eğitim verisi, ödül fonksiyonu ve güvenlik filtreleri hangi somut *insan ötesi* ahlakî ölçütlere göre denetlenmelidir?
+2. Küresel platformların kimlikleri eriten tek-tipleştirici akışları ile sosyal medya yankı odalarındaki etnik *unsuriyet* kutuplaşması arasında, Arvasi'nin *müsbet milliyet* çerçevesi bir dijital topluluk yönetim ilkesine nasıl dönüştürülebilir?
+3. *Diyalektiğimiz ve Estetiğimiz* yaklaşımı doğrultusunda, bir yazılım ürününün veya dijital kamu hizmetinin yalnızca "hızlı ve verimli" olması neden yetersizdir; *cemal–hakikat–hayır* uyumu arayüz ve kullanıcı deneyiminde nasıl ölçülebilir?
+
+### Uygulama Görevi
+
+**Görev: Beden–Ruh–Estetik Sosyo-Teknik Değerlendirme Matrisi (120 Dakika)**  
+[Seminer ve Fikir Halkası El Kitabı](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) usulüne uygun 3–5 kişilik bir çalışma grubu kurun ve gerçek bir dijital ürün veya kamu teknolojisi seçin (örneğin bir eğitim platformu, akıllı şehir uygulaması veya Türkçe dil modeli servisi). Seçilen sistemi Arvasi'nin üç ekseninde denetleyen bir rapor hazırlayın:
+1. **Beden Katmanı (Teknik Egemenlik):** Veri barındırma, açık kaynak bağımsızlığı, siber dayanıklılık ve teşkilat sürdürülebilirliği risklerini listeleyin.
+2. **Ruh Katmanı (Bilgi Sosyolojisi ve Adalet):** Sistemin gizli varsayımlarını, önyargı risklerini, *unsuriyet* veya kültürel yabancılaşma üretme ihtimalini [AI Hizalama ve Etik Denetim Çerçevesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) ölçütleriyle eşleştirin.
+3. **Estetik Katmanı (Tenasüp ve Dil):** Arayüz dilinin Türkçe kavramsal berraklığını, görsel sükûnetini ve dikkat sömürüsünden uzak tasarım ilkelerini yeniden tanımlayan 5 maddelik bir tasarım şartnamesi yazın.
+
+---
+
 [← Önceki: Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md) | [Modül 2 Dizini](README.md) | [Sonraki: Kemal Tahir: Kerim Devlet ve Yerlilik →](Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)

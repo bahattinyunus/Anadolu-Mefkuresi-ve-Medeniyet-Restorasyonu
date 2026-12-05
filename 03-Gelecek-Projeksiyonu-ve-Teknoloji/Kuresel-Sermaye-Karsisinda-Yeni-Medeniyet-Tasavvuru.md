@@ -168,4 +168,56 @@ flowchart LR
 
 ---
 
+## 9. Kurumsal Mühendislik: Tekno-Feodalizm Karşıtı Politika Araç Seti
+
+Teoman Duralı'nın teşhis ettiği *Çağdaş Küresel Medeniyet* ve 21. yüzyıldaki *tekno-feodal dijital kira* düzeni, yalnızca felsefî eleştirilerle geriletilemez. Küresel bulut, veri, geçit ve dikkat tekellerinin tahakkümünü kırabilmek için **hukukî düzenleme, stratejik kamu iktisadı ve açık mühendislik standartlarını** eşzamanlı çalıştıran bütüncül bir **Tekno-Feodalizm Karşıtı Politika Araç Seti** gereklidir. Bu araç setinin temel ilkesi, teknolojiye yasak koymak değil; dijital ekonomideki tekelci kira musluklarını kapatıp rekabeti, açık standartları ve insan onurunu korumaktır.
+
+### A. Altı Sütunlu Politika ve Mühendislik Araç Seti
+
+| Hedeflenen Tekno-Feodal Kanal | Somut Politika Aracı | Teknik ve Hukukî Uygulama Mekanizması | Beklenen Stratejik Etki |
+| :--- | :--- | :--- | :--- |
+| **Bulut ve Hesaplama Kirası** | **Çıkış Ücreti Yasağı ve Çoklu-Bulut Zorunluluğu** | Kamu ve finans kurumlarında veri çıkış ücreti (*egress fee*) alan kapalı bulutlara sınırlama; açık konteyner ve egemen hesaplama standardı | Satıcı kilidinin (*vendor lock-in*) kırılması ve yerli hesaplama kooperatiflerinin ölçeklenmesi |
+| **Veri Çitlemesi** | **Kamusal Külliyat ve Karşılıklılık Lisansı** | Kamu fonuyla veya vatandaş verisiyle üretilen Türkçe derlemlerin kapalı şirketlerce tekelleştirilmesini önleyen açık ama karşılıklılık şartlı lisans | Toplumsal kültürel mirasın abonelik duvarı arkasına hapsedilmesinin engellenmesi |
+| **Geçit ve Komisyon Tekeli** | **Açık Protokol ve Yan Yükleme (*Sideloading*) Hakkı** | İşletim sistemleri, uygulama mağazaları ve ödeme ağlarında %30'a varan haraç komisyonlarına tavan; birlikte çalışabilir (*interoperable*) açık API zorunluluğu | Yerli geliştirici, esnaf ve KOBİ'lerin kendi vatandaşlarına aracısız ve adil maliyetle ulaşması |
+| **Dikkat Tekelleri** | **Algoritmik Şeffaflık ve Reşit Olmayanlar İçin Akış Kalkanı** | Bağımlılık yapıcı sonsuz kaydırma ve karanlık tasarım (*dark pattern*) tekniklerinin denetimi; çocuk ve gençlerde kronolojik/seçmeli akış varsayılanı | Genç neslin tefekkür, okuma derinliği ve zihinsel egemenliğinin korunması |
+| **Erken Satış (*Exit*) Sızıntısı** | **Altın Vakıf Hissesi ve Sabırlı Sermaye Kalkanı** | Kamu veya *Dijital Vakıf* destekli stratejik derin teknoloji girişimlerinde kritik fikrî mülkiyetin yurtdışına devrinde veto hakkı ve *müşareke* devam fonu | Yerli yarı iletken, yapay zekâ ve biyoteknoloji birikiminin olgunlaşmadan dış sermayeye erimemesi |
+| **Standart ve İhale Bağımlılığı** | **Kamu Alımında "Açık Standart Önce" Şartnamesi** | Kamu yazılım, eğitim ve sağlık ihalelerinde kapalı lisans yerine açık kaynak ve yerli protokol uyumluluğuna en az %40 ağırlık verilmesi | Devletin pasif müşteriden, yerli ekosistemi büyüten kurucu alıcıya (*anchor customer*) dönüşmesi |
+
+### B. Kurumsal Eşgüdüm ve Uygulama Mimarisi
+
+Tekno-feodalizmle mücadele tek bir bakanlığın veya tek bir regülasyon kurumunun taşıyabileceği bir yük değildir. Politika araç setinin sahada etkili olması için üç kurumsal halkanın senkronize çalışması gerekir: **Hukuk ve Rekabet Katmanı** (dijital kapı bekçiliği ve veri çıkışı yasakları), **Finans ve Kamu Alımı Katmanı** (*Dijital Vakıf* sabırlı sermayesi ve açık standartlı kamu ihaleleri) ve **Mühendislik ve Topluluk Katmanı** (açık protokol referans uygulamaları, bağımsız algoritmik denetim laboratuvarları).
+
+```mermaid
+flowchart TD
+    A["Tekno-Feodal Kira Kanalları (Bulut, Veri, Geçit, Dikkat)"] --> B["Hukuk ve Rekabet Katmanı (Çıkış Ücreti Yasağı, Açık API)"]
+    A --> C["Finans ve Kamu Alımı (Sabırlı Sermaye, Altın Vakıf Hissesi)"]
+    A --> D["Mühendislik Katmanı (Açık Standartlar, Bağımsız Denetim)"]
+    B --> E["Tekno-Feodalizm Karşıtı Kurumsal Kalkan"]
+    C --> E
+    D --> E
+    E --> F["Egemen Bulut ve Yerli Hesaplama Kooperatifleri"]
+    E --> G["Açık Türkçe Külliyat ve Hikmet Merkezli AI"]
+    E --> H["Zihinsel Egemenliği Korunan Gençlik (Kâinat Okulu)"]
+```
+
+---
+
+## Fikir Halkası Müzakere Soruları
+
+1. Kamu alımlarında "açık standart önce" şartnamesi ile *Altın Vakıf Hissesi* mekanizması uygulandığında, yerli teknoloji girişimlerinin küresel pazarlara açılma esnekliğini bozmadan fikrî mülkiyet egemenliği nasıl dengelenebilir?
+2. Dikkat tekellerine karşı getirilecek algoritmik şeffaflık ve karanlık tasarım (*dark pattern*) kısıtlamaları, sansür veya aşırı devlet müdahalesi riskine düşmeden şeffaf bir sivil-teknik kurul eliyle nasıl denetlenebilir?
+3. *Veri çitlemesi*ne karşı geliştirilecek Kamusal Külliyat Lisansı, hem açık bilim paylaşımını teşvik edip hem de dev yabancı platformların bu veriyi tek taraflı kapatmasını nasıl engelleyebilir?
+
+---
+
+## Uygulama Görevi
+
+**Görev: Bir Kurum İçin Tekno-Feodal Bağımlılık Denetimi ve Çıkış Planı**  
+Bir üniversite, belediye veya orta ölçekli bir yerli teknoloji şirketini örnek seçerek **Tekno-Feodal Bağımlılık Haritası** çıkarın:
+1. Kurumun kullandığı bulut, e-posta/ofis, yapay zekâ API'si ve dağıtım/ödeme kanallarını listeleyin; her biri için yıllık dışa akan dijital kira tutarını (veya oranını) ve *satıcı kilidi* risk düzeyini (Düşük / Orta / Yüksek) işaretleyin.
+2. Yukarıdaki altı sütunlu politika araç setinden en az üç aracı seçerek 18 aylık kademeli geçiş yol haritası (açık protokol göçü, yerel/kooperatif bulut yedekliliği, açık kaynak alternatif pilotu) tasarlayın.
+3. Geçişin yalnızca maliyet değil, epistemolojik bağımsızlık ve veri mahremiyeti açısından kazandıracağı ölçülebilir sonuçları özetleyin.
+
+---
+
 [← Önceki: Yapay Zeka ve Meta-Mühendislik Ahlakı](Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) | [Modül 3 Dizini](README.md) | [Sonraki: Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu →](Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)

@@ -159,4 +159,47 @@ Bugün genetik mühendisliğinden yapay zekâya, nörobilimden kuantum bilişime
 
 ---
 
+## Günümüze Yansımalar (Dijital Çağ)
+
+19. yüzyılın kaba materyalizmi (*felsefe-i tabiiye*), 21. yüzyılda **veri indirgemeciliği (dataizm)** ve transhümanist bilimcilik kılığında geri dönmektedir. İnsan bilincini yalnızca nöral ağırlıklara, ahlakî sorumluluğu ise biyokimyasal veya algoritmik optimizasyona indirgeyen bu yeni dalga karşısında Nursi–Akif hattı doğrudan bir epistemik kalkan sunar. Bilimin ölçüm yöntemini reddetmeden, ölçülebilir veriyi mutlak hakikat sayan indirgemeciliği aşmak, *mana-yı harfi* bakışının dijital çağdaki karşılığıdır.
+
+> **Eserden Öz (*Münazarat* — Bediüzzaman Said Nursi):** Nursi, dinî ilimler ile müspet fenlerin ayrışmasının iki yıkıcı sapma ürettiğini belirtir: fenden kopuk dinî eğitim taassuba, vicdandan kopuk modern eğitim ise hile ve şüpheciliğe sürüklenir. Hakikat, ancak akıl ile vicdanın birlikte işlemesiyle açığa çıkar.
+
+Aynı biçimde *Hutbe-i Şamiye*'deki teşhisler, bugünün dijital ekosistemindeki krizleri şaşırtıcı bir berraklıkla açıklar: **sıdkın ölmesi** sentetik dezenformasyon ve *deepfake* çağında hakikat erozyonuna, **istibdat** gözetim kapitalizmine ve tekelleşmiş algoritmik denetime, Mehmet Akif'in eleştirdiği **yanlış tevekkül ve yeis** ise yapay zekâya zihnini teslim eden pasif kullanıcı tembelliğine karşılık gelmektedir.
+
+### 19./20. Yüzyıl Kavramlarından 21. Yüzyıl Dijital Karşılıklarına
+
+| 19./20. Yüzyıl Kavramı (Nursi / Akif) | 21. Yüzyıl Dijital ve Yapay Zekâ Karşılığı | Onarım ve Direnç İlkesi |
+| :--- | :--- | :--- |
+| ***Felsefe-i Tabiiye* (Kaba Materyalizm)** | Dataizm, nöro-indirgemecilik ve transhümanist bilimcilik | Bilimsel yöntemi koruyup metafizik indirgemeciliği reddetmek |
+| ***Mana-yı Harfi* Okuması** | Kâinatı, biyolojiyi ve bilgi düzenini hikmet ve *emanet* olarak okuyan teknoloji felsefesi | Algoritmayı tahakküm değil, insan onuruna hizmet aracı kılmak |
+| ***Medresetüzzehra* Çift Kanatlı Müfredatı** | Yapay zekâ mühendisliği ile ahlak, felsefe ve ilahiyatı buluşturan disiplinlerarası eğitim | Tek kanatlı teknokrat veya çağdan kopuk ezberci tipolojiyi aşmak |
+| ***Sıdkın Ölmesi* (*Hutbe-i Şamiye*)** | *Deepfake*, bot ağları, algoritmik manipülasyon ve hakikat sonrası (*post-truth*) kriz | Doğrulanabilir bilgi, şeffaf kaynak ve dijital *sıdk* ahlakı |
+| ***İstibdat* (*Hutbe-i Şamiye*)** | Gözetim kapitalizmi, veri tekelleri ve keyfî platform sansürü | *Meşveret*, hesap verebilir açık yönetişim ve veri adaleti |
+| ***Yanlış Tevekkül* ve *Yeis* (Akif)** | Yapay zekâya sorgusuz teslimiyet, dijital atalet ve "biz üretemeyiz" yılgınlığı | *Asım'ın Nesli* disipliniyle azami *sa'y* (gayret) ve üretken mühendislik |
+
+```mermaid
+flowchart TD
+    A["Dijital Çağ Meydan Okuması (Dataizm ve Yapay Zekâ)"] --> B["Mana-yı İsmi Sapması (İndirgemecilik ve Gözetim)"]
+    B --> C["Hakikat Krizi (Sıdkın Ölmesi ve Dijital Yeis)"]
+    A --> D["Nursi - Akif Hattı (Epistemik ve Ahlakî Direniş)"]
+    D --> E["Medresetüzzehra Modeli (Akıl ve Vicdan İmtizacı)"]
+    D --> F["Asım'ın Nesli Ahlakı (Sa'y ve Doğru Tevekkül)"]
+    E --> G["Emanet Merkezli Bilim ve Teknoloji (21. Yüzyıl)"]
+    F --> G
+    G --> H["İnsan Onurunu Koruyan Dijital Medeniyet"]
+```
+
+### Fikir Halkası Müzakere Soruları
+
+1. *Deepfake* ve üretken yapay zekâ kaynaklı dezenformasyonun hızla yayıldığı bir ortamda, *Hutbe-i Şamiye*'deki **sıdk (doğruluk)** ilkesi kurumsal ve bireysel düzeyde hangi doğrulama alışkanlıklarını zorunlu kılar?
+2. Öğrencilerin ve araştırmacıların düşünme, okuma ve yazma emeğini tamamen yapay zekâya devretmesi, Mehmet Akif'in eleştirdiği **"yanlış tevekkül"** ve atalet hastalığının dijital bir türevi olarak değerlendirilebilir mi?
+3. *Medresetüzzehra* projesinin akıl ile vicdanı birleştiren çift kanatlı yaklaşımı, bugünün teknoloji fakültelerinde veya Ar-Ge ekiplerinde nasıl somut bir çalışma kültürüne dönüştürülebilir?
+
+### Uygulama Görevi
+
+**Dijital Çağda Altı Hastalık – Altı İlaç Denetimi:** *Hutbe-i Şamiye*'de sayılan altı hastalığı (*yeis, sıdkın ölmesi, adavet, nuranî rabıtaları unutmak, istibdat, şahsî menfaatçilik*) bir haftalık dijital yaşamınız ve çalışma ortamınız üzerinden gözlemleyin. Her biri için bir somut dijital tezahür (örneğin doğrulanmadan haber paylaşmak, sosyal medya kutuplaşmasına katılmak, üretmek yerine pasif tüketmek) belirleyin ve karşısına Akif'in *sa'y* ahlakına uygun uygulanabilir bir **"Haftalık Dijital Sıdk ve Mesai Protokolü"** yazıp uygulayın.
+
+---
+
 [← Önceki: Gökalp Sosyolojisi ve Pozitivizm Çıkmazı](Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md) | [Modül 1 Dizini](README.md) | [Sonraki: Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması →](Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md)

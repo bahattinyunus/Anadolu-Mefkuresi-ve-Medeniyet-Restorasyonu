@@ -125,4 +125,58 @@ Bir medeniyetin insan anlayışı, en somut biçimde kurduğu **okulda, şehirde
 
 ---
 
+## 7. Kurumsal Ölçme Aracı: Cansever Şehirciliği Ölçüt ve Skor Matrisi
+
+Turgut Cansever'in insan ölçekli mahalle ve *Kerim Akıllı Şehir* ilkeleri, belediye imar şartnamelerine, kentsel dönüşüm ihalelerine ve yeni yerleşim projelerine girmediği sürece yalnızca estetik bir özlem olarak kalır. Bunu somut bir mühendislik ve şehir planlama denetimine dönüştürmek için **100 puanlık Kerim Şehir ve Mahalle Kalite Skor Matrisi** geliştirilmiştir. Her yeni imar planı veya dönüşüm projesi, yapı ruhsatı ve kamu finansmanı almadan önce bu altı ana eksende ölçülür ve sonuçlar *Mahalle Şûrası* ile kamuya açık biçimde paylaşılır.
+
+### A. 100 Puanlık Kerim Şehir Ölçüt ve Skor Matrisi
+
+| Değerlendirme Ekseni | Ağırlık | Somut Mühendislik ve Planlama Ölçütü | Asgarî Geçer Eşik (Kabul) | Örnek Medeniyet Düzeyi (Tam Puan) |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. İnsan Ölçeği ve Yatay Kompaktlık** | 20 Puan | Ortalama kat adedi, sokak genişliği/bina yüksekliği oranı (*H/W*) ve gökyüzü görüş faktörü | Konutlarda ≤ 4 kat; *H/W* ≤ 1,2; her konutun gün ışığı hakkı korunur | 2–3 katlı avlulu kompakt doku; *H/W* = 0,7–1,0; topoğrafyaya %100 uyum |
+| **2. Kademeli Mahremiyet ve Kamusal Denge** | 15 Puan | Meydan → sokak → avlu → konut geçiş derinliği ve komşu cephe görüş açısı | Doğrudan pencere-pencere çakışmasının önlenmesi; yarı-özel giriş eşiği | Her konutta avlu/bahçe veya mahremiyetli eyvan; yaşayan zemin kat |
+| **3. Deprem ve Afet Direnci** | 20 Puan | Yapı taşıyıcı güvenliği, toplanma alanı yürüyüş mesafesi ve 72 saatlik otonomi | 300 m içinde güvenli açık alan; güncel deprem yönetmeliğinin %20 üstü güvenlik | Ahşap/CLT-taş hibrit hafif taşıyıcı; mahalle mikro-şebekesi ve yerel su deposu |
+| **4. Biyoklimatik ve Ekolojik Emanet** | 15 Puan | Geçirimli zemin oranı, yağmur suyu hasadı, gri su geri dönüşümü ve yerel malzeme payı | ≥ %35 geçirimli zemin; çatılarda yağmur suyu toplama zorunluluğu | ≥ %50 geçirimli zemin + mahalle bostanı; ≥ %60 yerel düşük karbonlu malzeme |
+| **5. Yürünebilir Karma Kullanım** | 15 Puan | Mektep, mescid, sağlık ocağı, esnaf çarşısı ve toplu taşımaya yaya erişim süresi | Temel ihtiyaçların %70'ine ≤ 15 dk yürüyüşle erişim | Temel ihtiyaçların %95'ine ≤ 10 dk kesintisiz gölgeli yaya/bisiklet erişimi |
+| **6. Gözetimsiz Akıllılık ve Mahremiyet** | 15 Puan | Uç bilişim (*edge-only*) oranı, biyometrik gözetim yasağı ve açık protokol uyumu | Sıfır merkezî yüz tanıma; açık kaynaklı belediye sensör veri sözleşmesi | %100 anonim uç bilişim + *Mahalle Şûrası* yıllık teknik mahremiyet denetimi |
+
+### B. Derecelendirme, Teşvik ve Veto Mekanizması
+
+Skor matrisinin gerçek bir yaptırım gücü taşıması için üç derecelendirme kademesi ve **kırmızı çizgi veto kuralı** uygulanır:
+* **0–59 Puan (Rant ve Yabancılaşma Riski — Ret):** Proje kamu altyapı teşviki ve katılımcı vakıf finansmanı alamaz; revizyon zorunludur.
+* **60–79 Puan (Uyumlu Mahalle Adayı):** Şartlı ruhsat verilir; eksik kalan ekolojik veya yürünebilirlik kalemleri için 24 aylık iyileştirme taahhüdü alınır.
+* **80–100 Puan (Kerim Şehir Sertifikası):** Düşük maliyetli *müşareke* konut finansmanı, raylı sistem önceliği ve *Dijital Vakıf* akıllı altyapı hibelerinden yararlanır.
+* **Kırmızı Çizgi Veto Kuralı:** Toplam puan 80'i geçse dahi, **Deprem Direnci** veya **Gözetimsiz Mahremiyet** ekseninde asgarî eşiğin altında kalan hiçbir proje onaylanamaz.
+
+```mermaid
+flowchart LR
+    A["İmar veya Dönüşüm Projesi (Taslak)"] --> B["6 Eksenli Teknik Skorlama (100 Puan Matrisi)"]
+    B --> C{"Kırmızı Çizgi Kontrolü (Deprem ve Mahremiyet)"}
+    C -->|"Eşik Altı"| D["Zorunlu Tasarım Revizyonu (Proje Reddi)"]
+    C -->|"Eşik Üstü"| E{"Toplam Skor Değerlendirmesi"}
+    E -->|"60-79 Puan"| F["Şartlı Ruhsat ve İyileştirme Planı"]
+    E -->|"80-100 Puan"| G["Mahalle Şûrası Onayı ve Kerim Şehir Sertifikası"]
+    G --> H["Müşareke Finansmanı ve Açık Altyapı Desteği"]
+```
+
+---
+
+## Fikir Halkası Müzakere Soruları
+
+1. Kırmızı çizgi veto kuralında deprem güvenliği ile dijital mahremiyetin aynı ağırlıkta tutulması, 21. yüzyıl belediyeciliğinde "güvenlik uğruna gözetim" baskısına karşı nasıl bir hukukî dayanak oluşturur?
+2. Mevcut yoğun betonarme dokuya sahip bir Anadolu şehrinde, yık-yap rant döngüsüne düşmeden skor matrisindeki **yürünebilirlik**, **geçirimli zemin** ve **kademeli mahremiyet** puanlarını yükseltecek en etkili kademeli dönüşüm adımları nelerdir?
+3. *Kerim Şehir Sertifikası* alan projelere katılım finansı ve raylı ulaşım önceliği tanınması, müteahhitlik piyasasındaki yüksek katlı rant iştahını zamanla yatay-kompakt kalite rekabetine çevirebilir mi?
+
+---
+
+## Uygulama Görevi
+
+**Görev: Kendi Mahallenizin Kerim Şehir Karnesini Çıkarın**  
+Yaşadığınız veya yakından tanıdığınız bir mahalleyi (yaklaşık 400–500 metrelik bir yürüyüş yarıçapı) yukarıdaki **100 Puanlık Kerim Şehir Ölçüt Matrisi** üzerinden saha gözlemiyle puanlayın:
+1. Altı eksenin her biri için somut gözlem verisi toplayın (örneğin ortalama kat adedi, en yakın açık toplanma alanına yürüyüş süresi, sokak gölgelendirmesi, geçirimsiz asfalt oranı ve temel ihtiyaçlara erişim dakikası).
+2. Mahallenin toplam skorunu hesaplayıp en zayıf iki ekseni belirleyin.
+3. Belediyeye ve *Mahalle Şûrası*na sunulabilecek, yüksek bütçe gerektirmeyen üç somut iyileştirme önerisini (örneğin bir otopark adasının geçirimli mahalle meydanına dönüşümü veya yağmur suyu hasadı pilotu) tek sayfalık bir rapor hâline getirin.
+
+---
+
 [← Önceki: Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu](Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) | [Modül 3 Dizini](README.md) | [Sonraki: Medeniyet İktisadı, Dijital Vakıf ve Adil Finans →](Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md)

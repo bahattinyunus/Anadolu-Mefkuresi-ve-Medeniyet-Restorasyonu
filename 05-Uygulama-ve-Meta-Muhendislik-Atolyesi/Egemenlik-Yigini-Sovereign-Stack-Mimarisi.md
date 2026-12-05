@@ -170,6 +170,43 @@ Kemal Tahir'in *Devlet Ana* eserindeki koruyucu ve adil *Kerim Devlet* anlayış
 
 ---
 
+## 10. Canlıya Alım (Go-Live) Kontrol Listesi ve DRILL Senaryo Özet Tablosu
+
+Egemenlik Yığını üzerinde geliştirilen bir kamu hizmeti, kurumsal yapay zekâ platformu veya kritik veri deposu üretim ortamına alınmadan önce yalnızca fonksiyonel testlerden değil, **bağımsızlık, kriptografik bütünlük ve kesinti dayanıklılığı** kapılarından da geçmek zorundadır. Canlıya alım onayı; Sistem Mühendisliği, Bilgi Güvenliği/Kripto ekibi ve [AI Hizalama ve Etik Denetim Çerçevesi](AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) denetçilerinin ortak imzasıyla verilir.
+
+### 10.1. Aşamalı Canlıya Alım (Go-Live) Kontrol Listesi
+
+**Aşama A — T-7 Gün: Yapılandırma, SBOM ve Kripto Dondurma**
+* [ ] Tüm üretim kapsayıcı imajları ve model ağırlıkları (`.safetensors`) için `CycloneDX`/`SPDX` SBOM üretildi ve yerel Harbor yansısında `ML-DSA` + `cosign` ile imzalandı.
+* [ ] `Zero-Egress` ağ politikaları (Cilium / eBPF) test kümesinde doğrulandı; dış DNS, dış NTP ve dış telemetri uç noktalarına giden tek bir paket (`0 egress leak`) kalmadı.
+* [ ] İç HSM destekli yerel PKI üzerinden tüm servisler için mTLS sertifikaları ve `ML-KEM-768` hibrit TLS yapılandırması basıldı; otomatik sertifika yenileme döngüsü sınandı.
+* [ ] Kişisel veri taşıyan tüm Katman 2 depoları için *Emanet* şifrelemesi (`AES-256-GCM`), erişim rol matrisi ve değiştirilemez denetim izi (*append-only audit log*) doğrulandı.
+
+**Aşama B — T-24 Saat: Çevrimdışı Hazırlık ve Geri Dönüş (Rollback) Provası**
+* [ ] Yurt içi birincil ve ikincil veri merkezleri arasındaki eşzamanlı çoğaltma (*synchronous replication*) gecikmesi ve veri tutarlılığı doğrulandı.
+* [ ] Önceki kararlı sürüme **10 dakikanın altında** tek komutla geri dönüş (*rollback*) provası başarıyla tamamlandı; veritabanı şema göçlerinin geriye uyumlu olduğu onaylandı.
+* [ ] Yerel Prometheus/Loki/Grafana alarmları ve nöbetçi ekip eskalasyon zinciri dış SaaS bildirim aracına bağımlı olmadan test edildi.
+
+**Aşama C — T-0 / T+72 Saat: Kademeli Trafik Devri ve Gözlem**
+* [ ] Trafik önce `%5` → `%25` → `%100` kademeli (*canary*) geçişle açıldı; `5xx` hata oranı `< %0.1` ve `p99` gecikme SLA sınırı içinde kaldı.
+* [ ] İlk 72 saatlik gözlem penceresinde yerel çıkarım (`vLLM`) GPU bellek kararlılığı, OPA politika kapısı ret günlükleri ve insan onayı (*Human-in-the-Loop*) kuyruk süreleri raporlanarak canlıya alım dosyası kapatıldı.
+
+### 10.2. DRILL Senaryo Özet ve Operasyonel Sorumluluk Tablosu
+
+Bölüm 7'de tanımlanan beş dayanıklılık tatbikatının yıllık operasyonel takvimi, sorumlu rolleri, otomatik yedekleme (*fallback*) mekanizmaları ve denetim kanıtları aşağıdaki özet matriste toplanmıştır:
+
+| Tatbikat | Odak Riski | Sıklık | Birincil Sorumlu Rol | Otomatik Fallback Mekanizması | Zorunlu Denetim Kanıtı |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| **DRILL-01** | Küresel fiber / BGP izolasyonu | Yılda 2 kez | Ağ & Egemen Bulut Ekibi | Yerel kök DNS + ulusal IXP yönlendirme | 24 saatlik sıfır dış egress eBPF raporu ve `%100` iç erişim kaydı |
+| **DRILL-02** | Dış SaaS & LLM API *kill-switch* | Çeyreklik | AI Platform & SRE Ekibi | Yerel `vLLM` kümesi + yerel Keycloak OIDC | API kesinti anında `0` adet `5xx` yanıtı ve `<= 15 dk` geçiş izi |
+| **DRILL-03** | GitHub / PyPI / Docker ambargosu | Yılda 2 kez | DevSecOps & Derleme Ekibi | Air-gapped Harbor / APT / PyPI yansısı | Çevrimdışı tekrarlanabilir derleme hash eşleşmesi + SBOM imzası |
+| **DRILL-04** | Dış CA iptali & NTP sapması | Yılda 2 kez | Kripto & PKI Mühendisliği | İç HSM Kök CA + GPS/atomik yerel NTP | Kesintisiz mTLS el sıkışma metriği ve zaman damgası doğrulaması |
+| **DRILL-05** | Birincil veri merkezi kaybı | Yılda 1 kez | Altyapı & İş Sürekliliği | İkincil yurt içi merkez + LEO uydu linki | `RTO <= 30 dk`, `RPO <= 1 dk` ve sıfır veri kaybı tutanağı |
+
+Her tatbikat sonrasında 5 iş günü içinde **"Kusursuz Olmayan Noktalar ve İyileştirme Kaydı" (Blameless Post-Mortem)** çıkarılır; belirlenen açıklar kapatılmadan bir sonraki büyük sürümün canlıya alım onayı verilmez.
+
+---
+
 ## 💡 Uygulama Görevi
 
 Çalıştığınız veya tasarladığınız bir yazılım projesinin bağımlılık haritasını ve CBOM özetini çıkarın; **dış internet, ticari LLM API ve yabancı paket depoları 24 saat kapatıldığında (`DRILL-01` + `DRILL-02` + `DRILL-03`) sistemin hangi katmanda durduğunu** test ederek bir "Sovereign Stack Geçiş ve Dayanıklılık Notu" hazırlayın.

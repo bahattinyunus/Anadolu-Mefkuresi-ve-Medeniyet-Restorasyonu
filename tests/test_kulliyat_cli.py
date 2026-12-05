@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 import contextlib
+from datetime import date
 import io
 import json
 import sys
 import tempfile
 import unittest
+from unittest import mock
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -535,6 +538,222 @@ class TestKulliyatCLI(unittest.TestCase):
 
         with contextlib.redirect_stderr(io.StringIO()):
             self.assertEqual(kulliyat_cli.main(["init-rfc", "--no", "1", "--title", "   "]), 2)
+
+    def test_sitemap_command(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            assets = tmp / "assets"
+            assets.mkdir(parents=True, exist_ok=True)
+            (assets / "alpha.jpg").write_bytes(b"\xff\xd8\xff\xe0")
+            (assets / "beta.png").write_bytes(b"\x89PNG\r\n\x1a\n")
+            (assets / "ignore.svg").write_text("<svg></svg>", encoding="utf-8")
+            (assets / "notes.txt").write_text("not an image", encoding="utf-8")
+
+            with mock.patch.object(kulliyat_cli, "REPO_ROOT", tmp):
+                # 1) Listeleme (metin + JSON): kök URL + yalnız .jpg/.png varlıkları
+                buf_list = io.StringIO()
+                with contextlib.redirect_stdout(buf_list):
+                    rc_list = kulliyat_cli.main(["sitemap", "--json"])
+                self.assertEqual(rc_list, 0)
+                listed = json.loads(buf_list.getvalue())
+                self.assertEqual(listed["url_sayisi"], 3)
+                self.assertEqual(
+                    listed["urller"],
+                    [
+                        kulliyat_cli.PAGES_BASE_URL,
+                        f"{kulliyat_cli.PAGES_BASE_URL}assets/alpha.jpg",
+                        f"{kulliyat_cli.PAGES_BASE_URL}assets/beta.png",
+                    ],
+                )
+
+                # 2) --write ve --check birlikte kullanım hatası -> 2
+                with contextlib.redirect_stderr(io.StringIO()):
+                    self.assertEqual(kulliyat_cli.main(["sitemap", "--write", "--check"]), 2)
+
+                # 3) Eksik sitemap.xml ile --check -> 1
+                with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                    self.assertEqual(kulliyat_cli.main(["sitemap", "--check"]), 1)
+
+                # 4) --write: BOM'suz geçerli UTF-8 XML ve bugünün lastmod değeri
+                buf_write = io.StringIO()
+                with contextlib.redirect_stdout(buf_write):
+                    rc_write = kulliyat_cli.main(["sitemap", "--write", "--json"])
+                self.assertEqual(rc_write, 0)
+                written_payload = json.loads(buf_write.getvalue())
+                self.assertEqual(written_payload["durum"], "yazildi")
+                self.assertEqual(written_payload["lastmod"], date.today().isoformat())
+
+                sitemap_file = tmp / "docs" / "sitemap.xml"
+                self.assertTrue(sitemap_file.is_file())
+                raw_xml = sitemap_file.read_bytes()
+                self.assertIsNone(kulliyat_cli.check_bom(raw_xml))
+                root_el = ET.fromstring(raw_xml.decode("utf-8"))
+                self.assertTrue(root_el.tag.endswith("urlset"))
+                self.assertIn(f"<lastmod>{date.today().isoformat()}</lastmod>", raw_xml.decode("utf-8"))
+
+                # 5) --check geçerli sitemap -> 0
+                buf_chk = io.StringIO()
+                with contextlib.redirect_stdout(buf_chk):
+                    rc_chk = kulliyat_cli.main(["sitemap", "--check", "--json"])
+                self.assertEqual(rc_chk, 0)
+                chk_data = json.loads(buf_chk.getvalue())
+                self.assertTrue(chk_data["gecerli"])
+                self.assertEqual(chk_data["url_sayisi"], 3)
+                self.assertEqual(chk_data["varlik_sayisi"], 2)
+
+                # 6) Eksik varlığa işaret eden sitemap -> 1
+                bad_asset_xml = kulliyat_cli.render_sitemap_xml(
+                    [kulliyat_cli.PAGES_BASE_URL, f"{kulliyat_cli.PAGES_BASE_URL}assets/olmayan.jpg"]
+                )
+                sitemap_file.write_text(bad_asset_xml, encoding="utf-8")
+                buf_bad_asset = io.StringIO()
+                with contextlib.redirect_stdout(buf_bad_asset):
+                    rc_bad_asset = kulliyat_cli.main(["sitemap", "--check", "--json"])
+                self.assertEqual(rc_bad_asset, 1)
+                self.assertFalse(json.loads(buf_bad_asset.getvalue())["gecerli"])
+
+                # 7) Bozuk XML -> 1
+                sitemap_file.write_text("<urlset><url><loc>broken", encoding="utf-8")
+                with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                    self.assertEqual(kulliyat_cli.main(["sitemap", "--check"]), 1)
+
+                # 8) UTF-8 BOM içeren sitemap -> 1
+                sitemap_file.write_bytes(b"\xef\xbb\xbf" + raw_xml)
+                with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                    self.assertEqual(kulliyat_cli.main(["sitemap", "--check"]), 1)
+
+    def test_site_check_command(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            (tmp / "assets").mkdir(parents=True, exist_ok=True)
+            (tmp / "docs").mkdir(parents=True, exist_ok=True)
+            (tmp / ".github" / "workflows").mkdir(parents=True, exist_ok=True)
+
+            (tmp / "assets" / "banner.jpg").write_bytes(b"\xff\xd8\xff\xe0")
+            valid_html = (
+                "<!doctype html><html><head><title>Test</title></head>"
+                '<body><img src="../assets/banner.jpg"><script src="kulliyat-data.js"></script></body></html>\n'
+            )
+            (tmp / "docs" / "index.html").write_text(valid_html, encoding="utf-8")
+            (tmp / "docs" / "kulliyat-data.js").write_text(
+                'window.KULLIYAT_DATA = {"schema_version":3,"studies":[]};\n',
+                encoding="utf-8",
+            )
+            (tmp / ".github" / "workflows" / "pages.yml").write_text("name: Pages\n", encoding="utf-8")
+
+            with mock.patch.object(kulliyat_cli, "REPO_ROOT", tmp):
+                # 1) Opsiyonel dosyalar eksikken yine temiz (0) ama 5 uyarı raporlanmalı
+                buf_warn = io.StringIO()
+                with contextlib.redirect_stdout(buf_warn):
+                    rc_warn = kulliyat_cli.main(["site-check", "--json"])
+                self.assertEqual(rc_warn, 0)
+                rep_warn = json.loads(buf_warn.getvalue())
+                self.assertTrue(rep_warn["temiz"])
+                self.assertEqual(rep_warn["hata_sayisi"], 0)
+                self.assertEqual(rep_warn["uyari_sayisi"], 5)
+
+                # 2) Tüm opsiyonel dosyalar doluyken 0 hata, 0 uyarı
+                for rel_opt in kulliyat_cli.OPTIONAL_SITE_FILES:
+                    (tmp / rel_opt).write_text("ok\n", encoding="utf-8")
+                buf_clean = io.StringIO()
+                with contextlib.redirect_stdout(buf_clean):
+                    rc_clean = kulliyat_cli.main(["site-check", "--json"])
+                self.assertEqual(rc_clean, 0)
+                rep_clean = json.loads(buf_clean.getvalue())
+                self.assertTrue(rep_clean["temiz"])
+                self.assertEqual(rep_clean["uyari_sayisi"], 0)
+
+                # 3) Boş opsiyonel dosya uyarı vermeli
+                (tmp / "docs" / "robots.txt").write_text("   \n", encoding="utf-8")
+                rep_empty_opt = kulliyat_cli.validate_static_site(tmp)
+                self.assertTrue(rep_empty_opt["temiz"])
+                self.assertEqual(rep_empty_opt["uyari_sayisi"], 1)
+                self.assertEqual(rep_empty_opt["opsiyonel_dosyalar"]["docs/robots.txt"], "bos")
+
+                # 4) Harici CDN script bağımlılığı ve eksik varlık -> 1
+                (tmp / "docs" / "index.html").write_text(
+                    '<html><img src="../assets/yok.png"><script src="https://cdn.example.com/x.js"></script></html>',
+                    encoding="utf-8",
+                )
+                buf_cdn = io.StringIO()
+                with contextlib.redirect_stdout(buf_cdn):
+                    rc_cdn = kulliyat_cli.main(["site-check", "--json"])
+                self.assertEqual(rc_cdn, 1)
+                rep_cdn = json.loads(buf_cdn.getvalue())
+                self.assertFalse(rep_cdn["temiz"])
+                self.assertTrue(any("[CDN]" in e for e in rep_cdn["hatalar"]))
+                self.assertTrue(any("[ASSET]" in e for e in rep_cdn["hatalar"]))
+
+                # 5) docs/index.html UTF-8 BOM -> 1
+                (tmp / "docs" / "index.html").write_bytes(b"\xef\xbb\xbf" + valid_html.encode("utf-8"))
+                rep_bom = kulliyat_cli.validate_static_site(tmp)
+                self.assertFalse(rep_bom["temiz"])
+                self.assertTrue(any("[BOM]" in e for e in rep_bom["hatalar"]))
+
+                # 6) Bozuk kulliyat-data.js ve eksik workflow -> 1
+                (tmp / "docs" / "index.html").write_text(valid_html, encoding="utf-8")
+                (tmp / "docs" / "kulliyat-data.js").write_text("window.KULLIYAT_DATA = {bozuk};\n", encoding="utf-8")
+                (tmp / ".github" / "workflows" / "pages.yml").unlink()
+                rep_js = kulliyat_cli.validate_static_site(tmp)
+                self.assertFalse(rep_js["temiz"])
+                self.assertTrue(any("[DATA]" in e for e in rep_js["hatalar"]))
+                self.assertTrue(any("[WORKFLOW]" in e for e in rep_js["hatalar"]))
+
+    def test_links_report_command(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            (tmp / "01-Mod").mkdir(parents=True, exist_ok=True)
+            (tmp / "02-Mod").mkdir(parents=True, exist_ok=True)
+
+            (tmp / "README.md").write_text(
+                "# Kök\n"
+                "[M1](01-Mod/README.md)\n"
+                "[A](01-Mod/bagli.md)\n"
+                "[B](01-Mod/bagli.md#bolum)\n"
+                "[Dis](https://example.com)\n"
+                "```md\n[KodIci](02-Mod/yetim.md)\n```\n",
+                encoding="utf-8",
+            )
+            (tmp / "01-Mod" / "README.md").write_text(
+                "# Mod 1\n[Bagli](bagli.md)\n",
+                encoding="utf-8",
+            )
+            (tmp / "01-Mod" / "bagli.md").write_text(
+                "# Bağlı Çalışma\n[Ana](../README.md)\n",
+                encoding="utf-8",
+            )
+            (tmp / "02-Mod" / "README.md").write_text("# Mod 2\n", encoding="utf-8")
+            (tmp / "02-Mod" / "yetim.md").write_text(
+                "# Yetim Çalışma\n[Kendine](yetim.md#baslik)\n",
+                encoding="utf-8",
+            )
+
+            with mock.patch.object(kulliyat_cli, "REPO_ROOT", tmp):
+                # 1) --top 2 ve --orphans JSON çıktısı
+                buf_json = io.StringIO()
+                with contextlib.redirect_stdout(buf_json):
+                    rc_json = kulliyat_cli.main(["links-report", "--top", "2", "--orphans", "--json"])
+                self.assertEqual(rc_json, 0)
+                data = json.loads(buf_json.getvalue())
+                self.assertEqual(data["taranan_dosya"], 5)
+                self.assertEqual(data["toplam_baglanti"], 6)
+                self.assertEqual(len(data["en_cok_baglantili"]), 2)
+                self.assertEqual(data["en_cok_baglantili"][0], {"dosya": "README.md", "baglanti_sayisi": 3})
+                self.assertEqual(data["yetim_sayisi"], 1)
+                self.assertEqual(data["yetimler"], ["02-Mod/yetim.md"])
+
+                # 2) Metin çıktısı --orphans ile yetimi listelemeli
+                buf_txt = io.StringIO()
+                with contextlib.redirect_stdout(buf_txt):
+                    rc_txt = kulliyat_cli.main(["links-report", "--top", "3", "--orphans"])
+                self.assertEqual(rc_txt, 0)
+                out_txt = buf_txt.getvalue()
+                self.assertIn("README.md", out_txt)
+                self.assertIn("02-Mod/yetim.md", out_txt)
+
+                # 3) Negatif --top -> kullanım hatası (2)
+                with contextlib.redirect_stderr(io.StringIO()):
+                    self.assertEqual(kulliyat_cli.main(["links-report", "--top", "-1"]), 2)
 
     def test_portal_dataset_completeness(self) -> None:
         dataset = kulliyat_cli.build_portal_dataset()

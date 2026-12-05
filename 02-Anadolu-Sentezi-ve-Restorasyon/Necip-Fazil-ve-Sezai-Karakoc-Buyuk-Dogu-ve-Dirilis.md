@@ -129,4 +129,57 @@ Bugünün gençliğinde zaman zaman iki uç savrulma görülür: Ya derinliği v
 
 ---
 
+## 7. Külliyat İçinde Konumlandırma: Büyük Doğu–Diriliş Hattının Sistem Mimarisi
+
+Bir medeniyetin yeniden inşası, sistem mühendisliği diliyle iki farklı zaman ölçeğinin eşgüdümünü gerektirir: **yüksek aktivasyon enerjisi** (ataleti ve öğrenilmiş çaresizliği kıran ilk itki) ve **uzun dönemli yapısal kararlılık** (nesiller boyu sürecek kurum, dil ve bilim birikimi). Necip Fazıl'ın *Büyük Doğu* hamlesi birinci bileşeni, Sezai Karakoç'un *Diriliş* ekolü ise ikinci bileşeni temsil eder. Yapay zekâ, küresel medya ve algoritmik kültür çağında dilin yoksullaşması ve kavramların yabancılaşması, yalnızca edebî bir kayıp değil doğrudan bir **epistemik egemenlik** krizidir. Büyük dil modellerinin ağırlıkla yabancı kavram setleriyle eğitildiği bir dünyada, kendi şiir, kıssa ve metafizik hafızasını diri tutamayan toplumlar yalnızca teknoloji tüketicisi değil, aynı zamanda **anlam tüketicisi** konumuna düşer.
+
+> **Eserden Öz (*Edebiyat Yazıları* — Sezai Karakoç):** Bir milletin edebiyatı ve sanat dili kuruduğunda, onun düşünme ufku ve tarihî hafızası da daralır; gerçek diriliş, kadim hakikat ve medeniyet sembollerini çağın en diri anlatım gücüyle yeniden işleyerek insanlığa yeni bir estetik ve ahlak iklimi sunmakla mümkündür.
+
+Büyük Doğu–Diriliş hattı, külliyatın diğer kurucu damarlarıyla mukayese edildiğinde özgün tamamlayıcılığı daha net görünür:
+
+| Düşünür / Hat | Kurucu Odak | Kriz Okuması | Fikir ve Sanat Yöntemi | 21. Yüzyıl Teknoloji ve Kurum Çıkarımı |
+| :--- | :--- | :--- | :--- | :--- |
+| **Necip Fazıl & Sezai Karakoç** | Aksiyon heyecanı (*Büyük Doğu*) ile metafizik sabrın (*Diriliş*) birleşimi | Taklitçi Batıcılığın ürettiği özgüven kaybı ve aşkın hakikatten kopuş | Gür hitabetli *Poetika* ile kıssa ve sembol yüklü diriliş estetiği | Cesur stratejik hedef koyma + 30 yıllık temel bilim ve dil hafızası yatırımı |
+| **[Nursi–Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md)** | İmanî direniş, *Asım'ın Nesli* ve akıl–kalp bütünlüğü | Pozitivist materyalizmin ve yeisin toplumsal direnci çökertmesi | *Safahat* gerçekçiliği ve *Risale-i Nur*'un tahkikî iman yöntemi | Ahlaklı bilim insanı yetiştirme ve [Kâinat Okulu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) eğitim modeli |
+| **[Yahya Kemal ve Tanpınar](Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)** | Tarihî süreklilik, musikî, şehir ve dil estetiği | Ani kültürel kopuşun doğurduğu zamansal ve mekânsal yabancılaşma | *İmtidad* (değişerek devam etme) ve estetik hafıza inşası | Dijital arşivcilik, estetik arayüz tasarımı ve tarihî şehir bilinci |
+| **[Aliya İzzetbegoviç](Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)** | Doğu–Batı ikilemini aşan *Üçüncü Yol* ve insan onuru | Saf materyalizm ile dünyadan kopuk ruhçuluk arasındaki iki uç savrulma | Felsefî tahlil, ahlakî hukuk ve pratik devlet adamlığı | [Yapay Zekâ ve Meta-Mühendislik Ahlakı](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) için değer dengesi |
+| **[Seyyid Ahmet Arvasi](Arvasi-ve-Turk-Islam-Ulkusu.md)** | Türk-İslam Ülküsü, gençlik pedagojisi ve kültür-medeniyet sentezi | İdeolojik kutuplaşma ve gençliğin millî-manevî köklerden uzaklaşması | Sistematik pedagoji, sosyolojik şuur ve teşkilatlı fikir eğitimi | Disiplinli fikir halkaları ve yerli Ar-Ge takımı kültürü |
+
+```mermaid
+flowchart TD
+    A["Büyük Doğu (Aktivasyon Enerjisi ve Özgüven)"] --> C["Çift Katmanlı Medeniyet Motoru"]
+    B["Diriliş (Metafizik Sabır ve İçsel Arınma)"] --> C
+    C --> D["Dil, Şiir ve Kavram Hafızası (Epistemik Egemenlik)"]
+    C --> E["Uzun Vadeli Kurum ve Ar-Ge Disiplini (30-50 Yıl)"]
+    D --> F["Yerli Külliyat ve Dijital Kültür Altyapısı"]
+    E --> F
+    F --> G["Özgün 21. Yüzyıl Medeniyet Üretimi"]
+```
+
+---
+
+## 🗣️ Fikir Halkası Müzakere Soruları
+
+*(Bu sorular, [Seminer ve Fikir Halkası El Kitabı](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) rehberliğinde derinlikli müzakere oturumları için kurgulanmıştır.)*
+
+1. Sosyal medyanın saniyelerle ölçülen dikkat ekonomisinde, Necip Fazıl'ın **aksiyon heyecanı** sığ bir öfke diline kaymadan, Sezai Karakoç'un **metafizik sabrı** ise pasif bir bekleyişe dönüşmeden nasıl dengelenebilir?
+2. Küresel yapay zekâ ve büyük dil modellerinin Türkçe kavramsal dünyayı düzleştirme riskine karşı, *Büyük Doğu* ve *Diriliş* metinlerinin temsil ettiği **estetik ve metafizik dil derinliği** dijital çağda nasıl korunup yeniden üretilebilir?
+3. *Diriliş Neslinin Amentüsü*nde vurgulanan içsel nefs muhasebesi, modern teknoloji takımlarında ve akademik çalışma gruplarında şeffaf öz eleştiri ve uzun soluklu kurumsal dayanıklılık kültürüne nasıl dönüştürülebilir?
+
+---
+
+## 🛠️ Uygulama Görevi
+
+**Görev Başlığı:** *Kavramsal Hafıza ve Türkçe Külliyat Kalite Önerisi (RFC)*
+
+* **Bağlam:** Türkçe yapay zekâ sistemlerinin ve dijital eğitim platformlarının medeniyet kavramlarını (*diriliş, emanet, adalet, imtidad, fütüvvet*) bağlamından koparmadan temsil edebilmesi için teknik bir tasarım önerisi hazırlayın.
+* **Referans Çerçeveler:** [RFC Şablonu (RFC_SABLONU.md)](../templates/RFC_SABLONU.md) ve [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md).
+* **Beklenen Çıktılar (4 Bölüm):**
+  1. **Kavram Seti ve Anlam Haritası:** *Büyük Doğu* ve *Diriliş* ekseninden seçilen en az 10 temel kavramın doğru bağlam tanımları ve yaygın yanlış kullanımları.
+  2. **Değerlendirme Test Kiti (Benchmark):** Bir dil modelinin bu kavramları yüzeysel slogan yerine tarihî ve felsefî derinliğiyle işleyip işlemediğini ölçen 15 test sorusu.
+  3. **Editoryal ve Etik Denetim Akışı:** Külliyat verisinin derlenmesi, kaynak doğrulanması ve uydurma alıntıların (halüsinasyon) engellenmesi için doğrulama adımları.
+  4. **Uzun Vadeli Bakım Planı:** 5 yıllık sürüm güncelleme, topluluk hakemliği ve açık arşivleme takvimi.
+
+---
+
 [← Önceki: Kemal Tahir: Kerim Devlet ve Yerlilik](Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) | [Modül 2 Dizini](README.md) | [Sonraki: Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza →](Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)

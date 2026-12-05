@@ -206,6 +206,66 @@ Değerlendirilen diğer yaklaşımlar neden tercih edilmedi?
 
 ---
 
+## 9. Genişletilmiş RFC Durum Yaşam Döngüsü ve `CONFLICTS.md` Örneği
+
+Büyük ve çok kurumlu açık kaynak topluluklarında yalnızca teklifin nasıl açılacağı değil; **acil güvenlik yamalarının geriye dönük denetimi**, **çıkar çatışması (*COI*) nedeniyle çekimser kalma kuralı** ve **yürürlükteki bir kararın geri alınması (*rollback / superseded*)** da net durum geçişleriyle tanımlanmalıdır.
+
+### 9.1. Uçtan Uca RFC Durum Geçiş Diyagramı (Acil Güvenlik ve Geri Dönüş Dâhil)
+
+```mermaid
+flowchart TD
+    S0["Başlangıç: Sorun veya Mimari İhtiyaç"] --> S1["Taslak (Draft: RFC-TEMPLATE Dolduruldu)"]
+    S0 -->|"Kritik Zero-Day Açığı"| F1["Acil Güvenlik Yaması (Fast-Track Advisory)"]
+    F1 -->|"72 Saat İçinde Geriye Dönük Kayıt"| S2
+
+    S1 --> S2["Açık İstişare (Meşveret Penceresi: 7-14 Gün)"]
+    S2 --> S3["Teknik, Güvenlik ve Emanet Süzgeci"]
+    S3 -->|"Eksik Kanıt veya Tasarım Revizyonu"| S2
+    S3 --> S4["Çıkar Çatışması Kontrolü (CONFLICTS.md ve %33 Tavan)"]
+    S4 --> S5{"Şûra Oylaması (Çift Nisap Sağlandı mı?)"}
+
+    S5 -->|"Reddedildi"| R1["Gerekçeli Arşiv (Rejected: Ders Kaydı)"]
+    S5 -->|"Kabul veya Şerhli Kabul"| S6["Aktif Uygulama (Referans PR ve Test Kapısı)"]
+    S6 --> S7["Yürürlükte (Active: Vakıf Defterine İşlendi)"]
+    S7 -->|"Yeni Mimari RFC İle Değiştirildi"| S8["Hükümsüz (Superseded: Tarihsel Arşiv)"]
+    S7 -->|"Azınlık Şerhi Risk Eşiği Tetiklendi"| S9["Geri Dönüş (Rollback: Acil İade ve Yeni İstişare)"]
+    S9 --> S2
+```
+
+### 9.2. Doğrudan Kullanıma Hazır `CONFLICTS.md` Örneği
+
+`CHARTER.md` içinde zorunlu kılınan **`%33` kurumsal tavan** ve **çıkar çatışması şeffaflığı**, ancak kamuya açık, sürüm kontrollü ve düzenli güncellenen bir `CONFLICTS.md` dosyasıyla denetlenebilir. Üyeler iş değişikliği, yeni danışmanlık sözleşmesi veya doğrudan fonlama ilişkisini **en geç 14 gün içinde** Pull Request ile beyan eder:
+
+```markdown
+# Çıkar Çatışması ve Kurumsal Bağlılık Beyanı (CONFLICTS)
+
+Son Güncelleme: 2026-03-15 | Denetim Dönemi: 2026 Q1
+Geçerli Tavan Kuralları: Tek Kurum <= %33 | Tek Ülke/Yargı Alanı (Federe) <= %40
+
+## 1. Şûra Meclisi Üyeleri Bağlılık Tablosu (Örnek 7 Üyeli Konsey)
+
+| Üye (GitHub) | Görev Dönemi | Birincil İşveren / Kurum | Ek Danışmanlık veya Hibe Bağı | Çekimser Kalınacak Oylama Alanları |
+| :--- | :---: | :--- | :--- | :--- |
+| `@ornek-uye-1` | 2025–2027 | Anadolu Açık Teknoloji A.Ş. | Yok | Anadolu Açık Teknoloji ticari entegrasyonları |
+| `@ornek-uye-2` | 2025–2027 | Anadolu Açık Teknoloji A.Ş. | Yok | Anadolu Açık Teknoloji ticari entegrasyonları |
+| `@ornek-uye-3` | 2026–2028 | Bağımsız Araştırmacı | Üniversite Ar-Ge Bursu | İlgili üniversite doğrudan hibe başvuruları |
+| `@ornek-uye-4` | 2026–2028 | İslambol Bulut Vakfı | Yok | Vakıf içi altyapı kiralama ihaleleri |
+| `@ornek-uye-5` | 2025–2027 | Türkistan Siber Enstitüsü | Açık Donanım Çalışma Grubu | Donanım tedarikçi seçimi |
+| `@ornek-uye-6` | 2026–2028 | Bağımsız Geliştirici | Çeyreklik Ahî Bursu (Sona Erdi) | Kendi sunduğu mikro-hibe önerileri |
+| `@ornek-uye-7` | 2025–2027 | Rumeli Yazılım Kooperatifi | Yok | Kooperatif ortak hizmet anlaşmaları |
+
+## 2. Kurumsal Tavan Denetim Özeti
+- **En Yüksek Kurumsal Pay:** Anadolu Açık Teknoloji A.Ş. (`2 / 7 = %28.5 <= %33` — **UYGUN**).
+- **Transfer Uyarısı:** Üçüncü bir üye aynı kuruma geçerse en yeni üyenin oy hakkı bağımsız kota açılana kadar otomatik askıya alınır.
+
+## 3. Oylama Çekimserlik (Recusal) Kayıt Formatı
+- `RFC-042` (2026-02-18): `@ornek-uye-1` ve `@ornek-uye-2`, önerilen bulut bağlayıcısının kendi işverenlerinin ticari ürünüyle doğrudan ilişkili olması nedeniyle oylamada **Çekimser (COI)** kaldı; karar kalan 5 bağımsız üyenin salt çoğunluğuyla alındı.
+```
+
+Bu mekanizma, çıkar çatışmasını gizli bir utanç konusu olmaktan çıkarıp **şeffaf ve kurala bağlı bir emanet prosedürüne** dönüştürür; böylece topluluk hem sektör mühendislerinin tecrübesinden yararlanır hem de projenin tek bir şirketin uzantısına dönüşmesini yapısal olarak engeller.
+
+---
+
 ## 💡 Uygulama Görevi
 
 Yürüttüğünüz veya katkıda bulunduğunuz bir açık kaynak projenin mevcut yönetişimini inceleyin; **"Tek bir şirket desteğini çekse veya tek bir ana geliştirici projeden ayrılsa bu depo 6 ay sonra ayakta kalabilir mi?"** sorusunu yanıtlayarak yukarıdaki `CHARTER.md` şablonunu projenize uyarlayın.

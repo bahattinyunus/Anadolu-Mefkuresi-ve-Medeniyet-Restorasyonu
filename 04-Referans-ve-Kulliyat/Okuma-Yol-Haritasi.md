@@ -184,4 +184,35 @@ Bu kontrol listesini kendi okuma defterinizde veya 12 haftalık fikir halkası o
 
 ---
 
+## 📅 12 Haftalık Okuma Takvimi ve Aktif Okuma Teknikleri
+
+Külliyatı dağınık biçimde değil düzenli bir disiplin içinde sindirmek isteyen bireysel okurlar ve üniversite fikir halkaları için haftada **4–5 saatlik** çalışma ritmine göre kurgulanmış 12 haftalık takvim aşağıdadır. Bu takvim, [Seminer ve Fikir Halkası El Kitabı](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) oturumlarıyla birebir uyumludur.
+
+| Hafta | Okuma Odağı ve Temel Dosyalar | Haftalık Uygulama ve Çıktı |
+| :---: | :--- | :--- |
+| **1. Hafta** | [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md) & [Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) | *Merkez–çevre* ve *müstağrip* kavramlarını 1 sayfalık teşhis tablosuna dökme |
+| **2. Hafta** | [Gökalp Sosyolojisi](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md) & [Nursi–Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md) | *Hars–medeniyet* ile *tahkiki iman–meşveret* yaklaşımlarını mukayese etme |
+| **3. Hafta** | [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md) & [Nurettin Topçu](../02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md) | *Anomi* ve *İsyan Ahlakı* ekseninde çağdaş eğitim sorununa 300 kelimelik şerh yazma |
+| **4. Hafta** | [Arvasi ve Türk-İslam Ülküsü](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md) & [Kemal Tahir](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) | *Unsuriyet* reddi ile *Kerim Devlet* anlayışı arasında 5 maddelik kavramsal köprü kurma |
+| **5. Hafta** | [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) & [Yahya Kemal–Tanpınar](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) | Yaşadığınız şehrin hafıza kırılmalarını *Beş Şehir* gözüyle not etme |
+| **6. Hafta** | [Ahîlik ve Anadolu İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) & [Kavramlar Sözlüğü](Kavramlar-Sozlugu.md) | İlk iki modülün ara tekrarını yapma ve 15 temel kavram için kişisel sözlük kartı çıkarma |
+| **7. Hafta** | [Turgut Cansever ve Şehircilik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) & [Küresel Sermaye](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md) | Mahalle ölçeği ve *teknobilim* eleştirisi üzerinden güncel bir kentsel/teknolojik vaka inceleme |
+| **8. Hafta** | [Dijital Çağda Kızılelma](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) & [Yapay Zeka ve Meta-Mühendislik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) | Günlük kullanılan 3 dijital servisin veri egemenliği ve *algoritmik oryantalizm* haritasını çıkarma |
+| **9. Hafta** | [Kâinat Okulu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) & [Medeniyet İktisadı ve Dijital Vakıf](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) | Üçlü müfredat ve faizsiz vakıf finansmanı için örnek bir üniversite kulüp/proje taslağı yazma |
+| **10. Hafta** | [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) & [Kronoloji ve Fikir Haritası](Kronoloji-ve-Fikir-Haritasi.md) | 4 Halkalı Şûra entegrasyonunu ve 20 mütefekkir matrisini tek şemada özetleme |
+| **11. Hafta** | [AI Hizalama Çerçevesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) & [Sovereign Stack](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) | Bir yapay zekâ aracını 0–5 etik rubrikle puanlama ve bağımlılık analizi yapma |
+| **12. Hafta** | [Türkçe Veri Egemenliği](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) & [Açık Kaynak Vakıf Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) | Final sentezi: `CHARTER.md` uyarlaması veya 200 kelimelik *Tokenizer Vergisi* deneyi |
+
+### Aktif Okuma ve Kalıcı Öğrenme Teknikleri
+
+Pasif biçimde metin taramak, fikir tarihinin kavramsal derinliğini zihinde kalıcı kılmaz. Her okuma oturumunda aşağıdaki beş aktif teknikten en az üçünün uygulanması önerilir:
+
+1. **Üç Sütunlu Kenar Notu (Teşhis – Kavram – Bugün):** Okuma defterini üçe bölün. Sol sütuna mütefekkirin teşhis ettiği tarihî krizi, orta sütuna ürettiği anahtar kavramı, sağ sütuna ise bu kavramın 2026 yılındaki kurum, şehir veya teknoloji karşılığını yazın. Bu yöntem tarihî metinleri nostaljiden çıkarıp diri analiz aracına dönüştürür.
+2. **Kamus Çaprazlaması ve Kendi Cümleni Kurma:** Metinde geçen *umran, asabiyet, meşveret, kerim devlet, emanet, hars* gibi terimleri yalnızca altını çizerek geçmeyin. İlgili maddeyi [Kavramlar Sözlüğü](Kavramlar-Sozlugu.md) üzerinden kontrol ettikten sonra kitabı kapatıp kavramı kendi örneğinizle iki cümlede yeniden tanımlayın.
+3. **Şerh ve Karşıtlık Kartı (Eleştirel Diyalog):** Her monografi bitiminde 150 kelimelik bir "şerh kartı" hazırlayın. Bu kartta iki soruyu yanıtlayın: *"Bu düşünürün en güçlü tezi nedir?"* ve *"Bu yaklaşım başka bir mütefekkirle (örneğin Gökalp ile Topçu, veya Akçura ile Nursi arasında) hangi noktada gerilim taşır?"*
+4. **Sözlü Sentez (Fikir Halkası Anlatımı):** Bir metni gerçekten anlayıp anlamadığınızın en kesin ölçütü, onu 5 dakika içinde notlara bakmadan bir başkasına anlatabilmektir. Haftalık okumanın sonunda bir arkadaşınızla veya yerel fikir halkasında kısa bir soru-cevap turu yapın; takıldığınız yerler doğrudan tekrar okuma noktanızı gösterir.
+5. **Birincil Kaynağa Doğrudan Temas:** Depodaki monografiler birer haritadır; arazinin kendisi yukarıdaki **52 Kanonik Birincil Kaynak** listesindedir. Her 3 haftada bir, seçtiğiniz bir eserin en az bir bölümünü doğrudan müellifinin kaleminden okuyarak üslup ve bağlam hassasiyeti kazanın.
+
+---
+
 [← Önceki: Kronoloji ve Fikir Haritası](Kronoloji-ve-Fikir-Haritasi.md) | [Modül 4 Dizini](README.md) | [Sonraki Modül: Uygulama ve Meta-Mühendislik Atölyesi →](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md)

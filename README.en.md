@@ -10,7 +10,7 @@
 [![Corpus CI](https://img.shields.io/github/actions/workflow/status/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/ci.yml?style=for-the-badge&label=Corpus%20CI)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
 ![Modules](https://img.shields.io/badge/Modules-5%20Core%20Modules-0b1c36?style=for-the-badge)
 ![Studies](https://img.shields.io/badge/Studies-29%20Monographs%20%26%20Protocols-0e7490?style=for-the-badge)
-![Volume](https://img.shields.io/badge/Volume-83%2C000%2B%20Words-1d4ed8?style=for-the-badge)
+![Volume](https://img.shields.io/badge/Volume-100%2C000%2B%20Words-1d4ed8?style=for-the-badge)
 ![Anthology](https://img.shields.io/badge/Anthology-100%20Curated%20Quotes-7c3aed?style=for-the-badge)
 
 ![Glossary](https://img.shields.io/badge/Glossary-100%20Key%20Concepts-b45309?style=for-the-badge)
@@ -37,7 +37,7 @@ This repository is an open intellectual, institutional, and engineering corpus d
 | **I. Diagnosis** *(The Fault Line)* | Why did elite vs. public and science vs. ethics fracture over two centuries? | Tanzimat rupture, *müstağrip* alienation, *mektep–medrese* split, *free vs. forced* cultural change, and Said Nursi's *Hutbe-i Şamiye* (6 maladies → 6 cures). | [Module 01](01-Fay-Hatti-ve-Kriz/README.md) *(4 monographs)* |
 | **II. Restoration** *(Anatolian Synthesis)* | How do we synthesize without excluding any authentic vein of our heritage? | Non-exclusionary synthesis of **20 major thinkers**: Gökalp, Akif, Nursi, Meriç, Tanpınar, Güngör, Topçu (*Ethics of Rebellion*), Arvasi, Kemal Tahir (*Kerim Devlet*), Karakoç (*Diriliş*), *Ahîlik–Waqf*, and Alija Izetbegović (*The Third Way*). | [Module 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) *(8 monographs)* |
 | **III. Horizon** *(2030–2080 Future)* | How do we design ethical AI, cities, education, and federative unity? | *Digital Akıncı* ethos, **Meta-Engineering** (*Justice, Mercy, Trust/Privacy, Human Dignity*), *Kâinat Okulu* curriculum, Cansever's *Kerim Smart City*, *Digital Waqf*, **Cyber–Space–Quantum Sovereignty**, and **10 Basins + 4-Ring Shura Union**. | [Module 03](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md) *(8 studies)* |
-| **IV. Execution** *(Philosophy to Code)* | How do these principles live inside software, AI governance, and communities? | **0–20 AI Ethics Gate** & JSON Schema Model Card, 6-layer **Sovereign Stack**, Turkish LLM data sovereignty, 12-week seminar handbook, **100 Quotes / 100 Concepts**, **16-command Python CLI**, and zero-dependency **Web Portal**. | [Module 04](04-Referans-ve-Kulliyat/README.md) · [Module 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
+| **IV. Execution** *(Philosophy to Code)* | How do these principles live inside software, AI governance, and communities? | **0–20 AI Ethics Gate** & JSON Schema Model Card, 6-layer **Sovereign Stack**, Turkish LLM data sovereignty, 12-week seminar handbook, **100 Quotes / 100 Concepts**, **19-command Python CLI**, and zero-dependency **Web Portal**. | [Module 04](04-Referans-ve-Kulliyat/README.md) · [Module 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
 
 > [!TIP]
 > **Three Non-Negotiable Principles:** (1) **Synthesis Without Exclusion** — reading complementary thinkers of the same soil as one organism; (2) **Rejection of Racism (*Unsuriyet*) & Authoritarianism (*Istibdat*)** — affirming equal law and institutional **Meşveret / Shura**; (3) **Actionable Faith & Engineering (*Fiilî Dua*)** — turning philosophy into verifiable code, curricula, and open governance.
@@ -47,6 +47,7 @@ This repository is an open intellectual, institutional, and engineering corpus d
 ## 🧭 Table of Contents
 
 * [🎯 At a Glance: What We Are Building and Why](#-at-a-glance-what-we-are-building-and-why)
+* [⚡ Quick Start in 60 Seconds](#-quick-start-in-60-seconds)
 * [🏛️ 1. Core Vision: The Fault Line, Anatolian Synthesis & Meta-Engineering](#-1-core-vision-the-fault-line-anatolian-synthesis--meta-engineering)
 * [🌐 2. The Transcontinental Map & 10-Basin Overview](#-2-the-transcontinental-map--10-basin-overview)
 * [🏛️ 3. The Four-Ring Gradual Shura Confederation](#-3-the-four-ring-gradual-shura-confederation)
@@ -54,6 +55,30 @@ This repository is an open intellectual, institutional, and engineering corpus d
 * [🛠️ 5. Interactive Web Portal, Templates & Python CLI](#-5-interactive-web-portal-templates--python-cli)
 * [🧭 6. Five Guided Reading Tracks](#-6-five-guided-reading-tracks)
 * [🤝 7. Contribution Ethos & Open Shura](#-7-contribution-ethos--open-shura)
+* [📖 Key Concepts Glossary (TR ↔ EN)](#-key-concepts-glossary-tr--en)
+* [❓ FAQ for International Readers](#-faq-for-international-readers)
+* [🗺️ Internationalization & Translation Roadmap](#-internationalization--translation-roadmap)
+* [📚 How to Cite & Reuse](#-how-to-cite--reuse)
+
+---
+
+## ⚡ Quick Start in 60 Seconds
+
+Explore the entire corpus, verify its structural integrity, and launch the interactive web portal in under a minute — **no external Python packages, build step, or API keys required**:
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu.git
+cd Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu
+
+# 2. Verify repository integrity, inspect corpus metrics, and preview Week 1 of the 12-week seminar
+python tools/kulliyat_cli.py audit
+python tools/kulliyat_cli.py stats
+python tools/kulliyat_cli.py seminar --week 1
+```
+
+* **Open Locally (Offline-Ready):** Double-click or open [docs/index.html](docs/index.html) directly in any modern browser to use the `Ctrl+K` command palette, 29-study catalog, 100-quote anthology, 100-concept glossary, and the interactive 0–20 AI Ethics Gate calculator.
+* **Explore Online (Zero Setup):** Browse the live GitHub Pages deployment directly at **[https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/](https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/)**.
 
 ---
 
@@ -165,7 +190,7 @@ Uniting such a vast transcontinental geography cannot succeed through 19th-centu
 
 ## 📚 4. Complete 5-Module Directory (29 Monographs & Protocols)
 
-> **Language note:** All 29 monographs, protocols, and reference files below are authored in Turkish (`tr`) to preserve primary philosophical terminology (*kamus*), while their structural metadata, schemas, 16-command CLI tooling, and this executive guide make the entire architecture accessible to international teams.
+> **Language note:** All 29 monographs, protocols, and reference files below are authored in Turkish (`tr`) to preserve primary philosophical terminology (*kamus*), while their structural metadata, schemas, 19-command CLI tooling, and this executive guide make the entire architecture accessible to international teams.
 
 ### Module 01 — Fault Line & Crisis ([Module Overview](01-Fay-Hatti-ve-Kriz/README.md))
 ![Module 01: Fault Line and Crisis](assets/modul-01-fay-hatti.jpg)
@@ -236,7 +261,7 @@ This repository is designed not merely to be read, but to be **audited, deployed
   * [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) — Deployable Shura consultation proposal (RFC) template with 14-day review window.
 * **Automated Quality Assurance:** Zero-dependency Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)), unit test suite ([tests/test_kulliyat_cli.py](tests/test_kulliyat_cli.py)), and GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
 
-### Python CLI Command Reference (16 Commands)
+### Python CLI Command Reference (19 Commands)
 
 | Command | Purpose |
 | :--- | :--- |
@@ -255,6 +280,9 @@ This repository is designed not merely to be read, but to be **audited, deployed
 | `init-charter` | Scaffolds a customized Digital Waqf & Shura `CHARTER.md` from [templates/CHARTER.md](templates/CHARTER.md) for any new open-source project. |
 | `init-rfc` | Scaffolds a Shura RFC consultation document from [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) with a 14-day consultation deadline. |
 | `seminar` | Displays the 12-week *Kâinat Okulu* seminar sheets (`--week 1..12`) and 8 capstone projects with acceptance gates (`--projects`, `--json`). |
+| `sitemap` | Generates (`--write`) or validates (`--check`) `docs/sitemap.xml` against GitHub Pages root and all `assets/` visuals. |
+| `site-check` | Pre-deploy validator verifying `docs/index.html`, `kulliyat-data.js`, `pages.yml`, zero external CDN scripts, and static SEO assets. |
+| `links-report` | Reports top Markdown files by relative link count (`--top`) and detects unlinked orphan monographs (`--orphans`). |
 | `export-data` | Generates or verifies (`--check`) the synchronized portal datasets (`docs/kulliyat-data.json` and `docs/kulliyat-data.js`). |
 
 ```bash
@@ -305,6 +333,101 @@ This repository is an open forum for intellectual and engineering consultation (
 1. **Synthesis Without Exclusion:** Honor every authentic vein of our shared heritage and highlight how they strengthen one another.
 2. **Scholarly & Citation Rigor:** Never fabricate attributions; cite every quote and concept faithfully in its original context.
 3. **Bridge from Philosophy to Code:** Pair philosophical and historical analysis with actionable educational, institutional, software, or AI architectures.
+
+---
+
+## 📖 Key Concepts Glossary (TR ↔ EN)
+
+To help international readers navigate the philosophical vocabulary (*kamus*) running through all five modules, the table below distills **25 foundational concepts**. For the complete 100-entry Turkish lexicon cross-linked across every monograph, see [04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md).
+
+| # | Turkish Term | English Rendering | Crisp Explanation & Role in the Corpus |
+| :---: | :--- | :--- | :--- |
+| 1 | **Kamus** | Conceptual Lexicon / Living Memory | More than a dictionary; as Cemil Meriç argued, a civilization's *kamus* is its shared moral and epistemic memory. Eroding it severs a society from its own mind. |
+| 2 | **Hars** | Indigenous Culture | Ziya Gökalp's term for a society's organic, lived spiritual, aesthetic, and moral fabric — distinct from transferable technical tools. |
+| 3 | **Medeniyet** | Technical Civilization | Transferable methods, sciences, and material technologies; in this corpus, *medeniyet* must be governed by *hars* and ethical wisdom (*hikmet*) rather than replacing them. |
+| 4 | **Müstağrip** | Self-Estranged Westernizer | Cemil Meriç's critique of elites who internalize Orientalist frames, alienating themselves from their own people while remaining uncritical imitators of the West. |
+| 5 | **Meşveret** | Institutional Consultation | Principled collective deliberation and check-and-balance governance — the institutional cure for arbitrary personal rule in both states and open-source communities. |
+| 6 | **Şûra** | Shura / Federative Council | The constitutional and inter-communal expression of *meşveret*; here modeled as a voluntary Four-Ring Shura Confederation grounded in equal law. |
+| 7 | **Şahs-ı Manevî** | Collective Moral Personality | Said Nursi's concept of institutional, principled collective agency that outlives individual charisma and prevents ego-driven authoritarianism. |
+| 8 | **Emanet** | Sacred Trust / Stewardship | The ethical duty to guard what is entrusted — human data, privacy (*mahremiyet*), ecological commons, and public authority — with verifiable accountability. |
+| 9 | **Vakıf** | Waqf / Perpetual Endowment | The classical Anatolian-Islamic civic institution dedicating private wealth permanently to education, healthcare, scholarship, and public welfare independent of state or market capture. |
+| 10 | **Ahîlik** | Ahî Guild Ethos | Anatolia's historic artisan-guild order uniting vocational mastery, fair pricing, quality standards, mutual aid funds, and moral mentorship. |
+| 11 | **Fütüvvet** | Chivalric Generosity & Altruism | The spiritual code underlying *Ahîlik*: prioritizing service, honesty, courage, and self-restraint over profit maximization or domination. |
+| 12 | **Unsuriyet** | Racial Chauvinism / Exclusionary Nationalism | Biological or ethnic supremacism ("negative nationalism"); explicitly rejected across this corpus as incompatible with Islamic universalism and equal law. |
+| 13 | **Müsbet Milliyet** | Positive / Constructive Patriotism | Said Nursi's distinction of healthy cultural belonging that fosters solidarity and mutual aid without hostility or superiority toward other peoples. |
+| 14 | **Kerim Devlet** | Protective / Benevolent State | Kemal Tahir's historical-sociological concept of a state bound by the *Circle of Justice* — existing to shield the weak, uphold law, and serve society rather than extract from it. |
+| 15 | **Fiilî Dua** | Action-Based Prayer | Translating spiritual intention (*kavlî dua*) into disciplined scholarship, ethical code, resilient infrastructure, and enduring public institutions. |
+| 16 | **Mana-yı Harfi** | Significative Reading of Reality | Said Nursi's epistemic lens reading nature and science as meaningful signs pointing beyond mere matter, reconciling empirical inquiry with moral awe. |
+| 17 | **İstibdat** | Despotism / Authoritarianism | Arbitrary, unaccountable rule over conscience, law, or institutions — diagnosed in *Hutbe-i Şamiye* as a root civilizational malady cured by *meşveret*. |
+| 18 | **Uhuvvet** | Brotherhood & Civic Solidarity | Principled moral solidarity across ethnic and regional lines, replacing sectarian or partisan enmity with shared responsibility. |
+| 19 | **İmtidad** | Continuity-in-Change | Yahya Kemal and Tanpınar's philosophy of historical renewal: *"changing by continuing, continuing by changing"* — avoiding both sterile fossilization and rootless rupture. |
+| 20 | **İsyan Ahlakı** | Ethics of Rebellion | Nurettin Topçu's moral philosophy of active conscience rising against injustice, conformism, capital idolatry, and dehumanizing bureaucracy. |
+| 21 | **Büyük Doğu** | The Great East | Necip Fazıl Kısakürek's intellectual and artistic movement sparking courageous civilizational awakening and uncompromising critique of cultural alienation. |
+| 22 | **Diriliş** | Civilizational Resurrection | Sezai Karakoç's patient, universal metaphysical project of rebuilding civilization from the human spirit outward through literature, thought, and action. |
+| 23 | **Kâinat Okulu** | Cosmos School (Curriculum) | The corpus's 21st-century educational manifesto integrating classical wisdom (*hikmet*), fundamental sciences, and applied engineering from K–12 to doctoral academies. |
+| 24 | **Dijital Vakıf** | Digital Waqf | Adapting the classical *vakıf* into open-source public digital infrastructure: anti-capture Shura governance, transparent treasuries, and perpetual public-interest software. |
+| 25 | **Mavi Zırh / Yeşil Ruh** | Blue Armor / Green Soul | The corpus's dual civilizational architecture uniting the institutional, security, and deep-tech backbone of the 4 Turkic basins (*Blue Armor*) with the transcontinental conscience, legal equality, and solidarity of 6 Islamic basins (*Green Soul*). |
+
+---
+
+## ❓ FAQ for International Readers
+
+**1. Why are the 29 monographs authored in Turkish rather than English?**  
+Preserving the original philosophical *kamus* (conceptual vocabulary) is central to the project's diagnosis of intellectual alienation. Many foundational terms — such as *mana-yı harfi*, *kerim devlet*, *imtidad*, and *emanet* — lose critical nuance if flattened into generic English equivalents. At the same time, this executive overview, the TR↔EN glossary, the JSON schemas, and the Python CLI make the entire architecture directly navigable for international researchers and engineers.
+
+**2. Is the 10-Basin / *İttihad-ı İslâm* vision neo-imperialist or exclusionary?**  
+No. The corpus explicitly rejects **racial chauvinism (*unsuriyet*)** and **authoritarianism (*istibdat*)**. Its Four-Ring Shura Confederation is modeled on voluntary, sovereign-equal regional cooperation (drawing structural lessons from the EU, ASEAN, and the Organization of Turkic States), anchored in equal constitutional law, internal arbitration, and principled peace accords with sincere Christians (*hakiki İseviler*) and all justice-minded societies.
+
+**3. Can non-Turkish AI and software teams adopt the Meta-Engineering Ethics Gate and Sovereign Stack?**  
+Yes. The 0–20 Meta-Engineering rubric (*Justice, Mercy, Trust/Privacy, Human Dignity*), [templates/model-card.schema.json](templates/model-card.schema.json), [templates/CHARTER.md](templates/CHARTER.md), [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md), and CLI commands (`ethics-check`, `validate-model-card`, `check-project`, `init-charter`) are MIT-licensed and readily adaptable to any language, jurisdiction, or AI deployment pipeline.
+
+**4. Do the Python CLI and Interactive Web Portal require external dependencies, cloud accounts, or API keys?**  
+No. [tools/kulliyat_cli.py](tools/kulliyat_cli.py) uses **only the Python 3 standard library**, and [docs/index.html](docs/index.html) is a **zero-dependency static web application** that runs completely offline in any modern browser as well as on GitHub Pages.
+
+**5. How can international scholars, translators, or engineers contribute?**  
+Start with [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). High-impact contributions include translating monograph abstracts or Module 05 protocols, proposing cross-cultural AI red-teaming test cases, auditing Sovereign Stack architectures, or opening a Shura RFC via [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md).
+
+---
+
+## 🗺️ Internationalization & Translation Roadmap
+
+To bridge the Anatolian *kamus* with global scholarly and engineering communities without diluting conceptual rigor, localization is organized in four progressive phases:
+
+| Phase | Scope & Deliverables | Target Languages | Status |
+| :--- | :--- | :--- | :--- |
+| **Phase 1 — Architectural Bridge** | Full English Executive Overview (`README.en.md`), 25-term TR↔EN Core Glossary, machine-readable JSON schemas, and language-agnostic CLI/Portal tooling. | English (`en`) | **Active / Available** |
+| **Phase 2 — Engineering & Abstracts** | Concise English executive abstracts for all 29 monographs, bilingual `TR / EN` toggle in [docs/index.html](docs/index.html), and full English editions of Module 05 protocols (AI Ethics Rubric, Sovereign Stack, Digital Waqf Charter). | English (`en`) | **Next Milestone** |
+| **Phase 3 — Basin Partner Editions** | Community-coordinated translations of the executive guide, core glossary, and 12-week seminar handbook using shared terminology sheets and Shura RFC reviews. | Arabic (`ar`), Malay/Indonesian (`ms`/`id`), Bosnian (`bs`), Urdu (`ur`), Azerbaijani/Kazakh/Uzbek (`az`/`kk`/`uz`) | **Planned** |
+| **Phase 4 — Multilingual *Kâinat Okulu* Commons** | Open-source cross-lingual study kits, citation-verified multilingual RAG benchmarks, and federated Digital Waqf educational mirrors. | Multilingual | **Long-Term Horizon** |
+
+> [!TIP]
+> **Want to lead a language track?** Review [CONTRIBUTING.md](CONTRIBUTING.md) and draft a short translation proposal using [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) so terminology stays consistent across the corpus.
+
+---
+
+## 📚 How to Cite & Reuse
+
+All monographs, reference indices, governance templates, JSON schemas, web portal assets, and Python CLI tools in this repository are released under the permissive **[MIT License](LICENSE)**. You are free to study, quote, translate, fork, and integrate the Meta-Engineering tooling into academic, civic, or open-source software projects with attribution.
+
+Machine-readable citation metadata is maintained at the repository root in `CITATION.cff` (compatible with GitHub's *"Cite this repository"* button, Zotero, and academic reference managers).
+
+### Plain-Text Citation
+
+> Bahattin Yunus Çetin (2026). *Anadolu Mefkuresi ve Medeniyet Restorasyonu: Kızılelma'dan İslambol'a Fay Hattı Onarımı Külliyatı* [Anatolian Ideal & Civilizational Restoration Corpus]. GitHub Repository. https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu
+
+### BibTeX
+
+```bibtex
+@misc{anadolu_mefkuresi_kulliyati_2026,
+  author       = {Çetin, Bahattin Yunus},
+  title        = {{Anadolu Mefkuresi ve Medeniyet Restorasyonu: Kızılelma'dan İslambol'a Fay Hattı Onarımı Külliyatı}},
+  year         = {2026},
+  publisher    = {GitHub},
+  journal      = {GitHub Repository},
+  howpublished = {\url{https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu}},
+  note         = {Open-source civilizational thought corpus, Meta-Engineering AI Ethics Framework, and Sovereign Stack tooling (MIT License; see CITATION.cff).}
+}
+```
 
 ---
 

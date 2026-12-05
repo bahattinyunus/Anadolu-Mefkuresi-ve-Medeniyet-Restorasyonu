@@ -11,6 +11,7 @@ import random
 import re
 import sys
 import xml.etree.ElementTree as ET
+from xml.sax.saxutils import escape as xml_escape
 from pathlib import Path
 from typing import Any
 
@@ -1882,6 +1883,379 @@ def cmd_init_rfc(args: argparse.Namespace) -> int:
     return 0
 
 
+PAGES_BASE_URL = "https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/"
+OPTIONAL_SITE_FILES: tuple[str, ...] = (
+    "docs/404.html",
+    "docs/robots.txt",
+    "docs/sitemap.xml",
+    "docs/manifest.webmanifest",
+    "docs/favicon.svg",
+)
+
+
+def collect_sitemap_urls(
+    root: Path = REPO_ROOT,
+    base_url: str = PAGES_BASE_URL,
+) -> list[str]:
+    """GitHub Pages kök URL'sini ve tüm assets/*.jpg|png varlık URL'lerini toplar."""
+    normalized_base = base_url.rstrip("/") + "/"
+    urls = [normalized_base]
+    for asset in iter_asset_files(root):
+        if asset.suffix.lower() in {".jpg", ".png"}:
+            urls.append(f"{normalized_base}assets/{asset.name}")
+    return urls
+
+
+def render_sitemap_xml(urls: list[str], lastmod: str | None = None) -> str:
+    """Verilen URL listesi için BOM'suz UTF-8 sitemap XML metni üretir."""
+    iso_date = (lastmod or "").strip() or date.today().isoformat()
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for url in urls:
+        lines.append("  <url>")
+        lines.append(f"    <loc>{xml_escape(url)}</loc>")
+        lines.append(f"    <lastmod>{xml_escape(iso_date)}</lastmod>")
+        lines.append("  </url>")
+    lines.append("</urlset>")
+    return "\n".join(lines) + "\n"
+
+
+def check_sitemap(
+    root: Path = REPO_ROOT,
+    sitemap_path: Path | None = None,
+) -> dict[str, Any]:
+    """docs/sitemap.xml dosyasının varlığını, XML geçerliliğini ve /assets/ eşleşmelerini doğrular."""
+    target = sitemap_path if sitemap_path is not None else (root / "docs" / "sitemap.xml")
+    errors: list[str] = []
+    locs: list[str] = []
+    asset_loc_count = 0
+
+    if not target.exists():
+        errors.append(f"Sitemap dosyası bulunamadı: {target}")
+    elif not target.is_file():
+        errors.append(f"Belirtilen sitemap yolu bir dosya değil: {target}")
+    else:
+        raw = target.read_bytes()
+        bom = check_bom(raw)
+        if bom:
+            errors.append(f"Sitemap dosyasında {bom} tespit edildi; BOM'suz UTF-8 olmalıdır.")
+        else:
+            try:
+                text = raw.decode("utf-8")
+            except UnicodeDecodeError as exc:
+                errors.append(f"Sitemap geçersiz UTF-8 kodlamasına sahip: {exc}")
+            else:
+                try:
+                    xml_root = ET.fromstring(text)
+                except ET.ParseError as exc:
+                    errors.append(f"Sitemap XML ayrıştırma hatası: {exc}")
+                else:
+                    if not (xml_root.tag == "urlset" or xml_root.tag.endswith("}urlset")):
+                        errors.append(f"Sitemap kök etiketi <urlset> olmalıdır (bulunan: {xml_root.tag}).")
+                    for elem in xml_root.iter():
+                        if elem.tag == "loc" or elem.tag.endswith("}loc"):
+                            loc_text = (elem.text or "").strip()
+                            if loc_text:
+                                locs.append(loc_text)
+                    if not locs:
+                        errors.append("Sitemap içinde geçerli <loc> girdisi bulunamadı.")
+                    assets_dir = (root / "assets").resolve()
+                    for loc in locs:
+                        if "/assets/" in loc:
+                            asset_loc_count += 1
+                            rel_part = loc.split("/assets/", 1)[1].split("?", 1)[0].split("#", 1)[0]
+                            candidate = (assets_dir / rel_part).resolve()
+                            try:
+                                candidate.relative_to(assets_dir)
+                                inside_assets = True
+                            except ValueError:
+                                inside_assets = False
+                            if not rel_part or not inside_assets or not candidate.is_file():
+                                errors.append(
+                                    f"Sitemap varlığı assets/ altında bulunamadı: assets/{rel_part} ({loc})"
+                                )
+
+    return {
+        "dosya": str(target),
+        "gecerli": len(errors) == 0,
+        "url_sayisi": len(locs),
+        "varlik_sayisi": asset_loc_count,
+        "hata_sayisi": len(errors),
+        "hatalar": errors,
+        "urller": locs,
+    }
+
+
+def cmd_sitemap(args: argparse.Namespace) -> int:
+    """GitHub Pages sitemap.xml URL listesini üretir, yazar veya doğrular."""
+    if args.write and args.check:
+        print("HATA: `--write` ve `--check` bayrakları aynı anda kullanılamaz.", file=sys.stderr)
+        return 2
+
+    if args.check:
+        report = check_sitemap(REPO_ROOT)
+        if args.json:
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+            return 0 if report["gecerli"] else 1
+
+        print("=== SITEMAP DOĞRULAMA ===")
+        print(f"Dosya         : {report['dosya']}")
+        print(f"URL Sayısı    : {report['url_sayisi']} (Varlık: {report['varlik_sayisi']})")
+        if report["gecerli"]:
+            print("SONUÇ         : GEÇERLİ (XML ve tüm /assets/ bağlantıları doğrulandı)")
+            return 0
+        print(f"SONUÇ         : GEÇERSİZ ({report['hata_sayisi']} hata)")
+        for err in report["hatalar"]:
+            print(f"  - {err}", file=sys.stderr)
+        return 1
+
+    urls = collect_sitemap_urls(REPO_ROOT)
+    lastmod = date.today().isoformat()
+
+    if args.write:
+        xml_text = render_sitemap_xml(urls, lastmod=lastmod)
+        out_path = REPO_ROOT / "docs" / "sitemap.xml"
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(xml_text, encoding="utf-8", newline="\n")
+        payload = {
+            "durum": "yazildi",
+            "dosya": str(out_path),
+            "lastmod": lastmod,
+            "url_sayisi": len(urls),
+            "urller": urls,
+        }
+        if args.json:
+            print(json.dumps(payload, ensure_ascii=False, indent=2))
+            return 0
+        print(f"YAZILDI: {out_path} ({len(urls)} URL, lastmod={lastmod})")
+        return 0
+
+    payload = {
+        "base_url": PAGES_BASE_URL,
+        "lastmod": lastmod,
+        "url_sayisi": len(urls),
+        "urller": urls,
+    }
+    if args.json:
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
+        return 0
+
+    print("=== GITHUB PAGES SITEMAP URL LİSTESİ ===")
+    print(f"Kök URL   : {PAGES_BASE_URL}")
+    print(f"Tarih     : {lastmod}")
+    print(f"URL Sayısı: {len(urls)}")
+    for u in urls:
+        print(f"  - {u}")
+    return 0
+
+
+def validate_static_site(root: Path = REPO_ROOT) -> dict[str, Any]:
+    """GitHub Pages statik sitesi için dağıtım öncesi doğrulama raporu üretir."""
+    errors: list[str] = []
+    warnings: list[str] = []
+    checked_assets = 0
+
+    index_path = root / "docs" / "index.html"
+    if not index_path.is_file():
+        errors.append("[INDEX] docs/index.html bulunamadı.")
+    else:
+        raw_html = index_path.read_bytes()
+        bom = check_bom(raw_html)
+        if bom:
+            errors.append(f"[BOM] docs/index.html: {bom} tespit edildi; BOM'suz UTF-8 olmalıdır.")
+        else:
+            try:
+                html_text = raw_html.decode("utf-8")
+            except UnicodeDecodeError as exc:
+                errors.append(f"[UTF-8] docs/index.html: Geçersiz UTF-8 kodlaması ({exc}).")
+            else:
+                asset_refs = sorted(
+                    set(re.findall(r"\.\./(assets/[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*)", html_text))
+                )
+                for ref in asset_refs:
+                    checked_assets += 1
+                    if not (root / ref).is_file():
+                        errors.append(f"[ASSET] docs/index.html: Eksik görsel/varlık -> {ref}")
+
+                ext_scripts = re.findall(
+                    r"""<script\b[^>]*\bsrc\s*=\s*["'](https?://[^"']+)["']""",
+                    html_text,
+                    flags=re.IGNORECASE | re.DOTALL,
+                )
+                for src_url in ext_scripts:
+                    errors.append(f"[CDN] docs/index.html: Harici script CDN bağımlılığı tespit edildi -> {src_url}")
+
+    data_js_path = root / "docs" / "kulliyat-data.js"
+    if not data_js_path.is_file():
+        errors.append("[DATA] docs/kulliyat-data.js bulunamadı.")
+    else:
+        raw_js = data_js_path.read_bytes()
+        bom_js = check_bom(raw_js)
+        if bom_js:
+            errors.append(f"[BOM] docs/kulliyat-data.js: {bom_js} tespit edildi; BOM'suz UTF-8 olmalıdır.")
+        else:
+            try:
+                js_text = raw_js.decode("utf-8")
+            except UnicodeDecodeError as exc:
+                errors.append(f"[UTF-8] docs/kulliyat-data.js: Geçersiz UTF-8 kodlaması ({exc}).")
+            else:
+                m_js = re.match(r"^\s*window\.KULLIYAT_DATA\s*=\s*(\{.*\})\s*;\s*$", js_text, flags=re.DOTALL)
+                if not m_js:
+                    errors.append(
+                        "[DATA] docs/kulliyat-data.js beklenen 'window.KULLIYAT_DATA = {...};' biçiminde değil."
+                    )
+                else:
+                    try:
+                        parsed_data = json.loads(m_js.group(1))
+                    except json.JSONDecodeError as exc:
+                        errors.append(f"[DATA] docs/kulliyat-data.js içindeki JSON geçersiz ({exc}).")
+                    else:
+                        if not isinstance(parsed_data, dict):
+                            errors.append("[DATA] docs/kulliyat-data.js kök verisi bir JSON nesnesi olmalıdır.")
+
+    workflow_path = root / ".github" / "workflows" / "pages.yml"
+    if not workflow_path.is_file():
+        errors.append("[WORKFLOW] .github/workflows/pages.yml bulunamadı.")
+
+    optional_status: dict[str, str] = {}
+    for rel_opt in OPTIONAL_SITE_FILES:
+        opt_path = root / rel_opt
+        if not opt_path.is_file():
+            optional_status[rel_opt] = "eksik"
+            warnings.append(f"[OPSİYONEL] {rel_opt} bulunamadı.")
+        else:
+            raw_opt = opt_path.read_bytes()
+            if len(raw_opt) == 0 or not raw_opt.decode("utf-8", errors="replace").strip():
+                optional_status[rel_opt] = "bos"
+                warnings.append(f"[OPSİYONEL] {rel_opt} boş.")
+            else:
+                optional_status[rel_opt] = "mevcut"
+
+    return {
+        "temiz": len(errors) == 0,
+        "hata_sayisi": len(errors),
+        "uyari_sayisi": len(warnings),
+        "denetlenen_varlik": checked_assets,
+        "hatalar": errors,
+        "uyarilar": warnings,
+        "opsiyonel_dosyalar": optional_status,
+    }
+
+
+def cmd_site_check(args: argparse.Namespace) -> int:
+    """Dağıtım öncesi statik site (docs/ ve Pages workflow) doğrulayıcısını çalıştırır."""
+    report = validate_static_site(REPO_ROOT)
+
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+        return 0 if report["temiz"] else 1
+
+    print("=== STATİK SİTE DAĞITIM ÖNCESİ DENETİMİ (SITE-CHECK) ===")
+    print(f"Denetlenen varlık referansı : {report['denetlenen_varlik']}")
+    print(f"Uyarı sayısı                : {report['uyari_sayisi']}")
+    print(f"Hata sayısı                 : {report['hata_sayisi']}")
+
+    for w in report["uyarilar"]:
+        print(f"  UYARI: {w}")
+    for e in report["hatalar"]:
+        print(f"  HATA : {e}", file=sys.stderr)
+
+    if report["temiz"]:
+        print("SONUÇ: TEMİZ (Statik site dağıtıma hazır)")
+        return 0
+    print("SONUÇ: HATALI (Dağıtım öncesi hatalar giderilmeli)")
+    return 1
+
+
+def collect_links_report(root: Path = REPO_ROOT, top: int = 15) -> dict[str, Any]:
+    """Markdown dosyalarındaki giden göreli bağlantıları sayar ve yetim modül dosyalarını bulur."""
+    if top < 0:
+        raise ValueError("`--top` değeri 0 veya pozitif bir tam sayı olmalıdır.")
+
+    md_files = iter_markdown_files(root)
+    root_resolved = root.resolve()
+    outgoing_counts: list[dict[str, Any]] = []
+    incoming_from: dict[str, set[str]] = {}
+    total_links = 0
+
+    for md in md_files:
+        src_rel = md.relative_to(root).as_posix()
+        text = md.read_text(encoding="utf-8", errors="replace")
+        stripped = re.sub(r"(?s)```.*?```", "", text)
+        stripped = re.sub(r"`[^`\n]+`", "", stripped)
+
+        file_links = 0
+        for m in re.finditer(r"\]\(([^)]+)\)", stripped):
+            raw_target = m.group(1).strip()
+            target = raw_target.split("#", 1)[0].strip()
+            if not target or re.match(r"^(https?://|mailto:)", target, re.IGNORECASE):
+                continue
+            file_links += 1
+            total_links += 1
+            resolved = (md.parent / target).resolve()
+            try:
+                target_rel = resolved.relative_to(root_resolved).as_posix()
+            except ValueError:
+                continue
+            if target_rel != src_rel:
+                incoming_from.setdefault(target_rel, set()).add(src_rel)
+
+        outgoing_counts.append({"dosya": src_rel, "baglanti_sayisi": file_links})
+
+    outgoing_counts.sort(key=lambda item: (-item["baglanti_sayisi"], item["dosya"]))
+    top_files = outgoing_counts[:top] if top > 0 else outgoing_counts
+
+    orphans: list[str] = []
+    for md in md_files:
+        rel_parts = md.relative_to(root).parts
+        if len(rel_parts) >= 2 and re.match(r"^\d{2}-", rel_parts[0]) and md.name.lower() != "readme.md":
+            rel_posix = md.relative_to(root).as_posix()
+            if not incoming_from.get(rel_posix):
+                orphans.append(rel_posix)
+    orphans.sort()
+
+    return {
+        "taranan_dosya": len(md_files),
+        "toplam_baglanti": total_links,
+        "top": top,
+        "en_cok_baglantili": top_files,
+        "yetim_sayisi": len(orphans),
+        "yetimler": orphans,
+    }
+
+
+def cmd_links_report(args: argparse.Namespace) -> int:
+    """Markdown dosyaları için giden göreli bağlantı raporu ve yetim modül listesi üretir."""
+    try:
+        report = collect_links_report(REPO_ROOT, top=args.top)
+    except ValueError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 2
+
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+        return 0
+
+    print("=== KÜLLİYAT GÖRELİ BAĞLANTI RAPORU ===")
+    print(f"Taranan Markdown Dosyası : {report['taranan_dosya']}")
+    print(f"Toplam Göreli Bağlantı   : {report['toplam_baglanti']}")
+    top_label = f"İlk {args.top}" if args.top > 0 else "Tümü"
+    print(f"\n--- En Çok Göreli Bağlantı İçeren Dosyalar ({top_label}) ---")
+    for idx, item in enumerate(report["en_cok_baglantili"], start=1):
+        print(f"  {idx:>2}. {item['baglanti_sayisi']:>3} bağlantı | {item['dosya']}")
+
+    if args.orphans:
+        print(f"\n--- Yetim Modül Dosyaları (01-..05-, README hariç: {report['yetim_sayisi']}) ---")
+        if report["yetimler"]:
+            for orphan in report["yetimler"]:
+                print(f"  - {orphan}")
+        else:
+            print("  Yetim modül dosyası bulunamadı.")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="kulliyat_cli.py",
@@ -2020,6 +2394,31 @@ def build_parser() -> argparse.ArgumentParser:
     p_rfc.add_argument("--output", type=str, help="Çıktı Markdown dosya yolu (boş bırakılırsa stdout'a yazdırılır).")
     p_rfc.add_argument("--force", action="store_true", help="Hedef dosya zaten varsa üzerine yaz.")
     p_rfc.set_defaults(func=cmd_init_rfc)
+
+    p_sitemap = sub.add_parser(
+        "sitemap",
+        help="GitHub Pages kök URL'si ve assets/*.jpg|png varlıkları için sitemap.xml üretir veya doğrular.",
+    )
+    p_sitemap.add_argument("--write", action="store_true", help="Geçerli UTF-8 XML çıktısını docs/sitemap.xml dosyasına yaz.")
+    p_sitemap.add_argument("--check", action="store_true", help="docs/sitemap.xml dosyasını ve /assets/ eşleşmelerini doğrula.")
+    p_sitemap.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
+    p_sitemap.set_defaults(func=cmd_sitemap)
+
+    p_site_check = sub.add_parser(
+        "site-check",
+        help="Dağıtım öncesi statik site (docs/index.html, kulliyat-data.js, Pages workflow) doğrulaması yapar.",
+    )
+    p_site_check.add_argument("--json", action="store_true", help="Doğrulama raporunu JSON formatında yazdır.")
+    p_site_check.set_defaults(func=cmd_site_check)
+
+    p_links = sub.add_parser(
+        "links-report",
+        help="Markdown dosyalarındaki giden göreli bağlantıları sıralar ve yetim modül dosyalarını raporlar.",
+    )
+    p_links.add_argument("--top", type=int, default=15, help="Gösterilecek en yüksek bağlantılı dosya sayısı (varsayılan: 15, 0=tümü).")
+    p_links.add_argument("--orphans", action="store_true", help="01-..05- modüllerinde başka hiçbir .md dosyasından bağlanmayan dosyaları listele.")
+    p_links.add_argument("--json", action="store_true", help="Raporu JSON formatında yazdır.")
+    p_links.set_defaults(func=cmd_links_report)
 
     return parser
 

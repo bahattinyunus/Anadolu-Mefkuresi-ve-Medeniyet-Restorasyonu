@@ -136,4 +136,47 @@ Yahya Kemal ve Tanpınar çizgisi bize şu hayati savunma hattını sunar:
 
 ---
 
+## 7. Külliyat İçi Mukayese ve Mekân–Arayüz Hafıza Mühendisliği
+
+Yahya Kemal'in *kökü mâzide olan âti* ufkunu ve Ahmet Hamdi Tanpınar'ın *imtidad* (*devam ederek değişmek*) ilkesini çağdaş tasarım ve şehircilik mühendisliğine tercüme ettiğimizde karşımıza **hafıza temelli sistem tasarımı** çıkar. Modern kentsel dönüşüm projeleri nasıl ki mahalle ölçeğini, güneş–rüzgâr dengesini ve tarihî silüeti silerek kimliksiz dikey bloklar üretiyorsa, küresel yazılım ve medya arayüzleri de aynı tek-tipleştirici şablonlarla yerel dilin inceliğini, görsel sükûneti ve anlam derinliğini aşındırmaktadır. Oysa *imtidad* ilkesi ne geçmişin formlarını taklitçi bir dekor olarak kopyalamayı ne de köksüz bir küresel standarda teslim olmayı önerir; tarihî mekân ve dil hafızasındaki **ölçü, tenasüp, ritim ve insan ölçeği** ilkelerini bugünün akıllı şehir, dijital arayüz ve Türkçe dil teknolojilerine kurucu mimari prensipler olarak taşımayı hedefler.
+
+> **Eserden Öz (*Yaşadığım Gibi* — Ahmet Hamdi Tanpınar):** Şehirlerimiz ve günlük hayatımız kendi tarihî ritmimizle bağını kopardığında, yalnızca eski taşları değil, içinde nefes aldığımız ortak zaman ve şahsiyet bütünlüğünü de kaybederiz; hakiki yenilenme ancak kendi estetik hafızamızla konuşarak gerçekleşir.
+
+Külliyat içindeki diğer düşünce ve mimari hatlarla karşılaştırıldığında Yahya Kemal–Tanpınar çizgisinin özgün rolü açıkça görülür:
+
+| Mütefekkir / Hat | Temel Hafıza Taşıyıcısı | Zaman ve Tarih Algısı | Mekân ve Şehir Yaklaşımı | Dijital Tasarım ve Mimari Çıktısı |
+| :--- | :--- | :--- | :--- | :--- |
+| **Yahya Kemal ve Tanpınar** | Şehir dokusu, klasik musiki ve edebî Türkçe | *Kökü mâzide olan âti* ve *imtidad* (devam ederek değişmek) | Tabiatla uyumlu, insan ölçekli tarihî şehir hafızası | Estetik bağışıklık, sükûnetli arayüz ve kavramsal Türkçe derinliği |
+| **[Turgut Cansever](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md)** | Tevhidî mimari, mahalle ve yapı tektoniği | Değişmez hakikat ilkelerinin her çağda yeniden tecessümü | Yatay, iklimle barışık, rantı değil insanı koruyan şehir | Akıllı şehirlerde insan ölçeği, güneş/rüzgâr uyumu ve yerli kent verisi |
+| **[Necip Fazıl ve Sezai Karakoç](Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)** | Şiir, metafizik ideal ve medeniyet dirilişi | Çöküşten uyanışa doğru hamleci *Diriliş* zamanı | Manevî merkeze bağlı kurucu medeniyet şehri | Küresel anlatılara karşı özgün sanat, medya ve hikâye evreni |
+| **[Erol Güngör](Erol-Gungor-ve-Kulturel-Psikoloji.md)** | Değerler hiyerarşisi, dil ve yüksek kültür | Sosyal-psikolojik süreklilik içinde kontrollü kültür değişmesi | Geleneksel dayanışma ile modern şehir hayatının dengelenmesi | Anomiyi azaltan kültür politikası ve Türkçe külliyat veri tabanları |
+| **[Kemal Tahir](Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)** | Tarihî devlet tecrübesi, roman ve yerli toplum yapısı | Batı dışı özgün tarihî gelişim çizgisi | Adalet ve kamu yararı eksenli *Kerim Devlet* mekânı | Yerli toplumsal gerçekliği gözeten kamu hizmet ve şehir yönetişimi |
+
+```mermaid
+flowchart TD
+    A["Tarihî Hafıza Damarları (Mimari, Musiki ve Dil)"] --> B["İmtidad İlkesi (Devam Ederek Değişmek)"]
+    B --> C["Fiziksel Mekân Mimarisi (İnsan Ölçeği ve Mahalle Uyumu)"]
+    B --> D["Dijital Arayüz ve Medya Tasarımı (Görsel Sükûnet ve Ritim)"]
+    B --> E["Türkçe Dil ve Külliyat Altyapısı (Kavramsal Derinlik)"]
+    C --> F["Küresel Tek-Tipleşmeye Karşı Estetik Egemenlik (21. Yüzyıl Terkibi)"]
+    D --> F
+    E --> F
+```
+
+### Fikir Halkası Müzakere Soruları
+
+1. *Huzur* romanındaki İhsan karakterinin temsil ettiği "geçmişin estetik zarafetini bugünün üretim ve iktisat gerçekliğiyle birleştirme" arayışı, günümüz Türkiye'sinde yazılım, mimari ve endüstriyel tasarım ekiplerinin çalışma kültürüne nasıl taşınabilir?
+2. Küresel yapay zekâ sistemlerinin ve kısa video akışlarının Türkçeyi dar bir çeviri kalıbına ve hız odaklı kısaltmalara sıkıştırdığı bir ortamda, Yahya Kemal ve Tanpınar'ın dil hassasiyeti [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) için hangi somut kalite ölçütlerini belirlemelidir?
+3. *Aziz İstanbul* ve *Beş Şehir* metinlerindeki mekân okuması, bir şehrin yalnızca tarihî anıtlarını korumakla değil, gündelik hayatın ritmini ve insan ilişkilerini yaşatmakla ilgilidir; akıllı şehir teknolojileri bu gündelik ritmi bozmadan nasıl destekleyebilir?
+
+### Uygulama Görevi
+
+**Görev: İmtidad Temelli Mekân ve Arayüz Hafıza Denetimi (120 Dakika)**  
+Yaşadığınız şehirde hızla dönüşen bir semti **veya** her gün kullandığınız bir Türkçe dijital platformu seçin. [Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) ile Yahya Kemal–Tanpınar'ın *imtidad* ilkelerini birleştirerek 3 aşamalı bir tasarım denetim raporu oluşturun:
+1. **Hafıza Kırılması Analizi:** Seçilen mekânda veya dijital arayüzde tarihî/kültürel sürekliliği zedeleyen, küresel tek-tipleşme veya dil fakirleşmesi üreten 5 somut unsuru belgeleyin.
+2. **Üç Damar Yeniden Tasarım Önerisi:** Mimari/yerleşim (ölçü ve ferahlık), ses/ritim (gürültü ve dikkat dağınıklığının azaltılması) ve dil (kavramsal berraklık ve sahih Türkçe) başlıklarında uygulanabilir 6 tasarım kuralı yazın.
+3. **Hafıza Haritası Prototipi:** Seçilen alanın yerel hikâyesini, kavramlarını ve mekân katmanlarını geleceğe aktaracak açık erişimli bir dijital hafıza arşivi veya tasarım kılavuzu taslağı hazırlayın.
+
+---
+
 [← Önceki: Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş](Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) | [Modül 2 Dizini](README.md) | [Sonraki: Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı →](Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md)

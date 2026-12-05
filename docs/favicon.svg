@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Anadolu Mefkuresi Selçuklu Sekizgen Yıldız">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#040916"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="url(#goldGrad)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Outer Seljuk 8-pointed star (Rub el Hizb) -->
+  <g transform="translate(32 32)">
+    <rect x="-15" y="-15" width="30" height="30" fill="none" stroke="url(#goldGrad)" stroke-width="2.6" stroke-linejoin="miter"/>
+    <rect x="-15" y="-15" width="30" height="30" transform="rotate(45)" fill="none" stroke="url(#cyanGrad)" stroke-width="2.6" stroke-linejoin="miter"/>
+    <!-- Inner rosette -->
+    <polygon points="0,-9 6.4,-6.4 9,0 6.4,6.4 0,9 -6.4,6.4 -9,0 -6.4,-6.4" fill="#09142b" stroke="url(#goldGrad)" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="3.4" fill="url(#cyanGrad)"/>
+  </g>
+</svg>

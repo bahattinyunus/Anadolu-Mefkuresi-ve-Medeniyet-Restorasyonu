@@ -146,4 +146,55 @@ Kemal Tahir'in *Kerim Devlet* ve *Adalet Dairesi* mirası, 21. yüzyılın **Dij
 
 ---
 
+## 7. Külliyat Düşünürleriyle Mukayese ve Egemen Sistem Mimarisi
+
+Kemal Tahir'in ithal toplumsal şablonlara yönelttiği eleştiri, 21. yüzyılın teknoloji ve kamu yönetimi mimarisinde doğrudan **bağımlılık (vendor lock-in) ve kavramsal egemenlik** meselesine karşılık gelir. Başka bir toplumun hukuk, finans ve veri rejimine göre tasarlanmış bulut altyapılarını, yapay zekâ yönetişim kurallarını ve kimlik sistemlerini sorgulamadan devralmak, tarihteki taklitçi kurum aktarımının dijital biçimidir. *Kerim Devlet* yaklaşımı, kamu altyapısını ne küresel özel tekellerin insafına bırakan ne de vatandaşı gözetim nesnesine indirgeyen **hukuka bağlı, denetlenebilir ve egemen bir sistem mimarisi** talep eder. Bu mimaride veri egemenliği, açık standartlar ve algoritmik hesap verebilirlik, modern çağın *Adalet Dairesi* bileşenleridir.
+
+> **Eserden Öz (*Notlar: Batılaşma* — Kemal Tahir):** Kendi tarihî yapısını ve toplumsal gerçekliğini tanımadan dışarıdan hazır kalıplar aktaran bir idare ve aydın zümresi, toplumu kalkındırmak yerine onu kendi köküne yabancılaştırır; sahici çözüm, dış etkilere kapanmak değil, çağın araçlarını kendi toplumunun yasalarına ve adalet ölçülerine göre yeniden kurmaktır.
+
+Kemal Tahir'in tarihsel sosyolojisi, külliyatın diğer temel düşünürleriyle birlikte değerlendirildiğinde çok katmanlı bir devlet-toplum resmi ortaya çıkar:
+
+| Düşünür | Tarih ve Toplum Yöntemi | Devlet–Millet İlişkisi | Aydın Yabancılaşması Teşhisi | Dijital Kamu Altyapısı (DPI) Katkısı |
+| :--- | :--- | :--- | :--- | :--- |
+| **Kemal Tahir** | Yerli tarihsel sosyoloji; Batı feodal şablonlarının reddi | Zayıfı koruyan, adalet dağıtan *Kerim Devlet* ve *mirî* denge | İthal kavramlarla kendi halkına yabancılaşan *Esir Şehir* aydını | Veri egemenliği, egemen bulut ve algoritmik *Adalet Dairesi* |
+| **[Ziya Gökalp](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md)** | Durkheimcı sosyoloji; *hars* (kültür) ve *medeniyet* ayrımı | Modernleştirici ulus-devlet ve dayanışmacı toplum modeli | Halk kültürü ile seçkin medeniyetinin iki ayrı dünyaya bölünmesi | Ulusal standartlaşma ihtiyacı; ancak pozitivist sınırlarının aşılması |
+| **[Erol Güngör](Erol-Gungor-ve-Kulturel-Psikoloji.md)** | Sosyal psikoloji ve değerler sosyolojisi | Millî kültürle barışık, toplumun inancına saygılı meşru devlet | Kendi tarihini aşağılayarak modernleşeceğini sanan bürokratik elit | Vatandaş güvenini ve kültürel uyumu gözeten kamu yazılım tasarımı |
+| **[Nurettin Topçu](Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)** | Ahlak felsefesi, irade ve Anadolu irfanı | Otoritesini adalet ve mesuliyetten alan ahlakî devlet | Ruhsuz teknikçilik ve menfaatçi taklitçilik | Gözetim kapitalizmine karşı insan haysiyetini koruyan etik hukuk |
+| **[Sabri Ülgener & Ahîlik](Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md)** | İktisat zihniyeti ve kurum-ahlak etkileşimi | Devleti dengeleyen özerk esnaf ve Vakıf sivil alanı | Dinamik iş ahlakının *orta çağlaşma* ile katılaşması | Kamu–sivil dengesi kuran açık kaynak vakıf ve kalite denetimi |
+
+```mermaid
+flowchart LR
+    A["Veri Egemenliği (Dijital Mirî Düzen)"] --> B["Açık Standartlı Kamu Altyapısı (Sovereign Stack)"]
+    B --> C["Algoritmik Adalet ve Denetim (Kara Kutu Karşıtlığı)"]
+    C --> D["Vatandaş Mahremiyeti ve Emanet Hukuku"]
+    D --> E["Toplumsal Güven ve Meşruiyet (Kurumsal Asabiyet)"]
+    E --> A
+```
+
+---
+
+## 🗣️ Fikir Halkası Müzakere Soruları
+
+*(Bu sorular, [Seminer ve Fikir Halkası El Kitabı](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) yöntemine göre derinlikli müzakere oturumları için hazırlanmıştır.)*
+
+1. Kemal Tahir'in Batı feodalizmi şablonlarına itirazı, bugün Avrupa Birliği veya Silikon Vadisi merkezli yapay zekâ ve veri düzenlemelerini kendi toplumsal yapımıza uyarlamadan kopyalama eğilimine karşı hangi somut soruları sormamızı gerektirir?
+2. *Kerim Devlet* idealinin dijital çağda otoriter bir "gözetim devletine" kaymasını önlemek için, [Ahîlik ve Vakıf](Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) geleneğindeki sivil denge mekanizmaları dijital kamu mimarisine nasıl yerleştirilmelidir?
+3. *Esir Şehir* üçlemesindeki Kâmil Bey'in halkıyla yüzleşerek yerli bir mesuliyet üstlenmesi, günümüzde küresel teknoloji şirketlerinde veya uluslararası akademide çalışan yerli mühendis ve araştırmacılar için nasıl bir sorumluluk çerçevesi çizer?
+
+---
+
+## 🛠️ Uygulama Görevi
+
+**Görev Başlığı:** *Dijital Adalet Dairesi ve Egemen Kamu Sistemi Model Kartı*
+
+* **Bağlam:** Sağlık, sosyal yardım, adalet veya kredi skorlama alanında kullanılacak bir kamu yapay zekâ sistemini, Kemal Tahir'in *Kerim Devlet* ve *Adalet Dairesi* ilkelerine göre denetlenebilir hâle getiren bir teknik şartname ve model kartı oluşturun.
+* **Referans Çerçeveler:** [Model Kartı Şablonu (MODEL_KARTI.md)](../templates/MODEL_KARTI.md), [Egemenlik Yığını (Sovereign Stack) Mimarisi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) ve [AI Hizalama ve Etik Denetim Çerçevesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md).
+* **Beklenen Çıktılar (4 Bölüm):**
+  1. **Veri Egemenliği Katmanı:** Verinin nerede barındırılacağı, hangi hukuk rejimine tabi olacağı ve dış tedarikçi bağımlılığının nasıl önleneceği.
+  2. **Algoritmik Adalet ve Açıklanabilirlik:** Karar mekanizmasının zayıf/kırılgan gruplar aleyhine önyargı üretmesini engelleyen test metrikleri ve itiraz hakkı akışı.
+  3. **Bağımsız Denetim ve Şeffaflık:** Kamu denetçileri ve sivil teknik kurullar için kayıt (audit log) erişim protokolü.
+  4. **Kriz ve Süreklilik Planı:** Siber saldırı, tedarik kesintisi veya model sapması durumunda sistemin insan kontrolüne güvenli devir prosedürü.
+
+---
+
 [← Önceki: Arvasi ve Türk-İslam Ülküsü](Arvasi-ve-Turk-Islam-Ulkusu.md) | [Modül 2 Dizini](README.md) | [Sonraki: Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş →](Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)

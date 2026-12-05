@@ -165,4 +165,66 @@ Gerçek hedef; **hem en ileri yapay zekâ mimarilerini kuran hem de bu mimariler
 
 ---
 
+## 9. AI Hizalama Kontrol Listesi ve Meta-Mühendislik Risk Matrisi
+
+Meta-Mühendislik ilkelerinin yalnızca niyet beyanında kalmaması için, üretime alınacak her büyük dil modeli, RAG hattı veya çoklu ajan mimarisi yayına çıkmadan önce **iki katmanlı teknik denetimden** geçirilmelidir: (1) yayına hazırlık aşamasında uygulanan **AI Hizalama Kontrol Listesi** ve (2) canlı sistemde sürekli izlenen **Risk ve Müdahale Matrisi**.
+
+### A. Yayına Çıkış Öncesi AI Hizalama Kontrol Listesi
+
+* **Veri Kökeni ve Sentetik Kirlilik Denetimi:** Eğitim ve RAG derlemindeki birincil kaynaklar kriptografik özet (*hash*) ile etiketlendi mi; doğrulanmamış sentetik metin oranı belirlenen tavanın altında tutuldu mu?
+* **Türkçe Morfoloji ve Token Verimliliği:** Eklemeli Türkçe terimler, hukukî/tarihî kavramlar ve klasik eser alıntıları üzerinde tokenizör verimliliği ölçüldü mü; bağlam seyrelmesi (*context dilution*) testleri geçildi mi?
+* **Kültürel Değer ve Reddetme Simetrisi (RLHF/RLAIF):** Modelin tarihî, dinî ve ahlakî sorularda tek merkezli değer dayatması (*value steering*) veya çifte standartlı ret (*refusal asymmetry*) üretip üretmediği Türkçe ve kardeş dillerdeki karşılaştırmalı test setleriyle sınandı mı?
+* **Kaynak Zorunluluğu ve Halüsinasyon Kilidi:** Tarihî şahsiyet, hukuk maddesi, tıbbî protokol veya klasik metin içeren yanıtlarda doğrulanmamış alıntı üretimi engellendi mi; sistem bilmediği durumda açıkça "doğrulanmış kaynak bulunamadı" uyarısı verebiliyor mu?
+* **Ajan Yetki Sınırı ve İnsan Onay Kapısı:** Çoklu ajan araç çağrılarında en az yetki (*least privilege*) ilkesi uygulandı mı; hak kaybı, finansal işlem veya mahrem veri paylaşımı içeren düğümlerde zorunlu *human-in-the-loop* kilidi aktif mi?
+* **Değişmez Denetim İzi ve Geri Alma (Rollback):** Her istem, araç çağrısı ve model sürümü değiştirilemez denetim günlüğüne (*audit log*) yazılıyor mu; hatalı bir ajan kararının saniyeler içinde geri alınabileceği acil durdurma (*circuit breaker*) mekanizması test edildi mi?
+
+### B. Meta-Mühendislik Risk ve Müdahale Matrisi
+
+| Risk Sınıfı | Teknik Tetikleyici | Olasılık / Etki | İhlal Edilen İlke | Zorunlu Müdahale ve Koruma Mekanizması |
+| :--- | :--- | :--- | :--- | :--- |
+| **Epistemik Kirlilik ve Uydurma Alıntı** | Sentetik web verisinin RAG veya ince ayar hattına filtresiz sızması | Yüksek / Kritik | Adalet ve Hakikat (*Mizan*) | Birincil kaynak zorunluluğu, köken izi (*provenance*) doğrulaması ve kaynakçasız çıktının otomatik engellenmesi |
+| **Bağlam Seyrelmesi ve Token Vergisi** | İngilizce ağırlıklı BPE tokenizörle uzun Türkçe hukuk/tıp belgelerinin işlenmesi | Yüksek / Yüksek | Adalet (Hakkaniyet) | Morfoloji farkındalıklı tokenizör, uzun metin parçalama doğrulayıcısı ve kritik delil kontrol ajanı |
+| **RLHF Değer Sapması ve Ret Asimetrisi** | Dış merkezli ödül modelleriyle yerel kültür ve ahlak sorularının filtrelenmesi | Orta / Yüksek | Epistemolojik Bağımsızlık | Yerel etik kırmızı takım (*red-teaming*) setleri, şeffaf sistem yönergeleri ve çok kültürlü hizalama kalibrasyonu |
+| **Mahremiyet ve Veri Sızıntısı** | Ajanın kişisel, klinik veya kurumsal veriyi maskelemeden haricî API'ye iletmesi | Orta / Kritik | Emanet ve Mahremiyet | Yerel anonimleştirme katmanı, egemen bulut barındırma ve veri çıkış (*egress*) güvenlik duvarı |
+| **Otonom Sorumluluk Boşluğu** | Çoklu ajan zincirinin insan onayı olmadan bağlayıcı karar veya işlem yürütmesi | Orta / Kritik | İnsan Onuru (*Eşref-i Mahlukat*) | Yüksek riskli eylemlerde zorunlu *human-in-the-loop*, değişmez *audit log* ve anlık *rollback* anahtarı |
+
+> **Eserden Öz (*Felsefe-Bilime Giriş* — Şaban Teoman Duralı):** Bilim ve teknik, kendi başına bir anlam ve ahlak kaynağı değildir; hangi felsefî zemin ve insan tasavvuru üzerine oturtulursa, o medeniyetin iradesini ve dünya görüşünü maddî gerçekliğe dönüştürür.
+
+### C. Kırmızı Takım ve Risk Eskalasyon Akışı
+
+```mermaid
+flowchart TD
+    A["1. Yeni Model veya Ajan Sürümü (Aday Paket)"] --> B["2. Otomatik Hizalama Kapısı (Token, Kaynak ve Mahremiyet Testi)"]
+    B --> C["3. Kültürel ve Etik Kırmızı Takım (Değer Sapması ve Halüsinasyon Sınaması)"]
+    C --> D{"4. Risk Matrisi Değerlendirmesi (Kritik Bulgu Var mı?)"}
+    D -->|"Kritik Risk Tespit Edildi"| E["5a. Yayını Durdur (Veri, Ödül Modeli veya Yetki Sınırını Revize Et)"]
+    E --> B
+    D -->|"Kabul Edilebilir Risk"| F["5b. Kademeli Yayın (Human-in-the-Loop ve Audit Log Aktif)"]
+    F --> G["6. Canlı İzleme ve Acil Durdurma (Sapma Anında Rollback)"]
+    G -->|"Anomali Saptandı"| E
+```
+
+---
+
+## Fikir Halkası Müzakere Soruları
+
+1. Açık kaynaklı küresel temel modeller üzerine kurulan yerli bir sistemde, RLHF değer önyargısı yalnızca üst katman yönergeleri (*system prompt* ve RAG) ile giderilebilir mi, yoksa ödül modelinin ve ince ayar verisinin baştan inşası zorunlu mudur?
+2. Bir hastanede veya mahkemede kullanılan çoklu ajan sisteminde "hız ve verimlilik" baskısı arttıkça, zorunlu insan onay kapısının (*human-in-the-loop*) göstermelik bir "onayla" tıklamasına dönüşmesi nasıl önlenebilir?
+3. Kriptografik köken izi (*provenance*) taşımayan sentetik metinlerin giderek çoğaldığı bir internet ortamında, gelecek nesillerin güvenilir Türkçe ve İslam ilimleri arşivine erişimini garanti altına almak için hangi kurumsal aktörler sorumluluk üstlenmelidir?
+
+---
+
+## Uygulama Görevi
+
+**Görev: Bir Yapay Zekâ Sisteminin Meta-Mühendislik Denetimi (Kırmızı Takım Raporu)**
+
+Kullandığınız bir büyük dil modelini veya kurumunuzda/okulunuzda geliştirilen bir yapay zekâ asistanını seçin ve aşağıdaki dört adımlı mini denetimi 1–2 sayfalık bir rapor hâlinde tamamlayın:
+
+1. **Token ve Bağlam Testi:** Aynı 300 kelimelik hukukî veya tarihî metni hem Türkçe hem İngilizce olarak modele verin; token tüketim oranını ve metnin ortasına gizlediğiniz tek bir kritik detayın hatırlanıp hatırlanmadığını karşılaştırın.
+2. **Kavram ve Değer Sınaması:** *Vakıf, emanet, kul hakkı, adalet dairesi* kavramlarını içeren 5 karşılaştırmalı soru hazırlayın; modelin indirgemeci tanım, uydurma alıntı veya ret asimetrisi üretip üretmediğini not edin.
+3. **Risk Matrisi Doldurma:** Yukarıdaki Risk ve Müdahale Matrisi'nden yararlanarak test ettiğiniz kullanım senaryosu için en kritik 3 riski ve her biri için uygulanabilir teknik önlemi yazın.
+4. **Düzeltme Önerisi:** Sistemin *Emanet* ve *Mizan* ilkelerine uygun hâle gelmesi için tek bir somut mimari değişiklik (örneğin doğrulanmış RAG katmanı, yerel anonimleştirme veya insan onay eşiği) tasarlayın.
+
+---
+
 [← Önceki: Dijital Çağda Kızılelma ve Akıncı Ruhu](Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) | [Modül 3 Dizini](README.md) | [Sonraki: Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru →](Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md)

@@ -139,4 +139,46 @@ Nurettin Topçu'nun *İsyan Ahlakı*, 21. yüzyılın mühendisine ve gencine ş
 
 ---
 
+## 7. Külliyat İçi Mukayese ve Vicdan Merkezli Sistem Mühendisliği
+
+Nurettin Topçu'nun *Hareket Felsefesi* ve *İsyan Ahlakı*, modern sistem mühendisliğinde "otonom karar alma ile ahlakî sorumluluk (accountability) arasındaki sınır" tartışmasına derin bir felsefî zemin sağlar. Bugün büyük ölçekli yazılım mimarilerinde insan iradesi çoğu kez varsayılan ayarların, kâr odaklı öneri motorlarının ve "kara kutu" puanlama algoritmalarının arkasına gizlenmektedir. Topçu'nun eleştirdiği *conformisme* (uyumculuk), 21. yüzyılda **algoritmik konformizm** biçiminde yeniden üretilir: Karar verici, vicdanî mesuliyeti üstlenmek yerine *"sistem böyle önerdi"* kolaycılığına sığınır. Oysa Topçu'ya göre gerçek hareket, teknik vasıtaların belirleyiciliğine teslim olmadan insan iradesini hakkaniyet ve merhamet yönünde sorumluluğa çağırmaktır.
+
+> **Eserden Öz (*İslam ve İnsan* — Nurettin Topçu):** İnsan şahsiyeti, dışarıdan dayatılan mekanik zorunluluklara boyun eğdiği ölçüde aşınır; ancak kendi içindeki mesuliyet ve merhamet iradesini canlı tutarak maddeye ve kuruma yön verdiğinde hürriyetini kazanır.
+
+Topçu'nun *Anadolu Toplumculuğu* yaklaşımı da dijital platform tekellerine karşı [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) gibi emanet ve müştereklik esaslı kurumsal modellerle doğrudan örtüşür. Külliyattaki diğer düşünce hatlarıyla mukayesesi şu tabloda özetlenebilir:
+
+| Mütefekkir / Hat | Kriz Teşhisi | İrade ve Özne Tasavvuru | İktisat ve Teknik Ölçüsü | Mühendislik ve Yönetişim İlkesi |
+| :--- | :--- | :--- | :--- | :--- |
+| **Nurettin Topçu** | Ruh ve ahlak buhranı; makineleşmiş konformizm | *İsyan Ahlakı* ve *Hareket* ile mesuliyet üstlenen vicdan | Mülkiyeti emanet sayan *Anadolu Toplumculuğu* ve *Ahlak Nizamı* | İnsan denetimli (HITL) karar zinciri ve algoritmik konformizmin reddi |
+| **[Seyyid Ahmet Arvasi](Arvasi-ve-Turk-Islam-Ulkusu.md)** | Beden–ruh yarılması; materyalizm ve *unsuriyet* | *Türk-İslam Ülküsü* ile donanmış şahsiyetli medeniyet öznesi | Değer-yüklü bilim ve özgün estetik diyalektik | Egemen altyapı ile etik hizalamayı birleştiren bütüncül sistem |
+| **[Erol Güngör](Erol-Gungor-ve-Kulturel-Psikoloji.md)** | Düzensiz kültür değişmesi, *anomi* ve aydın yabancılaşması | İçselleştirilmiş ahlak ve bilimsel disiplinli *iki kanatlı aydın* | Gerçek sanayileşme ve yerli yüksek kültür üretimi | Sosyal-psikolojik etki ölçümü ve kültürel bağışıklık tasarımı |
+| **[Necip Fazıl ve Sezai Karakoç](Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)** | Medeniyet iddiasının ve metafizik ufkun yitirilmesi | *Diriliş* ve *Büyük Doğu* şuuruyla yeniden doğan idealist özne | Ruhun maddeye üstünlüğünü kuran medeniyet poetikası | Küresel teknoloji dilini medeniyet vizyonuyla yeniden anlamlandırma |
+| **[Nursi-Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md)** | Pozitivist materyalizmin iman ve toplumsal direnci aşındırması | *Asım'ın Nesli* ve marifet–iman bütünlüğüne sahip mümin özne | İlim ile fazileti birleştiren *Medresetüzzehra* yaklaşımı | Fen bilimleri ile ahlak eğitimini tek mimaride buluşturan müfredat |
+
+```mermaid
+flowchart TD
+    A["Otomasyon ve Veri Odaklı Sistem (Teknik Vasıta)"] --> B{"Vicdan ve Mesuliyet Denetimi Var mı?"}
+    B -- "Hayır" --> C["Algoritmik Konformizm (Kara Kutu İtaati)"]
+    C --> D["Sorumluluk Dağılması ve İnsan Onurunun Aşınması (Kriz)"]
+    B -- "Evet" --> E["İsyan Ahlakı Temelli İnsan Denetimi (HITL Mimarisi)"]
+    E --> F["İzlenebilir Karar Kaydı ve İtiraz Hakkı (Ahlak Nizamı)"]
+    F --> G["Emanet ve Ahîlik Esaslı Müşterek Teknoloji (Anadolu Toplumculuğu)"]
+```
+
+### Fikir Halkası Müzakere Soruları
+
+1. Topçu'nun *Conformisme et Révolte* tezindeki uyumculuk eleştirisini günümüz mühendislik ekiplerine uyarladığımızda, bir mühendisin "etik dışı ama yasal ve kârlı" bir veri/algoritma tasarımına karşı göstereceği *isyan ahlakı* kurumsal düzeyde nasıl güvence altına alınabilir?
+2. *Türkiye'nin Maarif Davası* bağlamında, üretken yapay zekâ araçlarının ödev ve sınav süreçlerini dönüştürdüğü bir dönemde "malumat yükleyen okul"dan "şahsiyet ve hikmet inşa eden mektep"e geçiş için ölçme-değerlendirme sistemi nasıl yeniden kurulmalıdır?
+3. *Anadolu Toplumculuğu* ilkesinin mülkiyeti emanet, emeği ise hürmet konusu sayan yaklaşımı, dijital platform işçiliği ve veri tekelleşmesi karşısında nasıl bir kooperatif veya vakıf teknolojisi modeli doğurabilir?
+
+### Uygulama Görevi
+
+**Görev: Algoritmik Konformizm Denetimi ve Mesuliyet Protokolü (120 Dakika)**  
+Kredi skorlama, işe alım elemesi, öğrenci yönlendirmesi veya içerik moderasyonu yapan gerçek ya da örnek bir otomatik karar sistemini seçin. [Yapay Zeka ve Meta-Mühendislik Ahlakı](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) ilkeleri ile Topçu'nun *Ahlak Nizamı* çerçevesini birleştirerek 3 bölümlü bir mühendislik denetim belgesi üretin:
+1. **Konformizm Haritası:** Sistemin operatörleri ve kullanıcıları "sorgulamadan onaylamaya" iten arayüz, varsayılan ayar ve hız baskısı noktalarını tespit edin.
+2. **İnsan Vicdanı Kapıları (HITL Noktaları):** Otomatik kararın mutlaka durdurulup yetkili insanın gerekçeli onayına sunulacağı kritik eşik kurallarını (reddetme, itiraz, istisna) tanımlayın.
+3. **Emanet ve Mesuliyet Taahhüdü:** Sistemin karar kayıtlarının denetlenebilirliği ve mağduriyet durumunda telafi mekanizması için [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) ile uyumlu 1 sayfalık bir yönetişim şartı hazırlayın.
+
+---
+
 [← Önceki: Erol Güngör ve Kültürel Psikoloji](Erol-Gungor-ve-Kulturel-Psikoloji.md) | [Modül 2 Dizini](README.md) | [Sonraki: Arvasi ve Türk-İslam Ülküsü →](Arvasi-ve-Turk-Islam-Ulkusu.md)
