@@ -4,6 +4,12 @@ Bu dosya, **Anadolu Mefkuresi ve Medeniyet Restorasyonu** külliyatındaki kayda
 
 Biçim, [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) ilkelerini esas alır ve bu deponun `git log` geçmişine bire bir sadık kalır.
 
+## [2026-12-05] — İkonik README Yenilemesi ve Alıntılar Antolojisi Güncellemesi
+
+### Değiştirildi
+- **Alıntılar Antolojisi yenilendi (`04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md`):** 100 kayıtlık ardışık bütünlük korunarak **Aliya İzzetbegoviç** (3 kayıt), **İsmail Gaspıralı** (*"Dilde, fikirde, işte birlik!"*), **Ahi Evran** (*Fütüvvetname* düsturu), **Mevlânâ**, **Yahya Kemal** ve **Sezai Karakoç**'un ikonik ve sahih alıntıları antolojiye kazandırıldı; web portalı veri seti (`docs/kulliyat-data.json` & `.js`) senkronize edildi.
+- **İkonik `README.md` ve `README.en.md` vitrini:** Mevcut 16 görsel korunarak üst hero alanı, canlı Netlify + GitHub Pages portal bağlantıları, 4 tematik eksenli alıntı vitrini, akıllı `<details>` katmanlaması (CLI, 12 haftalık seminer, klasör ağacı, SSS) ve kapanış manifestosu yeniden tasarlandı.
+
 ## [2026-12-05] — 100.000+ Kelimelik Külliyat, 19 Komutlu CLI, Canlı Netlify Yayını & CI Güncellemeleri
 
 ### Eklendi

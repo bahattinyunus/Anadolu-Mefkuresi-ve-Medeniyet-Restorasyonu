@@ -11,9 +11,9 @@
     ],
     "markdown_dosyasi": 49,
     "gorsel_sayisi": 16,
-    "toplam_satir": 8004,
-    "toplam_kelime": 102939,
-    "alinti_oz_satiri": 371,
+    "toplam_satir": 8091,
+    "toplam_kelime": 102650,
+    "alinti_oz_satiri": 399,
     "antoloji_kaydi": 100,
     "sozluk_kavrami": 100,
     "bolum_detaylari": {
@@ -40,7 +40,7 @@
       "04-Referans-ve-Kulliyat": {
         "dosya": 5,
         "satir": 894,
-        "kelime": 13316
+        "kelime": 13282
       },
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi": {
         "dosya": 6,
@@ -49,8 +49,8 @@
       },
       "Kök / Topluluk": {
         "dosya": 6,
-        "satir": 1269,
-        "kelime": 15357
+        "satir": 1356,
+        "kelime": 15102
       },
       "templates": {
         "dosya": 4,
@@ -286,7 +286,7 @@
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
       "title": "Külliyattan Seçkin Alıntılar Antolojisi (100 Kaynak Metin ve Öz)",
-      "words": 4094,
+      "words": 4060,
       "reading_minutes": 20,
       "banner": "assets/alintilar-antolojisi-banner.jpg",
       "summary": "Bu antoloji, depomuzda incelenen mütefekkir ve şairlerin doğrudan bilinen vecizeleri, mısraları ve eserlerinden süzülmüş tematik özleri bir araya getirir. Toplam 100 kayıt, altı tematik bölümde top..."
@@ -383,7 +383,7 @@
   "quotes": [
     {
       "no": "1",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "*\"Ben, kökü mazide olan atiyim.\"* — **Yahya Kemal Beyatlı** (*Eğil Dağlar* Çizgisi)",
       "serh": "**Şerh:** Geçmişi nostaljik bir müzeye değil, geleceği besleyen canlı bir köke dönüştürme ilkesi. → [Dijital Çağda Kızılelma](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md)",
       "serh_oz": "Geçmişi nostaljik bir müzeye değil, geleceği besleyen canlı bir köke dönüştürme ilkesi.",
@@ -392,7 +392,7 @@
     },
     {
       "no": "2",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "*\"İzm'ler, idrakimize giydirilmiş deli gömlekleridir.\"* — **Cemil Meriç** (*Bu Ülke*)",
       "serh": "**Şerh:** Düşünceyi kalıplara hapseden ithal ideolojilere karşı bağımsız tefekkür çağrısı. → [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)",
       "serh_oz": "Düşünceyi kalıplara hapseden ithal ideolojilere karşı bağımsız tefekkür çağrısı.",
@@ -401,7 +401,7 @@
     },
     {
       "no": "3",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "*\"Kamus bir milletin namusudur.\"* — **Cemil Meriç** (*Bu Ülke*)",
       "serh": "**Şerh:** Dilini ve kavram sözlüğünü kaybeden toplumun zihnî egemenliğini yitireceği gerçeği. → [Yapay Zeka ve Meta-Mühendislik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md)",
       "serh_oz": "Dilini ve kavram sözlüğünü kaybeden toplumun zihnî egemenliğini yitireceği gerçeği.",
@@ -410,7 +410,7 @@
     },
     {
       "no": "4",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "*\"Aydın, aydınlatan insandır; kendi ışığı olmayan ayna değil.\"* — **Cemil Meriç** (Fikir Çizgisi)",
       "serh": "**Şerh:** Başka merkezlerin yansıtıcısı olan *müstağrip* aydın ile kurucu münevver arasındaki sınır. → [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)",
       "serh_oz": "Başka merkezlerin yansıtıcısı olan *müstağrip* aydın ile kurucu münevver arasındaki sınır.",
@@ -419,7 +419,7 @@
     },
     {
       "no": "5",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "**Eserden Öz (*Umrandan Uygarlığa* — Cemil Meriç):** \"Uygarlık\" kavramı Avrupa'nın kendi merkezî üstünlüğünü meşrulaştırmak için kullandığı bir kavramdır; kendi *umran* ve *irfan* mirasını unutan zihin bu sözlüğü kabul ettiği anda teslim olur.",
       "serh": "**Şerh:** Kavramsal sömürgeciliğe karşı medeniyet özgüveni. → [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)",
       "serh_oz": "Kavramsal sömürgeciliğe karşı medeniyet özgüveni.",
@@ -428,7 +428,7 @@
     },
     {
       "no": "6",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "*\"Ne içindeyim zamanın, ne de büsbütün dışında.\"* — **Ahmet Hamdi Tanpınar**",
       "serh": "**Şerh:** Modernleşme krizinde iki zaman arasında sıkışmış ruh hâlinin edebî ifadesi. → [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)",
       "serh_oz": "Modernleşme krizinde iki zaman arasında sıkışmış ruh hâlinin edebî ifadesi.",
@@ -437,7 +437,7 @@
     },
     {
       "no": "7",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "*\"Devam ederek değişmek, değişerek devam etmek.\"* — **Ahmet Hamdi Tanpınar** (Tarih ve Estetik Çizgisi)",
       "serh": "**Şerh:** Hafızayı silmeden yenilenmenin medeniyet formülü. → [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)",
       "serh_oz": "Hafızayı silmeden yenilenmenin medeniyet formülü.",
@@ -446,7 +446,7 @@
     },
     {
       "no": "8",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "**Eserden Öz (*Saatleri Ayarlama Enstitüsü* — Ahmet Hamdi Tanpınar):** Eski ile yeni arasında organik bir sentez kurulamayınca, dış görünüşü modern ama iç düzeni ve anlamı eksik kurumlar doğar.",
       "serh": "**Şerh:** Şekilci taklitçiliğin sosyolojik hicvi. → [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)",
       "serh_oz": "Şekilci taklitçiliğin sosyolojik hicvi.",
@@ -455,7 +455,7 @@
     },
     {
       "no": "9",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "**Eserden Öz (*Tezâkir* ve *Mecelle* — Ahmet Cevdet Paşa):** Hukuk ve adalet dili başka kültürlerden tercüme edilerek yaşatılamaz; kendi fıkıh ve hukuk birikimimizi çağın sistematiğiyle güncellemek mümkündür.",
       "serh": "**Şerh:** Yerli ıslahatın tarihî modeli. → [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)",
       "serh_oz": "Yerli ıslahatın tarihî modeli.",
@@ -464,7 +464,7 @@
     },
     {
       "no": "10",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "*\"Türk milletindenim, İslam ümmetindenim, Garb medeniyetindenim.\"* — **Ziya Gökalp** (*Türkleşmek, İslamlaşmak, Muasırlaşmak*)",
       "serh": "**Şerh:** Kimlik, din ve çağdaş tekniği uzlaştırmaya çalışan ilk büyük sosyolojik formül. → [Gökalp Sosyolojisi](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md)",
       "serh_oz": "Kimlik, din ve çağdaş tekniği uzlaştırmaya çalışan ilk büyük sosyolojik formül.",
@@ -473,7 +473,7 @@
     },
     {
       "no": "11",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "*\"Güzel dil Türkçe bize, / Başka dil gece bize.\"* — **Ziya Gökalp** (*Lisan*)",
       "serh": "**Şerh:** Aydının halkın canlı Türkçesiyle buluşması çağrısı. → [Gökalp Sosyolojisi](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md)",
       "serh_oz": "Aydının halkın canlı Türkçesiyle buluşması çağrısı.",
@@ -482,7 +482,7 @@
     },
     {
       "no": "12",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "**Eserden Öz (*Garplılaşmanın Neresindeyiz?* — Mümtaz Turhan):** Gerçek kalkınma, yüzeysel yaşam tarzı taklidiyle değil; birinci sınıf bilim insanları, araştırma kurumları ve *serbest kültür değişmesi* ile gerçekleşir.",
       "serh": "**Şerh:** Gökalp mirasının deneysel psikoloji ile tahkimi. → [Gökalp Sosyolojisi](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md)",
       "serh_oz": "Gökalp mirasının deneysel psikoloji ile tahkimi.",
@@ -491,7 +491,7 @@
     },
     {
       "no": "13",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "**Eserden Öz (*Üç Tarz-ı Siyaset* — Yusuf Akçura):** Osmanlıcılık, İslamcılık ve Türkçülük devletin bekası için tartışılan üç büyük siyasî yoldur; bunlardan hiçbiri tarihî gerçeklik, dış dengeler ve toplumsal taban hesaba katılmadan tek başına başarıya ulaşamaz.",
       "serh": "**Şerh:** 20. yüzyıl başında Türk-İslam fikir dünyasının stratejik muhasebesi. → [Üç Tarz-ı Siyaset ve Fikir Akımları](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md)",
       "serh_oz": "20. yüzyıl başında Türk-İslam fikir dünyasının stratejik muhasebesi.",
@@ -500,16 +500,16 @@
     },
     {
       "no": "14",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
-      "metin": "**Eserden Öz (*Türk Yılı 1928* — Yusuf Akçura):** Millî uyanış yalnızca hamasetle değil; tarihî kaynakların tenkitli neşri, iktisadî şuur ve halkın gerçek ihtiyaçlarını gören bir aydın kadrosuyla kalıcı hâle gelir.",
-      "serh": "**Şerh:** Fikir akımlarından kurumsal tarih ve iktisat bilincine geçiş. → [Üç Tarz-ı Siyaset ve Fikir Akımları](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md)",
-      "serh_oz": "Fikir akımlarından kurumsal tarih ve iktisat bilincine geçiş.",
-      "link_label": "Üç Tarz-ı Siyaset ve Fikir Akımları",
-      "link_path": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "metin": "*\"Dilde, fikirde, işte birlik!\"* — **İsmail Gaspıralı** (*Tercüman*)",
+      "serh": "**Şerh:** Kırım'dan Anadolu'ya ve Türkistan'a uzanan **Mavi Zırh** kültür, bilim ve teşkilat birliğinin kurucu şiarı. → [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)",
+      "serh_oz": "Kırım'dan Anadolu'ya ve Türkistan'a uzanan **Mavi Zırh** kültür, bilim ve teşkilat birliğinin kurucu şiarı.",
+      "link_label": "İttihad-ı İslâm Haritası",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
     },
     {
       "no": "15",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "**Eserden Öz (*Türk Modernleşmesi* — Şerif Mardin):** Tanzimat ve sonrasındaki en derin gerilim, bürokratik merkezin biçimci seçkinciliği ile Anadolu çevresinin manevî ve günlük anlam dünyası arasındaki kopukluktan beslenmiştir.",
       "serh": "**Şerh:** Merkez–çevre fay hattının sosyolojik haritası. → [Üç Tarz-ı Siyaset ve Fikir Akımları](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md)",
       "serh_oz": "Merkez–çevre fay hattının sosyolojik haritası.",
@@ -518,7 +518,7 @@
     },
     {
       "no": "16",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "**Eserden Öz (*Din ve İdeoloji* — Şerif Mardin):** Din ve halk irfanı toplumun yalnızca ibadet alanı değil, sıradan insanın hayatı anlamlandırdığı temel bilişsel ve ahlakî haritadır; bunu görmezden gelen her ideoloji yüzeyde kalır.",
       "serh": "**Şerh:** İdeolojik jakobenizme karşı halkın anlam dünyasını okuma çağrısı. → [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)",
       "serh_oz": "İdeolojik jakobenizme karşı halkın anlam dünyasını okuma çağrısı.",
@@ -527,7 +527,7 @@
     },
     {
       "no": "17",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "**Eserden Öz (*Ma'rûzât* ve *Tarih-i Cevdet* — Ahmet Cevdet Paşa):** Bir devlet kendi tarihî hafızasını, maliye disiplinini ve hukuk usulünü kaybettiğinde; dışarıdan alınan her ıslahat tedbiri toplumsal bünyede yeni bir sarsıntı doğurur.",
       "serh": "**Şerh:** Kurumsal hafızaya dayalı tedricî ıslahat ilkesi. → [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)",
       "serh_oz": "Kurumsal hafızaya dayalı tedricî ıslahat ilkesi.",
@@ -536,7 +536,7 @@
     },
     {
       "no": "18",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "**Eserden Öz (*Kültür Değişmeleri* — Mümtaz Turhan):** Bir toplumun temel değerleri zorla ve tepeden değiştirilmeye kalkışıldığında ahlakî çözülme yaşanır; kalıcı ilerleme ancak bilimsel zihniyetin içeriden benimsenmesiyle doğar.",
       "serh": "**Şerh:** *Mecburi kültür değişmesi* krizinin ampirik teşhisi. → [Gökalp Sosyolojisi](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md)",
       "serh_oz": "*Mecburi kültür değişmesi* krizinin ampirik teşhisi.",
@@ -545,16 +545,16 @@
     },
     {
       "no": "19",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
-      "metin": "**Eserden Öz (*Edebiyata Dair* — Yahya Kemal Beyatlı):** Dil, vezin ve tarihî mekân bir milletin sürekliliğini taşıyan üç ana damardır; millî hafıza ancak canlı Türkçe ile kendi estetiğini kurduğunda geleceğe taşınır.",
-      "serh": "**Şerh:** Estetik hafıza ile tarih şuurunun birliği. → [Yahya Kemal ve Tanpınar: Estetik ve Hafıza](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)",
-      "serh_oz": "Estetik hafıza ile tarih şuurunun birliği.",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "metin": "*\"İnsan âlemde hayâl ettiği müddetçe yaşar.\"* — **Yahya Kemal Beyatlı** (*Deniz Türküsü*)",
+      "serh": "**Şerh:** Medeniyetlerin yalnızca maddî güçle değil, ufkunu diri tutan büyük hayal ve estetik tasavvurla ayakta kaldığı gerçeği. → [Yahya Kemal ve Tanpınar: Estetik ve Hafıza](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)",
+      "serh_oz": "Medeniyetlerin yalnızca maddî güçle değil, ufkunu diri tutan büyük hayal ve estetik tasavvurla ayakta kaldığı gerçeği.",
       "link_label": "Yahya Kemal ve Tanpınar: Estetik ve Hafıza",
       "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
     },
     {
       "no": "20",
-      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gökalp, Turhan, Cevdet Paşa, Mardin)",
+      "tema": "📜 1. Kök, Hafıza ve Yabancılaşma (Yahya Kemal, Cemil Meriç, Tanpınar, Akçura, Gaspıralı, Gökalp, Turhan, Cevdet Paşa, Mardin)",
       "metin": "**Eserden Öz (*Beş Şehir* — Ahmet Hamdi Tanpınar):** Şehirlerimiz yalnızca taş ve topraktan ibaret değildir; bir çınar gölgesinde, bir şadırvan sesinde ve bir vakıf kitabesinde yaşayan millî hafızamızdır.",
       "serh": "**Şerh:** Mekân üzerinden kültür sürekliliğini okuma duyarlılığı. → [Yahya Kemal ve Tanpınar: Estetik ve Hafıza](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)",
       "serh_oz": "Mekân üzerinden kültür sürekliliğini okuma duyarlılığı.",
@@ -698,7 +698,7 @@
     },
     {
       "no": "36",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "*\"İlim ilim bilmektir, ilim kendin bilmektir; / Sen kendini bilmezsin, ya nice okumaktır.\"* — **Yunus Emre**",
       "serh": "**Şerh:** Kendini ve yaratılış gayesini bilmeyen malumatın eksikliği. → [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md)",
       "serh_oz": "Kendini ve yaratılış gayesini bilmeyen malumatın eksikliği.",
@@ -707,7 +707,7 @@
     },
     {
       "no": "37",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "*\"Sevelim, sevilelim; dünya kimseye kalmaz.\"* — **Yunus Emre**",
       "serh": "**Şerh:** Anadolu irfanının merhamet ve kardeşlik özü. → [Nurettin Topçu](../02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)",
       "serh_oz": "Anadolu irfanının merhamet ve kardeşlik özü.",
@@ -716,16 +716,16 @@
     },
     {
       "no": "38",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
-      "metin": "**Eserden Öz (*Mesnevî* — Mevlânâ Celâleddîn-i Rûmî):** Helal kazanç ve el emeği hakikat yolunun ön şartıdır; rızkı tevekkül bahanesiyle başkasının sırtından beklemek değil, hikmet ve edeple üretip bölüşmek esastır.",
-      "serh": "**Şerh:** Tasavvuf irfanının Ahîlik ve fütüvvet ahlakıyla birleşen emek disiplini. → [Ahîlik, Vakıf Kültürü ve İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md)",
-      "serh_oz": "Tasavvuf irfanının Ahîlik ve fütüvvet ahlakıyla birleşen emek disiplini.",
-      "link_label": "Ahîlik, Vakıf Kültürü ve İktisat Ahlakı",
-      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
+      "metin": "*\"Dünle beraber gitti cancağızım, ne kadar söz varsa düne ait; şimdi yeni şeyler söylemek lazım.\"* — **Mevlânâ Celâleddîn-i Rûmî** (Rubâî Çizgisi)",
+      "serh": "**Şerh:** Kökten kopmadan çağın dilini ve yeni medeniyet sentezini kurma cesareti. → [Nurettin Topçu](../02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)",
+      "serh_oz": "Kökten kopmadan çağın dilini ve yeni medeniyet sentezini kurma cesareti.",
+      "link_label": "Nurettin Topçu",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
     },
     {
       "no": "39",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*Fîhi Mâ Fîh* — Mevlânâ Celâleddîn-i Rûmî):** Hakikati arayan insan suretin ve dar kalıpların esiri olmaz; ilim, gönlü kibirden arındırıp varlığa rahmet nazarıyla bakabildiği ölçüde irfana dönüşür.",
       "serh": "**Şerh:** Şekilciliği aşan Anadolu irfanının hikmet ve rahmet ufku. → [Nurettin Topçu](../02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)",
       "serh_oz": "Şekilciliği aşan Anadolu irfanının hikmet ve rahmet ufku.",
@@ -734,7 +734,7 @@
     },
     {
       "no": "40",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*İktisadî Çözülmenin Ahlak ve Zihniyet Dünyası* — Sabri Ülgener):** İktisadî durgunluk yalnızca sermaye veya coğrafya eksikliğinden değil; üretici Ahî dinamizminin yerini atalet, gösteriş ve kısa yoldan kazanç arayan bozulmuş bir zihniyetin almasından doğar.",
       "serh": "**Şerh:** İktisat tarihini *iktisadî zihniyet* ve ahlak üzerinden okuyan kurucu tez. → [Ahîlik, Vakıf Kültürü ve İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md)",
       "serh_oz": "İktisat tarihini *iktisadî zihniyet* ve ahlak üzerinden okuyan kurucu tez.",
@@ -743,7 +743,7 @@
     },
     {
       "no": "41",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*Zihniyet ve Din* — Sabri Ülgener):** Ahlak ile rasyonel iktisat birbirine düşman değildir; emeği kutsayan, sözleşmeye sadık ve israftan sakınan dinî-tasavvufî zihniyet doğru kurumlarla birleştiğinde güçlü bir üretim ahlakı doğurur.",
       "serh": "**Şerh:** Fütüvvet ahlakının modern üretim ve vakıf finansı için diriltilmesi. → [Ahîlik, Vakıf Kültürü ve İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md)",
       "serh_oz": "Fütüvvet ahlakının modern üretim ve vakıf finansı için diriltilmesi.",
@@ -752,7 +752,7 @@
     },
     {
       "no": "42",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*İsyan Ahlakı* — Nurettin Topçu):** Gerçek isyan, nefsin heveslerine uyarak düzeni yıkmak değil; haksızlığa, kitle konformizmine ve sermaye putlarına karşı vicdanın sesi adına ayağa kalkmaktır.",
       "serh": "**Şerh:** Pasif itaati reddeden ahlakî hareket felsefesi. → [Nurettin Topçu](../02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)",
       "serh_oz": "Pasif itaati reddeden ahlakî hareket felsefesi.",
@@ -761,7 +761,7 @@
     },
     {
       "no": "43",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*Türkiye'nin Maarif Davası* — Nurettin Topçu):** Mektep yalnızca diploma dağıtan bir memuriyet kapısı değil, nesillerin ruhunu yoğuran bir mabet; muallim ise sadece maaşlı görevli değil, bir ruh mimarıdır.",
       "serh": "**Şerh:** Eğitimde şahsiyet inşası ilkesi. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
       "serh_oz": "Eğitimde şahsiyet inşası ilkesi.",
@@ -770,7 +770,7 @@
     },
     {
       "no": "44",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*Yarınki Türkiye* — Nurettin Topçu):** Yarının Türkiye'si yabancı merkezlerin modalarını taklit ederek değil; Anadolu'nun toprak, emek, Ahîlik ve derviş irfanını çağdaş ilimle birleştirerek kurulabilir.",
       "serh": "**Şerh:** Yerli kalkınmanın manevî zemini. → [Nurettin Topçu](../02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)",
       "serh_oz": "Yerli kalkınmanın manevî zemini.",
@@ -779,7 +779,7 @@
     },
     {
       "no": "45",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*Ahlak Nizamı* — Nurettin Topçu):** İnsanın en büyük tehlikesi, maddenin ve makinenin hızı artarken ruhun ve merhametin küçülmesidir; teknik ancak vicdanın emrinde olduğunda medeniyet kurar.",
       "serh": "**Şerh:** Teknoloji ve otomasyon çağının temel ahlak ölçüsü. → [Yapay Zeka ve Meta-Mühendislik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md)",
       "serh_oz": "Teknoloji ve otomasyon çağının temel ahlak ölçüsü.",
@@ -788,16 +788,16 @@
     },
     {
       "no": "46",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
-      "metin": "**Eserden Öz (*Var Olmak* — Nurettin Topçu):** İnsan eşyayı tükettiği kadar değil, iradesiyle başkalarının yükünü omuzladığı ve hakikate bağlandığı kadar var olur; merhametsiz zekâ yalnızca tahakküm üretir.",
-      "serh": "**Şerh:** Tüketim ve algoritmik kibre karşı mesuliyet ontolojisi. → [Nurettin Topçu](../02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)",
-      "serh_oz": "Tüketim ve algoritmik kibre karşı mesuliyet ontolojisi.",
-      "link_label": "Nurettin Topçu",
-      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
+      "metin": "*\"Eline, beline, diline sahip ol; kalbini, kapını, alnını açık tut.\"* — **Ahi Evran** (*Fütüvvetname* Geleneği)",
+      "serh": "**Şerh:** Anadolu meslek ahlakını, dürüst üretimi ve *Dijital Vakıf* emanet şuurunu özetleyen kadim Ahîlik düsturu. → [Ahîlik, Vakıf Kültürü ve İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md)",
+      "serh_oz": "Anadolu meslek ahlakını, dürüst üretimi ve *Dijital Vakıf* emanet şuurunu özetleyen kadim Ahîlik düsturu.",
+      "link_label": "Ahîlik, Vakıf Kültürü ve İktisat Ahlakı",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
     },
     {
       "no": "47",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*Kültür ve Medeniyet* — Nurettin Topçu):** Teknoloji ve makineleşmeyi bir ruh ve irfan nizamı içine yerleştiremeyen toplumlar, kendi elleriyle ürettikleri araçların kölesine dönüşür.",
       "serh": "**Şerh:** Teknik gücü ahlak disiplinine bağlayan medeniyet ölçüsü. → [Yapay Zeka ve Meta-Mühendislik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md)",
       "serh_oz": "Teknik gücü ahlak disiplinine bağlayan medeniyet ölçüsü.",
@@ -806,7 +806,7 @@
     },
     {
       "no": "48",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*Türk Kültürü ve Milliyetçilik* — Erol Güngör):** Millî kültürün en köklü ve belirleyici unsuru dindir; İslam'ı dışarıda bırakarak Türk kültürünü ve milletin psikolojisini kavramak mümkün değildir.",
       "serh": "**Şerh:** Gökalp sosyolojisinin bilimsel tashihi. → [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md)",
       "serh_oz": "Gökalp sosyolojisinin bilimsel tashihi.",
@@ -815,7 +815,7 @@
     },
     {
       "no": "49",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*Kültür Değişmesi ve Milliyetçilik* — Erol Güngör):** Aydın ile halk arasındaki yüksek kültür köprüsü koptuğunda, toplum küresel popüler tüketim akımlarına karşı savunmasız kalır.",
       "serh": "**Şerh:** Yüksek kültür üretiminin hayati önemi. → [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md)",
       "serh_oz": "Yüksek kültür üretiminin hayati önemi.",
@@ -824,7 +824,7 @@
     },
     {
       "no": "50",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*Ahlak Psikolojisi ve Sosyal Ahlak* — Erol Güngör):** Toplumsal düzen dışarıdan gelen polis korkusuyla değil, insanın içselleştirdiği vicdan, emanet ve hakkaniyet normlarıyla yaşar.",
       "serh": "**Şerh:** *Anomi* (normsuzluk) krizinin teşhisi. → [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md)",
       "serh_oz": "*Anomi* (normsuzluk) krizinin teşhisi.",
@@ -833,7 +833,7 @@
     },
     {
       "no": "51",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*İslam'ın Bugünkü Meseleleri* — Erol Güngör):** İslam dünyasının ihtiyacı, hem kendi klasik mirasına hâkim hem de çağdaş sosyal ve pozitif bilimleri kavramış iki kanatlı yerli münevverdir.",
       "serh": "**Şerh:** Yeni aydın tipolojisi tarifi. → [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md)",
       "serh_oz": "Yeni aydın tipolojisi tarifi.",
@@ -842,7 +842,7 @@
     },
     {
       "no": "52",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*Değerler Psikolojisi* — Erol Güngör):** Bir toplumda bireylerin davranışlarını ayakta tutan asıl güç, kanun maddelerinden önce vicdana yerleşmiş değerler hiyerarşisi ve ortak adalet duygusudur.",
       "serh": "**Şerh:** Kültürel psikolojide değerler sisteminin kurucu rolü. → [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md)",
       "serh_oz": "Kültürel psikolojide değerler sisteminin kurucu rolü.",
@@ -851,7 +851,7 @@
     },
     {
       "no": "53",
-      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ülgener, Topçu, Güngör)",
+      "tema": "🔥 3. Ahlak, İrfan, İktisat ve Maarif (Mevlânâ, Yunus Emre, Ahi Evran, Ülgener, Topçu, Güngör)",
       "metin": "**Eserden Öz (*Tasavvufun Meseleleri* — Erol Güngör):** Anadolu tasavvufunu yalnızca tarihî bir folklor olarak değil, insanın anlam krizini onaran ve toplumsal dayanışmayı besleyen canlı bir ahlak kaynağı olarak yeniden değerlendirmek gerekir.",
       "serh": "**Şerh:** Sosyal bilim disipliniyle irfan mirasını buluşturan yaklaşım. → [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md)",
       "serh_oz": "Sosyal bilim disipliniyle irfan mirasını buluşturan yaklaşım.",
@@ -860,7 +860,7 @@
     },
     {
       "no": "54",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*El-Medînetü'l-Fâzıla* — Farabi):** Erdemli şehir (*el-Medînetü'l-Fâzıla*), insanların gerçek saadete ulaşmak için bilgi, adalet ve gönüllü yardımlaşma temelinde bir araya geldikleri canlı bir organizma gibidir.",
       "serh": "**Şerh:** İslam siyaset ve şehir felsefesinde *erdemli toplum* ideali. → [Turgut Cansever ve Medeniyet Şehirciliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md)",
       "serh_oz": "İslam siyaset ve şehir felsefesinde *erdemli toplum* ideali.",
@@ -869,7 +869,7 @@
     },
     {
       "no": "55",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*El-Medînetü'l-Fâzıla* — Farabi):** Cahil veya sapkın şehirler gücü, serveti ve hazzı gaye edinir; erdemli şehrin yöneticisi ise hikmeti, meşvereti ve kamu yararını her türlü şahsî menfaatin üstünde tutar.",
       "serh": "**Şerh:** Siyasî meşruiyetin ve *Şûra* yönetişiminin felsefî temeli. → [Açık Kaynak Vakıf ve Şûra Yönetişimi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md)",
       "serh_oz": "Siyasî meşruiyetin ve *Şûra* yönetişiminin felsefî temeli.",
@@ -878,7 +878,7 @@
     },
     {
       "no": "56",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*Mukaddime* — İbn Haldun):** Toplulukları devlet kuran iradeye dönüştüren asıl bağ *asabiyet*tir; lüks, israf ve bencillik asabiyeti çürüttüğünde en görkemli devletler bile çözülme sürecine girer.",
       "serh": "**Şerh:** Medeniyetlerin yükseliş ve çözülme döngüsünün sosyolojik yasası. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
       "serh_oz": "Medeniyetlerin yükseliş ve çözülme döngüsünün sosyolojik yasası.",
@@ -887,7 +887,7 @@
     },
     {
       "no": "57",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*Mukaddime* — İbn Haldun):** *Umran* (medeniyet ve bayındırlık), ancak mülkiyet güvenliği, ölçülü vergi ve üretici emeğin korunmasıyla gelişir; devletin ticarete aşırı müdahalesi ve ağır vergi, hem halkın şevkini hem de hazinenin gelirini kurutur.",
       "serh": "**Şerh:** İslam iktisadında adil vergi, emek ve *umran* dengesi. → [Medeniyet İktisadı ve Dijital Vakıf](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md)",
       "serh_oz": "İslam iktisadında adil vergi, emek ve *umran* dengesi.",
@@ -896,7 +896,7 @@
     },
     {
       "no": "58",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*Mukaddime* — İbn Haldun):** Mağlup toplumlar, galip gördükleri güçlerin yalnızca ilmini değil; giyiminden kavramlarına kadar dış şekillerini de taklit etme eğilimine girer ve kendi özgüvenini yitirir.",
       "serh": "**Şerh:** *Müstağriplik* ve kültürel yabancılaşmanın klasik sosyolojik teşhisi. → [Üç Tarz-ı Siyaset ve Fikir Akımları](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md)",
       "serh_oz": "*Müstağriplik* ve kültürel yabancılaşmanın klasik sosyolojik teşhisi.",
@@ -905,7 +905,7 @@
     },
     {
       "no": "59",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "*\"Türklük bedenimiz, İslamiyet ruhumuzdur. Ruhsuz beden ceset olur.\"* — **Seyyid Ahmet Arvasi** (*Türk-İslam Ülküsü*)",
       "serh": "**Şerh:** Kavmiyetçilik ile köksüzlüğü aşan organik beden-ruh sentezi. → [Arvasi ve Türk-İslam Ülküsü](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md)",
       "serh_oz": "Kavmiyetçilik ile köksüzlüğü aşan organik beden-ruh sentezi.",
@@ -914,7 +914,7 @@
     },
     {
       "no": "60",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "*\"Türk-İslam ülküsü, Türk milletini İslam'ın nuru ile aydınlatmak, İslam'ı da Türk milletinin azmiyle yeryüzüne hâkim kılmak davasıdır.\"* — **Seyyid Ahmet Arvasi**",
       "serh": "**Şerh:** *İlay-ı Kelimetullah* ve *Nizam-ı Alem* mefkuresinin özeti. → [Arvasi ve Türk-İslam Ülküsü](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md)",
       "serh_oz": "*İlay-ı Kelimetullah* ve *Nizam-ı Alem* mefkuresinin özeti.",
@@ -923,7 +923,7 @@
     },
     {
       "no": "61",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*Türk-İslam Ülküsü* — Seyyid Ahmet Arvasi):** İslam her türlü biyolojik üstünlük (*unsuriyet*) iddiasını reddeder; bizim milliyetçiliğimiz kan kibri değil, ortak iman, kültür ve tarih sorumluluğudur.",
       "serh": "**Şerh:** Milliyetçilik ile ırkçılık arasındaki kesin duvar. → [Arvasi ve Türk-İslam Ülküsü](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md)",
       "serh_oz": "Milliyetçilik ile ırkçılık arasındaki kesin duvar.",
@@ -932,7 +932,7 @@
     },
     {
       "no": "62",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*Kendini Arayan İnsan* & *İnsan ve İnsan Ötesi* — Seyyid Ahmet Arvasi):** İnsan yalnızca sınıf kavgasının (Marksizm) veya bencil tüketimin (kapitalizm) parçası değil; maddeyi aşan \"insan ötesi\" değerlere muhatap şuurlu bir varlıktır.",
       "serh": "**Şerh:** Materyalist indirgemeciliğe karşı üçüncü yol. → [Arvasi ve Türk-İslam Ülküsü](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md)",
       "serh_oz": "Materyalist indirgemeciliğe karşı üçüncü yol.",
@@ -941,7 +941,7 @@
     },
     {
       "no": "63",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*Diyalektiğimiz ve Estetiğimiz* — Seyyid Ahmet Arvasi):** Kendi estetik zevkini ve düşünce diyalektiğini kuramayan milletler, siyasî bağımsızlık kazansalar bile kültür uydusu olmaktan kurtulamaz.",
       "serh": "**Şerh:** Sanat ve estetiğin medeniyet egemenliğindeki yeri. → [Arvasi ve Türk-İslam Ülküsü](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md)",
       "serh_oz": "Sanat ve estetiğin medeniyet egemenliğindeki yeri.",
@@ -950,16 +950,16 @@
     },
     {
       "no": "64",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
-      "metin": "**Eserden Öz (*Hasbihal* — Seyyid Ahmet Arvasi):** Milletin manevî birliğini parçalayan her türlü fitneye karşı en sağlam kalkan, Anadolu'nun bütün evlatlarını ortak iman, adalet ve kardeşlik hukukunda buluşturan *Türk-İslam ülküsü*dür.",
-      "serh": "**Şerh:** Sosyal bütünleşmeyi tahkim eden ülkücü şefkat ve adalet çizgisi. → [Arvasi ve Türk-İslam Ülküsü](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md)",
-      "serh_oz": "Sosyal bütünleşmeyi tahkim eden ülkücü şefkat ve adalet çizgisi.",
-      "link_label": "Arvasi ve Türk-İslam Ülküsü",
-      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
+      "metin": "*\"Yeryüzünün öğretmeni olabilmek için gökyüzünün öğrencisi olmak gerekir.\"* — **Aliya İzzetbegoviç** (Bilgelik Çizgisi)",
+      "serh": "**Şerh:** Teknik ve siyaseti aşan aşkın hikmet pusulası; *Kâinat Okulu* ve *Üçüncü Yol* düşüncesinin özeti. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)",
+      "serh_oz": "Teknik ve siyaseti aşan aşkın hikmet pusulası; *Kâinat Okulu* ve *Üçüncü Yol* düşüncesinin özeti.",
+      "link_label": "Aliya İzzetbegoviç ve Üçüncü Yol",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
     },
     {
       "no": "65",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "*\"İnsanı yaşat ki devlet yaşasın.\"* — **Şeyh Edebali** (*Osmanlı Kuruluş Öğüdü*)",
       "serh": "**Şerh:** Devletin varlık sebebini insan onuruna ve adalete bağlayan kadim ilke. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
       "serh_oz": "Devletin varlık sebebini insan onuruna ve adalete bağlayan kadim ilke.",
@@ -968,7 +968,7 @@
     },
     {
       "no": "66",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*Kutadgu Bilig* — Yusuf Has Hacib):** Devletin (*il*) devamı adalet (*töre/könilik*) ile mümkündür; bilgiyle yön bulan ve adaletle hükmeden idare halkı ihya eder, zulüm ise devleti içeriden yıkar.",
       "serh": "**Şerh:** *Adalet Dairesi* geleneğinin Türk-İslam klasiklerindeki kökü. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
       "serh_oz": "*Adalet Dairesi* geleneğinin Türk-İslam klasiklerindeki kökü.",
@@ -977,7 +977,7 @@
     },
     {
       "no": "67",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*Kutadgu Bilig* — Yusuf Has Hacib):** Bilgisiz kuvvet zulme, adaletsiz mülk ise yıkıma gider; yöneticinin dilinden dökülen söz ölçülü, emaneti ise ehil ellere teslim edilmiş olmalıdır.",
       "serh": "**Şerh:** Liyakat, emanet ve söz ahlakının Türk devlet geleneğindeki yeri. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
       "serh_oz": "Liyakat, emanet ve söz ahlakının Türk devlet geleneğindeki yeri.",
@@ -986,7 +986,7 @@
     },
     {
       "no": "68",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*Notlar: Sosyalizm, Toplum ve Gerçek* — Kemal Tahir):** Osmanlı toplumu Batı feodalizminin serf–senyör kalıplarına uymaz; yerli sosyolojimizi ithal Avrupa şablonlarıyla değil kendi tarihî belgelerimizle okumalıyız.",
       "serh": "**Şerh:** Tarihsel sosyolojide bağımsız yöntem çağrısı. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
       "serh_oz": "Tarihsel sosyolojide bağımsız yöntem çağrısı.",
@@ -995,7 +995,7 @@
     },
     {
       "no": "69",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*Devlet Ana* — Kemal Tahir):** Osmanlı'yı büyüten maya, kargaşaya karşı Ahîlik dürüstlüğünü ve zayıfı koruyan şefkati birleştiren *Kerim Devlet* aklıdır.",
       "serh": "**Şerh:** Devlet–millet bütünlüğünün tarihî sırrı. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
       "serh_oz": "Devlet–millet bütünlüğünün tarihî sırrı.",
@@ -1004,7 +1004,7 @@
     },
     {
       "no": "70",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
       "metin": "**Eserden Öz (*Yorgun Savaşçı* — Kemal Tahir):** En ağır yıkım günlerinde bile Anadolu insanı ve subayı yeniden toparlanır; çünkü devlet kurma iradesi milletin derin hafızasında yaşamaktadır.",
       "serh": "**Şerh:** Kriz anlarında millî dirayet ve direnç. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
       "serh_oz": "Kriz anlarında millî dirayet ve direnç.",
@@ -1013,12 +1013,12 @@
     },
     {
       "no": "71",
-      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi)",
-      "metin": "**Eserden Öz (*Esir Şehrin İnsanları* — Kemal Tahir):** Aydın, kriz günlerinde halkının yükünü dışarıdan seyreden değil; kendi tarihî sorumluluğuyla yüzleşip yerli şahsiyetini inşa eden insandır.",
-      "serh": "**Şerh:** İşgal ve buhran karşısında aydının ahlakî uyanışı. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
-      "serh_oz": "İşgal ve buhran karşısında aydının ahlakî uyanışı.",
-      "link_label": "Kemal Tahir ve Kerim Devlet",
-      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      "tema": "🏛️ 4. Devlet, Şehir, Adalet ve Umran (Farabi, Yusuf Has Hacib, İbn Haldun, Şeyh Edebali, Kemal Tahir, Arvasi, Aliya İzzetbegoviç)",
+      "metin": "*\"Bizim de düşmanlarımız gibi davranmamız, savaşı kazanırken insanlığımızı kaybetmemiz demektir.\"* — **Aliya İzzetbegoviç** (Bosna Mücadelesi Hitabı)",
+      "serh": "**Şerh:** Gücün yalnızca adalet, merhamet ve insan onuruyla sınırlandırıldığında meşru olduğu gerçeği. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)",
+      "serh_oz": "Gücün yalnızca adalet, merhamet ve insan onuruyla sınırlandırıldığında meşru olduğu gerçeği.",
+      "link_label": "Aliya İzzetbegoviç ve Üçüncü Yol",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
     },
     {
       "no": "72",
@@ -1086,9 +1086,9 @@
     {
       "no": "79",
       "tema": "⚡ 5. Estetik, Şehir Hafızası ve Diriliş (Yahya Kemal, Tanpınar, Necip Fazıl, Sezai Karakoç, Turgut Cansever)",
-      "metin": "**Eserden Öz (*Yitik Cennet* — Sezai Karakoç):** İnsanlığın yeryüzündeki yolculuğu, kaybettiği manevî saflığı ve hakikat nizamını ilim, sanat ve adaletle yeniden arama çilesidir.",
-      "serh": "**Şerh:** Diriliş düşüncesinde sanat ve hikmetin metafizik ufku. → [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)",
-      "serh_oz": "Diriliş düşüncesinde sanat ve hikmetin metafizik ufku.",
+      "metin": "*\"Sakın kader deme, kaderin üstünde bir kader vardır; / Ne yapsalar boş, göklerden gelen bir karar vardır.\"* — **Sezai Karakoç** (*Sürgün Ülkeden Başkentler Başkentine*)",
+      "serh": "**Şerh:** Küresel tahakküm ve karamsarlık karşısında diriliş neslinin sarsılmaz metafizik ümidi. → [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)",
+      "serh_oz": "Küresel tahakküm ve karamsarlık karşısında diriliş neslinin sarsılmaz metafizik ümidi.",
       "link_label": "Büyük Doğu ve Diriliş",
       "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
     },
@@ -1157,7 +1157,7 @@
     },
     {
       "no": "87",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "**Eserden Öz (*Çağdaş Küresel Medeniyet* — Şaban Teoman Duralı):** Bugünkü küresel sistem, hikmetten kopan teknobilimi sınırsız sermaye birikiminin emrine vererek bütün insanlığı ve tabiatı tek tipleştiren bir tahakküm düzenidir.",
       "serh": "**Şerh:** Küresel sermaye diktatörlüğünün felsefî tahlili. → [Küresel Sermaye Karşısında](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md)",
       "serh_oz": "Küresel sermaye diktatörlüğünün felsefî tahlili.",
@@ -1166,7 +1166,7 @@
     },
     {
       "no": "88",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "**Eserden Öz (*Omurgasızlaştırılmış Türklük* — Şaban Teoman Duralı):** Tarihî hafızasını, dilini ve ahlakî direncini kaybeden bir toplum, küresel sermaye rüzgârı karşısında ayakta kalamaz ve yalnızca tüketim pazarına dönüşür.",
       "serh": "**Şerh:** Millî ve ahlakî omurgayı koruma uyarısı. → [Küresel Sermaye Karşısında](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md)",
       "serh_oz": "Millî ve ahlakî omurgayı koruma uyarısı.",
@@ -1175,7 +1175,7 @@
     },
     {
       "no": "89",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "**Eserden Öz (*Felsefe-Bilime Giriş* — Şaban Teoman Duralı):** Bilim, yalnızca laboratuvarda ölçüm yapan teknik bir etkinlik değil; hakikat arayışı, felsefî soru sorma cesareti ve insan sorumluluğudur.",
       "serh": "**Şerh:** Hikmet merkezli bilim felsefesi. → [Küresel Sermaye Karşısında](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md)",
       "serh_oz": "Hikmet merkezli bilim felsefesi.",
@@ -1184,16 +1184,16 @@
     },
     {
       "no": "90",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
-      "metin": "**Eserden Öz (*Sorun Çağının Anatomisi* — Şaban Teoman Duralı):** Yeniçağda felsefe ve hikmetten kopan bilgi, tabiatı anlamak yerine tabiatı ve insanı ele geçirme aracına dönüştüğünden çağımız derin bir varoluş bunalımı yaşamaktadır.",
-      "serh": "**Şerh:** Teknobilim krizinin soykütüğü. → [Küresel Sermaye Karşısında](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md)",
-      "serh_oz": "Teknobilim krizinin soykütüğü.",
-      "link_label": "Küresel Sermaye Karşısında",
-      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
+      "metin": "**Eserden Öz (*Doğu ve Batı Arasında İslam* — Aliya İzzetbegoviç):** Yalnızca ruhçu Doğu dünyayı ihmal eder, yalnızca maddeci Batı ise insanı araca indirger; İslam, kültür ile uygarlığı, ahlak ile tekniği birleştiren *Üçüncü Yol*dur.",
+      "serh": "**Şerh:** Meta-Mühendislik ve *Kâinat Okulu* sentezinin Balkan–Anadolu felsefî köprüsü. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)",
+      "serh_oz": "Meta-Mühendislik ve *Kâinat Okulu* sentezinin Balkan–Anadolu felsefî köprüsü.",
+      "link_label": "Aliya İzzetbegoviç ve Üçüncü Yol",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
     },
     {
       "no": "91",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "**Eserden Öz (*Türkçenin Felsefe ve Bilim Dili Ufku* — Şaban Teoman Duralı):** Kendi kavramlarını ana dilinde üretip felsefe ve bilim sözlüğünü kuramayan bir millet, düşünce egemenliğini başka dillerin tahakkümüne devretmiş olur.",
       "serh": "**Şerh:** Türkçe kavramlaştırma ve *tokenizer adaleti* mücadelesinin felsefî dayanağı. → [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md)",
       "serh_oz": "Türkçe kavramlaştırma ve *tokenizer adaleti* mücadelesinin felsefî dayanağı.",
@@ -1202,7 +1202,7 @@
     },
     {
       "no": "92",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "**Eserden Öz (*Münazarat* — Bediüzzaman Said Nursi):** Asya'nın ve İslam âleminin kurtuluşu, keyfî tek adam istibdadını yıkıp *meşveret-i şer'iye* (şûra) ve kolektif *Şahs-ı Manevî* aklını kurmaktan geçer.",
       "serh": "**Şerh:** Federatif İttihad-ı İslâm'ın yönetim omurgası. → [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)",
       "serh_oz": "Federatif İttihad-ı İslâm'ın yönetim omurgası.",
@@ -1211,7 +1211,7 @@
     },
     {
       "no": "93",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "**Eserden Öz (*Mektubat* — Bediüzzaman Said Nursi):** Başkasını yutan *menfî milliyet* yıkıcıdır; iç dayanışmayı ve adaleti güçlendiren *müsbet milliyet* ise İslam kardeşliğinin koruyucu zırhıdır.",
       "serh": "**Şerh:** Mavi Zırh (Türk dünyası) ve Yeşil Ruh (ümmet) dengesi. → [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)",
       "serh_oz": "Mavi Zırh (Türk dünyası) ve Yeşil Ruh (ümmet) dengesi.",
@@ -1220,7 +1220,7 @@
     },
     {
       "no": "94",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "*\"Avrupa bir İslam devletine hâmiledir; günün birinde onu doğuracaktır.\"* — **Bediüzzaman Said Nursi** (Tarihî Öngörü Çizgisi)",
       "serh": "**Şerh:** Batı'nın da manevî arayış içinde olduğu ve tevhid hakikatinin evrenselliği. → [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)",
       "serh_oz": "Batı'nın da manevî arayış içinde olduğu ve tevhid hakikatinin evrenselliği.",
@@ -1229,7 +1229,7 @@
     },
     {
       "no": "95",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "**Eserden Öz (*Emirdağ Lahikası* — Bediüzzaman Said Nursi):** Küresel materyalizm ve anarşi fırtınasına karşı İslam dünyası, hurafelerden arınmış *hakiki İseviler* ile de adalet ve barış zemininde ittifak kuracaktır.",
       "serh": "**Şerh:** 2030–2080 küresel ahlak cephesi stratejisi. → [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)",
       "serh_oz": "2030–2080 küresel ahlak cephesi stratejisi.",
@@ -1238,7 +1238,7 @@
     },
     {
       "no": "96",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "**Eserden Öz (*Osmanlı Şehri* ve *Şehir Tasavvuru* — Turgut Cansever):** Geleceğin akıllı şehirleri insanı gözetleyen ve tüketime hapseden teknokratik kafesler değil; mahremiyeti, tabiata saygıyı, vakıf dayanışmasını ve komşuluğu yaşatan *Kerim Akıllı Şehirler* olmalıdır.",
       "serh": "**Şerh:** Dijital şehircilikte insan haysiyeti ve mahremiyet ölçüsü. → [Turgut Cansever ve Medeniyet Şehirciliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md)",
       "serh_oz": "Dijital şehircilikte insan haysiyeti ve mahremiyet ölçüsü.",
@@ -1247,7 +1247,7 @@
     },
     {
       "no": "97",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "**Eserden Öz (*Medeniyet İktisadı Sentezi* — Sabri Ülgener & Vakıf Geleneği):** Ranta ve faize dayalı *tekno-feodalizm* karşısında adil çözüm; sermayeyi risk paylaşımına (*mudarebe/müşareke*) ve toplumsal faydayı *dijital vakıf* kamu malına dönüştüren iktisadî zihniyettir.",
       "serh": "**Şerh:** Anadolu iktisat ahlakının 21. yüzyıl finans ve açık kaynak vakıf modeline dönüşümü. → [Medeniyet İktisadı ve Dijital Vakıf](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md)",
       "serh_oz": "Anadolu iktisat ahlakının 21. yüzyıl finans ve açık kaynak vakıf modeline dönüşümü.",
@@ -1256,7 +1256,7 @@
     },
     {
       "no": "98",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "**Eserden Öz (*Külliyat Uygulama Sentezi*):** Veri egemenliğimizi Türkçe külliyat ve halüsinasyon dirençli mimarilerle koruduğumuz, kodlarımızı açık kaynaklı *Dijital Vakıf* emanetinde ve *Şûra Yönetişimi* ilkeleriyle büyüttüğümüz ölçüde fikirlerimiz 21. yüzyılda kalıcı kurumlara dönüşür.",
       "serh": "**Şerh:** Fikir külliyatından açık kaynaklı vakıf pratiğine geçiş manifestosu. → [Açık Kaynak Vakıf ve Şûra Yönetişimi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md)",
       "serh_oz": "Fikir külliyatından açık kaynaklı vakıf pratiğine geçiş manifestosu.",
@@ -1265,7 +1265,7 @@
     },
     {
       "no": "99",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
       "metin": "**Eserden Öz (*Meta-Mühendislik Çerçevesi*):** Hangi değerlerin verisiyle eğitilirse, makine o değerlerin sözcüsü olur; kodu adalet, merhamet ve emanet ile mühürlemek 21. yüzyılın asli cihat ve mühendislik sorumluluğudur.",
       "serh": "**Şerh:** Yapay zekâ çağında *İsyan Ahlakı* ve *Kâinat Okulu* sentezi. → [Yapay Zeka ve Meta-Mühendislik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md)",
       "serh_oz": "Yapay zekâ çağında *İsyan Ahlakı* ve *Kâinat Okulu* sentezi.",
@@ -1274,8 +1274,8 @@
     },
     {
       "no": "100",
-      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Cansever, Ülgener, Said Nursi)",
-      "metin": "**Eserden Öz (*Büyük Sentez*):** Hiçbir değerimizi dışlamadan Gökalp'in sistemini Nursi ve Akif'in imanıyla, Güngör'ün ilmini Topçu ve Arvasi'nin irfanıyla, Kemal Tahir'in yerliliğini Duralı, Cansever, Ülgener ve Karakoç'un ufkuyla birleştirdiğimizde 2030–2080 Altın Çağı'nın haritası tamamlanır.",
+      "tema": "🌐 6. Bilim Felsefesi, İktisat, Şûra ve 2030–2080 Ufku (Teoman Duralı, Aliya İzzetbegoviç, Cansever, Ülgener, Said Nursi)",
+      "metin": "**Eserden Öz (*Büyük Sentez*):** Hiçbir değerimizi dışlamadan Gökalp'in sistemini Nursi ve Akif'in imanıyla, Güngör'ün ilmini Topçu ve Arvasi'nin irfanıyla, Kemal Tahir'in yerliliğini Aliya İzzetbegoviç, Duralı, Cansever, Ülgener ve Karakoç'un ufkuyla birleştirdiğimizde 2030–2080 Altın Çağı'nın haritası tamamlanır.",
       "serh": "**Şerh:** Projenin ana sentez cümlesi. → [Kronoloji ve Fikir Haritası](Kronoloji-ve-Fikir-Haritasi.md)",
       "serh_oz": "Projenin ana sentez cümlesi.",
       "link_label": "Kronoloji ve Fikir Haritası",

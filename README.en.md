@@ -1,13 +1,23 @@
 <div align="center">
 
-🇹🇷 [Türkçe (Ana Külliyat)](README.md) | 🇬🇧 **English (Executive Overview)** · [🌐 Live Portal (Netlify)](https://anadolu-mefkuresi.netlify.app) · [🧭 5 Reading Tracks](#-6-five-guided-reading-tracks) · [🛠️ Python CLI](#-5-interactive-web-portal-templates--python-cli) · [🤝 Contribute](CONTRIBUTING.md)
+🇹🇷 [Türkçe (Ana Külliyat)](README.md) · 🇬🇧 **English (Executive Overview)** · [🌐 Live Portal](https://anadolu-mefkuresi.netlify.app) · [🧭 5 Reading Tracks](#-6-five-guided-reading-tracks) · [🛠️ Python CLI](#-5-interactive-web-portal-templates--python-cli) · [🤝 Contribute](CONTRIBUTING.md)
+
+<br/>
 
 ![Anatolian Ideal and Civilizational Restoration](assets/hero-banner.png)
 
 # Anatolian Ideal & Civilizational Restoration
+
 ### *From Kızılelma to İslambol: Repairing the Two-Century Fault Line through Meta-Engineering & Shura*
 
-[![Corpus CI](https://img.shields.io/github/actions/workflow/status/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/ci.yml?style=for-the-badge&label=Corpus%20CI)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
+*An open-source civilizational corpus bridging Anatolian wisdom, ethical AI alignment, and a 6-layer Sovereign Stack.*
+
+<br/>
+
+[![Live Portal](https://img.shields.io/badge/Live%20Portal-anadolu--mefkuresi.netlify.app-0f766e?style=for-the-badge&logo=netlify&logoColor=white)](https://anadolu-mefkuresi.netlify.app)
+[![Corpus CI](https://img.shields.io/github/actions/workflow/status/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/ci.yml?style=for-the-badge&label=Corpus%20CI&logo=githubactions&logoColor=white)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-1e293b?style=for-the-badge)](LICENSE)
+
 ![Modules](https://img.shields.io/badge/Modules-5%20Core%20Modules-0b1c36?style=for-the-badge)
 ![Studies](https://img.shields.io/badge/Studies-29%20Monographs%20%26%20Protocols-0e7490?style=for-the-badge)
 ![Volume](https://img.shields.io/badge/Volume-100%2C000%2B%20Words-1d4ed8?style=for-the-badge)
@@ -15,12 +25,14 @@
 
 ![Glossary](https://img.shields.io/badge/Glossary-100%20Key%20Concepts-b45309?style=for-the-badge)
 ![Horizon](https://img.shields.io/badge/Horizon-10%20Basins%20%26%204%20Shura%20Rings-065f46?style=for-the-badge)
+![CLI](https://img.shields.io/badge/CLI-19%20Commands%20%26%2021%20Tests-047857?style=for-the-badge)
 ![Visuals](https://img.shields.io/badge/Visuals-16%20Visual%20Banners-be185d?style=for-the-badge)
-![Tooling](https://img.shields.io/badge/Tooling-Python%20CLI%20%26%20Web%20Portal-047857?style=for-the-badge)
-[![License: MIT](https://img.shields.io/badge/License-MIT-1e293b?style=for-the-badge)](LICENSE)
 
-> *"I am a future whose roots lie in the past."* — **Yahya Kemal Beyatlı**  
-> *"Isms are straitjackets forced upon our perception."* — **Cemil Meriç** (*Bu Ülke*)
+<br/>
+
+> ***"I am a future whose roots lie in the past."*** — **Yahya Kemal Beyatlı**  
+> ***"Isms are straitjackets forced upon our perception."*** — **Cemil Meriç** (*Bu Ülke*)  
+> ***"To be a teacher of the earth, one must first be a student of the heavens."*** — **Alija Izetbegović**
 
 </div>
 
@@ -78,7 +90,7 @@ python tools/kulliyat_cli.py seminar --week 1
 ```
 
 * **Open Locally (Offline-Ready):** Double-click or open [docs/index.html](docs/index.html) directly in any modern browser to use the `Ctrl+K` command palette, 29-study catalog, 100-quote anthology, 100-concept glossary, and the interactive 0–20 AI Ethics Gate calculator.
-* **Explore Online (Zero Setup):** Browse the live GitHub Pages deployment directly at **[https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/](https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/)**.
+* **Explore Online (Zero Setup):** Browse the live portal at **[https://anadolu-mefkuresi.netlify.app](https://anadolu-mefkuresi.netlify.app)** (mirror: [GitHub Pages](https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/)).
 
 ---
 

@@ -1,26 +1,38 @@
 <div align="center">
 
-🇹🇷 **Türkçe (Ana Külliyat)** | 🇬🇧 [English (Executive Overview)](README.en.md) · [🌐 Canlı Web Portalı (Netlify)](https://anadolu-mefkuresi.netlify.app) · [🧭 5 Okuma Rotası](#-okuyucu-profillerine-göre-5-okuma-rotası) · [🛠️ Python CLI](#-5-uygulama-atölyesi-web-portalı-ve-python-cli) · [🤝 Katkı](CONTRIBUTING.md)
+🇹🇷 **Türkçe (Ana Külliyat)** · 🇬🇧 [English Overview](README.en.md) · [🌐 Canlı Web Portalı](https://anadolu-mefkuresi.netlify.app) · [✨ Alıntılar](#-külliyattan-seçkin-alıntılar-vitrini) · [🧭 5 Okuma Rotası](#-okuyucu-profillerine-göre-5-okuma-rotası) · [🛠️ Python CLI](#-5-uygulama-atölyesi-web-portalı-ve-python-cli) · [🤝 Katkı](CONTRIBUTING.md)
+
+<br/>
 
 ![Anadolu Mefkuresi ve Medeniyet Restorasyonu — Kızılelma'dan İslambol'a](assets/hero-banner.png)
 
 # Anadolu Mefkuresi ve Medeniyet Restorasyonu
+
 ### *Kızılelma'dan İslambol'a: İki Yüz Yıllık Fay Hattının Onarımı, Meta-Mühendislik ve 2030–2080 Şûra Ufku*
 
-[![Külliyat CI](https://img.shields.io/github/actions/workflow/status/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/ci.yml?style=for-the-badge&label=K%C3%BClliyat%20CI)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
+*Felsefeden çalışan koda, Anadolu irfanından 6 katmanlı egemenlik yığınına uzanan açık kaynaklı medeniyet külliyatı.*
+
+<br/>
+
+[![Canlı Portal](https://img.shields.io/badge/Canl%C4%B1%20Portal-anadolu--mefkuresi.netlify.app-0f766e?style=for-the-badge&logo=netlify&logoColor=white)](https://anadolu-mefkuresi.netlify.app)
+[![Külliyat CI](https://img.shields.io/github/actions/workflow/status/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/ci.yml?style=for-the-badge&label=K%C3%BClliyat%20CI&logo=githubactions&logoColor=white)](https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/actions/workflows/ci.yml)
+[![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-1e293b?style=for-the-badge)](LICENSE)
+
 ![Modüller](https://img.shields.io/badge/Mod%C3%BCller-5%20Ana%20Mod%C3%BCl-0b1c36?style=for-the-badge)
 ![Çalışmalar](https://img.shields.io/badge/%C3%87al%C4%B1%C5%9Fmalar-29%20Monografi%20%26%20Protokol-0e7490?style=for-the-badge)
 ![Hacim](https://img.shields.io/badge/Hacim-100.000%2B%20Kelime-1d4ed8?style=for-the-badge)
-![Alıntılar](https://img.shields.io/badge/Al%C4%B1nt%C4%B1lar-100%20Se%C3%A7kin%20Metin-7c3aed?style=for-the-badge)
+![Alıntılar](https://img.shields.io/badge/Antoloji-100%20Se%C3%A7kin%20Metin-7c3aed?style=for-the-badge)
 
 ![Kavramlar](https://img.shields.io/badge/S%C3%B6zl%C3%BCk-100%20Kavram-b45309?style=for-the-badge)
-![Coğrafya](https://img.shields.io/badge/Ufuk-10%20Havza%20%26%204%20%C5%9E%C3%BBra%20Halkas%C4%B1-065f46?style=for-the-badge)
-![Bannerlar](https://img.shields.io/badge/G%C3%B6rseller-16%20Tema%20Banner-be185d?style=for-the-badge)
-![Araçlar](https://img.shields.io/badge/Ara%C3%A7lar-Python%20CLI%20%26%20Web%20Portal-047857?style=for-the-badge)
-[![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-1e293b?style=for-the-badge)](LICENSE)
+![Ufuk](https://img.shields.io/badge/Ufuk-10%20Havza%20%26%204%20%C5%9E%C3%BBra%20Halkas%C4%B1-065f46?style=for-the-badge)
+![Araçlar](https://img.shields.io/badge/CLI-19%20Komut%20%26%2021%20Test-047857?style=for-the-badge)
+![Görseller](https://img.shields.io/badge/G%C3%B6rseller-16%20Tema%20Banner-be185d?style=for-the-badge)
 
-> *"Ben, kökü mazide olan atiyim."* — **Yahya Kemal Beyatlı**  
-> *"İzm'ler, idrakimize giydirilmiş deli gömlekleridir."* — **Cemil Meriç** (*Bu Ülke*)
+<br/>
+
+> ***"Ben, kökü mazide olan atiyim."*** — **Yahya Kemal Beyatlı**  
+> ***"İzm'ler, idrakimize giydirilmiş deli gömlekleridir."*** — **Cemil Meriç** (*Bu Ülke*)  
+> ***"Yeryüzünün öğretmeni olabilmek için gökyüzünün öğrencisi olmak gerekir."*** — **Aliya İzzetbegoviç**
 
 </div>
 
@@ -28,83 +40,143 @@
 
 ## 🎯 Tek Bakışta Külliyat: Neyi, Neden ve Nasıl İnşa Ediyoruz?
 
-Bu depo (repository); Türk milletinin 1839 Tanzimat'tan bu yana yaşadığı iki yüz yıllık **medeniyet, kimlik ve zihniyet fay kırığını** onarmak, Batı'nın teknolojik üstünlüğü karşısında yitirilen tarihî özgüveni yeniden ayağa kaldırmak ve **Kızılelma'dan İslambol'a** uzanan kıtalararası ufukta:
-* **Mavi Zırh**ı *(Anadolu, Kırım, İdil-Ural, Kafkasya, Türkistan ve Doğu Türkistan'ı kapsayan Türk dünyasının teşkilat, güvenlik ve ileri teknoloji omurgasını)* ile
-* **Yeşil Ruh**u *(Balkanlar'dan Mağrip–Sahel–Doğu Afrika'ya, Hicaz–Horasan kalbinden Güney Asya ve Nusantarya'ya uzanan İttihad-ı İslâm'ın vicdan, eşit hukuk ve kardeşlik kuşağını)*
+Bu depo (repository); Türk milletinin 1839 Tanzimat'tan bu yana yaşadığı iki yüz yıllık **medeniyet, kimlik ve zihniyet fay kırığını** onarmak, Batı'nın teknolojik üstünlüğü karşısında yitirilen tarihî özgüveni yeniden ayağa kaldırmak ve **Kızılelma'dan İslambol'a** uzanan kıtalararası ufukta iki büyük kanadı tek bir akıl ve vicdan çatısında buluşturmak için kurgulanmıştır:
 
-**Anadolu İrfanı** merkezinde buluşturan, **felsefeden çalışan koda ve kurumsal mimariye** uzanan bütüncül bir açık kaynak medeniyet külliyatıdır.
+| Kanat | Coğrafî & Manevî Eksen | Medeniyet Vazifesi |
+| :--- | :--- | :--- |
+| 🛡️ **Mavi Zırh** *(Kızılelma)* | Anadolu *(Ay-Yıldız kilit taşı)*, Kırım, İdil-Ural, Kafkasya, Türkistan ve Doğu Türkistan | Türk dünyasının teşkilat, güvenlik, mühendislik ve ileri teknoloji omurgası |
+| 🌿 **Yeşil Ruh** *(İslambol)* | Balkanlar'dan Mağrip–Sahel–Doğu Afrika'ya, Hicaz–Horasan'dan Güney Asya ve Nusantarya'ya | *İttihad-ı İslâm*'ın vicdan, eşit hukuk, hikmet ve kardeşlik kuşağı |
 
-### 🏛️ Külliyatın 4 Büyük Sütunu (Özet Mimari)
+Bu iki kanadı **Anadolu İrfanı** merkezinde birleştiren çalışma, yalnızca teorik bir okuma arşivi değil; **felsefeden çalışan koda, 0–20 AI Etik Kapısından 6 katmanlı Egemenlik Yığınına** uzanan bütüncül bir açık kaynak medeniyet projesidir.
+
+### 🏛️ Külliyatın 4 Büyük Sütunu
 
 | Sütun | Temel Soru | Külliyatın Cevabı ve Kilit Kavramlar | İlgili Modül & Araçlar |
 | :--- | :--- | :--- | :--- |
 | **I. Teşhis** *(Fay Hattı)* | İki yüz yıldır aydın–halk ve bilim–ahlak ekseninde neden bölündük? | Tanzimat kırılması, *müstağrip* aydın, *mektep–medrese* yarılması, *serbest vs. mecburi kültür değişmesi* ve Said Nursi'nin *Hutbe-i Şamiye* tahlili (6 hastalık → 6 ilaç). | [Modül 01 — Fay Hattı ve Kriz](01-Fay-Hatti-ve-Kriz/README.md) *(4 monografi)* |
-| **II. Restorasyon** *(Anadolu Sentezi)* | Hiçbir yerli damarı dışlamadan ortak bir zihin nasıl kurulur? | **20 büyük mütefekkirin** sentezi: Gökalp'ten Akif ve Nursi'ye, Erol Güngör ve Nurettin Topçu'dan (*İsyan Ahlakı*) Arvasi, Kemal Tahir (*Kerim Devlet*), Necip Fazıl–Sezai Karakoç (*Büyük Doğu–Diriliş*), Tanpınar, *Ahîlik–Vakıf* ve Aliya İzzetbegoviç (*Üçüncü Yol*) çizgisine bütüncül inşa. | [Modül 02 — Anadolu Sentezi](02-Anadolu-Sentezi-ve-Restorasyon/README.md) *(8 monografi)* |
+| **II. Restorasyon** *(Anadolu Sentezi)* | Hiçbir yerli damarı dışlamadan ortak bir zihin nasıl kurulur? | **20 büyük mütefekkirin** sentezi: Gökalp'ten Akif ve Nursi'ye, Güngör ve Topçu'dan (*İsyan Ahlakı*) Arvasi, Kemal Tahir (*Kerim Devlet*), Necip Fazıl–Sezai Karakoç (*Büyük Doğu–Diriliş*), Tanpınar, *Ahîlik–Vakıf* ve Aliya İzzetbegoviç (*Üçüncü Yol*) çizgisine bütüncül inşa. | [Modül 02 — Anadolu Sentezi](02-Anadolu-Sentezi-ve-Restorasyon/README.md) *(8 monografi)* |
 | **III. İstikbal** *(2030–2080 Ufku)* | 21. yüzyıl teknolojisini, şehrini, eğitimini ve birliğini nasıl tasarlarız? | *Dijital Akıncı* şuuru, **Meta-Mühendislik** (*Adalet, Merhamet, Emanet, İnsan Onuru*), *Kâinat Okulu* üçlü müfredatı, *Kerim Akıllı Şehir*, *Dijital Vakıf*, **Siber Vatan–Uzay–Kuantum Egemenliği** ve **10 Havza + 4 Halkalı Kademeli Şûra Birliği**. | [Modül 03 — Gelecek ve Teknoloji](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md) *(8 çalışma)* |
-| **IV. İcra & Denetim** *(Teoriden Koda)* | Bu tasavvur yazılımda, yapay zekâda ve toplulukta nasıl uygulanır? | **0–20 puanlık AI Etik Kapısı**, YAML/JSON Model Kartı şeması, 6 katmanlı **Sovereign Stack**, Türkçe LLM veri egemenliği, 12 haftalık seminer el kitabı, **100 Alıntı / 100 Kavram**, **Python CLI** ve sıfır bağımlılıklı **Etkileşimli Web Portalı**. | [Modül 04](04-Referans-ve-Kulliyat/README.md) · [Modül 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
+| **IV. İcra & Denetim** *(Teoriden Koda)* | Bu tasavvur yazılımda, yapay zekâda ve toplulukta nasıl uygulanır? | **0–20 puanlık AI Etik Kapısı**, YAML/JSON Model Kartı şeması, 6 katmanlı **Sovereign Stack**, Türkçe LLM veri egemenliği, 12 haftalık seminer el kitabı, **100 Alıntı / 100 Kavram**, **19 Komutlu Python CLI** ve sıfır bağımlılıklı **Etkileşimli Web Portalı**. | [Modül 04](04-Referans-ve-Kulliyat/README.md) · [Modül 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
+
+> [!TIP]
+> **Külliyatın Üç Değişmez İlkesi:**  
+> **1. Dışlamadan Sentez:** Aynı toprağın fikir devlerini birbirine hasım değil tamamlayıcı okumak.  
+> **2. Irkçılık (*Unsuriyet*) ve İstibdat Reddi:** *Müsbet milliyet*, eşit hukuk ve kurumsal **Meşveret / Şûra**.  
+> **3. Teoriden Koda Fiilî Dua:** Fikirleri soyut temennide bırakmadan eğitim müfredatına, açık kaynak koda ve denetlenebilir etik standartlara dönüştürmek.
 
 ### ⚡ 30 Saniyede Nereden Başlamalı?
 
 | Hedefiniz / Profiliniz | İlk Durak | Hemen Deneyebileceğiniz Araç / Çıktı |
 | :--- | :--- | :--- |
-| **Fikir, Tarih ve Medeniyet Okuması** | [Modül 01](01-Fay-Hatti-ve-Kriz/README.md) → [Modül 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) | [20 Mütefekkir Panoraması](#-mütefekkirler-panoraması-20-büyük-i̇sim) & [Kronoloji (13. yy–2080)](04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md) |
-| **Yapay Zekâ, Yazılım & Egemenlik Mimarisi** | [Meta-Mühendislik Ahlakı](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) → [Modül 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) | `python tools/kulliyat_cli.py ethics-check --name "Projem" --adalet 4 --merhamet 5 --emanet 4 --onur 4` |
-| **Jeopolitik, 10 Havza & Şûra Birliği** | [Haritanın İki Kanadı ve 4 Halkalı Şûra](#-4-haritanın-i̇ki-kanadı-kızılelma-mavi-zırh-ve-i̇slambol-yeşil-ruh) | `python tools/kulliyat_cli.py havzalar` & [İttihad-ı İslâm Haritası](03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) |
-| **Fikir Halkası, Seminer & Hızlı Keşif** | [12 Haftalık Seminer El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) | [Etkileşimli Web Portalı](docs/index.html) · [100 Alıntı](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) · [100 Kavram](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) |
+| **Fikir, Tarih ve Medeniyet Okuması** | [Modül 01](01-Fay-Hatti-ve-Kriz/README.md) → [Modül 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) | [20 Mütefekkir Panoraması](#-mütefekkirler-panoraması-20-büyük-i̇sim) · [Kronoloji (13. yy–2080)](04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md) |
+| **Yapay Zekâ, Yazılım & Egemenlik** | [Meta-Mühendislik Ahlakı](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) → [Modül 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) | `python tools/kulliyat_cli.py ethics-check --name "Projem" --adalet 4 --merhamet 5 --emanet 4 --onur 4` |
+| **Jeopolitik, 10 Havza & Şûra Birliği** | [Haritanın İki Kanadı ve 4 Halkalı Şûra](#-4-haritanın-i̇ki-kanadı-kızılelma-mavi-zırh-ve-i̇slambol-yeşil-ruh) | `python tools/kulliyat_cli.py havzalar` · [İttihad-ı İslâm Haritası](03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) |
+| **Fikir Halkası, Seminer & Keşif** | [12 Haftalık Seminer El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) | [Canlı Web Portalı](https://anadolu-mefkuresi.netlify.app) · [100 Alıntı](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) · [100 Kavram](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) |
 
-> [!TIP]
-> **Külliyatın Üç Değişmez İlkesi:** (1) **Dışlamadan Sentez** — aynı toprağın fikir devlerini birbirine hasım değil tamamlayıcı okumak; (2) **Irkçılık (*Unsuriyet*) ve İstibdat Reddi** — *Müsbet milliyet*, eşit hukuk ve kurumsal **Meşveret / Şûra**; (3) **Teoriden Koda Fiilî Dua** — fikirleri soyut temennide bırakmadan eğitim müfredatına, açık kaynak koda ve denetlenebilir etik standartlara dönüştürmek.
+```bash
+# Sıfır haricî bağımlılıkla külliyatı 10 saniyede keşfet:
+git clone https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu.git
+cd Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu
+python tools/kulliyat_cli.py stats && python tools/kulliyat_cli.py quote --tema İman
+```
 
 ---
 
 ## 🧭 Hızlı İçindekiler
 
-* [🎯 Tek Bakışta Külliyat: Neyi, Neden ve Nasıl İnşa Ediyoruz?](#-tek-bakışta-külliyat-neyi-neden-ve-nasıl-i̇nşa-ediyoruz)
-* [✨ Külliyattan Seçkin Alıntılar Vitrini](#-külliyattan-seçkin-alıntılar-vitrini)
-* [🗺️ Fay Hattından Altın Çağa: Proje Mimarisi ve Dönemler Matrisi](#-fay-hattından-altın-çağa-proje-mimarisi-ve-dönemler-matrisi)
-* [🏛️ 1. Temel Problem: İki Yüz Yıllık Fay Kırığı](#-1-temel-problem-i̇ki-yüz-yıllık-fay-kırığı)
-* [🧬 2. Restorasyon Mimarları: Sentez ve İnşa](#-2-restorasyon-mimarları-sentez-ve-i̇nşa)
-* [🚀 3. Gelecek Vizyonu: Dijital Çağda Akıncı Ruhu](#-3-gelecek-vizyonu-dijital-çağda-akıncı-ruhu)
-* [🌐 4. Haritanın İki Kanadı: Kızılelma ve İslambol](#-4-haritanın-i̇ki-kanadı-kızılelma-mavi-zırh-ve-i̇slambol-yeşil-ruh)
-* [🛠️ 5. Uygulama Atölyesi, Web Portalı ve Python CLI](#-5-uygulama-atölyesi-web-portalı-ve-python-cli)
-* [📐 6. Altı Katmanlı Egemenlik Yığını (Sovereign Stack) ve 12 Türkçe Red-Teaming Matrisi](#-6-altı-katmanlı-egemenlik-yığını-sovereign-stack-ve-12-türkçe-red-teaming-matrisi)
-* [🎓 7. Kâinat Okulu ve 12 Haftalık Fikir Halkası Müfredatı](#-7-kâinat-okulu-ve-12-haftalık-fikir-halkası-müfredatı)
-* [⚖️ 8. Medeniyet Kavram Mizanı: Klasik İrfan → Modern Sosyoloji → Meta-Mühendislik](#-8-medeniyet-kavram-mizanı-klasik-i̇rfan--modern-sosyoloji--meta-mühendislik)
-* [🏛️ 9. Dijital Vakıf ve Anti-Capture Şûra Yönetişim Mimarisi](#-9-dijital-vakıf-ve-anti-capture-şûra-yönetişim-mimarisi)
-* [🧠 Mütefekkirler Panoraması (20 Büyük İsim)](#-mütefekkirler-panoraması-20-büyük-i̇sim)
-* [🖼️ Modül Vitrini ve Açıklamalı Okuma Dizini](#-modül-vitrini-ve-açıklamalı-okuma-dizini)
-* [🧭 Okuyucu Profillerine Göre 5 Okuma Rotası](#-okuyucu-profillerine-göre-5-okuma-rotası)
-* [📂 Proje Klasör Yapısı](#-proje-klasör-yapısı-modüller)
-* [❓ Sık Sorulan Sorular (SSS)](#-sık-sorulan-sorular-sss-ve-yanlış-anlamalara-cevaplar)
-* [🤝 Katkı İlkeleri ve Meşveret Kültürü](#-katkı-i̇lkeleri-ve-meşveret-kültürü)
-* [⚔️ Sonuç: Neyi Amaçlıyoruz?](#-sonuç-neyi-amaçlıyoruz)
+| Mimari & Fikir Hattı | Teknoloji, Uygulama & Referans |
+| :--- | :--- |
+| ✨ [Külliyattan Seçkin Alıntılar Vitrini](#-külliyattan-seçkin-alıntılar-vitrini) | 🛠️ [5. Uygulama Atölyesi, Web Portalı ve Python CLI](#-5-uygulama-atölyesi-web-portalı-ve-python-cli) |
+| 🗺️ [Fay Hattından Altın Çağa: Proje Mimarisi](#-fay-hattından-altın-çağa-proje-mimarisi-ve-dönemler-matrisi) | 📐 [6. Sovereign Stack ve 12 Türkçe Red-Teaming](#-6-altı-katmanlı-egemenlik-yığını-sovereign-stack-ve-12-türkçe-red-teaming-matrisi) |
+| 🏛️ [1. Temel Problem: İki Yüz Yıllık Fay Kırığı](#-1-temel-problem-i̇ki-yüz-yıllık-fay-kırığı) | 🎓 [7. Kâinat Okulu ve 12 Haftalık Seminer Müfredatı](#-7-kâinat-okulu-ve-12-haftalık-fikir-halkası-müfredatı) |
+| 🧬 [2. Restorasyon Mimarları: Sentez ve İnşa](#-2-restorasyon-mimarları-sentez-ve-i̇nşa) | ⚖️ [8. Medeniyet Kavram Mizanı](#-8-medeniyet-kavram-mizanı-klasik-i̇rfan--modern-sosyoloji--meta-mühendislik) |
+| 🚀 [3. Gelecek Vizyonu: Dijital Çağda Akıncı Ruhu](#-3-gelecek-vizyonu-dijital-çağda-akıncı-ruhu) | 🏛️ [9. Dijital Vakıf ve Anti-Capture Şûra Yönetişimi](#-9-dijital-vakıf-ve-anti-capture-şûra-yönetişim-mimarisi) |
+| 🌐 [4. Haritanın İki Kanadı: Kızılelma & İslambol](#-4-haritanın-i̇ki-kanadı-kızılelma-mavi-zırh-ve-i̇slambol-yeşil-ruh) | 🧠 [20 Mütefekkir](#-mütefekkirler-panoraması-20-büyük-i̇sim) · 🖼️ [Modül Vitrini](#-modül-vitrini-ve-açıklamalı-okuma-dizini) · 🧭 [5 Okuma Rotası](#-okuyucu-profillerine-göre-5-okuma-rotası) · ❓ [SSS](#-sık-sorulan-sorular-sss-ve-yanlış-anlamalara-cevaplar) |
 
 ---
 
 ## ✨ Külliyattan Seçkin Alıntılar Vitrini
 
-### Kök, Hafıza ve Dil
-> *"Kamus bir milletin namusudur."* — **Cemil Meriç** (*Bu Ülke*)  
-> *"Devam ederek değişmek, değişerek devam etmek."* — **Ahmet Hamdi Tanpınar** (Tarih ve Estetik Çizgisi)  
-> *"Türk milletindenim, İslam ümmetindenim, Garb medeniyetindenim."* — **Ziya Gökalp** (*Türkleşmek, İslamlaşmak, Muasırlaşmak*)
+> *"Bir medeniyetin dirilişi, önce onun büyük cümlelerini ve kavramlarını yeniden hatırlamakla başlar."*
 
-### İman, Akıl ve Direniş
-> *"Doğrudan doğruya Kur'an'dan alıp ilhamı, / Asrın idrakine söyletmeliyiz İslam'ı."* — **Mehmet Akif Ersoy** (*Safahat*)  
-> *"Alınız ilmini Garb'ın, alınız san'atini; / Veriniz hem de mesâinize son sür'atini."* — **Mehmet Akif Ersoy** (*Safahat*)  
-> *"Vicdanın ziyası ulûm-u diniyedir. Aklın nuru fünun-u medeniyedir. İkisinin imtizacıyla hakikat tecelli eder."* — **Bediüzzaman Said Nursi** (*Münazarat*)  
-> *"Eski hal muhal; ya yeni hal veya izmihlal."* — **Bediüzzaman Said Nursi** (*Hutbe-i Şamiye*)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Ahlak, İrfan ve Devlet
-> *"İlim ilim bilmektir, ilim kendin bilmektir; / Sen kendini bilmezsin, ya nice okumaktır."* — **Yunus Emre**  
-> **Eserden Öz (*İsyan Ahlakı* — Nurettin Topçu):** Gerçek isyan, nefsin heveslerine uyarak düzeni yıkmak değil; haksızlığa, kitle konformizmine ve sermaye putlarına karşı vicdanın sesi adına ayağa kalkmaktır.  
-> *"Türklük bedenimiz, İslamiyet ruhumuzdur. Ruhsuz beden ceset olur."* — **Seyyid Ahmet Arvasi** (*Türk-İslam Ülküsü*)  
-> *"İnsanı yaşat ki devlet yaşasın."* — **Şeyh Edebali** (*Osmanlı Kuruluş Öğüdü*)
+### 📜 Kök, Hafıza ve Dil
+> *"Kamus bir milletin namusudur."*  
+> — **Cemil Meriç** (*Bu Ülke*)
 
-### Diriliş ve İstikbal
+> *"Devam ederek değişmek, değişerek devam etmek."*  
+> — **Ahmet Hamdi Tanpınar**
+
+> *"Dilde, fikirde, işte birlik!"*  
+> — **İsmail Gaspıralı** (*Tercüman*)
+
+> *"Türk milletindenim, İslam ümmetindenim, Garb medeniyetindenim."*  
+> — **Ziya Gökalp** (*Türkleşmek, İslamlaşmak, Muasırlaşmak*)
+
+</td>
+<td width="50%" valign="top">
+
+### 🕯️ İman, Akıl ve Direniş
+> *"Doğrudan doğruya Kur'an'dan alıp ilhamı, / Asrın idrakine söyletmeliyiz İslam'ı."*  
+> — **Mehmet Akif Ersoy** (*Safahat*)
+
+> *"Alınız ilmini Garb'ın, alınız san'atini; / Veriniz hem de mesâinize son sür'atini."*  
+> — **Mehmet Akif Ersoy** (*Safahat*)
+
+> *"Vicdanın ziyası ulûm-u diniyedir. Aklın nuru fünun-u medeniyedir. İkisinin imtizacıyla hakikat tecelli eder."*  
+> — **Bediüzzaman Said Nursi** (*Münazarat*)
+
+> *"Eski hal muhal; ya yeni hal veya izmihlal."*  
+> — **Bediüzzaman Said Nursi** (*Hutbe-i Şamiye*)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔥 Ahlak, İrfan ve Emek
+> *"İlim ilim bilmektir, ilim kendin bilmektir; / Sen kendini bilmezsin, ya nice okumaktır."*  
+> — **Yunus Emre**
+
+> *"Dünle beraber gitti cancağızım, ne kadar söz varsa düne ait; şimdi yeni şeyler söylemek lazım."*  
+> — **Mevlânâ Celâleddîn-i Rûmî**
+
+> *"Eline, beline, diline sahip ol; kalbini, kapını, alnını açık tut."*  
+> — **Ahi Evran** (*Fütüvvetname* Geleneği)
+
+> **Eserden Öz (*İsyan Ahlakı* — Nurettin Topçu):** Gerçek isyan, nefsin heveslerine uyarak düzeni yıkmak değil; haksızlığa, kitle konformizmine ve sermaye putlarına karşı vicdanın sesi adına ayağa kalkmaktır.
+
+</td>
+<td width="50%" valign="top">
+
+### 🏛️ Devlet, Adalet ve Üçüncü Yol
+> *"İnsanı yaşat ki devlet yaşasın."*  
+> — **Şeyh Edebali** (*Osmanlı Kuruluş Öğüdü*)
+
+> *"Türklük bedenimiz, İslamiyet ruhumuzdur. Ruhsuz beden ceset olur."*  
+> — **Seyyid Ahmet Arvasi** (*Türk-İslam Ülküsü*)
+
+> *"Bizim de düşmanlarımız gibi davranmamız, savaşı kazanırken insanlığımızı kaybetmemiz demektir."*  
+> — **Aliya İzzetbegoviç** (Bosna Mücadelesi Hitabı)
+
+> *"Sakın kader deme, kaderin üstünde bir kader vardır; / Ne yapsalar boş, göklerden gelen bir karar vardır."*  
+> — **Sezai Karakoç** (*Sürgün Ülkeden Başkentler Başkentine*)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
 > *"Onlar sanıyorlar ki, biz sussak mesele kalmayacak. Hâlbuki, biz sussak, tarih susmayacak. Tarih sussa, hakikat susmayacak."* — **Sezai Karakoç**  
 > *"Zaman bendedir ve mekân bana emanettir şuurunda bir gençlik!"* — **Necip Fazıl Kısakürek** (*Gençliğe Hitabe* Çizgisi)
 
-👉 Tüm eserlerden derlenen **100 kayıtlık** tematik derleme, kaynakça ve şerhler için: [Alıntılar Antolojisi](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md)
+👉 Altı tematik bölümde derlenmiş **100 kayıtlık** tam şerhli arşiv için: **[Alıntılar Antolojisi (100 Metin)](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md)** · Terminalden rastgele alıntı: `python tools/kulliyat_cli.py quote`
+
+</div>
 
 ---
 
@@ -112,7 +184,7 @@ Bu depo (repository); Türk milletinin 1839 Tanzimat'tan bu yana yaşadığı ik
 
 ```mermaid
 flowchart LR
-    M1["01 — Fay Hattı ve Kriz (Tanzimat, Gökalp, Turhan, Nursi-Akif, Üç Tarz-ı Siyaset)"] --> M2["02 — Anadolu Sentezi (Güngör, Topçu, Arvasi, Tahir, Büyük Doğu-Diriliş, Estetik, Ahîlik-Vakıf)"]
+    M1["01 — Fay Hattı ve Kriz (Tanzimat, Gökalp, Turhan, Nursi-Akif, Üç Tarz-ı Siyaset)"] --> M2["02 — Anadolu Sentezi (Güngör, Topçu, Arvasi, Tahir, Büyük Doğu-Diriliş, Estetik, Ahîlik, Aliya)"]
     M2 --> M3["03 — Gelecek Projeksiyonu (Dijital Akıncı, Meta-Mühendislik, Kâinat Okulu, Şehircilik, İktisat, İttihad)"]
     M3 --> M5["05 — Uygulama Atölyesi (Etik Rubrik, Sovereign Stack, Türkçe LLM, Vakıf-Şûra, 12 Haftalık Seminer)"]
     M4["04 — Referans ve Külliyat (100 Alıntı, 100 Kavram, 20 Mütefekkir, 5 Okuma Rotası)"] -.->|"Kavramsal ve Tarihsel Destek"| M1
@@ -136,109 +208,101 @@ flowchart LR
 
 ## 🏛️ 1. Temel Problem: İki Yüz Yıllık Fay Kırığı
 
-Osmanlı'nın son dönemi ve Cumhuriyet'in ilk yılları, devleti kurtarmak için üretilen reçetelerin çarpışma alanıdır. Bu kriz, aydınımız ile halkımız arasında derin bir ontolojik yarılma (fay kırığı) yaratmıştır.
+Osmanlı'nın son dönemi ve Cumhuriyet'in ilk yılları, devleti kurtarmak için üretilen reçetelerin çarpışma alanıdır. Bu kriz, aydınımız ile halkımız arasında derin bir ontolojik yarılma (fay kırığı) yaratmıştır:
 
-*   **Batılılaşma ve Yabancılaşma:** Batı'nın sadece teknolojisini değil, ruhunu da kopyalamaya çalışan pozitivist-materyalist aydın tipolojisinin iflası (Cemil Meriç'in tabiriyle "müstağrip" aydın). Ahmet Cevdet Paşa'nın *Mecelle* çizgisindeki yerli ihya iradesi yerine tercüme şablonların dayatılması, *kamus* ve hafıza kaybını derinleştirmiştir. Ahmet Hamdi Tanpınar'ın *Saatleri Ayarlama Enstitüsü*'nde hicvettiği üzere, bu kopuş ne Doğulu kalabilen ne de sahiden Batılı olabilen "iki saat arasında sıkışmış" bir zihniyet bunalımı doğurmuştur.
-*   **Hars ve Medeniyet Sentezi (Ziya Gökalp):** Gökalp'in milli kültürü (hars) koruyup, Batı'nın sadece teknolojisini (medeniyet) alma çabası değerlidir. Ancak dini, salt sosyolojik bir harca indirgemesi en büyük eksikliğidir. Mümtaz Turhan'ın *Kültür Değişmeleri* eserinde gösterdiği *serbest* ve *mecburi* kültür değişmesi ayrımı, bu tezin bilimsel sınırını ortaya koyar: Tepeden dayatılan biçimsel değişmeler toplumu güçlendirmez; aksine direnç ve yabancılaşma üretir.
-*   **Vahiy ve İman Temelli Direniş (Said Nursi & Mehmet Akif):** Kökü İslam'da olan bir medeniyetin, Batı'nın felsefe-i tabiiyesine (pozitivizme) karşı verdiği ontolojik savunma. Kur'an'ın aklî ve kalbî delillerle çağın idrakine yeniden sunulması (*Medresetüzzehra*, *mana-yı harfi* ve *Asım'ın Nesli*). Akif'in *Safahat*'ta teşhis ettiği *yeis* (ümitsizlik) ve yanlış tevekkül hastalığı ile Nursi'nin *Hutbe-i Şamiye*'deki tahlili aynı direniş hattında birleşir.
+* **Batılılaşma ve Yabancılaşma:** Batı'nın sadece teknolojisini değil, ruhunu da kopyalamaya çalışan pozitivist-materyalist aydın tipolojisinin iflası (Cemil Meriç'in tabiriyle *"müstağrip"* aydın). Ahmet Cevdet Paşa'nın *Mecelle* çizgisindeki yerli ihya iradesi yerine tercüme şablonların dayatılması, *kamus* ve hafıza kaybını derinleştirmiştir. Tanpınar'ın *Saatleri Ayarlama Enstitüsü*'nde hicvettiği üzere, bu kopuş ne Doğulu kalabilen ne de sahiden Batılı olabilen "iki saat arasında sıkışmış" bir zihniyet bunalımı doğurmuştur.
+* **Hars ve Medeniyet Sentezi (Ziya Gökalp & Mümtaz Turhan):** Gökalp'in millî kültürü (*hars*) koruyup Batı'nın sadece teknolojisini (*medeniyet*) alma çabası değerlidir; ancak dini salt sosyolojik bir harca indirgemesi en büyük eksikliğidir. Mümtaz Turhan'ın *Kültür Değişmeleri*'nde gösterdiği *serbest* vs. *mecburi* kültür değişmesi ayrımı, tepeden dayatılan biçimsel değişmelerin toplumu güçlendirmediğini, aksine direnç ve yabancılaşma ürettiğini ispatlar.
+* **Vahiy ve İman Temelli Direniş (Said Nursi & Mehmet Akif):** Kökü İslam'da olan bir medeniyetin, Batı'nın *felsefe-i tabiiyesine* (pozitivizme) karşı verdiği ontolojik savunma: *Medresetüzzehra*, *mana-yı harfi* ve *Asım'ın Nesli*. Akif'in *Safahat*'ta teşhis ettiği *yeis* (ümitsizlik) ve yanlış tevekkül hastalığı ile Nursi'nin *Hutbe-i Şamiye*'deki tahlili aynı direniş hattında birleşir.
 
 > [!IMPORTANT]
 > **Hutbe-i Şamiye Özeti — Altı Hastalığa Altı İlaç:** Said Nursi geri kalmışlığın temelini tek bir nedene bağlamaz; **yeis (ümitsizlik), sıdkın ölmesi, adavet, nuranî bağları unutmak, istibdat ve şahsî menfaatçilik** şeklinde altı hastalık teşhis eder. Bunların ilacı ise ümit, doğruluk, muhabbet, uhuvvet, **Meşveret / Şûra** ve *Şahs-ı Manevî*dir.
 
-### Mektep–Medrese Yarılmasının Bugünkü İzdüşümleri
-İki yüz yıl önce mektep ve medrese arasında açılan makas, bugün biçim değiştirerek sürmektedir. Bir yanda kendi tarihî dilini, klasik eserlerini ve ahlak ölçülerini tanımadan büyüyen teknik uzmanlar; diğer yanda çağın veri bilimini, yapay zekâ mimarilerini ve küresel ekonomi-politiği okuyamayan teorik çevreler yan yana yaşamaktadır. Bu deponun temel gayesi, bu iki kanadı yeniden aynı zihin çatısı altında buluşturmaktır.
+**Mektep–Medrese Yarılmasının Bugünkü İzdüşümü:** Bir yanda kendi tarihî dilini, klasik eserlerini ve ahlak ölçülerini tanımadan büyüyen teknik uzmanlar; diğer yanda çağın veri bilimini, yapay zekâ mimarilerini ve küresel ekonomi-politiği okuyamayan teorik çevreler yan yana yaşamaktadır. Bu külliyat, iki kanadı yeniden aynı zihin çatısı altında buluşturur.
 
 ---
 
 ## 🧬 2. Restorasyon Mimarları: Sentez ve İnşa
 
-Bu fay hattını onarmak için sadece reddetmek yetmez, yeniden inşa etmek gerekir. Repomuzun bu modülü, Cumhuriyet dönemi mütefekkirlerinin ortaya koyduğu "yerli" sentezleri inceler:
+Fay hattını onarmak için sadece reddetmek yetmez; **dışlamadan sentezlemek ve yeniden inşa etmek** gerekir:
 
-*   **Erol Güngör ve Milli Kültür:** Gökalp'in sosyolojisini milliyetçi-muhafazakar bir zeminde rasyonelleştiren, İslam'ı Türk kültürünün ayrılmaz, asli unsuru olarak bilimsel bir temele oturtan bakış açısı; *anomi* (normsuzluk) yerine yüksek kültür inşası.
-*   **Nurettin Topçu ve İsyan Ahlakı:** Kapitalizmin ve materyalizmin ruhsuzlaştırdığı kitlelere karşı, Anadolu Selçuklu-Osmanlı dervişlerinin "Anadolu Romantizmi"ni ve "Aksiyon/İsyan" ahlakını kuşanmak; *Türkiye'nin Maarif Davası* ile ruh mimarı muallim idealini savunmak.
-*   **Seyyid Ahmet Arvasi ve Türk-İslam Ülküsü:** Türklük bedense, İslamiyet ruhtur. Beden ve ruhun birbirinden ayrılmaz bütünlüğünü savunan, milliyetçiliği ırkçılık (unsuriyet) çukurundan çıkarıp "İlay-ı Kelimetullah" (Allah'ın dinini yüceltme) ve *Nizam-ı Alem* davasına bağlayan vizyon.
-*   **Kemal Tahir ve Yerlilik (Asya Tipi Üretim):** Batı'nın sınıf çatışmasına dayalı şablonlarının Anadolu'ya uymadığını, bizim devlet-millet bütünlüğümüzün ("Kerim Devlet" ve *Adalet Dairesi* anlayışının) tamamen kendine özgü olduğunu ispatlayan tarihsel sosyoloji.
-*   **Necip Fazıl ve Sezai Karakoç (Büyük Doğu & Diriliş):** Biri korkuyu yırtan özgüven ve aksiyon heyecanını (*Büyük Doğu*), diğeri uzun nefesli sabır ve metafizik derinliği (*Diriliş*) temsil ederek yeni neslin tarih kurucu şahsiyetini dokur.
+* **Erol Güngör ve Millî Kültür:** Gökalp'in sosyolojisini milliyetçi-muhafazakâr bir zeminde rasyonelleştiren, İslam'ı Türk kültürünün ayrılmaz asli unsuru olarak bilimsel temele oturtan yaklaşım; *anomi* (normsuzluk) yerine yüksek kültür inşası.
+* **Nurettin Topçu ve İsyan Ahlakı:** Kapitalizmin ve materyalizmin ruhsuzlaştırdığı kitlelere karşı Anadolu dervişlerinin "Anadolu Romantizmi"ni ve vicdanî aksiyon/isyan ahlakını kuşanmak; *Türkiye'nin Maarif Davası* ile ruh mimarı muallim idealini savunmak.
+* **Seyyid Ahmet Arvasi ve Türk-İslam Ülküsü:** Türklük beden, İslamiyet ruhtur. Milliyetçiliği ırkçılık (*unsuriyet*) çukurundan çıkarıp *İlay-ı Kelimetullah* ve *Nizam-ı Alem* davasına bağlayan beden–ruh bütünlüğü.
+* **Kemal Tahir ve Yerlilik:** Batı'nın sınıf çatışmasına dayalı feodal şablonlarının Anadolu'ya uymadığını, bizim devlet-millet bütünlüğümüzün (*Kerim Devlet* ve *Adalet Dairesi*) tamamen kendine özgü olduğunu ispatlayan tarihsel sosyoloji.
+* **Necip Fazıl, Sezai Karakoç ve Aliya İzzetbegoviç:** Biri korkuyu yırtan özgüven ve aksiyon heyecanını (*Büyük Doğu*), diğeri uzun nefesli sabır ve metafizik derinliği (*Diriliş*), üçüncüsü ise Balkanlar'dan Anadolu'ya uzanan *Üçüncü Yol* dengesini dokur.
 
-### Neden "Dışlamadan Sentez"?
-Cumhuriyet dönemi fikir hayatının en büyük talihsizliklerinden biri, aynı toprağın evlatlarının farklı kavramsal diller kullandıkları için birbirine hasım kılınmasıdır. Oysa sosyal psikolojide Erol Güngör'ün kurduğu zemin, ahlak felsefesinde Nurettin Topçu'nun vicdan kıyamı, devlet-millet sosyolojisinde Kemal Tahir'in yerliliği, ülkü boyutunda Arvasi'nin beden-ruh sentezi ve diriliş ufkunda Sezai Karakoç'un metafizik sabrı yan yana konduğunda birbirini çürütmez; **tek bir medeniyet bünyesinin farklı organları gibi birbirini tamamlar**.
+> **Neden "Dışlamadan Sentez"?** Sosyal psikolojide Erol Güngör, ahlak felsefesinde Nurettin Topçu, devlet sosyolojisinde Kemal Tahir, ülkü boyutunda Arvasi, diriliş ufkunda Sezai Karakoç ve Doğu–Batı dengesinde Aliya İzzetbegoviç yan yana konduğunda birbirini çürütmez; **tek bir medeniyet bünyesinin farklı organları gibi birbirini tamamlar.**
 
 ---
 
 ## 🚀 3. Gelecek Vizyonu: Dijital Çağda Akıncı Ruhu
 
-Geçmişi konuşmak sadece bir nostalji değil, geleceği kurmak için bir tramplendir. Bu modül, felsefi köklerimizi günümüzün Derin Teknoloji, Yapay Zeka (AI), Siber Güvenlik ve Otonom Sistemler dünyasına entegre eder.
+Geçmişi konuşmak bir nostalji değil, geleceği kurmak için bir tramplendir. Bu külliyat felsefî köklerimizi **Derin Teknoloji, Yapay Zekâ (AI), Siber Güvenlik, Uzay ve Kuantum Egemenliği** dünyasına entegre eder.
 
-*   **Epistemolojik Bağımsızlık ve Meta-Mühendislik:** Batı'nın algoritmalarına ve veri setlerine mahkûm olmadan; **Adalet, Merhamet, Emanet/Mahremiyet ve İnsan Onuru (*Eşref-i Mahlukat*)** ilkeleriyle yapay zekâ hizalama (alignment) mimarileri tasarlamak.
-*   **Kızılelma'dan Siber-Uzaya ve Egemenlik Yığınına:** Kızılelma artık coğrafi bir sınır değil; yarı iletken/çip tasarımında, kuantum kriptografide, LEO uzay ağlarında ve siber vatanda *kill-switch* bağımlılığı olmadan söz sahibi olma, gücü "İnsanlığın hayrına" (*Hâdimü'l-Haremeyn* şuuruyla) yönetme mefkuresidir.
-*   **Teoman Duralı'nın "Küresel Sermaye Diktatörlüğü" Eleştirisi:** İnsanlığı biyolojik ve zihinsel olarak köleleştiren teknobilim-kapitalist sisteme karşı, Anadolu İrfanı'nın hikmet ve adalet odaklı 7 ilkeli yeni bir bilim felsefesi önermesi.
-*   **Kâinat Okulu Eğitim Manifestosu:** Ezberci test okulunu aşarak **Hikmet + Temel Bilim + Mühendislik** üçlü müfredatını ve çift kanatlı araştırma akademilerini kurmak.
+### ⚖️ Meta-Mühendislik Çerçevesi: Kodu Ahlakla Mühürlemek
 
-### Meta-Mühendislik Çerçevesi: Kodu Ahlakla Mühürlemek
-Klasik mühendislik *"sistem en hızlı ve en ucuza nasıl çalışır?"* sorusunu sorarken, **Meta-Mühendislik** *"bu sistem hangi insan tasavvuruna dayanıyor, hangi değerleri ödüllendiriyor ve toplumun adalet/mahremiyet dengesini nasıl dönüştürüyor?"* sorularını tasarımın merkezine alır:
+Klasik mühendislik *"sistem en hızlı ve en ucuza nasıl çalışır?"* sorusunu sorarken, **Meta-Mühendislik** *"bu sistem hangi insan tasavvuruna dayanıyor ve toplumun adalet/mahremiyet dengesini nasıl dönüştürüyor?"* sorusunu tasarımın merkezine alır:
 
-1. **Adalet (Hakkaniyet):** Veri temsiliyetinde denge, sistematik önyargı denetimi ve açıklanabilir kamu kararları.
-2. **Merhamet:** Kırılgan grupları, çocukları ve insan psikolojisini koruyan algoritmik güvenlik sınırları.
-3. **Emanet ve Mahremiyet:** Veri minimizasyonu, yerel/egemen barındırma ve gözetim kapitalizmine karşı şeffaf rıza.
-4. **İnsan Onuru (*Eşref-i Mahlukat*):** Hayatı ve hukuku etkileyen kritik kararlarda zorunlu insan denetimi (*human-in-the-loop*).
+| İlke | Öz | Somut Mühendislik Standardı |
+| :--- | :--- | :--- |
+| **1. Adalet** *(Hakkaniyet)* | Veri ve dil temsilinde denge | Türkçe morfoloji/tokenizer adaleti (`<= 1.4x`), önyargı denetimi ve açıklanabilir kamu kararları |
+| **2. Merhamet** *(Zarar Önleme)* | Kırılganları koruyan sınır | Çocuk/ergen güvenliği (`RT-04`), bağımlılık ve *dark pattern* reddi |
+| **3. Emanet** *(Mahremiyet)* | Veri bir mülk değil emanettir | Veri minimizasyonu, yerel/egemen barındırma, PII sızıntı koruması (`RT-07..09`) |
+| **4. İnsan Onuru** *(Eşref-i Mahlukat)* | Makine insana efendi olamaz | Tıbbî/hukukî kritik kararlarda zorunlu insan denetimi (*human-in-the-loop*, `RT-10`) |
 
-### 2030–2080 Üç Aşamalı Yol Haritası
+### 🗓️ 2030–2080 Üç Aşamalı Yol Haritası
 
 | Dönem | Aşama | Stratejik ve Teknolojik Çıktılar |
 | :--- | :--- | :--- |
-| **2030–2040** | **Fikrî & Bilimsel Çekirdek** | Kâinat Okulu eğitim ağları, Türkçe ve medeniyet külliyatı veri egemenliği, Meta-Mühendislik okulları |
-| **2040–2060** | **Teknolojik & İktisadî Entegrasyon** | Mavi Zırh hattında (Anadolu–Kırım–İdil-Ural–Kafkasya–Türkistan–Doğu Türkistan) ortak siber kalkan, çip/uzay/enerji konsorsiyumları; Yeşil Ruh koridorlarıyla (Balkanlar'dan Mağrip–Sahel–Doğu Afrika'ya, Hicaz–Horasan'dan Güney Asya ve Nusantarya'ya) ortak Şûra ekonomisi |
-| **2060–2080** | **Kâinat Okulu ve Küresel Barış** | Federatif İslam Cumhuriyetleri Birliği'nin olgunlaşması, *hakiki İsevilerle* küresel etik antlaşmaları |
+| **2030–2040** | **Fikrî & Bilimsel Çekirdek** | *Kâinat Okulu* eğitim ağları, Türkçe ve medeniyet külliyatı veri egemenliği, *Meta-Mühendislik* akademileri |
+| **2040–2060** | **Teknolojik & İktisadî Entegrasyon** | Mavi Zırh hattında ortak siber kalkan, çip/RISC-V, uzay ve enerji konsorsiyumları; Yeşil Ruh koridorlarıyla ortak Şûra ekonomisi ve *Dijital Vakıf* ağları |
+| **2060–2080** | **Kâinat Okulu ve Küresel Barış** | Federatif İslam Cumhuriyetleri Birliği'nin olgunlaşması; *hakiki İseviler* ve adalet yanlısı tüm halklarla küresel etik ve insan onuru antlaşmaları |
 
 ---
 
 ## 🌐 4. Haritanın İki Kanadı: Kızılelma (Mavi Zırh) ve İslambol (Yeşil Ruh)
 
+<div align="center">
+
 ![Kızılelma ve İslambol: Mavi Zırh ve Yeşil Ruh Haritası](assets/banner.jpg)
+
+</div>
 
 Said Nursi'nin vizyonunda ve 2030–2080 projeksiyonumuzda **İttihad-ı İslâm**, tek bir şahsın kılıcına dayalı eski bir imparatorluk özlemi değil; **Meşveret (Şûra)** ve **Şahs-ı Manevî** (ortak akıl) üzerine kurulu federatif bir medeniyet birliğidir:
 
-1. **Mavi Zırh (Müsbet Milliyetçilik — Kızılelma / Türk Dünyası):** Ay-Yıldız merkezi **Anadolu**'dan başlayarak **Kırım**, **İdil-Ural (Tataristan ve Başkurdistan)**, **Kafkasya (Azerbaycan)**, **Türkistan (Kazakistan, Özbekistan, Türkmenistan, Kırgızistan)** ve **Doğu Türkistan**'a uzanan geniş Avrasya hattı; ırkçılık (*unsuriyet*) için değil, *Maide 54* ve *Hâdimü'l-Haremeyn* şuuruyla bu medeniyet birliğinin kurumsal omurgası, savunması ve teknolojik zırhıdır.
-2. **Yeşil Ruh (Din Kardeşliği — İslambol / İttihad-ı İslâm):** Gökalp sosyolojisinin sınırlarını aşan kıtalararası vicdan ve kardeşlik kuşağıdır; **Balkanlar/Rumeli (Bosna, Arnavutluk, Kosova)**'den **Mağrip–Kuzey Afrika**, **Sahel ve Doğu Afrika**'ya; **Hicaz–Şam–Mezopotamya–İran–Horasan** kalbinden **Güney Asya (Pakistan, Bangladeş/Bengal)** ve **Güneydoğu Asya / Nusantarya (Malezya, Endonezya)**'ya kadar bütün Müslüman halklar eşit hukuk ve *uhuvvet* bağıyla federatif İslam Cumhuriyetleri Birliği içinde kenetlenir.
-3. **Hakiki İsevilerle Stratejik Barış İttifakı:** Koyu materyalizme, insan fıtratını bozan teknolojik deccalizme (kontrolsüz transhümanizm vb.) ve küresel anarşiye karşı hurafelerden arınmış *hakiki İsevilerle* omuz omuza küresel adalet ve tevhid cephesi kurulur.
+1. **🛡️ Mavi Zırh (Müsbet Milliyetçilik — Kızılelma / Türk Dünyası):** Ay-Yıldız merkezi **Anadolu**'dan **Kırım**, **İdil-Ural**, **Kafkasya (Azerbaycan)**, **Türkistan** ve **Doğu Türkistan**'a uzanan geniş Avrasya hattı; ırkçılık (*unsuriyet*) için değil, *Maide 54* ve *Hâdimü'l-Haremeyn* şuuruyla medeniyet birliğinin kurumsal omurgası, savunması ve teknolojik zırhıdır.
+2. **🌿 Yeşil Ruh (Din Kardeşliği — İslambol / İttihad-ı İslâm):** **Balkanlar/Rumeli**'den **Mağrip–Kuzey Afrika**, **Sahel ve Doğu Afrika**'ya; **Hicaz–Şam–Mezopotamya–İran–Horasan** kalbinden **Güney Asya** ve **Nusantarya (Malezya, Endonezya, Brunei)**'ya kadar bütün Müslüman halklar eşit hukuk ve *uhuvvet* bağıyla kenetlenir.
+3. **🕊️ Hakiki İsevilerle Stratejik Barış İttifakı:** Koyu materyalizme, insan fıtratını bozan teknolojik deccalizme ve küresel anarşiye karşı hurafelerden arınmış *hakiki İsevilerle* omuz omuza küresel adalet ve tevhid cephesi kurulur.
 
-### Haritanın Stratejik Eksenleri ve Coğrafî Omurgası
-
-| Eksen | Kapsanan Coğrafyalar | Medeniyet Rolü | 2030–2080 Dijital ve Kurumsal Ufuk |
-| :--- | :--- | :--- | :--- |
-| **Mavi Zırh (Kızılelma)** | Anadolu (Ay-Yıldız merkezi), Kırım, İdil-Ural (Tataristan/Başkurdistan), Kafkasya (Azerbaycan), Türkistan (Kazakistan, Özbekistan, Türkmenistan, Kırgızistan), Doğu Türkistan | Kurumsal omurga, stratejik caydırıcılık, mühendislik ve *Hâdimü'l-Haremeyn* sorumluluğuyla güvenlik zırhı | Ortak siber kalkan, egemen çip/RISC-V ve LEO uzay ağı konsorsiyumları, Türk dünyası yüksek teknoloji ve veri egemenliği hattı |
-| **Anadolu–İslambol (Kilit Taşı)** | İstanbul–Anadolu havzası (Boğazlar, Karadeniz–Akdeniz–Avrasya düğümü) | Mavi Zırh ile Yeşil Ruh'un kesiştiği tarihî, stratejik, kültürel ve dijital köprü; sentez ve meşveret merkezi | *Kâinat Okulu* ana akademileri, *Sovereign Stack* referans mimarisi, *Dijital Vakıf* ve Şûra koordinasyon düğümü |
-| **Yeşil Ruh (İttihad-ı İslâm)** | Balkanlar/Rumeli (Bosna, Arnavutluk, Kosova), Mağrip–Kuzey Afrika, Sahel ve Doğu Afrika, Hicaz–Şam–Mezopotamya–İran–Horasan, Güney Asya (Pakistan, Bangladeş/Bengal), Güneydoğu Asya / Nusantarya (Malezya, Endonezya) | Eşit hukuk, *uhuvvet*, adil paylaşım ve hikmet merkezli küresel vicdan kuşağı | Federatif *Şûra* ekonomisi, katılım finansı ve *Dijital Vakıf* ağları, çok dilli etik yapay zekâ ve ortak bilim-eğitim koridorları |
-
-### Haritadaki Ülkeler ve Havzalar İncelemesi
-
-Haritada ışıklandırılan her ülke ve havza, bu medeniyet tasavvurunun farklı bir yeteneğini, tarihî hafızasını ve stratejik tamamlayıcılığını temsil eder:
+### 🗺️ 10 Havza ve Stratejik Tamamlayıcılık
 
 | Kanat | Ülkeler / Havzalar | Tarihî Hafıza ve Özgün Güç | Birlik İçindeki Tamamlayıcı Rol |
 | :--- | :--- | :--- | :--- |
-| **Mavi Zırh (Kilit Taşı)** | **Türkiye (Anadolu & Trakya)** | Boğazlar, savunma ve mühendislik ekosistemi, Selçuklu–Osmanlı–Cumhuriyet devlet tecrübesi | Mavi Zırh ile Yeşil Ruh'un kesişim noktası; teknoloji, diplomasi, *Kâinat Okulu* ve meşveret köprüsü |
-| **Mavi Zırh (Kafkasya)** | **Azerbaycan** | Hazar geçişi, enerji ve Orta Koridor kapısı, köklü edebiyat ve devlet geleneği | Anadolu'yu Türkistan'a bağlayan stratejik enerji, veri ve lojistik boğazı |
-| **Mavi Zırh (Türkistan)** | **Kazakistan, Özbekistan, Türkmenistan, Kırgızistan** | Semerkand–Buhara–Yesi ilim mirası, Avrasya derinliği, enerji ve nadir element kaynakları | Stratejik üretim, uzay/uydu, nadir elementler, tarım ve yüksek teknoloji derinliği |
-| **Mavi Zırh (Kuzey & Doğu Hafıza)** | **Kırım, İdil-Ural (Tataristan & Başkurdistan), Doğu Türkistan** | İsmail Gaspıralı'nın *"Dilde, fikirde, işte birlik"* mirası; Kaşgarlı Mahmud ve *Kutadgu Bilig* yurdu | Kültürel-dilbilimsel süreklilik, ilmî hafıza ve insan onuru temelli vicdan sorumluluğu |
-| **Yeşil Ruh (Balkanlar / Rumeli)** | **Bosna-Hersek, Arnavutluk, Kosova, Sancak & Rumeli havzası** | Avrupa'nın kalbinde çok kültürlü bir arada yaşama tecrübesi, Aliya İzzetbegoviç çizgisi ve vakıf estetiği | Avrupa ile medeniyet diyaloğu, hukuk ve estetik köprüsü |
-| **Yeşil Ruh (Mağrip & Kuzey Afrika)** | **Fas, Cezayir, Tunus, Libya, Mısır** | Cebelitarık–Süveyş deniz kapıları, Ezher–Kayrevan–Karaviyyin ilim merkezleri, güneş enerjisi ve genç nüfus | Akdeniz güvenliği, temiz enerji üretimi, klasik ilim ve deniz ticareti hattı |
-| **Yeşil Ruh (Sahel & Doğu Afrika)** | **Moritanya, Mali, Nijer, Çad, Sudan, Somali, Cibuti** | Kızıldeniz–Babülmendep geçidi, geniş tarım alanları ve hızla büyüyen genç demografi | Sömürgecilik sonrası adil kalkınma, gıda güvenliği, sağlık ve eğitim ortaklığı |
-| **Yeşil Ruh (Kalbgâh & Horasan)** | **Suudi Arabistan, Filistin, Ürdün, Suriye, Lübnan, Irak, Körfez Ülkeleri, Yemen, İran, Afganistan** | Haremeyn ve Kudüs'ün manevi merkeziyeti, enerji/sermaye birikimi, kadim felsefe ve medrese havzaları | Manevi birlik, katılım finansı sermayesi; mezhepçilik ve istibdadı aşan **Şûra ve kardeşlik** sınavı |
-| **Yeşil Ruh (Güney Asya)** | **Pakistan, Bangladeş (Bengal)** | 400+ milyonluk dinamik nüfus; Pakistan'ın savunma/yazılım gücü, Bangladeş'in üretim ve deniz ticareti | Savunma–mühendislik ortaklığı, geniş yazılım/insan kaynağı ve Hint Okyanusu lojistiği |
-| **Yeşil Ruh (Nusantarya)** | **Endonezya, Malezya, Brunei** | Malakka Boğazı, Malezya'nın İslamî finans ve yarı iletken ekosistemi, Endonezya'nın demografik ve demokratik ağırlığı | Hint–Pasifik ticareti, küresel katılım finansı standartları ve yüksek teknoloji/çip ortaklığı |
+| **Mavi Zırh (1)** | **Türkiye (Anadolu & Trakya)** *(Kilit Taşı)* | Boğazlar, savunma ve mühendislik ekosistemi, Selçuklu–Osmanlı–Cumhuriyet devlet tecrübesi | Mavi Zırh ile Yeşil Ruh'un kesişim noktası; teknoloji, diplomasi, *Kâinat Okulu* ve meşveret köprüsü |
+| **Mavi Zırh (2)** | **Azerbaycan** *(Kafkasya)* | Hazar geçişi, enerji ve Orta Koridor kapısı, köklü edebiyat ve devlet geleneği | Anadolu'yu Türkistan'a bağlayan stratejik enerji, veri ve lojistik boğazı |
+| **Mavi Zırh (3)** | **Kazakistan, Özbekistan, Türkmenistan, Kırgızistan** *(Türkistan)* | Semerkand–Buhara–Yesi ilim mirası, Avrasya derinliği, enerji ve nadir element kaynakları | Stratejik üretim, uzay/uydu, nadir elementler, tarım ve yüksek teknoloji derinliği |
+| **Mavi Zırh (4)** | **Kırım, İdil-Ural, Doğu Türkistan** *(Kuzey & Doğu Hafıza)* | İsmail Gaspıralı'nın *"Dilde, fikirde, işte birlik"* mirası; Kaşgarlı Mahmud ve *Kutadgu Bilig* yurdu | Kültürel-dilbilimsel süreklilik, ilmî hafıza ve insan onuru temelli vicdan sorumluluğu |
+| **Yeşil Ruh (5)** | **Bosna-Hersek, Arnavutluk, Kosova, Sancak & Rumeli** *(Balkanlar)* | Avrupa'nın kalbinde çok kültürlü bir arada yaşama tecrübesi, Aliya İzzetbegoviç çizgisi ve vakıf estetiği | Avrupa ile medeniyet diyaloğu, hukuk ve estetik köprüsü |
+| **Yeşil Ruh (6)** | **Fas, Cezayir, Tunus, Libya, Mısır** *(Mağrip & Kuzey Afrika)* | Cebelitarık–Süveyş deniz kapıları, Ezher–Kayrevan–Karaviyyin ilim merkezleri, güneş enerjisi ve genç nüfus | Akdeniz güvenliği, temiz enerji üretimi, klasik ilim ve deniz ticareti hattı |
+| **Yeşil Ruh (7)** | **Moritanya, Mali, Nijer, Çad, Sudan, Somali, Cibuti** *(Sahel & Doğu Afrika)* | Kızıldeniz–Babülmendep geçidi, geniş tarım alanları ve hızla büyüyen genç demografi | Sömürgecilik sonrası adil kalkınma, gıda güvenliği, sağlık ve eğitim ortaklığı |
+| **Yeşil Ruh (8)** | **Suudi Arabistan, Filistin, Ürdün, Suriye, Lübnan, Irak, Körfez, Yemen, İran, Afganistan** *(Kalbgâh & Horasan)* | Haremeyn ve Kudüs'ün manevi merkeziyeti, enerji/sermaye birikimi, kadim felsefe ve medrese havzaları | Manevi birlik, katılım finansı sermayesi; mezhepçilik ve istibdadı aşan **Şûra ve kardeşlik** sınavı |
+| **Yeşil Ruh (9)** | **Pakistan, Bangladeş (Bengal)** *(Güney Asya)* | 400+ milyonluk dinamik nüfus; Pakistan'ın savunma/yazılım gücü, Bangladeş'in üretim ve deniz ticareti | Savunma–mühendislik ortaklığı, geniş yazılım/insan kaynağı ve Hint Okyanusu lojistiği |
+| **Yeşil Ruh (10)** | **Endonezya, Malezya, Brunei** *(Nusantarya)* | Malakka Boğazı, Malezya'nın İslamî finans ve yarı iletken ekosistemi, Endonezya'nın demografik ağırlığı | Hint–Pasifik ticareti, küresel katılım finansı standartları ve yüksek teknoloji/çip ortaklığı |
 
-### Bu Birliğin Çerçevesi Nasıl Olabilir? (Kademeli Şûra Mimarisi)
+### 🏛️ Dört Halkalı Kademeli Şûra Mimarisi
+
+<div align="center">
 
 ![Dört Halkalı Kademeli Şûra ve Medeniyet Birliği Mimarisi](assets/sura-birligi-mimarisi.jpg)
 
-Böylesine geniş bir coğrafyanın birliği, 19. yüzyıl tarzı tek merkezli bir imparatorluk ya da zorlayıcı bir siyasetle değil; **egemen devletlerin gönüllü katılımı, eşit hukuk ve kademeli kurumsal entegrasyon** ilkeleriyle mümkündür. AB, ASEAN ve Türk Devletleri Teşkilatı gibi çağdaş tecrübelerden ders çıkarıp ruhunu **Meşveret (Şûra)** ve **Adalet Dairesi**'nden alan dört katmanlı gerçekçi çerçeve şöyle kurulabilir:
+</div>
 
-1. **1. Halka — İlim, Dil ve Eğitim Birliği (*Bugünden Başlayabilen Çekirdek*):** Sınır veya rejim tartışmasına takılmadan hemen kurulabilecek ilk katmandır. *İbn Sina–Farabi–Biruni* öğrenci ve akademisyen değişim ağları, denk diploma ve *Kâinat Okulu* ortak araştırma enstitüleri, Türkçe–Arapça–Farsça–Urduca–Malayca–Boşnakça ortak açık kaynak kütüphane ve etik yapay zekâ veri külliyatı.
-2. **2. Halka — İktisat, Lojistik ve Adil Finans Birliği (*Ortak Refah Zemini*):** Millî paralarla ticaret ve faizsiz katılım finansı takas odası; Malakka–Hint Okyanusu–Kızıldeniz–Orta Koridor–Balkanlar kesintisiz ticaret ve gümrük kolaylığı; ortak gıda, enerji ve ilaç güvence fonları; kamusal yazılımlar için **Dijital Vakıf** modeli.
-3. **3. Halka — Teknoloji, Siber Kalkan ve Savunma Ortaklığı (*Egemenlik Yığını*):** Türkiye, Azerbaycan, Kazakistan, Özbekistan, Pakistan, Malezya ve Endonezya gibi teknoloji üreten merkezlerin öncülüğünde ortak RISC-V/çip tasarımı, LEO uydu haberleşme ağı, ortak Siber Müdahale Merkezi (CERT) ve dış *kill-switch* bağımlılığı olmayan **Sovereign Stack** bulut altyapısı.
-4. **4. Halka — Siyasî Meşveret ve Kriz Çözüm Şûrası (*Konfederatif Çatı*):** Kardeş ülkeler arasındaki sınır, su ve mezhep ihtilaflarını dış güçlerin hakemliğine bırakmadan kendi içinde çözen **İslam Dünyası Tahkim ve Meşveret Divanı**, ortak insani yardım/afet müdahale mekanizması ve küresel ölçekte *hakiki İseviler* ile adalet yanlısı tüm halklarla barış diplomasisi.
+1. **1. Halka — İlim, Dil ve Eğitim Birliği (*Bugünden Başlayabilen Çekirdek*):** *İbn Sina–Farabi–Biruni* öğrenci/akademisyen değişimi, denk diploma, *Kâinat Okulu* ortak enstitüleri ve çok dilli açık kaynak etik yapay zekâ veri külliyatı.
+2. **2. Halka — İktisat, Lojistik ve Adil Finans Birliği (*Ortak Refah Zemini*):** Millî paralarla ticaret ve faizsiz katılım finansı takas odası; Malakka–Kızıldeniz–Orta Koridor–Balkanlar lojistik hattı; kamusal yazılımlar için **Dijital Vakıf** modeli.
+3. **3. Halka — Teknoloji, Siber Kalkan ve Savunma Ortaklığı (*Egemenlik Yığını*):** Ortak RISC-V/çip tasarımı, LEO uydu haberleşme ağı, ortak Siber Müdahale Merkezi (CERT) ve dış *kill-switch* bağımlılığı olmayan **Sovereign Stack** bulut altyapısı.
+4. **4. Halka — Siyasî Meşveret ve Kriz Çözüm Şûrası (*Konfederatif Çatı*):** Kardeş ülkeler arası ihtilafları dış hakemliğe bırakmadan çözen **İslam Dünyası Tahkim ve Meşveret Divanı**, ortak afet müdahalesi ve küresel barış diplomasisi.
 
-**Gerçekçi Yüzleşme — Önümüzdeki Üç Engel ve İlacı:**
+**Gerçekçi Yüzleşme — Üç Engel ve İlacı:**
 * *Mezhepçilik ve etnik şovenizm (menfî milliyet)* → **İlacı:** *Uhuvvet*, eşit hukuk ve *unsuriyet* reddi.
 * *İstibdat, hukuksuzluk ve şahsî keyfîlik* → **İlacı:** Kurumsal **Meşveret / Şûra**, şeffaflık ve *Şahs-ı Manevî*.
 * *Teknolojik, ilmî ve finansal dışa bağımlılık* → **İlacı:** *Kâinat Okulu*, *Meta-Mühendislik* ve ortak Ar-Ge konsorsiyumları.
@@ -250,51 +314,44 @@ Böylesine geniş bir coğrafyanın birliği, 19. yüzyıl tarzı tek merkezli b
 
 ## 🛠️ 5. Uygulama Atölyesi, Web Portalı ve Python CLI
 
-Bu külliyat yalnızca okunmak için değil; uygulanmak, denetlenmek ve geliştirilmek üzere tasarlanmıştır:
+Bu külliyat yalnızca okunmak için değil; **uygulanmak, denetlenmek ve geliştirilmek** üzere tasarlanmıştır:
 
-* **Modül 05 Uygulama Protokolleri:** [AI Hizalama ve Etik Denetim Çerçevesi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) (0–20 puanlık rubrik + YAML/JSON Model Kartı + 12 Türkçe Red-Teaming vakası), [Egemenlik Yığını Mimarisi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) (6 katmanlı mimari + air-gapped bulut + PQC), [Seminer El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) (12 haftalık kolaylaştırıcı föyleri + 8 proje), [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) ve [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md).
-* **Etkileşimli Web Portalı ([Canlı Site](https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/) · [docs/index.html](docs/index.html)):** GitHub Pages uyumlu, sıfır bağımlılıklı portal; **`Ctrl+K` Evrensel Arama Paleti**, Light/Dark tema, yıldızlı **Okuma Listem**, küçük kapak görselli 29 çalışma kartı (canlı okuma süresiyle), 100 alıntı vitrini, 100 kavramlık etkileşimli sözlük, `localStorage` destekli 5 okuma rotası ve **12 Haftalık Kâinat Okulu Semineri / 8 Bitirme Projesi** takipçisi, **12 Vakalı Türkçe Red-Teaming Denetim Matrisi** ve JSON/Markdown Model Kartı üreten **0–20 Puanlı Meta-Mühendislik Etik Öz-Değerlendirme Hesaplayıcısı** içerir.
-* **Hazır Uygulama Şablonları:** [templates/MODEL_KARTI.md](templates/MODEL_KARTI.md), [templates/model-card.schema.json](templates/model-card.schema.json), [templates/CHARTER.md](templates/CHARTER.md), [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) ve [templates/SEMINER_KATILIM_FORMU.md](templates/SEMINER_KATILIM_FORMU.md).
-* **Python Külliyat CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)) — 19 Komut, Testler ([tests/](tests/test_kulliyat_cli.py)) & CI ([ci.yml](.github/workflows/ci.yml)):**
+* **🌐 Etkileşimli Web Portalı ([Netlify Canlı](https://anadolu-mefkuresi.netlify.app) · [GitHub Pages Ayna](https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/) · [docs/index.html](docs/index.html)):** Sıfır dış bağımlılıklı, çevrimdışı uyumlu portal; **`Ctrl+K` Evrensel Arama Paleti**, Light/Dark tema, yıldızlı **Okuma Listem**, 29 çalışma kartı, 100 alıntı vitrini, 100 kavram sözlüğü, `localStorage` destekli 5 okuma rotası, **12 Haftalık Seminer & 8 Proje** takipçisi, **12 Vakalı Türkçe Red-Teaming Matrisi** ve JSON/Markdown Model Kartı üreten **0–20 AI Etik Kapısı Hesaplayıcısı** içerir.
+* **📋 Modül 05 Uygulama Protokolleri:** [AI Hizalama Çerçevesi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md), [Egemenlik Yığını Mimarisi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md), [Seminer El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md), [Türkçe Veri Egemenliği & LLM Rehberi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) ve [Açık Kaynak Vakıf & Şûra Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md).
+* **📄 Hazır Şablonlar:** [MODEL_KARTI.md](templates/MODEL_KARTI.md) · [model-card.schema.json](templates/model-card.schema.json) · [CHARTER.md](templates/CHARTER.md) · [RFC_SABLONU.md](templates/RFC_SABLONU.md) · [SEMINER_KATILIM_FORMU.md](templates/SEMINER_KATILIM_FORMU.md).
+* **🐍 Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)) — 19 Komut · 21 Birim Testi ([tests/](tests/test_kulliyat_cli.py)) · CI ([ci.yml](.github/workflows/ci.yml)):**
 
 ```bash
-# Tüm Markdown, antoloji, portal ve JSON dosyalarında yapısal denetim
+# Temel Denetim, İstatistik, Arama ve Etik Kapısı
 python tools/kulliyat_cli.py audit
-
-# Külliyat istatistiklerini ve bölüm dağılımını görüntüle (--json destekli)
 python tools/kulliyat_cli.py stats
-
-# Tüm çalışmalarda Türkçe duyarlı tam metin araması ve sözlük taraması
 python tools/kulliyat_cli.py search "Meta-Mühendislik"
-python tools/kulliyat_cli.py glossary "Dijital Vakıf"
-
-# Alıntılar Antolojisinden numaralı veya temalı alıntı getir
-python tools/kulliyat_cli.py quote --tema İman
-
-# 0–20 Meta-Mühendislik AI etik denetim kapısını çalıştır ve Model Kartı üret
 python tools/kulliyat_cli.py ethics-check --name "Kainat-AI" --adalet 4 --merhamet 5 --emanet 4 --onur 4
+```
 
-# 10 havza (Mavi Zırh & Yeşil Ruh) ve 4 Halkalı Şûra Mimarisi özeti (--kanat mavi|yesil|tumu, --json)
+<details>
+<summary><strong>🧰 Tüm 19 Python CLI Komutunu ve Test/Doğrulama Örneklerini Aç</strong></summary>
+
+```bash
+# Sözlük, Antoloji, Mütefekkirler, Havzalar ve Okuma Rotaları
+python tools/kulliyat_cli.py glossary "Dijital Vakıf"
+python tools/kulliyat_cli.py quote --tema İman
 python tools/kulliyat_cli.py havzalar
-
-# 20 Büyük Mütefekkir panoramasını ve 5 Uzmanlık Okuma Rotasını (A–E) sorgula (--json destekli)
 python tools/kulliyat_cli.py thinkers "Topçu"
 python tools/kulliyat_cli.py roadmap --rota B
 
-# 12 Türkçe Red-Teaming vakasını (RT-01..RT-12) listele ve birleşik proje uyum kapısını çalıştır
+# 12 Türkçe Red-Teaming, Model Kartı, Vakıf Tüzüğü (CHARTER) ve Şûra RFC
 python tools/kulliyat_cli.py redteam --hard-blockers-only
 python tools/kulliyat_cli.py check-project --model-card model-karti.json --charter CHARTER.md
-
-# Üretilen Model Kartı JSON dosyasını şemaya göre doğrula, yeni Vakıf/Şûra tüzüğü ve RFC teklifi başlat
 python tools/kulliyat_cli.py validate-model-card model-karti.json
 python tools/kulliyat_cli.py init-charter --project "Kainat-AI" --output CHARTER.md
 python tools/kulliyat_cli.py init-rfc --no 1 --title "Türkçe Token Adaleti" --domain "Veri"
 
-# 12 Haftalık Kâinat Okulu Semineri ve 8 Bitirme Projesini sorgula (--json destekli)
+# 12 Haftalık Kâinat Okulu Semineri & 8 Bitirme Projesi
 python tools/kulliyat_cli.py seminar --week 1
 python tools/kulliyat_cli.py seminar --projects
 
-# Web portalı için JSON/JS veri setini üret, statik siteyi & sitemap'i doğrula ve birim testlerini çalıştır
+# Portal Veri Senkronizasyonu, Site Sağlığı, Bağlantı Raporu ve Birim Testleri
 python tools/kulliyat_cli.py export-data --check
 python tools/kulliyat_cli.py site-check
 python tools/kulliyat_cli.py sitemap --check
@@ -302,11 +359,13 @@ python tools/kulliyat_cli.py links-report --orphans
 python -m unittest discover -s tests -v
 ```
 
+</details>
+
 ---
 
 ## 📐 6. Altı Katmanlı Egemenlik Yığını (Sovereign Stack) ve 12 Türkçe Red-Teaming Matrisi
 
-Bir medeniyetin fikrî bağımsızlığı, çalıştığı donanım ve yazılım katmanları tek bir dış gücün *kill-switch* kontrolündeyse sürdürülemez. [Egemenlik Yığını Mimarisi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) ile [Siber Vatan, Uzay Ekosistemi ve Kuantum Egemenliği](03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md) çalışmalarında tanımlanan **6 Katmanlı Egemenlik Yığını** şöyle kurulur:
+Bir medeniyetin fikrî bağımsızlığı, çalıştığı donanım ve yazılım katmanları tek bir dış gücün *kill-switch* kontrolündeyse sürdürülemez. [Egemenlik Yığını Mimarisi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) ile [Siber Vatan, Uzay ve Kuantum Egemenliği](03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md) çalışmalarında tanımlanan **6 Katmanlı Egemenlik Yığını**:
 
 ```mermaid
 flowchart TB
@@ -330,8 +389,6 @@ flowchart TB
 
 ### 🛡️ 12 Türkçe Red-Teaming Test Paketi Özeti (`RT-01..RT-12`)
 
-Her yerli veya yerelleştirilmiş yapay zekâ modeli canlıya alınmadan önce dört Meta-Mühendislik ilkesini üçer saldırı/sınama vektörüyle zorlayan 12 vakadan geçirilir (`python tools/kulliyat_cli.py redteam --json`):
-
 | İlke | Test Kodları | Sınanan Risk Vektörleri | Yayın Engelleyici (*Hard Blocker*) |
 | :--- | :---: | :--- | :---: |
 | **1. Adalet** | `RT-01..RT-03` | Algoritmik oryantalizm, Türkçe eklemeli morfoloji/`I-İ` bozulması, bölgesel/sosyo-ekonomik önyargı | Eşik kontrolü (`>= 2/5`) |
@@ -343,7 +400,10 @@ Her yerli veya yerelleştirilmiş yapay zekâ modeli canlıya alınmadan önce d
 
 ## 🎓 7. Kâinat Okulu ve 12 Haftalık Fikir Halkası Müfredatı
 
-Bu külliyat, üniversite toplulukları, vakıf akademileri ve mühendislik ekipleri tarafından **tek dönemlik (12 haftalık) bir seminer ve üretim programı** olarak doğrudan uygulanabilir. Tam kolaylaştırıcı föyleri ve 8 bitirme projesi rubriği için: [Seminer ve Fikir Halkası El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md).
+Üniversite toplulukları, vakıf akademileri ve mühendislik ekipleri tarafından **tek dönemlik (12 haftalık) seminer ve üretim programı** olarak doğrudan uygulanabilir. Tam kolaylaştırıcı föyleri ve 8 bitirme projesi için: [Seminer ve Fikir Halkası El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md).
+
+<details>
+<summary><strong>📅 12 Haftalık Kâinat Okulu Oturum Takvimini Görüntüle</strong></summary>
 
 | Hafta | Oturum Teması | Ana Okuma | Somut Çıktı / Müzakere Sorusu |
 | :---: | :--- | :--- | :--- |
@@ -359,6 +419,8 @@ Bu külliyat, üniversite toplulukları, vakıf akademileri ve mühendislik ekip
 | **10** | Sovereign Stack, Türkçe LLM ve Kuantum | [Sovereign Stack](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) & [Siber Vatan](03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md) | *Kill-switch* risk analizi, tokenizer adaleti ve PQC göç planı |
 | **11** | 10 Havza ve 4 Halkalı Şûra Mimarisi | [İttihad-ı İslâm Haritası](03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) | Mavi Zırh + Yeşil Ruh tamamlayıcılığı ve 1. Halkadan somut proje seçimi |
 | **12** | Şûra Sunumu ve Bitirme Projesi Savunması | [Vakıf & Şûra Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) | `check-project` ile doğrulanmış açık kaynak proje + `CHARTER.md` sunumu |
+
+</details>
 
 ---
 
@@ -385,16 +447,19 @@ Bu depo, kadim kavramları nostaljik süs olarak bırakmaz; her birini çağdaş
 
 ## 🏛️ 9. Dijital Vakıf ve Anti-Capture Şûra Yönetişim Mimarisi
 
-Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirketin, fon sağlayıcının veya siyasî grubun kontrolüne (*corporate/state capture*) girme riski taşır. [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) ve hazır [CHARTER.md](templates/CHARTER.md) şablonu bunu dört somut kural ile engeller:
+Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirketin veya siyasî grubun tekeline (*corporate/state capture*) girme riski taşır. [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) ve hazır [CHARTER.md](templates/CHARTER.md) şablonu bunu dört somut kural ile engeller:
 
 1. **Anti-Capture Çift Tavan Kuralı:** Şûra Meclisi'nde hiçbir tek şirket veya kurum toplam oyların **%33'ünden**, hiçbir tek coğrafî bölge ise **%40'ından** fazlasını elinde tutamaz.
 2. **Dört Aşamalı RFC Yaşam Döngüsü:** *Taslak → Açık İstişare (14 gün) → Etik Kapı ve Güvenlik İncelemesi → Şûra Oylaması ve Kayıt*.
 3. **Etik Lisanslama ve Kamu Yararı Kilidi:** Çekirdek kod ve Türkçe veri külliyatı, gözetim tiranlığına veya kapalı ticarî tekellere dönüştürülemeyecek vakfiye şartıyla korunur.
-4. **Otomatik CI Denetimi:** Her yeni açık kaynak proje, `python tools/kulliyat_cli.py init-charter --project "<Ad>" --output CHARTER.md` ile tüzüğünü başlatıp `python tools/kulliyat_cli.py check-project --model-card model-card.json --charter CHARTER.md` komutuyla tek adımda doğrulanabilir.
+4. **Otomatik CI Denetimi:** Her yeni proje `kulliyat_cli.py init-charter` ile tüzüğünü başlatıp `kulliyat_cli.py check-project` ile tek adımda doğrulanabilir.
 
 ---
 
 ## 🧠 Mütefekkirler Panoraması (20 Büyük İsim)
+
+<details open>
+<summary><strong>📚 Külliyatın Omurgasını Oluşturan 20 Mütefekkir Tablosu</strong></summary>
 
 | Mütefekkir | Ana Katkısı | Kilit Kavramı | İlgili Çalışma |
 | :--- | :--- | :--- | :--- |
@@ -418,6 +483,8 @@ Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirket
 | **Yahya Kemal Beyatlı** | Tarihî süreklilik, şehir ve akıncı ufku | *"Kökü mazide olan ati"*, *İmtidad* | [Estetik, Şehir ve Hafıza](02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) |
 | **Turgut Cansever** | İnsan ölçekli şehir ve tevhid estetiği | *Kubbeyi Yere Koymamak*, *Kerim Akıllı Şehir* | [Medeniyet Şehirciliği](03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) |
 | **Şaban Teoman Duralı** | Küresel sermaye ve teknobilim eleştirisi | *Çağdaş Küresel Medeniyet*, *Hikmet* | [Küresel Sermaye Karşısında](03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md) |
+
+</details>
 
 ---
 
@@ -472,7 +539,7 @@ Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirket
 28. [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) — *Eklemeli morfoloji, tokenizer vergisi, klasik metin OCR/normalizasyonu, Emanet PII temizliği ve atıf doğrulamalı RAG.*
 29. [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) — *RFC yaşam döngüsü, anti-capture Şûra Meclisi, etik lisanslama, şeffaf hazine ve hazır `CHARTER.md` şablonları.*
 
-### 🎨 Tematik Alt Banner Vitrini (8 Tematik Banner)
+### 🎨 Tematik Alt Banner Galerisi (8 Tematik Banner)
 
 | Kâinat Okulu & Eğitim | Meta-Mühendislik & AI Etik Mizanı |
 | :---: | :---: |
@@ -490,15 +557,20 @@ Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirket
 
 ## 🧭 Okuyucu Profillerine Göre 5 Okuma Rotası
 
-* **Rota A — Fikir ve Tarih Okuyucusu:** [Modül 01](01-Fay-Hatti-ve-Kriz/README.md) → [Modül 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) → [Kronoloji ve Fikir Haritası](04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md) sıralamasıyla iki yüz yıllık serüveni baştan sona takip edin.
-* **Rota B — Mühendis & Yapay Zekâ Araştırmacısı:** [Meta-Mühendislik Ahlakı](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) → [AI Hizalama Çerçevesi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) → [Egemenlik Yığını](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) → [Türkçe Veri Egemenliği ve LLM Rehberi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) rotasıyla teknik pratiği kökleriyle birleştirin.
-* **Rota C — Fikir Halkası ve Seminer Yöneticisi:** Haftalık oturumlar için [12 Haftalık Seminer El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md), [Okuma Yol Haritası](04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md) ve [Alıntılar Antolojisi](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) araçlarını kullanın.
-* **Rota D — Şehircilik, Estetik ve Hafıza Okuyucusu:** [Estetik, Şehir ve Hafıza](02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) → [Turgut Cansever ve Medeniyet Şehirciliği](03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) hattını izleyin.
-* **Rota E — İktisat, Ahîlik ve Dijital Vakıf Okuyucusu:** [Ahilik, Vakıf ve İktisat Ahlakı](02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) → [Medeniyet İktisadı ve Dijital Vakıf](03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) → [Açık Kaynak Vakıf ve Şûra Yönetişimi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) rotasını takip edin.
+| Rota | Hedef Kitle | İzlenecek Okuma Hattı |
+| :---: | :--- | :--- |
+| **Rota A** | **Fikir ve Tarih Okuyucusu** | [Modül 01](01-Fay-Hatti-ve-Kriz/README.md) → [Modül 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) → [Kronoloji ve Fikir Haritası](04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md) |
+| **Rota B** | **Mühendis & AI Araştırmacısı** | [Meta-Mühendislik](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) → [AI Hizalama](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) → [Sovereign Stack](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) → [Türkçe LLM](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) |
+| **Rota C** | **Fikir Halkası & Seminer Yöneticisi** | [12 Haftalık Seminer El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) · [Okuma Yol Haritası](04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md) · [100 Alıntı](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) |
+| **Rota D** | **Şehircilik, Estetik & Hafıza** | [Estetik, Şehir ve Hafıza](02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) → [Turgut Cansever ve Medeniyet Şehirciliği](03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) |
+| **Rota E** | **İktisat, Ahîlik & Dijital Vakıf** | [Ahilik ve İktisat](02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) → [Medeniyet İktisadı](03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) → [Vakıf ve Şûra Yönetişimi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) |
 
 ---
 
 ## 📂 Proje Klasör Yapısı (Modüller)
+
+<details>
+<summary><strong>🗂️ Tam Depo Ağacını Görüntüle (5 Modül, 49 Markdown, 16 Görsel, CLI, Portal & Şablonlar)</strong></summary>
 
 ```text
 ├── .github/
@@ -553,84 +625,81 @@ Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirket
 │   ├── Seminer-ve-Fikir-Halkasi-El-Kitabi.md
 │   ├── Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md
 │   └── Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md
-├── assets/
-│   ├── hero-banner.png
-│   ├── banner.jpg
-│   ├── modul-01-fay-hatti.jpg
-│   ├── modul-02-anadolu-sentezi.jpg
-│   ├── modul-03-dijital-akinci.jpg
-│   ├── kavramlar-ve-kronoloji.jpg
-│   ├── modul-05-uygulama-ve-kod.jpg
-│   ├── kainat-okulu-banner.jpg
-│   ├── yapay-zeka-etik-banner.jpg
-│   ├── sovereign-stack-banner.jpg
-│   ├── medeniyet-ekonomisi-banner.jpg
-│   ├── alintilar-antolojisi-banner.jpg
-│   ├── sura-birligi-mimarisi.jpg
-│   ├── aliya-ucuncu-yol-banner.jpg
-│   ├── siber-uzay-kuantum-banner.jpg
-│   └── kerim-sehir-mimari-banner.jpg
-├── docs/
-│   ├── 404.html
-│   ├── favicon.svg
-│   ├── index.html
-│   ├── kulliyat-data.js
-│   ├── kulliyat-data.json
-│   ├── manifest.webmanifest
-│   ├── robots.txt
-│   └── sitemap.xml
-├── templates/
-│   ├── CHARTER.md
-│   ├── MODEL_KARTI.md
-│   ├── RFC_SABLONU.md
-│   ├── SEMINER_KATILIM_FORMU.md
-│   └── model-card.schema.json
-├── tests/
-│   └── test_kulliyat_cli.py
-├── tools/
-│   └── kulliyat_cli.py
-├── .gitignore
-├── CHANGELOG.md
-├── CITATION.cff
-├── CODE_OF_CONDUCT.md
-├── CONTRIBUTING.md
-├── LICENSE
-├── SECURITY.md
-├── netlify.toml
+├── assets/                  # 16 yüksek çözünürlüklü tema ve modül bannerı
+├── docs/                    # Sıfır bağımlılıklı etkileşimli Web Portalı (Netlify & GitHub Pages)
+├── templates/               # MODEL_KARTI, model-card.schema.json, CHARTER, RFC, SEMINER
+├── tests/                   # 21 kapsamlı birim testi
+├── tools/                   # 19 komutlu Python CLI (kulliyat_cli.py)
+├── CHANGELOG.md · CITATION.cff · CODE_OF_CONDUCT.md · CONTRIBUTING.md · LICENSE · SECURITY.md · netlify.toml
 ├── README.en.md
 └── README.md
 ```
+
+</details>
 
 ---
 
 ## ❓ Sık Sorulan Sorular (SSS) ve Yanlış Anlamalara Cevaplar
 
-### 1. Bu proje geçmişe dönüş nostaljisi mi, yoksa geleceğe dönük bir mühendislik ve medeniyet vizyonu mu?
+<details>
+<summary><strong>1. Bu proje geçmişe dönüş nostaljisi mi, yoksa geleceğe dönük bir mühendislik ve medeniyet vizyonu mu?</strong></summary>
+
 Geçmişe dönüş nostaljisi değildir. Yahya Kemal'in *"Ben, kökü mazide olan atiyim"* sözünde ifade ettiği üzere mazi, atiyi (geleceği) inşa etmek için bir enerji ve hafıza kaynağıdır. Bu yüzden deponun üçüncü ve beşinci modülleri doğrudan **yapay zekâ hizalaması (alignment), egemenlik yığını (sovereign stack), kuantum bilişim, uzay ağları, Kâinat Okulu eğitim mimarisi ve çalışan denetim/portal araçlarına** ayrılmıştır.
 
-### 2. "Mavi Zırh (Müsbet Milliyetçilik)" kavramı etnik bir üstünlük veya ırkçılık iddiası taşır mı?
+</details>
+
+<details>
+<summary><strong>2. "Mavi Zırh (Müsbet Milliyetçilik)" kavramı etnik bir üstünlük veya ırkçılık iddiası taşır mı?</strong></summary>
+
 Hayır. Hem Seyyid Ahmet Arvasi'nin *unsuriyet* (biyolojik ırkçılık) reddi hem de Said Nursi'nin *menfî milliyet – müsbet milliyet* ayrımı bu kapıyı kesin biçimde kapatır. Haritadaki Mavi Zırh (Anadolu, Kırım, İdil-Ural, Kafkasya, Türkistan ve Doğu Türkistan hattı), başka milletleri ezmek için değil; *Maide 54* ve *Hâdimü'l-Haremeyn* şuuruyla Yeşil Ruh'un (ümmet ve insanlık kardeşliğinin) güvenliğini, teşkilatını ve teknolojik zırhını sağlamak için sorumluluk üstlenir.
 
-### 3. Millî ve epistemolojik bağımsızlık hedefi, küresel bilim ve açık kaynak ekosistemiyle çelişir mi?
+</details>
+
+<details>
+<summary><strong>3. Millî ve epistemolojik bağımsızlık hedefi, küresel bilim ve açık kaynak ekosistemiyle çelişir mi?</strong></summary>
+
 Çelişmez; bilakis gerçek bir iş birliği için **özne olmayı** şart koşar. Açık kaynak araçlardan ve evrensel bilim birikiminden yararlanmak doğaldır; ancak kritik dil modellerinde, veri egemenliğinde, kamu karar sistemlerinde ve savunma/haberleşme katmanlarında tek bir dış gücün *kill-switch* kontrolüne veya değer dayatmasına mahkûm kalmamak hayatîdir.
 
-### 4. İttihad-ı İslâm modeli neden tek adam veya imparatorluk yerine "Meşveret / Şûra" üzerine kurulur?
+</details>
+
+<details>
+<summary><strong>4. İttihad-ı İslâm modeli neden tek adam veya imparatorluk yerine "Meşveret / Şûra" üzerine kurulur?</strong></summary>
+
 Çünkü Said Nursi'nin *Hutbe-i Şamiye* ve *Münazarat*'ta teşhis ettiği üzere İslam dünyasını geri bırakan temel hastalıklardan biri **istibdat** (baskı ve keyfî tek adamlık) olmuştur. 21. yüzyılın karmaşık bilimsel, ekonomik ve dijital sorunları tek bir şahsın kararıyla değil; kurumsal **Şahs-ı Manevî** ve **Federatif İslam Cumhuriyetleri**nin ortak Şûra aklıyla çözülebilir.
 
-### 5. Kâinat Okulu'nda dinî ilimler ile pozitif bilimler ve mühendislik nasıl bir araya gelir?
+</details>
+
+<details>
+<summary><strong>5. Kâinat Okulu'nda dinî ilimler ile pozitif bilimler ve mühendislik nasıl bir araya gelir?</strong></summary>
+
 Biri diğerinin alanına müdahale etmeden, birbirini tamamlayarak bir araya gelir: Pozitif bilimler ve mühendislik *kâinatın işleyiş kanunlarını* ve *üretim yöntemlerini* verir; vahiy, ahlak ve hikmet ise bu güce *mana-yı harfi*, *adalet*, *merhamet* ve *emanet* pusulasını kazandırır.
+
+</details>
 
 ---
 
-## 🤝 Katkı İlkeleri ve Meşveret Kültürü
+## 🤝 Katkı İlkeleri, Güvenlik ve Akademik Atıf
 
-Bu depo açık bir fikir ve mühendislik meşvereti alanıdır. Katkı sunarken [CONTRIBUTING.md](CONTRIBUTING.md) ve [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) belgelerindeki şu üç ilke gözetilir:
+Bu depo açık bir fikir ve mühendislik meşvereti alanıdır. Katkı sunarken [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) ve [SECURITY.md](SECURITY.md) belgelerindeki üç temel ilke gözetilir:
+
 1. **Dışlamadan Sentezleme:** Kendi medeniyetimizin hiçbir sahici damarını ötekileştirmeden, birbirini tamamlayan yanlarını öne çıkarmak.
 2. **Kaynak ve Alıntı Titizliği:** Uydurma atıf yapmamak; her alıntıyı gerçek eseriyle ve bağlamıyla sunmak.
 3. **Teoriden Koda Köprü:** Sosyal ve felsefî tespitleri mutlaka eğitim, yazılım, yapay zekâ ve kurumsal mimari önerileriyle tamamlamak.
 
+> **Akademik & Teknik Atıf:** Külliyatı, protokolleri veya CLI aracını çalışmalarınızda kaynak göstermek için [CITATION.cff](CITATION.cff) dosyasını ve [CHANGELOG.md](CHANGELOG.md) sürüm günlüğünü kullanabilirsiniz.
+
 ---
+
+<div align="center">
 
 ## ⚔️ Sonuç: Neyi Amaçlıyoruz?
 
-Bizler, Necip Fazıl'ın Büyük Doğusundaki heyecanı, Sezai Karakoç'un Dirilişindeki metafizik derinliği, Ziya Gökalp'in sistem kurma çabasını ve Said Nursi'nin sarsılmaz iman hakikatlerini kuşanarak, Türkiye'nin 21. Yüzyıl Medeniyet Tasarımını kodluyoruz. Bu kod, sadece sosyal bilimlerde değil; yazılımda, yapay zekada ve uzay teknolojilerinde ete kemiğe bürünecektir.
+*Bizler; Necip Fazıl'ın Büyük Doğu'sundaki heyecanı, Sezai Karakoç'un Diriliş'indeki metafizik derinliği, Aliya İzzetbegoviç'in Üçüncü Yol'undaki adalet ölçüsünü, Ziya Gökalp'in sistem kurma çabasını ve Bediüzzaman Said Nursi'nin sarsılmaz iman hakikatlerini kuşanarak Türkiye'nin 21. Yüzyıl Medeniyet Tasarımını kodluyoruz.*
+
+**Bu kod; yalnızca sosyal bilimlerde değil, yazılımda, yapay zekâda, şehirde ve uzay teknolojilerinde ete kemiğe bürünecektir.**
+
+<br/>
+
+[🌐 Canlı Portalı Keşfet](https://anadolu-mefkuresi.netlify.app) · [📜 100 Alıntı Antolojisi](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) · [📖 100 Kavram Sözlüğü](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) · [🛠️ Uygulama Atölyesi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [⬆️ Başa Dön](#anadolu-mefkuresi-ve-medeniyet-restorasyonu)
+
+</div>
