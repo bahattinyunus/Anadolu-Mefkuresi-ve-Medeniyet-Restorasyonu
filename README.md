@@ -634,3 +634,7 @@ Bu depo açık bir fikir ve mühendislik meşvereti alanıdır. Katkı sunarken 
 ## ⚔️ Sonuç: Neyi Amaçlıyoruz?
 
 Bizler, Necip Fazıl'ın Büyük Doğusundaki heyecanı, Sezai Karakoç'un Dirilişindeki metafizik derinliği, Ziya Gökalp'in sistem kurma çabasını ve Said Nursi'nin sarsılmaz iman hakikatlerini kuşanarak, Türkiye'nin 21. Yüzyıl Medeniyet Tasarımını kodluyoruz. Bu kod, sadece sosyal bilimlerde değil; yazılımda, yapay zekada ve uzay teknolojilerinde ete kemiğe bürünecektir.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
