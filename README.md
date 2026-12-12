@@ -635,10 +635,12 @@ Bu depo açık bir fikir ve mühendislik meşvereti alanıdır. Katkı sunarken 
 
 Bizler, Necip Fazıl'ın Büyük Doğusundaki heyecanı, Sezai Karakoç'un Dirilişindeki metafizik derinliği, Ziya Gökalp'in sistem kurma çabasını ve Said Nursi'nin sarsılmaz iman hakikatlerini kuşanarak, Türkiye'nin 21. Yüzyıl Medeniyet Tasarımını kodluyoruz. Bu kod, sadece sosyal bilimlerde değil; yazılımda, yapay zekada ve uzay teknolojilerinde ete kemiğe bürünecektir.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
