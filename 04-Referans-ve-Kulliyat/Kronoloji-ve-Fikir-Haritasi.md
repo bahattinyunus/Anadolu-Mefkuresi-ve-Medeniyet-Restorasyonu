@@ -6,7 +6,7 @@
 
 > *"Tarih bir mezarlık değil, geleceği inşa eden diri bir laboratuvardır."*
 
-Bu sayfa, 13. yüzyıl Ahîlik ve İbn Haldun köklerinden 1839 Tanzimat fay kırığına, 20. yüzyıl Anadolu sentezinden 2025–2080 dijital egemenlik ve Altın Çağ projeksiyonuna uzanan temel kırılmaları kronolojik düzleme yerleştirir; depodaki **20 temel mütefekkirin** beş modül ekseninde birbirini nasıl tamamladığını tek bir karşılaştırmalı fikir matrisinde sunar.
+Bu sayfa, 10. yüzyıl Farabi ve 1069 *Kutadgu Bilig* köklerinden 13. yüzyıl Anadolu irfanına, 1839 Tanzimat fay kırığından 1883 *Tercüman* uyanışına, 20. yüzyıl sentezinden 2026+ çoklu ajan ve biyoetik protokolleri ile 2080 Altın Çağ projeksiyonuna uzanan temel kırılmaları kronolojik düzleme yerleştirir; depodaki **24 temel mütefekkirin** beş modül ekseninde birbirini nasıl tamamladığını tek bir karşılaştırmalı fikir matrisinde sunar.
 
 ---
 
@@ -14,11 +14,14 @@ Bu sayfa, 13. yüzyıl Ahîlik ve İbn Haldun köklerinden 1839 Tanzimat fay kı
 
 | Dönem / Tarih | Kırılma veya Hamle | Zihniyet Dünyasındaki Etkisi | Depodaki Karşılığı |
 | :--- | :--- | :--- | :--- |
-| **13. Yüzyıl (1200'ler)** | Ahî Evran ve Anadolu Ahîlik–Vakıf Nizamı | Emeği, ustalığı, fütüvvet ahlakını ve vakıf dayanışmasını birleştiren üretim ve şehir modeli | [Ahîlik ve Anadolu İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) |
+| **10. Yüzyıl (y. 948)** | Farabi ve *El-Medînetü'l-Fâzıla* | Erdemli şehir, hikmet merkezli siyaset felsefesi ve ilimlerin tasnifi | [Turgut Cansever ve Medeniyet Şehirciliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) |
+| **1069–1070** | Yusuf Has Hacib ve *Kutadgu Bilig* | *Adalet Dairesi*, liyakat, töre ile şeriatın uyumu ve devlet ahlakının ilk Türkçe başyapıtı | [Kemal Tahir: Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) |
+| **1207–1320** | Mevlânâ, Yunus Emre, Hacı Bektaş-ı Veli ve Anadolu İrfan Kökü | Moğol istilası sonrası Öz Türkçe *gönül dili*, *pergel* hikmeti, *Dört Kapı Kırk Makam* ve Ahîlik fütüvvetiyle Anadolu'nun manevî-toplumsal restorasyonu | [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md), [Ahîlik ve Anadolu İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) |
 | **1377** | İbn Haldun'un *Mukaddime* Eseri | *Umran* ilmi, *asabiyet* teorisi ve devletlerin yükseliş-çöküş döngülerinin tarih sosyolojisi | [Küresel Sermaye](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md), [Kemal Tahir](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) |
 | **15.–16. Yüzyıl** | Klasik Osmanlı Adalet Dairesi ve Vakıf Şehirciliği | *Kerim Devlet*, mahalle ölçeğinde vakıf külliyeleri ve tabiatla uyumlu şehir estetiği | [Kemal Tahir](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md), [Turgut Cansever](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) |
 | **1839** | Tanzimat Fermanı ve Zihnî Dualizm | Mektep–medrese ayrışması, merkez–çevre kopukluğu ve *müstağrip* bürokrasi | [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md) |
 | **1868–1876** | *Mecelle-i Ahkâm-ı Adliyye* (Ahmet Cevdet Paşa) | Yerli fıkıh ve ilim geleneğinin çağdaş medeni hukuk diliyle kanunlaştırma hamlesi | [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md) |
+| **1883–1914** | İsmail Gaspıralı, *Tercüman* ve *Usûl-i Cedid* Hamlesi | Bahçesaray'dan Kaşgar'a ve İstanbul'a *"Dilde, fikirde, işte birlik"* şiarı, *Usûl-i Savtiye* ile 5.000+ mektep, *Darürrahat* ufku ve Avrasya Mavi Zırh uyanışı | [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md) |
 | **1904** | Yusuf Akçura ve *Üç Tarz-ı Siyaset* | Osmanlıcılık, İslamcılık ve Türkçülük siyasetlerinin ilk sistematik ve gerçekçi mukayesesi | [Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) |
 | **1908–1918** | II. Meşrutiyet Matbuatı ve Fikir Akımları Çarpışması | *Sırat-ı Müstakim*, *Sebilürreşad*, *Türk Yurdu* ve *İçtihat* etrafında Garpçılık, İslamcılık ve Türkçülük tartışmaları | [Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md), [Gökalp](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md) |
 | **1911** | *Hutbe-i Şamiye* (Said Nursi) | Altı toplumsal hastalığın teşhisi ve *Meşveret* temelli İttihad-ı İslâm çağrısı | [Nursi-Akif](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md), [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) |
@@ -28,61 +31,69 @@ Bu sayfa, 13. yüzyıl Ahîlik ve İbn Haldun köklerinden 1839 Tanzimat fay kı
 | **1950–1985** | Hızlı Kentleşme, Gecekondulaşma ve İktisat Zihniyeti Krizi | Sabri Ülgener'in iktisadi çözülme–zihniyet tahlili; Mümtaz Turhan ve Erol Güngör'ün kültür değişmesi analizleri | [Ahîlik ve İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md), [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md) |
 | **1967–1973** | *Devlet Ana* ve Merkez–Çevre Sosyolojisi | Kemal Tahir'in *Kerim Devlet* okuması ve Şerif Mardin'in *merkez–çevre* yarılması tespiti | [Kemal Tahir](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md), [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md) |
 | **1970–2000** | *Türk-İslam Ülküsü* ve Medeniyet Şehirciliği Manifestosu | Arvasi'nin *unsuriyet* reddi; Turgut Cansever'in çok katlı betonlaşmaya karşı Tevhid ve mahalle merkezli mimari itirazı | [Arvasi](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md), [Turgut Cansever](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) |
+| **1980–1995** | Aliya İzzetbegoviç: *Doğu ve Batı Arasında İslam* ve Bosna Şahitliği | Saf ruhçuluk ile saf materyalizmi aşan *Üçüncü Yol*, kültür–uygarlık ayrımı ve savaşta dahi hukuk–ahlak dengesi | [Aliya İzzetbegoviç](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md), [Medeniyet Diplomasisi](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md) |
 | **1996–2021** | *Çağdaş Küresel Medeniyet* Eleştirisi | Teoman Duralı'nın küresel sermaye diktatörlüğü ve *teknobilim* tahakkümü tahlili | [Küresel Sermaye](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md) |
 | **2025–2030** | Yapay Zekâ Çağı, Sovereign Stack ve Külliyat LLM Hamlesi | Türkçe veri egemenliği, Külliyat LLM hizalaması, 6 katmanlı yerli teknoloji yığını ve açık kaynak vakıf/şûra protokolü | [Egemenlik Yığını](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md), [Türkçe Veri Egemenliği](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md), [Açık Kaynak Vakıf](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) |
+| **2026+** | Biyoetik/Fıtrat Kalkanı, Çoklu Ajan Denetimi ve Medeniyet Diplomasisi | CRISPR/BCI için *Eşref-i Mahlukat* sınırı ve *Açık İlaç Vakfı*; çoklu ajanlarda *Least Privilege*, sandbox, *Approval Gate* ve `AGT-01..AGT-08`; Kudüs Emaneti ve *Şûra Tahkim Divanı* | [Biyoteknoloji ve Nöroetik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md), [Çoklu Ajan Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md), [Medeniyet Diplomasisi](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md) |
 | **2030–2080** | Kâinat Okulu Altın Çağı ve Dijital Vakıf Medeniyeti (Projeksiyon) | Federatif İttihad-ı İslâm, faizsiz adil finans, akıllı vakıf şehirleri; Anadolu/İslambol merkezinde Mavi Zırh (Kafkasya–Kırım–İdil-Ural–Türkistan–Doğu Türkistan) + Yeşil Ruh (Balkanlar–Mağrip/Sahel–Orta Doğu–Bengal–Nusantarya) kıtalararası sentezi | [Kâinat Okulu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md), [Dijital Vakıf ve Adil Finans](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md), [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) |
 
 ---
 
-## 2. 20 Mütefekkirin Fikir ve Sentez Matrisi
+## 2. 24 Mütefekkirin Fikir ve Sentez Matrisi
 
 | Sıra | Mütefekkir | Ana Disiplin | Teşhis Ettiği Kriz | Önerdiği Anahtar Kavram / Çözüm | Çalışma Bağlantısı |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **1** | **İbn Haldun** | Tarih Felsefesi & Umran İlmi | Hanedan ve medeniyetlerin lüks, çözülme ve *asabiyet* kaybıyla çöküşü | *Umran*, *asabiyet*, coğrafya–iktisat–devlet bütünlüğü | [Küresel Sermaye](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md), [Kemal Tahir](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) |
-| **2** | **Ahmet Cevdet Paşa** | Hukuk, Tarih & Devlet İdaresi | Batı kanunlarının körü körüne tercümesi ve hukukî köksüzleşme | *Mecelle-i Ahkâm-ı Adliyye*, fıkıh ile modern usulün telifi | [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md) |
-| **3** | **Yusuf Akçura** | Siyaset Bilimi & Tarih | İmparatorluğun dağılma eşiğinde stratejik yön ve kimlik belirsizliği | *Üç Tarz-ı Siyaset* mukayesesi, tarihî gerçekçilik | [Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) |
-| **4** | **Cemil Meriç** | Kültür & Fikir Tarihi | *Müstağrip* aydın ve ideolojik *izm* esareti | İrfan, *kamus* namusu ve yerli kavram sözlüğü | [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md), [Türkçe Veri Egemenliği](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) |
-| **5** | **Ahmet Hamdi Tanpınar** | Edebiyat, Estetik & Şehir | İki zaman arasında sıkışmışlık ve hafıza kopuşu | Tarihî süreklilik, estetik şuur ve *Beş Şehir* hafızası | [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md), [Yahya Kemal ve Tanpınar](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) |
-| **6** | **Şerif Mardin** | Siyaset Sosyolojisi | Devlet seçkinleri ile halk arasındaki *merkez–çevre* kopukluğu | *Merkez–çevre* analizi, mahalle ve sivil *ara kurumların* ihyası | [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md), [Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) |
-| **7** | **Ziya Gökalp** | Sosyoloji | Taklitçilik ile içe kapanma ikilemi | *Hars–Medeniyet* ayrımı ve millî dayanışma | [Gökalp Sosyolojisi](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md), [Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) |
-| **8** | **Mümtaz Turhan** | Deneysel Psikoloji | Zoraki (*mecburi*) Batılılaşma ve köksüz teknik transferi | *Serbest kültür değişmesi* ve yerli bilim insanı yetiştirme | [Gökalp Sosyolojisi](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md) |
-| **9** | **Said Nursi** | Kelam & Tefsir | Materyalizm, *istibdat*, *yeis* ve iman zaafı | *Tahkiki iman*, *Medresetüzzehra*, *Meşveret* ve Kâinat Okulu | [Nursi-Akif](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md), [İttihad-ı İslâm](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) |
-| **10** | **Mehmet Akif Ersoy** | Şiir & Ahlak | Yeis, yanlış tevekkül ve tembellik | Çalışma ahlakı, ilim–iman birliği ve *Asım'ın Nesli* | [Nursi-Akif](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md) |
-| **11** | **Yahya Kemal Beyatlı** | Tarih, Şiir & Şehir Estetiği | Maziden kopuş ve köksüz gelecek tasavvuru | *"Kökü mazide olan ati"*, vatan coğrafyası ve fetih estetiği | [Yahya Kemal ve Tanpınar](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md), [Dijital Çağda Kızılelma](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) |
-| **12** | **Erol Güngör** | Sosyal Psikoloji | *Anomi*, dinî zeminin sosyolojiye indirgenmesi | İslamî özlü yüksek kültür ve yerli münevver | [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md) |
-| **13** | **Nurettin Topçu** | Ahlak Felsefesi | Kapitalizm, makineleşme ve ruhsuz eğitim | *İsyan Ahlakı*, *Anadolu Romantizmi*, *Maarif Davası* | [Nurettin Topçu](../02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md) |
-| **14** | **Sabri Ülgener** | İktisat Sosyolojisi | Zihniyet durgunluğu, ortaçağlaşma ve ahlak–piyasa kopukluğu | Ahîlik–fütüvvet temelli üretim zihniyeti ve helal iktisat | [Ahîlik ve Anadolu İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md), [Dijital Vakıf ve Adil Finans](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) |
-| **15** | **Seyyid Ahmet Arvasi** | Sosyoloji & Felsefe | Kavmiyetçilik–kozmopolitizm ve Marksizm–kapitalizm kıskacı | Beden-ruh bütünlüğü, *Nizam-ı Alem*, *unsuriyet* reddi | [Arvasi](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md) |
-| **16** | **Kemal Tahir** | Tarihsel Sosyoloji | Batı feodalizm/sınıf şablonlarının topluma dayatılması | *Kerim Devlet*, *Adalet Dairesi*, tarihî yerlilik | [Kemal Tahir](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) |
-| **17** | **Necip Fazıl Kısakürek** | Fikir & Sanat | Taklitçi Batıcılık karşısında ruh sönüklüğü ve özgüven kaybı | *Büyük Doğu* heyecanı ve istikbal hamlesi | [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) |
-| **18** | **Sezai Karakoç** | Metafizik & Medeniyet | İslam dünyasının dağınıklığı ve ruh daralması | *Diriliş* medeniyeti ve uzun soluklu sabır | [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) |
-| **19** | **Turgut Cansever** | Mimarlık & Şehircilik | Betonarme rant kentleşmesi, tabiattan ve komşuluktan kopuş | Tevhid merkezli şehir, insan ölçeği ve *Kubbe'yi Yere Koymamak* | [Turgut Cansever ve Şehircilik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) |
-| **20** | **Şaban Teoman Duralı** | Bilim Felsefesi | Küresel sermaye diktatörlüğü ve *teknobilim* tahakkümü | Hikmet merkezli bilim felsefesi ve tarihî omurga | [Küresel Sermaye](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md) |
+| **1** | **Farabi** | Siyaset Felsefesi & Hikmet | Bilgisiz ve hikmetsiz toplumların erdemsiz yönetimlere savrulması | *El-Medînetü'l-Fâzıla* (Erdemli Şehir), akıl ve saadet nizamı | [Turgut Cansever ve Şehircilik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) |
+| **2** | **Mevlânâ Celâleddîn-i Rûmî** | Tasavvuf Metafiziği & İrfan | Varoluşsal ayrılık, kibir ve donuk şekilcilik krizi | *Pergel* metaforu, *akl-ı küllî*, yeni söz cesareti ve rahmet nazarı | [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md) |
+| **3** | **İbn Haldun** | Tarih Felsefesi & Umran İlmi | Hanedan ve medeniyetlerin lüks, çözülme ve *asabiyet* kaybıyla çöküşü | *Umran*, *asabiyet*, coğrafya–iktisat–devlet bütünlüğü | [Küresel Sermaye](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md), [Kemal Tahir](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) |
+| **4** | **Ahmet Cevdet Paşa** | Hukuk, Tarih & Devlet İdaresi | Batı kanunlarının körü körüne tercümesi ve hukukî köksüzleşme | *Mecelle-i Ahkâm-ı Adliyye*, fıkıh ile modern usulün telifi | [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md) |
+| **5** | **İsmail Gaspıralı** | Eğitim, Matbuat & Avrasya Uyanışı | *Usûl-i Kadim* ataleti, lehçe parçalanması ve asimilasyon kıskacı | *Dilde, fikirde, işte birlik*, *Usûl-i Cedid*, *Tercüman* ve *Darürrahat* | [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md) |
+| **6** | **Yusuf Akçura** | Siyaset Bilimi & Tarih | İmparatorluğun dağılma eşiğinde stratejik yön ve kimlik belirsizliği | *Üç Tarz-ı Siyaset* mukayesesi, tarihî gerçekçilik | [Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) |
+| **7** | **Cemil Meriç** | Kültür & Fikir Tarihi | *Müstağrip* aydın ve ideolojik *izm* esareti | İrfan, *kamus* namusu ve yerli kavram sözlüğü | [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md), [Türkçe Veri Egemenliği](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) |
+| **8** | **Ahmet Hamdi Tanpınar** | Edebiyat, Estetik & Şehir | İki zaman arasında sıkışmışlık ve hafıza kopuşu | Tarihî süreklilik, estetik şuur ve *Beş Şehir* hafızası | [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md), [Yahya Kemal ve Tanpınar](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) |
+| **9** | **Şerif Mardin** | Siyaset Sosyolojisi | Devlet seçkinleri ile halk arasındaki *merkez–çevre* kopukluğu | *Merkez–çevre* analizi, mahalle ve sivil *ara kurumların* ihyası | [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md), [Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) |
+| **10** | **Ziya Gökalp** | Sosyoloji | Taklitçilik ile içe kapanma ikilemi | *Hars–Medeniyet* ayrımı ve millî dayanışma | [Gökalp Sosyolojisi](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md), [Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) |
+| **11** | **Mümtaz Turhan** | Deneysel Psikoloji | Zoraki (*mecburi*) Batılılaşma ve köksüz teknik transferi | *Serbest kültür değişmesi* ve yerli bilim insanı yetiştirme | [Gökalp Sosyolojisi](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md) |
+| **12** | **Said Nursi** | Kelam & Tefsir | Materyalizm, *istibdat*, *yeis* ve iman zaafı | *Tahkiki iman*, *Medresetüzzehra*, *Meşveret* ve Kâinat Okulu | [Nursi-Akif](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md), [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) |
+| **13** | **Mehmet Akif Ersoy** | Şiir & Ahlak | Yeis, yanlış tevekkül ve tembellik | Çalışma ahlakı, ilim–iman birliği ve *Asım'ın Nesli* | [Nursi-Akif](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md) |
+| **14** | **Yahya Kemal Beyatlı** | Tarih, Şiir & Şehir Estetiği | Maziden kopuş ve köksüz gelecek tasavvuru | *"Kökü mazide olan ati"*, vatan coğrafyası ve fetih estetiği | [Yahya Kemal ve Tanpınar](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md), [Dijital Çağda Kızılelma](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) |
+| **15** | **Erol Güngör** | Sosyal Psikoloji | *Anomi*, dinî zeminin sosyolojiye indirgenmesi | İslamî özlü yüksek kültür ve yerli münevver | [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md) |
+| **16** | **Nurettin Topçu** | Ahlak Felsefesi | Kapitalizm, makineleşme ve ruhsuz eğitim | *İsyan Ahlakı*, *Anadolu Romantizmi*, *Maarif Davası* | [Nurettin Topçu](../02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md) |
+| **17** | **Sabri Ülgener** | İktisat Sosyolojisi | Zihniyet durgunluğu, ortaçağlaşma ve ahlak–piyasa kopukluğu | Ahîlik–fütüvvet temelli üretim zihniyeti ve helal iktisat | [Ahîlik ve Anadolu İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md), [Dijital Vakıf ve Adil Finans](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) |
+| **18** | **Seyyid Ahmet Arvasi** | Sosyoloji & Felsefe | Kavmiyetçilik–kozmopolitizm ve Marksizm–kapitalizm kıskacı | Beden-ruh bütünlüğü, *Nizam-ı Alem*, *unsuriyet* reddi | [Arvasi](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md) |
+| **19** | **Kemal Tahir** | Tarihsel Sosyoloji | Batı feodalizm/sınıf şablonlarının topluma dayatılması | *Kerim Devlet*, *Adalet Dairesi*, tarihî yerlilik | [Kemal Tahir](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) |
+| **20** | **Necip Fazıl Kısakürek** | Fikir & Sanat | Taklitçi Batıcılık karşısında ruh sönüklüğü ve özgüven kaybı | *Büyük Doğu* heyecanı ve istikbal hamlesi | [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) |
+| **21** | **Sezai Karakoç** | Metafizik & Medeniyet | İslam dünyasının dağınıklığı ve ruh daralması | *Diriliş* medeniyeti ve uzun soluklu sabır | [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) |
+| **22** | **Aliya İzzetbegoviç** | Felsefe, Hukuk & Medeniyet | Saf ruhçu pasifizm ile saf maddeci teknokrasi kıskacı | *Üçüncü Yol*, kültür–uygarlık ayrımı ve hukuk–ahlak dengesi | [Aliya İzzetbegoviç](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md), [Medeniyet Diplomasisi](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md) |
+| **23** | **Turgut Cansever** | Mimarlık & Şehircilik | Betonarme rant kentleşmesi, tabiattan ve komşuluktan kopuş | Tevhid merkezli şehir, insan ölçeği ve *Kubbe'yi Yere Koymamak* | [Turgut Cansever ve Şehircilik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) |
+| **24** | **Şaban Teoman Duralı** | Bilim Felsefesi | Küresel sermaye diktatörlüğü ve *teknobilim* tahakkümü | Hikmet merkezli bilim felsefesi ve tarihî omurga | [Küresel Sermaye](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md), [Biyoteknoloji ve Nöroetik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md) |
 
 ---
 
-## 3. 20 Mütefekkir ve 5 Modül Kavramsal Köprü Diyagramı
+## 3. 24 Mütefekkir ve 5 Modül Kavramsal Köprü Diyagramı
 
 ```mermaid
 flowchart TD
-    R["Klasik Kökler: İbn Haldun (Umran ve Asabiyet) & Ahmet Cevdet Paşa (Mecelle)"] --> M1["Modül 1: Fay Hattı ve Kriz (1839-1923)"]
+    R["Klasik Kökler: Farabi (Erdemli Şehir), İbn Haldun (Umran ve Asabiyet) & Ahmet Cevdet Paşa (Mecelle)"] --> M1["Modül 1: Fay Hattı ve Kriz (1839-1923)"]
 
-    M1 --> M1A["Yusuf Akçura (Üç Tarz-ı Siyaset)"]
+    M1 --> M1A["İsmail Gaspıralı & Yusuf Akçura (Tercüman, Usûl-i Cedid ve Üç Tarz-ı Siyaset)"]
     M1 --> M1B["Cemil Meriç & Şerif Mardin (Müstağrip Eleştirisi ve Merkez-Çevre)"]
     M1 --> M1C["Ziya Gökalp & Mümtaz Turhan (Hars ve Kültür Değişmeleri)"]
     M1 --> M1D["Said Nursi & Mehmet Akif Ersoy (Tahkiki İman ve Asım'ın Nesli)"]
 
-    M1A --> M2["Modül 2: Anadolu Sentezi ve Restorasyon (1923-2000)"]
+    M1A --> M2["Modül 2: Anadolu Sentezi ve Restorasyon (13. yy Kökü ve 1923-2003)"]
     M1B --> M2
     M1C --> M2
     M1D --> M2
 
+    M2 --> M2R["Mevlânâ & Yunus Emre (13. yy Anadolu İrfan Kökü, Pergel ve Gönül Dili)"]
     M2 --> M2A["Yahya Kemal Beyatlı & Ahmet Hamdi Tanpınar (Estetik Şehir ve Hafıza)"]
     M2 --> M2B["Nurettin Topçu & Sabri Ülgener (İsyan Ahlakı, Ahîlik ve İktisat Zihniyeti)"]
     M2 --> M2C["Erol Güngör & Seyyid Ahmet Arvasi (Kültür Psikolojisi ve Türk-İslam Ülküsü)"]
     M2 --> M2D["Kemal Tahir (Kerim Devlet ve Adalet Dairesi)"]
-    M2 --> M2E["Necip Fazıl Kısakürek & Sezai Karakoç (Büyük Doğu ve Diriliş Medeniyeti)"]
+    M2 --> M2E["Necip Fazıl, Sezai Karakoç & Aliya İzzetbegoviç (Büyük Doğu, Diriliş ve Üçüncü Yol)"]
 
+    M2R --> M3
     M2A --> M3["Modül 3: Gelecek Projeksiyonu ve Teknoloji (2025-2080)"]
     M2B --> M3
     M2C --> M3
@@ -90,15 +101,15 @@ flowchart TD
     M2E --> M3
 
     M3 --> M3A["Turgut Cansever (21. Yüzyıl Medeniyet Şehirciliği)"]
-    M3 --> M3B["Şaban Teoman Duralı (Hikmet Merkezli Bilim Felsefesi)"]
-    M3 --> M3C["Kızılelma, Meta-Mühendislik, Dijital Vakıf, Kâinat Okulu ve İttihad-ı İslâm"]
+    M3 --> M3B["Şaban Teoman Duralı (Hikmet Merkezli Bilim Felsefesi ve Biyoetik)"]
+    M3 --> M3C["Kızılelma, Fıtrat Mühendisliği, Medeniyet Diplomasisi, Dijital Vakıf ve İttihad-ı İslâm"]
 
-    M3A --> M4["Modül 4: Referans ve Külliyat (20 Mütefekkir, Kavramlar, Antoloji, 5 Rota)"]
+    M3A --> M4["Modül 4: Referans ve Külliyat (24 Mütefekkir, 130 Kavram, 150 Alıntı, 6 Rota, 65 Eser)"]
     M3B --> M4
     M3C --> M4
 
     M4 --> M5["Modül 5: Uygulama ve Meta-Mühendislik Atölyesi"]
-    M5 --> M5A["Sovereign Stack, AI Etik Denetimi, Külliyat LLM, Açık Kaynak Vakıf ve Seminerler"]
+    M5 --> M5A["Sovereign Stack, AI Etik Denetimi, Çoklu Ajan Protokolü, Külliyat LLM ve Şûra Vakfı"]
 ```
 
 ---
@@ -153,6 +164,7 @@ flowchart TD
 | **2022–2024** | Üretken Yapay Zekâ (LLM) Patlaması ve *Algoritmik Oryantalizm* | İngilizce ağırlıklı kapalı modellerin tarih, hukuk ve kavram dünyasında tek merkezli yorum dayatması; Türkçede *Tokenizer Vergisi* ve *kamus aşınması* riski | [Yapay Zeka ve Meta-Mühendislik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md), [Türkçe Veri Egemenliği](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) |
 | **2024–2025** | NIST PQC Standartları (`ML-KEM`/`ML-DSA`) ve Açık Ağırlıklı Modeller | Kuantum sonrası kriptografiye geçişin resmîleşmesi; açık ağırlıklı (*open-weight*) modellerin kurum içi ve *air-gapped* çalışmayı mümkün kılması | [Egemenlik Yığını Mimarisi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md), [AI Hizalama Çerçevesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) |
 | **2025–2026** | *Sovereign Stack*, Külliyat RAG/LLM ve *Dijital Vakıf* Yönetişimi | Klasik irfan mirası ile modern sistem mühendisliğinin birleşmesi; SBOM, tekrarlanabilir derleme, etik rubrik ve şûra temelli açık kaynak vakıf protokolünün inşası | [Açık Kaynak Vakıf Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md), [Seminer ve Fikir Halkası](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) |
+| **2026+** | Çoklu Ajan Denetimi, Biyoetik/Nöroetik ve Medeniyet Diplomasisi | Otonom ajanlarda *Least Privilege*, *Approval Gate* ve `AGT-01..AGT-08` sınamaları; CRISPR/BCI'da *Fıtrat* sınırı ve *Açık İlaç Vakfı*; Kudüs Emaneti ve *Şûra Tahkim Divanı* | [Çoklu Ajan Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md), [Biyoteknoloji ve Nöroetik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md), [Medeniyet Diplomasisi](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md) |
 
 ### 2000–2026 Kırılmasının Stratejik Özeti
 

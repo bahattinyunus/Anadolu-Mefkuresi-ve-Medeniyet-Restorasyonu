@@ -4,6 +4,23 @@ Bu dosya, **Anadolu Mefkuresi ve Medeniyet Restorasyonu** külliyatındaki kayda
 
 Biçim, [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) ilkelerini esas alır ve bu deponun `git log` geçmişine bire bir sadık kalır.
 
+## [2026-12-13] — 34 Monografi (130.000+ Kelime), 24 Komutlu CLI, Çalışan Örnekler ve Web Portalı v4 Laboratuvarları
+
+### Eklendi
+- **5 yeni monografi ve protokol (toplam 34 çalışma, 131.700+ kelime):**
+  - Modül 01: [İsmail Gaspıralı ve Avrasya Uyanış Hattı](01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)
+  - Modül 02: [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)
+  - Modül 03: [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md) ve [Medeniyet Diplomasisi: Kudüs, Balkanlar ve Küresel Adalet](03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)
+  - Modül 05: [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md) (`AGT-01..AGT-08`)
+- **Modül 04 genişletmesi:** [Alıntılar Antolojisi](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) **7 tematik bölümde 150 seçkin kayda**, [Kavramlar Sözlüğü](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) **130 kavrama**, [Kronoloji ve Fikir Haritası](04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md) **24 mütefekkire** (10. yy–2080) ve [Okuma Yol Haritası](04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md) **Rota F** dahil **6 rotaya & 65 kanonik esere** yükseltildi.
+- **5 yeni Python CLI komutu (toplam 24 komut) & 38 birim testi (`tests/test_kulliyat_cli.py`):** `graph`, `dialogue`, `quiz`, `redteam-eval` (TCKN sağlama toplamı, TR IBAN/telefon, e-posta, prompt injection, karanlık desen ve Unicode NFC / `I-İ` denetimi) ve `manifesto` komutları eklendi; `schema_version: 4` portal veri seti oluşturuldu.
+- **Çalışan Referans Örnekler (`examples/`) & Yeni Şablonlar (`templates/`):** [anadolu-llm-model-card.json](examples/anadolu-llm-model-card.json), [anadolu-llm-MODEL_KARTI.md](examples/anadolu-llm-MODEL_KARTI.md), [anadolu-llm-CHARTER.md](examples/anadolu-llm-CHARTER.md), [RFC-001-Turkce-Tokenizer-Adaleti.md](examples/RFC-001-Turkce-Tokenizer-Adaleti.md), [ETIK_DENETIM_KONTROL_LISTESI.md](templates/ETIK_DENETIM_KONTROL_LISTESI.md) ve [SOVEREIGN_STACK_ADR.md](templates/SOVEREIGN_STACK_ADR.md) eklendi.
+- **Web Portalı v4 Laboratuvarları ([docs/index.html](docs/index.html)):** 34 çalışma, 150 alıntı (7 bölüm), 130 kavram, 24 mütefekkir ve 6 okuma rotası senkronizasyonunun yanında sıfır dış bağımlılıklı **Külliyat Bilgi Grafiği & 5×5 Çapraz Bağlantı Matrisi** (`#grafik`), **24 Mütefekkir Diyaloğu & Sentez Laboratuvarı** (`#diyalog`), **Etkileşimli Külliyat Bilgi Sınaması / Quiz** (`#quiz`) ve **Canlı Türkçe Red-Teaming & PII Metin Denetleyicisi** (`#rtLiveEval`) eklendi.
+
+### Düzeltildi & Güncellendi
+- `tools/kulliyat_cli.py`: `evaluate_turkish_redteam_text` içindeki birleşik nokta artığı (`i\u0307` / `I\u0307`) için NFC uyumluluk tespiti ve `validate_static_site` içinde v4 portal bölüm doğrulaması eklendi.
+- [README.md](README.md), [README.en.md](README.en.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [CITATION.cff](CITATION.cff), modül giriş sayfaları (`01`–`05`), [.github/workflows/ci.yml](.github/workflows/ci.yml) ve [docs/sitemap.xml](docs/sitemap.xml) v4 metrikleriyle tam eşitlendi.
+
 ## [2026-12-05] — İkonik README Yenilemesi ve Alıntılar Antolojisi Güncellemesi
 
 ### Değiştirildi

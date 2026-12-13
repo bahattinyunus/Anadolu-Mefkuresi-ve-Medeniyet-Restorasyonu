@@ -1,6 +1,6 @@
 <div align="center">
 
-🇹🇷 [Türkçe (Ana Külliyat)](README.md) · 🇬🇧 **English (Executive Overview)** · [🌐 Live Portal](https://anadolu-mefkuresi.netlify.app) · [🧭 5 Reading Tracks](#-6-five-guided-reading-tracks) · [🛠️ Python CLI](#-5-interactive-web-portal-templates--python-cli) · [🤝 Contribute](CONTRIBUTING.md)
+🇹🇷 [Türkçe (Ana Külliyat)](README.md) · 🇬🇧 **English (Executive Overview)** · [🌐 Live Portal](https://anadolu-mefkuresi.netlify.app) · [🧭 6 Reading Tracks](#-6-six-guided-reading-tracks) · [🛠️ Python CLI](#-5-interactive-web-portal-templates--python-cli) · [🤝 Contribute](CONTRIBUTING.md)
 
 <br/>
 
@@ -19,13 +19,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-1e293b?style=for-the-badge)](LICENSE)
 
 ![Modules](https://img.shields.io/badge/Modules-5%20Core%20Modules-0b1c36?style=for-the-badge)
-![Studies](https://img.shields.io/badge/Studies-29%20Monographs%20%26%20Protocols-0e7490?style=for-the-badge)
-![Volume](https://img.shields.io/badge/Volume-100%2C000%2B%20Words-1d4ed8?style=for-the-badge)
-![Anthology](https://img.shields.io/badge/Anthology-100%20Curated%20Quotes-7c3aed?style=for-the-badge)
+![Studies](https://img.shields.io/badge/Studies-34%20Monographs%20%26%20Protocols-0e7490?style=for-the-badge)
+![Volume](https://img.shields.io/badge/Volume-130%2C000%2B%20Words-1d4ed8?style=for-the-badge)
+![Anthology](https://img.shields.io/badge/Anthology-150%20Curated%20Quotes-7c3aed?style=for-the-badge)
 
-![Glossary](https://img.shields.io/badge/Glossary-100%20Key%20Concepts-b45309?style=for-the-badge)
+![Glossary](https://img.shields.io/badge/Glossary-130%20Key%20Concepts-b45309?style=for-the-badge)
 ![Horizon](https://img.shields.io/badge/Horizon-10%20Basins%20%26%204%20Shura%20Rings-065f46?style=for-the-badge)
-![CLI](https://img.shields.io/badge/CLI-19%20Commands%20%26%2021%20Tests-047857?style=for-the-badge)
+![CLI](https://img.shields.io/badge/CLI-24%20Commands%20%26%2038%20Tests-047857?style=for-the-badge)
 ![Visuals](https://img.shields.io/badge/Visuals-16%20Visual%20Banners-be185d?style=for-the-badge)
 
 <br/>
@@ -46,10 +46,10 @@ This repository is an open intellectual, institutional, and engineering corpus d
 
 | Pillar | Core Question | Corpus Synthesis & Key Concepts | Modules & Tools |
 | :--- | :--- | :--- | :--- |
-| **I. Diagnosis** *(The Fault Line)* | Why did elite vs. public and science vs. ethics fracture over two centuries? | Tanzimat rupture, *müstağrip* alienation, *mektep–medrese* split, *free vs. forced* cultural change, and Said Nursi's *Hutbe-i Şamiye* (6 maladies → 6 cures). | [Module 01](01-Fay-Hatti-ve-Kriz/README.md) *(4 monographs)* |
-| **II. Restoration** *(Anatolian Synthesis)* | How do we synthesize without excluding any authentic vein of our heritage? | Non-exclusionary synthesis of **20 major thinkers**: Gökalp, Akif, Nursi, Meriç, Tanpınar, Güngör, Topçu (*Ethics of Rebellion*), Arvasi, Kemal Tahir (*Kerim Devlet*), Karakoç (*Diriliş*), *Ahîlik–Waqf*, and Alija Izetbegović (*The Third Way*). | [Module 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) *(8 monographs)* |
-| **III. Horizon** *(2030–2080 Future)* | How do we design ethical AI, cities, education, and federative unity? | *Digital Akıncı* ethos, **Meta-Engineering** (*Justice, Mercy, Trust/Privacy, Human Dignity*), *Kâinat Okulu* curriculum, Cansever's *Kerim Smart City*, *Digital Waqf*, **Cyber–Space–Quantum Sovereignty**, and **10 Basins + 4-Ring Shura Union**. | [Module 03](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md) *(8 studies)* |
-| **IV. Execution** *(Philosophy to Code)* | How do these principles live inside software, AI governance, and communities? | **0–20 AI Ethics Gate** & JSON Schema Model Card, 6-layer **Sovereign Stack**, Turkish LLM data sovereignty, 12-week seminar handbook, **100 Quotes / 100 Concepts**, **19-command Python CLI**, and zero-dependency **Web Portal**. | [Module 04](04-Referans-ve-Kulliyat/README.md) · [Module 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
+| **I. Diagnosis** *(The Fault Line)* | Why did elite vs. public and science vs. ethics fracture over two centuries? | Tanzimat rupture, *müstağrip* alienation, *mektep–medrese* split, *free vs. forced* cultural change, Said Nursi's *Hutbe-i Şamiye*, and İsmail Gaspıralı's *Tercüman / Usûl-i Cedid* awakening. | [Module 01](01-Fay-Hatti-ve-Kriz/README.md) *(5 monographs)* |
+| **II. Restoration** *(Anatolian Synthesis)* | How do we synthesize without excluding any authentic vein of our heritage? | Non-exclusionary synthesis of **24 major thinkers**: from Farabi, Rumi, Yunus Emre, and Ibn Khaldun to Gökalp, Akif, Nursi, Güngör, Topçu (*Ethics of Rebellion*), Arvasi, Kemal Tahir (*Kerim Devlet*), Karakoç (*Diriliş*), *Ahîlik–Waqf*, and Alija Izetbegović (*The Third Way*). | [Module 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) *(9 monographs)* |
+| **III. Horizon** *(2030–2080 Future)* | How do we design ethical AI, bioethics, diplomacy, cities, and federative unity? | *Digital Akıncı* ethos, **Meta-Engineering** (*Justice, Mercy, Trust/Privacy, Human Dignity*), *Kâinat Okulu* curriculum, Cansever's *Kerim Smart City*, *Digital Waqf*, **Cyber–Space–Quantum Sovereignty**, **Biotech & Neuroethics**, **Civilizational Diplomacy**, and **10 Basins + 4-Ring Shura Union**. | [Module 03](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md) *(10 studies)* |
+| **IV. Execution** *(Philosophy to Code)* | How do these principles live inside software, multi-agent AI, and communities? | **0–20 AI Ethics Gate**, multi-agent audit (`AGT-01..AGT-08`), runnable `examples/`, 6-layer **Sovereign Stack**, Turkish LLM data sovereignty, 12-week seminar handbook, **150 Quotes / 130 Concepts**, **24-command Python CLI**, and **Web Portal v4**. | [Module 04](04-Referans-ve-Kulliyat/README.md) · [Module 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
 
 > [!TIP]
 > **Three Non-Negotiable Principles:** (1) **Synthesis Without Exclusion** — reading complementary thinkers of the same soil as one organism; (2) **Rejection of Racism (*Unsuriyet*) & Authoritarianism (*Istibdat*)** — affirming equal law and institutional **Meşveret / Shura**; (3) **Actionable Faith & Engineering (*Fiilî Dua*)** — turning philosophy into verifiable code, curricula, and open governance.
@@ -63,9 +63,9 @@ This repository is an open intellectual, institutional, and engineering corpus d
 * [🏛️ 1. Core Vision: The Fault Line, Anatolian Synthesis & Meta-Engineering](#-1-core-vision-the-fault-line-anatolian-synthesis--meta-engineering)
 * [🌐 2. The Transcontinental Map & 10-Basin Overview](#-2-the-transcontinental-map--10-basin-overview)
 * [🏛️ 3. The Four-Ring Gradual Shura Confederation](#-3-the-four-ring-gradual-shura-confederation)
-* [📚 4. Complete 5-Module Directory (29 Monographs & Protocols)](#-4-complete-5-module-directory-29-monographs--protocols)
+* [📚 4. Complete 5-Module Directory (34 Monographs & Protocols)](#-4-complete-5-module-directory-34-monographs--protocols)
 * [🛠️ 5. Interactive Web Portal, Templates & Python CLI](#-5-interactive-web-portal-templates--python-cli)
-* [🧭 6. Five Guided Reading Tracks](#-6-five-guided-reading-tracks)
+* [🧭 6. Six Guided Reading Tracks](#-6-six-guided-reading-tracks)
 * [🤝 7. Contribution Ethos & Open Shura](#-7-contribution-ethos--open-shura)
 * [📖 Key Concepts Glossary (TR ↔ EN)](#-key-concepts-glossary-tr--en)
 * [❓ FAQ for International Readers](#-faq-for-international-readers)
@@ -89,7 +89,7 @@ python tools/kulliyat_cli.py stats
 python tools/kulliyat_cli.py seminar --week 1
 ```
 
-* **Open Locally (Offline-Ready):** Double-click or open [docs/index.html](docs/index.html) directly in any modern browser to use the `Ctrl+K` command palette, 29-study catalog, 100-quote anthology, 100-concept glossary, and the interactive 0–20 AI Ethics Gate calculator.
+* **Open Locally (Offline-Ready):** Double-click or open [docs/index.html](docs/index.html) directly in any modern browser to use the `Ctrl+K` command palette, 34-study catalog, 150-quote anthology, 130-concept glossary, Knowledge Graph, Thinker Dialogue, Interactive Quiz, Live Red-Team Evaluator, and the 0–20 AI Ethics Gate calculator.
 * **Explore Online (Zero Setup):** Browse the live portal at **[https://anadolu-mefkuresi.netlify.app](https://anadolu-mefkuresi.netlify.app)** (mirror: [GitHub Pages](https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/)).
 
 ---
@@ -104,11 +104,13 @@ From the late Ottoman Tanzimat reforms through the early Republican period and i
 * **Forced vs. Organic Change:** Ziya Gökalp's distinction between national culture (*hars*) and universal technical civilization (*medeniyet*) offered a vital opening, yet reducing religion to mere sociological cement proved insufficient. Social psychologist Mümtaz Turhan demonstrated empirically that top-down *forced* cultural change breeds alienation, whereas *free, organic* absorption strengthens a society.
 * **Six Civilizational Maladies & Cures (*Hutbe-i Şamiye*):** Bediüzzaman Said Nursi diagnosed decline not as a single flaw, but six interlocking maladies — **despair (*yeis*), death of truthfulness (*sıdk*), enmity, forgetting luminous bonds, authoritarianism (*istibdat*), and self-centered individualism** — cured respectively by hope, integrity, solidarity, brotherhood (*uhuvvet*), **institutional consultation (*Meşveret / Shura*)**, and collective moral agency (*Şahs-ı Manevî*).
 
-### The Non-Exclusionary Anatolian Synthesis
-A central premise of this corpus is **synthesis without exclusion**. Rather than turning complementary thinkers of the same soil into rival camps, the corpus weaves twelve foundational pillars into a single coherent architecture:
+### The Non-Exclusionary Anatolian Synthesis (24 Thinkers)
+A central premise of this corpus is **synthesis without exclusion**. Rather than turning complementary thinkers of the same soil into rival camps, the corpus weaves 24 foundational voices from classical roots to the modern horizon into one coherent architecture:
 
 | Thinker | Core Contribution to the Synthesis | Key Concepts |
 | :--- | :--- | :--- |
+| **Farabi & Classical Roots (Rumi, Yunus Emre)** | Virtuous-city politics, *pergel* compass (rooted yet embracing humanity), and compassionate wisdom | *El-Medînetü'l-Fâzıla*, *Pergel*, *Dört Kapı Kırk Makam* |
+| **İsmail Gaspıralı** | Eurasian awakening through unified language, education reform (*Usûl-i Cedid*), and press | *"Unity in language, thought, and work"*, *Tercüman* |
 | **Ziya Gökalp** | Systematic sociology distinguishing cultural soul from transferable technique | *Hars* (Culture) & *Medeniyet* (Civilization) |
 | **Mehmet Akif Ersoy** | Rejecting fatalism (*yeis*); uniting modern science and craftsmanship with Qur'anic moral vigor | *Asım's Generation*, Work Ethic |
 | **Bediüzzaman Said Nursi** | Epistemological defense against materialism; uniting religious conscience with modern sciences under Shura | *Medresetüzzehra*, *Mana-yı Harfi*, *Meşveret*, *Şahs-ı Manevî* |
@@ -135,7 +137,7 @@ flowchart LR
     M1["01 — Fault Line & Crisis (Tanzimat, Gökalp, Turhan, Nursi–Akif)"] --> M2["02 — Anatolian Synthesis (Güngör, Topçu, Arvasi, Tahir, Diriliş, Ahîlik)"]
     M2 --> M3["03 — 2030–2080 Horizon (Meta-Engineering, Kâinat Okulu, Urbanism, Shura)"]
     M3 --> M5["05 — Engineering Workshop (AI Ethics Rubric, Sovereign Stack, LLM, Waqf)"]
-    M4["04 — Reference Corpus (100 Quotes, 100 Concepts, Chronology, 5 Tracks)"] -.->|"Conceptual & Historical Grounding"| M1
+    M4["04 — Reference Corpus (150 Quotes, 130 Concepts, 24 Thinkers, 6 Tracks)"] -.->|"Conceptual & Historical Grounding"| M1
     M4 -.-> M2
     M4 -.-> M3
     M4 -.-> M5
@@ -200,9 +202,9 @@ Uniting such a vast transcontinental geography cannot succeed through 19th-centu
 
 ---
 
-## 📚 4. Complete 5-Module Directory (29 Monographs & Protocols)
+## 📚 4. Complete 5-Module Directory (34 Monographs & Protocols)
 
-> **Language note:** All 29 monographs, protocols, and reference files below are authored in Turkish (`tr`) to preserve primary philosophical terminology (*kamus*), while their structural metadata, schemas, 19-command CLI tooling, and this executive guide make the entire architecture accessible to international teams.
+> **Language note:** All 34 monographs, protocols, and reference files below are authored in Turkish (`tr`) to preserve primary philosophical terminology (*kamus*), while their structural metadata, schemas, runnable `examples/`, 24-command CLI tooling, and this executive guide make the entire architecture accessible to international teams.
 
 ### Module 01 — Fault Line & Crisis ([Module Overview](01-Fay-Hatti-ve-Kriz/README.md))
 ![Module 01: Fault Line and Crisis](assets/modul-01-fay-hatti.jpg)
@@ -211,47 +213,52 @@ Uniting such a vast transcontinental geography cannot succeed through 19th-centu
 2. [Gökalp's Sociology & the Positivist Impasse](01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md) — *Hars vs. Medeniyet, Durkheimian limits, and Mümtaz Turhan's free vs. forced cultural change.*
 3. [The Nursi–Akif Axis: Resistance Against Materialism](01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md) — *Verified faith (tahkiki iman), mana-yı harfi, Medresetüzzehra, Hutbe-i Şamiye, and Asım's Generation.*
 4. [Three Policies & the Clash of Ideologies](01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) — *Yusuf Akçura's 1904 geopolitical analysis: Ottomanism, Islamism, Turkism, and Westernism.*
+5. [İsmail Gaspıralı & the Eurasian Awakening Axis](01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md) — *Tercüman newspaper, "Unity in language, thought, and work", Usûl-i Cedid, and the Blue Armor intellectual bridge.*
 
 ### Module 02 — Anatolian Synthesis & Restoration ([Module Overview](02-Anadolu-Sentezi-ve-Restorasyon/README.md))
 ![Module 02: Anatolian Synthesis and Restoration](assets/modul-02-anadolu-sentezi.jpg)
 
-5. [Erol Güngör & Cultural Psychology](02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md) — *Refining Gökalp, Islam's constitutive cultural role, digital anomie, and the two-winged indigenous intellectual.*
-6. [Nurettin Topçu: Anatolian Wisdom & the Ethics of Rebellion](02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md) — *Philosophy of action (Blondel dialogue), Anatolian Romanticism, Maarif Davası, and conscience against machine tyranny.*
-7. [Arvasi & the Turkish-Islamic Ideal](02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md) — *Body–soul unity, rejection of racism (unsuriyet), İlay-ı Kelimetullah, Nizam-ı Alem, and aesthetic dialectics.*
-8. [Kemal Tahir: The Protective State (*Kerim Devlet*) & Indigeneity](02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) — *Critique of Western feudal models, ATÜT, Devlet Ana, Ibn Khaldun dialogue, and digital Kerim Devlet governance.*
-9. [Necip Fazıl & Sezai Karakoç: *Büyük Doğu* and *Diriliş*](02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) — *Synthesizing courageous action with patient metaphysical renewal.*
-10. [Yahya Kemal & Tanpınar: Aesthetics, City & Memory](02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) — *Historical continuity (imtidad), Aziz İstanbul, Five Cities, and civilizational aesthetics.*
-11. [Ahî Guilds, Waqf Culture & Anatolian Economic Ethics](02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) — *Sabri Ülgener's economic mentality analysis, Futuwwa charters, mutual aid funds, and Waqf civilization.*
-12. [Alija Izetbegović & *Islam Between East and West*](02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md) — *The Third Way, culture vs. civilization distinction, ethics–law balance, and the Balkan–Anatolian bridge.*
+6. [Erol Güngör & Cultural Psychology](02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md) — *Refining Gökalp, Islam's constitutive cultural role, digital anomie, and the two-winged indigenous intellectual.*
+7. [Nurettin Topçu: Anatolian Wisdom & the Ethics of Rebellion](02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md) — *Philosophy of action (Blondel dialogue), Anatolian Romanticism, Maarif Davası, and conscience against machine tyranny.*
+8. [Arvasi & the Turkish-Islamic Ideal](02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md) — *Body–soul unity, rejection of racism (unsuriyet), İlay-ı Kelimetullah, Nizam-ı Alem, and aesthetic dialectics.*
+9. [Kemal Tahir: The Protective State (*Kerim Devlet*) & Indigeneity](02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md) — *Critique of Western feudal models, ATÜT, Devlet Ana, Ibn Khaldun dialogue, and digital Kerim Devlet governance.*
+10. [Necip Fazıl & Sezai Karakoç: *Büyük Doğu* and *Diriliş*](02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md) — *Synthesizing courageous action with patient metaphysical renewal.*
+11. [Yahya Kemal & Tanpınar: Aesthetics, City & Memory](02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) — *Historical continuity (imtidad), Aziz İstanbul, Five Cities, and civilizational aesthetics.*
+12. [Ahî Guilds, Waqf Culture & Anatolian Economic Ethics](02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) — *Sabri Ülgener's economic mentality analysis, Futuwwa charters, mutual aid funds, and Waqf civilization.*
+13. [Alija Izetbegović & *Islam Between East and West*](02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md) — *The Third Way, culture vs. civilization distinction, ethics–law balance, and the Balkan–Anatolian bridge.*
+14. [Rumi, Yunus Emre & the Anatolian Wisdom Root](02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md) — *13th-century restoration, the Pergel principle, Four Gates Forty Stations, and compassion engineering.*
 
 ### Module 03 — Future Projection & Technology ([Module Overview](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md))
 ![Module 03: Future Projection and Technology](assets/modul-03-dijital-akinci.jpg)
 
-13. [Kızılelma & the Digital Akıncı Spirit](03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) — *Cyber homeland, LEO/OISL space networks, RISC-V/semiconductor & quantum sovereignty, and Hâdimü'l-Haremeyn ethics.*
-14. [Artificial Intelligence & Meta-Engineering Ethics](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) — *Algorithmic orientalism, tokenizer fairness, four AI alignment principles, and multi-agent accountability.*
-15. [A New Civilizational Vision Facing Global Capital](03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md) — *Teoman Duralı's technoscience critique, techno-feudalism analysis, and a 7-principle Hikmet manifesto.*
-16. [*Kâinat Okulu* & the 21st-Century Education Manifesto](03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) — *Tripartite Wisdom + Fundamental Science + Engineering curriculum from K–12 to doctoral academies.*
-17. [*İttihad-ı İslâm* & the Golden Age Civilizational Map (2030–2080)](03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) — *Federative Shura confederation, joint academy/cloud consortia, Blue Armor + Green Soul, and three-phase roadmap.*
-18. [Turgut Cansever & 21st-Century Civilizational Urbanism](03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) — *Human-scale neighborhoods, horizontal architecture, ecological trust, and surveillance-free Kerim Smart Cities.*
-19. [Civilizational Economics, Digital Waqf & Fair Finance](03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) — *Risk-sharing participation finance, Digital Waqf for digital public goods, and modern Ahî production networks.*
-20. [Cyber Homeland, Space Ecosystem & Quantum Sovereignty (2030–2080)](03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md) — *Open RISC-V/photonic silicon consortia, federative CERT, LEO/OISL satellite networks, and NIST PQC / QKD migration.*
+15. [Kızılelma & the Digital Akıncı Spirit](03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md) — *Cyber homeland, LEO/OISL space networks, RISC-V/semiconductor & quantum sovereignty, and Hâdimü'l-Haremeyn ethics.*
+16. [Artificial Intelligence & Meta-Engineering Ethics](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) — *Algorithmic orientalism, tokenizer fairness, four AI alignment principles, and multi-agent accountability.*
+17. [A New Civilizational Vision Facing Global Capital](03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md) — *Teoman Duralı's technoscience critique, techno-feudalism analysis, and a 7-principle Hikmet manifesto.*
+18. [*Kâinat Okulu* & the 21st-Century Education Manifesto](03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md) — *Tripartite Wisdom + Fundamental Science + Engineering curriculum from K–12 to doctoral academies.*
+19. [*İttihad-ı İslâm* & the Golden Age Civilizational Map (2030–2080)](03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) — *Federative Shura confederation, joint academy/cloud consortia, Blue Armor + Green Soul, and three-phase roadmap.*
+20. [Turgut Cansever & 21st-Century Civilizational Urbanism](03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md) — *Human-scale neighborhoods, horizontal architecture, ecological trust, and surveillance-free Kerim Smart Cities.*
+21. [Civilizational Economics, Digital Waqf & Fair Finance](03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) — *Risk-sharing participation finance, Digital Waqf for digital public goods, and modern Ahî production networks.*
+22. [Cyber Homeland, Space Ecosystem & Quantum Sovereignty (2030–2080)](03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md) — *Open RISC-V/photonic silicon consortia, federative CERT, LEO/OISL satellite networks, and NIST PQC / QKD migration.*
+23. [Biotechnology, Neuroethics & *Fitrah* Engineering](03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md) — *CRISPR healing-vs-domination boundaries, BCI Neuro-Privacy (Emanet), genomic sovereignty, and Open Medicine Waqf.*
+24. [Civilizational Diplomacy: Jerusalem, the Balkans & Global Justice](03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md) — *10-Basin diplomatic architecture, Jerusalem stewardship, Shura Arbitration Court, and peace alliances.*
 
 ### Module 04 — Reference & Corpus ([Module Overview](04-Referans-ve-Kulliyat/README.md))
 ![Module 04: Reference and Corpus](assets/kavramlar-ve-kronoloji.jpg)
 
-21. [Anthology of 100 Curated Quotes & Commentaries](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) — *100 sourced aphorisms, verses, and scholarly notes across six thematic chapters.*
-22. [Glossary of 100 Key Concepts](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) — *Alphabetical conceptual lexicon cross-linked across all monographs.*
-23. [Chronology & Map of Ideas (13th Century–2080)](04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md) — *Historical turning points, 20-thinker panorama matrix, and integrated conceptual architecture.*
-24. [Reading Roadmap & Curriculum Guide](04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md) — *Five specialized reading tracks and a curated canon of 52 primary books.*
+25. [Anthology of 150 Curated Quotes & Commentaries](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) — *150 sourced aphorisms, verses, and scholarly notes across seven thematic chapters.*
+26. [Glossary of 130 Key Concepts](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) — *Alphabetical conceptual lexicon cross-linked across all monographs.*
+27. [Chronology & Map of Ideas (10th Century–2080)](04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md) — *Historical turning points, 24-thinker panorama matrix, and integrated conceptual architecture.*
+28. [Reading Roadmap & Curriculum Guide](04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md) — *Six specialized reading tracks and a curated canon of 65 primary books.*
 
 ### Module 05 — Applied Meta-Engineering Workshop ([Module Overview](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md))
 ![Module 05: Applied Meta-Engineering Workshop](assets/modul-05-uygulama-ve-kod.jpg)
 
-25. [AI Alignment & Ethical Audit Framework](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) — *0–20 scoring rubric, YAML/JSON Model Card standard, 12 Turkish red-teaming test cases, and 3 worked domain audits.*
-26. [Sovereign Stack Architecture](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) — *6-layer open-source stack, air-gapped cloud design, SBOM supply-chain integrity, NIST post-quantum migration, and resilience drills.*
-27. [Seminar & Study-Circle Facilitator Handbook](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) — *12-week facilitator worksheets and 8 capstone/hackathon briefs with evaluation rubrics.*
-28. [Turkish Data Sovereignty & Corpus LLM Guide](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) — *Agglutinative morphology, tokenizer-tax mitigation, classical OCR normalization, Emanet PII scrubbing, and citation-verified RAG.*
-29. [Open-Source Waqf & Shura Governance Protocol](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) — *RFC lifecycle, anti-capture Shura council design, ethical licensing, transparent treasury, and deployable charter templates.*
+29. [AI Alignment & Ethical Audit Framework](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) — *0–20 scoring rubric, YAML/JSON Model Card standard, 12 Turkish red-teaming test cases, and 3 worked domain audits.*
+30. [Sovereign Stack Architecture](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) — *6-layer open-source stack, air-gapped cloud design, SBOM supply-chain integrity, NIST post-quantum migration, and resilience drills.*
+31. [Seminar & Study-Circle Facilitator Handbook](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) — *12-week facilitator worksheets and 8 capstone/hackathon briefs with evaluation rubrics.*
+32. [Turkish Data Sovereignty & Corpus LLM Guide](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) — *Agglutinative morphology, tokenizer-tax mitigation, classical OCR normalization, Emanet PII scrubbing, and citation-verified RAG.*
+33. [Open-Source Waqf & Shura Governance Protocol](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) — *RFC lifecycle, anti-capture Shura council design, ethical licensing, transparent treasury, and deployable charter templates.*
+34. [Multi-Agent Systems & Autonomous AI Audit Protocol](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md) — *Least Privilege & Sandbox, cascading-contamination defense, cryptographic audit trail, 0–20 agent rubric, and `AGT-01..AGT-08`.*
 
 ### 🎨 New Thematic Banner Showcase
 
@@ -265,33 +272,39 @@ Uniting such a vast transcontinental geography cannot succeed through 19th-centu
 
 This repository is designed not merely to be read, but to be **audited, deployed, and extended**:
 
-* **Interactive Web Portal ([docs/index.html](docs/index.html)):** A zero-dependency, GitHub Pages–ready portal featuring a **`Ctrl+K` Universal Command Palette**, 29 study cards with thumbnails and live reading-time estimates, a filterable 20-thinker panorama, a searchable 100-quote anthology, an interactive 100-concept glossary, `localStorage`-backed tracking for all 5 reading tracks, an interactive **12-Week Seminar & 8 Capstone Tracker**, a **12-Case Turkish Red-Teaming Matrix**, and a **0–20 Meta-Engineering AI Ethics Self-Assessment Calculator** that exports JSON & Markdown Model Cards.
-* **Ready-to-Use Engineering & Governance Templates:**
-  * [templates/MODEL_KARTI.md](templates/MODEL_KARTI.md) — Printable/Markdown AI Ethics Model Card template.
-  * [templates/model-card.schema.json](templates/model-card.schema.json) — Machine-verifiable JSON Schema for automated CI/CD model-card checks.
-  * [templates/CHARTER.md](templates/CHARTER.md) — Deployable Open-Source Digital Waqf & Shura governance charter.
-  * [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) — Deployable Shura consultation proposal (RFC) template with 14-day review window.
-* **Automated Quality Assurance:** Zero-dependency Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)), unit test suite ([tests/test_kulliyat_cli.py](tests/test_kulliyat_cli.py)), and GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
+* **Interactive Web Portal v4 ([docs/index.html](docs/index.html)):** A zero-dependency, GitHub Pages–ready portal featuring a **`Ctrl+K` Universal Command Palette**, Light/Dark theme, starred Reading List, 34 study cards with live reading-time estimates, a filterable 24-thinker panorama, a searchable 150-quote anthology, an interactive 130-concept glossary, `localStorage`-backed tracking for all 6 reading tracks, a **Knowledge Graph & Cross-Link Matrix**, a **24-Thinker Dialogue Lab**, an **Interactive Corpus Quiz**, an interactive **12-Week Seminar & 8 Capstone Tracker**, a **12-Case Turkish Red-Teaming Matrix + Live PII/Injection Evaluator**, and a **0–20 Meta-Engineering AI Ethics Self-Assessment Calculator** that exports JSON & Markdown Model Cards.
+* **Ready-to-Use Engineering & Governance Templates ([templates/](templates/)) & Working Examples ([examples/](examples/README.md)):**
+  * [templates/MODEL_KARTI.md](templates/MODEL_KARTI.md) & [templates/model-card.schema.json](templates/model-card.schema.json) — Human & machine-verifiable AI Model Card contract.
+  * [templates/CHARTER.md](templates/CHARTER.md) & [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) — Open-Source Digital Waqf & Shura governance charter and 14-day RFC template.
+  * [templates/ETIK_DENETIM_KONTROL_LISTESI.md](templates/ETIK_DENETIM_KONTROL_LISTESI.md) & [templates/SOVEREIGN_STACK_ADR.md](templates/SOVEREIGN_STACK_ADR.md) — Pre-release ethics checklist (`RT-01..RT-12` / `AGT-01..AGT-08`) and 6-layer Sovereign Stack ADR template.
+  * [templates/SEMINER_KATILIM_FORMU.md](templates/SEMINER_KATILIM_FORMU.md) — 12-week seminar participation and capstone tracker form.
+  * [examples/README.md](examples/README.md) — End-to-end validated `Anadolu-LLM-7B-Sovereign` Model Card, Charter, and `RFC-001` reference bundle.
+* **Automated Quality Assurance:** Zero-dependency Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py) — 24 commands), unit test suite ([tests/test_kulliyat_cli.py](tests/test_kulliyat_cli.py) — 38 tests), and GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
 
-### Python CLI Command Reference (19 Commands)
+### Python CLI Command Reference (24 Commands)
 
 | Command | Purpose |
 | :--- | :--- |
 | `audit` | Verifies UTF-8 (no BOM), balanced code fences, Mermaid diagrams, anthology/glossary counts, portal sync, and every relative Markdown link across the repository. |
 | `stats` | Reports file, line, word, study, quote, and concept counts across all modules (`--json` supported). |
 | `search` | Runs Turkish-aware full-text search across every monograph and reference file. |
-| `glossary` | Searches or filters the 100-concept lexicon by keyword or alphabetical group (`--json` supported). |
-| `quote` | Retrieves a specific (`--no`) or theme-filtered (`--tema`) entry from the 100-quote anthology. |
+| `glossary` | Searches or filters the 130-concept lexicon by keyword or alphabetical group (`--json` supported). |
+| `quote` | Retrieves a specific (`--no 1-150`) or theme-filtered (`--tema`) entry from the 150-quote anthology. |
 | `ethics-check` | Executes the 0–20 Meta-Engineering AI ethics CI gate (`--adalet`, `--merhamet`, `--emanet`, `--onur`) and optionally writes Markdown/JSON Model Cards. |
 | `havzalar` | Displays the 10 geo-civilizational basins (Blue Armor & Green Soul) and the 4-Ring Shura Confederation architecture (`--kanat mavi\|yesil\|tumu`, `--json`). |
-| `thinkers` | Lists or filters the 20-Thinker Panorama by name, concept, or discipline with Turkish-aware folding (`--json` supported). |
-| `roadmap` | Displays all 5 Guided Reading Tracks (`A`–`E`) or a single track (`--rota B`, `--json` supported) with ordered study paths. |
+| `thinkers` | Lists or filters the 24-Thinker Panorama by name, concept, or discipline with Turkish-aware folding (`--json` supported). |
+| `roadmap` | Displays all 6 Guided Reading Tracks (`A`–`F`) or a single track (`--rota F`, `--json` supported) with ordered study paths. |
 | `redteam` | Exports or filters the 12 Turkish Red-Teaming cases (`RT-01..RT-12`) from Module 05 (`--ilke`, `--hard-blockers-only`, `--json`). |
+| `redteam-eval` | Evaluates model/agent outputs or text files against Turkish PII (TCKN checksum, IBAN, phone, email), prompt injection, dark patterns, and Unicode NFC / `I-İ` anomalies. |
 | `check-project` | Unified Meta-Engineering CI compliance gate verifying both a Model Card JSON (schema + ethics pass) and optional `CHARTER.md` anti-capture governance. |
 | `validate-model-card` | Validates an AI Model Card JSON file against [templates/model-card.schema.json](templates/model-card.schema.json) and Meta-Engineering ethical thresholds. |
 | `init-charter` | Scaffolds a customized Digital Waqf & Shura `CHARTER.md` from [templates/CHARTER.md](templates/CHARTER.md) for any new open-source project. |
 | `init-rfc` | Scaffolds a Shura RFC consultation document from [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) with a 14-day consultation deadline. |
 | `seminar` | Displays the 12-week *Kâinat Okulu* seminar sheets (`--week 1..12`) and 8 capstone projects with acceptance gates (`--projects`, `--json`). |
+| `graph` | Builds the cross-reference Knowledge Graph (`--top N`, `--mermaid`, `--json`) and 5×5 module matrix across all 34 studies. |
+| `dialogue` | Generates a comparative intellectual dialogue and concept synthesis between two thinkers (`--t1 Nursi --t2 Topçu`, `--tema`, `--json`). |
+| `quiz` | Runs deterministic or random self-assessment quizzes (`--count`, `--seed`, `--category`, `--json`) from the corpus. |
+| `manifesto` | Generates a modular manifesto summary pack for a reading track (`--rota A..F`) or theme (`--tema`, `--output`). |
 | `sitemap` | Generates (`--write`) or validates (`--check`) `docs/sitemap.xml` against GitHub Pages root and all `assets/` visuals. |
 | `site-check` | Pre-deploy validator verifying `docs/index.html`, `kulliyat-data.js`, `pages.yml`, zero external CDN scripts, and static SEO assets. |
 | `links-report` | Reports top Markdown files by relative link count (`--top`) and detects unlinked orphan monographs (`--orphans`). |
@@ -328,13 +341,14 @@ python -m unittest discover -s tests -v
 
 ---
 
-## 🧭 6. Five Guided Reading Tracks
+## 🧭 6. Six Guided Reading Tracks
 
 * **Track A — History & Civilizational Thought:** [Module 01](01-Fay-Hatti-ve-Kriz/README.md) → [Module 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) → [Chronology & Map of Ideas](04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md).
-* **Track B — Software & AI Engineers:** [AI & Meta-Engineering Ethics](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) → [AI Alignment & Audit Framework](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) → [Sovereign Stack Architecture](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) → [Data Sovereignty & LLM Guide](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md).
-* **Track C — Seminar & Study-Circle Facilitators:** [12-Week Seminar Handbook](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) → [Reading Roadmap](04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md) → [Anthology of 100 Quotes](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md).
+* **Track B — Software & AI Engineers:** [AI & Meta-Engineering Ethics](03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md) → [AI Alignment & Audit Framework](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md) → [Multi-Agent Audit Protocol](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md) → [Sovereign Stack Architecture](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md) → [Data Sovereignty & LLM Guide](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md).
+* **Track C — Seminar & Study-Circle Facilitators:** [12-Week Seminar Handbook](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) → [Reading Roadmap](04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md) → [Anthology of 150 Quotes](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md).
 * **Track D — Urbanism, Architecture & Cultural Memory:** [Aesthetics, City & Memory](02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md) → [Turgut Cansever & Civilizational Urbanism](03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md).
 * **Track E — Economics, Ahî Ethos & Digital Waqf:** [Ahî Guilds & Anatolian Economic Ethics](02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md) → [Civilizational Economics & Fair Finance](03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md) → [Open-Source Waqf & Shura Governance](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md).
+* **Track F — Civilizational Diplomacy, 10 Basins & Shura Union:** [İsmail Gaspıralı](01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md) → [Alija Izetbegović](02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md) → [İttihad-ı İslâm Map](03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md) → [Civilizational Diplomacy](03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md).
 
 ---
 
@@ -350,7 +364,7 @@ This repository is an open forum for intellectual and engineering consultation (
 
 ## 📖 Key Concepts Glossary (TR ↔ EN)
 
-To help international readers navigate the philosophical vocabulary (*kamus*) running through all five modules, the table below distills **25 foundational concepts**. For the complete 100-entry Turkish lexicon cross-linked across every monograph, see [04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md).
+To help international readers navigate the philosophical vocabulary (*kamus*) running through all five modules, the table below distills **25 foundational concepts**. For the complete 130-entry Turkish lexicon cross-linked across every monograph, see [04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md).
 
 | # | Turkish Term | English Rendering | Crisp Explanation & Role in the Corpus |
 | :---: | :--- | :--- | :--- |
@@ -384,7 +398,7 @@ To help international readers navigate the philosophical vocabulary (*kamus*) ru
 
 ## ❓ FAQ for International Readers
 
-**1. Why are the 29 monographs authored in Turkish rather than English?**  
+**1. Why are the 34 monographs authored in Turkish rather than English?**  
 Preserving the original philosophical *kamus* (conceptual vocabulary) is central to the project's diagnosis of intellectual alienation. Many foundational terms — such as *mana-yı harfi*, *kerim devlet*, *imtidad*, and *emanet* — lose critical nuance if flattened into generic English equivalents. At the same time, this executive overview, the TR↔EN glossary, the JSON schemas, and the Python CLI make the entire architecture directly navigable for international researchers and engineers.
 
 **2. Is the 10-Basin / *İttihad-ı İslâm* vision neo-imperialist or exclusionary?**  
@@ -408,7 +422,7 @@ To bridge the Anatolian *kamus* with global scholarly and engineering communitie
 | Phase | Scope & Deliverables | Target Languages | Status |
 | :--- | :--- | :--- | :--- |
 | **Phase 1 — Architectural Bridge** | Full English Executive Overview (`README.en.md`), 25-term TR↔EN Core Glossary, machine-readable JSON schemas, and language-agnostic CLI/Portal tooling. | English (`en`) | **Active / Available** |
-| **Phase 2 — Engineering & Abstracts** | Concise English executive abstracts for all 29 monographs, bilingual `TR / EN` toggle in [docs/index.html](docs/index.html), and full English editions of Module 05 protocols (AI Ethics Rubric, Sovereign Stack, Digital Waqf Charter). | English (`en`) | **Next Milestone** |
+| **Phase 2 — Engineering & Abstracts** | Concise English executive abstracts for all 34 monographs, bilingual `TR / EN` toggle in [docs/index.html](docs/index.html), and full English editions of Module 05 protocols (AI Ethics Rubric, Multi-Agent Audit, Sovereign Stack, Digital Waqf Charter). | English (`en`) | **Next Milestone** |
 | **Phase 3 — Basin Partner Editions** | Community-coordinated translations of the executive guide, core glossary, and 12-week seminar handbook using shared terminology sheets and Shura RFC reviews. | Arabic (`ar`), Malay/Indonesian (`ms`/`id`), Bosnian (`bs`), Urdu (`ur`), Azerbaijani/Kazakh/Uzbek (`az`/`kk`/`uz`) | **Planned** |
 | **Phase 4 — Multilingual *Kâinat Okulu* Commons** | Open-source cross-lingual study kits, citation-verified multilingual RAG benchmarks, and federated Digital Waqf educational mirrors. | Multilingual | **Long-Term Horizon** |
 

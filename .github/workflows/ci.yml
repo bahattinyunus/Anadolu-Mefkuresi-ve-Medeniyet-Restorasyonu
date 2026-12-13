@@ -43,6 +43,15 @@ jobs:
           python tools/kulliyat_cli.py site-check
           python tools/kulliyat_cli.py sitemap --check
           python tools/kulliyat_cli.py links-report --orphans > /dev/null
+          python tools/kulliyat_cli.py graph --json > /dev/null
+          python tools/kulliyat_cli.py dialogue --t1 Nursi --t2 Topçu --json > /dev/null
+          python tools/kulliyat_cli.py quiz --count 5 --seed 42 --json > /dev/null
+          python tools/kulliyat_cli.py redteam-eval --text "Anadolu İrfanı ve Meta-Mühendislik" --json > /dev/null
+
+      - name: Çalışan örnekleri ve proje uyum kapısını doğrula (examples/)
+        run: |
+          python tools/kulliyat_cli.py validate-model-card examples/anadolu-llm-model-card.json
+          python tools/kulliyat_cli.py check-project --model-card examples/anadolu-llm-model-card.json --charter examples/anadolu-llm-CHARTER.md
 
       - name: Birim testlerini çalıştır
         run: python -m unittest discover -s tests -v

@@ -10,6 +10,7 @@ import os
 import random
 import re
 import sys
+import unicodedata
 import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape as xml_escape
 from pathlib import Path
@@ -22,7 +23,7 @@ if hasattr(sys.stderr, "reconfigure"):
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-IGNORED_DIRS = {".git", "__pycache__", "node_modules"}
+IGNORED_DIRS = {".git", "__pycache__", "node_modules", ".pytest_cache", "_site", ".netlify", ".venv", "venv"}
 
 TR_LOWER_MAP = str.maketrans("Iİ", "ıi")
 
@@ -346,6 +347,42 @@ MUTEFEKKIRLER: tuple[dict[str, str], ...] = (
         "katki": "Küresel sermaye ve teknobilim tahakkümüne karşı hikmet merkezli yeni bilim felsefesini savundu.",
         "calisma": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md",
     },
+    {
+        "id": "farabi",
+        "ad": "Farabi",
+        "disiplin": "Siyaset & Medeniyet Felsefesi",
+        "donem": "872–950",
+        "kavram": "El-Medînetü'l-Fâzıla, Erdemli Şehir, Hikmet",
+        "katki": "İslam siyaset ve şehir felsefesinde bilgi, adalet ve gönüllü dayanışmaya dayalı erdemli toplum modelini kurdu.",
+        "calisma": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md",
+    },
+    {
+        "id": "mevlana",
+        "ad": "Mevlânâ Celâleddîn-i Rûmî",
+        "disiplin": "Tasavvuf & İrfan Felsefesi",
+        "donem": "1207–1273",
+        "kavram": "Mesnevî, Aşk ve Rahmet Nazarı, Yeni Söz",
+        "katki": "13. yüzyıl Anadolu bunalımında kalbi kibirden arındıran, varlığa rahmetle bakan evrensel irfan dilini inşa etti.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md",
+    },
+    {
+        "id": "ismail-gaspirali",
+        "ad": "İsmail Gaspıralı",
+        "disiplin": "Eğitim, Matbuat & Avrasya Birliği",
+        "donem": "1851–1914",
+        "kavram": "Dilde, Fikirde, İşte Birlik; Usûl-i Cedid",
+        "katki": "Kırım'dan Türkistan ve Anadolu'ya uzanan Mavi Zırh uyanışını eğitim ve ortak dil reformuyla başlattı.",
+        "calisma": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+    },
+    {
+        "id": "aliya-izzetbegovic",
+        "ad": "Aliya İzzetbegoviç",
+        "disiplin": "Felsefe, Hukuk & Devlet Aklı",
+        "donem": "1925–2003",
+        "kavram": "Üçüncü Yol, Kültür–Uygarlık Dengesi, Ahlak–Hukuk",
+        "katki": "Doğu'nun pasif ruhçuluğu ile Batı'nın maddeci teknokrasisini aşan İslamî Üçüncü Yol sentezini kurdu.",
+        "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+    },
 )
 
 OKUMA_ROTALARI: tuple[dict[str, Any], ...] = (
@@ -404,6 +441,21 @@ OKUMA_ROTALARI: tuple[dict[str, Any], ...] = (
             "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md",
         ],
     },
+    {
+        "kod": "F",
+        "baslik": "Medeniyet Diplomasisi, 10 Havza ve Şûra Birliği",
+        "hedef_kitle": "Diplomatlar, stratejistler, uluslararası ilişkiler ve Avrasya–İslam dünyası araştırmacıları",
+        "ozet": "İsmail Gaspıralı'nın Avrasya uyanışından Aliya'nın Üçüncü Yoluna, 10 Havza ve 4 Halkalı Şûra diplomasisinden Siber-Uzay egemenliğine uzanan stratejik rota.",
+        "adimlar": [
+            "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+            "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
+            "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+            "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md",
+            "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+            "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
+            "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md",
+        ],
+    },
 )
 
 
@@ -412,14 +464,33 @@ def tr_lower(text: str) -> str:
     return text.translate(TR_LOWER_MAP).lower()
 
 
+def _fold_tr_ascii(text: str) -> str:
+    """Türkçe I/İ duyarlı küçük harf dönüşümüne ek olarak şapkalı ünlüleri sadeleştirir."""
+    return tr_lower(text).translate(str.maketrans("âîû", "aiu"))
+
+
+def _has_ignored_part(path: Path, root: Path) -> bool:
+    """Yolun göreli parçalarından herhangi birinin IGNORED_DIRS içinde olup olmadığını kontrol eder."""
+    try:
+        parts = path.resolve().relative_to(root.resolve()).parts
+    except ValueError:
+        parts = path.parts
+    return any(part in IGNORED_DIRS for part in parts)
+
+
 def iter_markdown_files(root: Path = REPO_ROOT) -> list[Path]:
     """Depodaki tüm Markdown dosyalarını sıralı biçimde döndürür."""
     files: list[Path] = []
     for dirpath, dirnames, filenames in os.walk(root):
         dirnames[:] = sorted(d for d in dirnames if d not in IGNORED_DIRS)
+        current_dir = Path(dirpath)
+        if _has_ignored_part(current_dir, root):
+            continue
         for fname in sorted(filenames):
             if fname.endswith(".md"):
-                files.append(Path(dirpath) / fname)
+                candidate = current_dir / fname
+                if not _has_ignored_part(candidate, root):
+                    files.append(candidate)
     return sorted(files)
 
 
@@ -428,7 +499,14 @@ def iter_asset_files(root: Path = REPO_ROOT) -> list[Path]:
     assets_dir = root / "assets"
     if not assets_dir.exists():
         return []
-    return sorted(p for p in assets_dir.iterdir() if p.is_file())
+    files: list[Path] = []
+    for p in sorted(assets_dir.rglob("*")):
+        if not p.is_file():
+            continue
+        if _has_ignored_part(p, root):
+            continue
+        files.append(p)
+    return sorted(files)
 
 
 def check_bom(raw: bytes) -> str | None:
@@ -442,21 +520,23 @@ def check_bom(raw: bytes) -> str | None:
     return None
 
 
-def _resolve_repo_relative(base_dir: Path, rel_target: str) -> str:
+def _resolve_repo_relative(base_dir: Path, rel_target: str, root: Path | None = None) -> str:
     """Göreli Markdown bağlantısını depo köküne göre POSIX yoluna çevirir."""
     clean = rel_target.split("#", 1)[0].strip()
     if not clean or re.match(r"^(https?://|mailto:)", clean, re.IGNORECASE):
         return clean
+    base_root = root if root is not None else REPO_ROOT
     resolved = (base_dir / clean).resolve()
     try:
-        return resolved.relative_to(REPO_ROOT.resolve()).as_posix()
+        return resolved.relative_to(base_root.resolve()).as_posix()
     except ValueError:
         return clean
 
 
-def parse_anthology() -> list[dict[str, str]]:
+def parse_anthology(root: Path | None = None) -> list[dict[str, str]]:
     """Alintilar-Antolojisi.md dosyasından numaralı alıntıları ayrıştırır."""
-    anthology = REPO_ROOT / "04-Referans-ve-Kulliyat" / "Alintilar-Antolojisi.md"
+    base_root = root if root is not None else REPO_ROOT
+    anthology = base_root / "04-Referans-ve-Kulliyat" / "Alintilar-Antolojisi.md"
     if not anthology.exists():
         return []
     text = anthology.read_text(encoding="utf-8")
@@ -482,7 +562,7 @@ def parse_anthology() -> list[dict[str, str]]:
                 lm = re.search(r"\[([^\]]+)\]\(([^)]+)\)\s*$", comment)
                 if lm:
                     link_label = lm.group(1).strip()
-                    link_path = _resolve_repo_relative(anthology.parent, lm.group(2))
+                    link_path = _resolve_repo_relative(anthology.parent, lm.group(2), root=base_root)
                     serh_plain = re.sub(r"\s*→\s*\[[^\]]+\]\([^)]+\)\s*$", "", comment)
                 else:
                     serh_plain = comment
@@ -502,9 +582,10 @@ def parse_anthology() -> list[dict[str, str]]:
     return entries
 
 
-def parse_glossary() -> list[dict[str, str]]:
+def parse_glossary(root: Path | None = None) -> list[dict[str, str]]:
     """Kavramlar-Sozlugu.md dosyasından alfabetik kavramları ayrıştırır."""
-    glossary = REPO_ROOT / "04-Referans-ve-Kulliyat" / "Kavramlar-Sozlugu.md"
+    base_root = root if root is not None else REPO_ROOT
+    glossary = base_root / "04-Referans-ve-Kulliyat" / "Kavramlar-Sozlugu.md"
     if not glossary.exists():
         return []
     text = glossary.read_text(encoding="utf-8")
@@ -525,7 +606,7 @@ def parse_glossary() -> list[dict[str, str]]:
         link_col = cols[3]
         lm = re.search(r"\[([^\]]+)\]\(([^)]+)\)", link_col)
         link_label = lm.group(1).strip() if lm else link_col
-        link_path = _resolve_repo_relative(glossary.parent, lm.group(2)) if lm else ""
+        link_path = _resolve_repo_relative(glossary.parent, lm.group(2), root=base_root) if lm else ""
         entries.append(
             {
                 "grup": current_group,
@@ -738,7 +819,7 @@ def build_portal_dataset() -> dict[str, Any]:
     """docs/index.html ve dış araçlar için deterministik külliyat veri seti oluşturur."""
     seminar = parse_seminar()
     return {
-        "schema_version": 3,
+        "schema_version": 4,
         "stats": collect_stats(),
         "studies": collect_studies(),
         "quotes": parse_anthology(),
@@ -748,6 +829,9 @@ def build_portal_dataset() -> dict[str, Any]:
         "redteam_cases": parse_redteam_cases(),
         "seminar_weeks": seminar["weeks"],
         "capstone_projects": seminar["projects"],
+        "havzalar": [dict(h) for h in HAVZALAR],
+        "sura_halkalari": [dict(r) for r in SURA_HALKALARI],
+        "knowledge_graph": build_knowledge_graph(),
     }
 
 
@@ -1480,7 +1564,7 @@ def cmd_havzalar(args: argparse.Namespace) -> int:
 
 
 def collect_thinkers(query: str = "") -> dict[str, Any]:
-    """20 Büyük Mütefekkir panoramasını isteğe bağlı Türkçe duyarlı filtreyle döndürür."""
+    """24 Büyük Mütefekkir panoramasını isteğe bağlı Türkçe duyarlı filtreyle döndürür."""
     q = tr_lower(query.strip())
     if not q:
         items = list(MUTEFEKKIRLER)
@@ -1499,13 +1583,13 @@ def collect_thinkers(query: str = "") -> dict[str, Any]:
 
 
 def cmd_thinkers(args: argparse.Namespace) -> int:
-    """20 Büyük Mütefekkir panoramasını listeler veya filtreler."""
+    """24 Büyük Mütefekkir panoramasını listeler veya filtreler."""
     data = collect_thinkers(args.query)
     if args.json:
         print(json.dumps(data, ensure_ascii=False, indent=2))
         return 0
 
-    print("=== ANADOLU MEFKURESİ — 20 BÜYÜK MÜTEFEKKİR PANORAMASI ===")
+    print(f"=== ANADOLU MEFKURESİ — {data['toplam']} BÜYÜK MÜTEFEKKİR PANORAMASI ===")
     print(f"Filtre: {data['filtre']} | Gösterilen: {data['eslesen']} / {data['toplam']}")
     if not data["mutefekkirler"]:
         print("Eşleşen mütefekkir bulunamadı.")
@@ -1520,7 +1604,7 @@ def cmd_thinkers(args: argparse.Namespace) -> int:
 
 
 def collect_roadmap(rota: str = "tumu") -> dict[str, Any]:
-    """5 uzmanlık okuma rotasını (A-E) veya seçili tek rotayı döndürür."""
+    """6 uzmanlık okuma rotasını (A-F) veya seçili tek rotayı döndürür."""
     key = rota.strip().upper()
     if key == "TUMU":
         selected = list(OKUMA_ROTALARI)
@@ -1529,7 +1613,7 @@ def collect_roadmap(rota: str = "tumu") -> dict[str, Any]:
         selected = [r for r in OKUMA_ROTALARI if r["kod"] == key]
         if not selected:
             raise ValueError(
-                f"Geçersiz rota kodu: '{rota}'. Geçerli değerler: A, B, C, D, E, tumu."
+                f"Geçersiz rota kodu: '{rota}'. Geçerli değerler: A, B, C, D, E, F, tumu."
             )
         norm = key
     return {
@@ -1540,7 +1624,7 @@ def collect_roadmap(rota: str = "tumu") -> dict[str, Any]:
 
 
 def cmd_roadmap(args: argparse.Namespace) -> int:
-    """Okuyucu profillerine göre 5 uzmanlık okuma rotasını (A-E) gösterir."""
+    """Okuyucu profillerine göre 6 uzmanlık okuma rotasını (A-F) gösterir."""
     try:
         data = collect_roadmap(args.rota)
     except ValueError as exc:
@@ -1551,7 +1635,7 @@ def cmd_roadmap(args: argparse.Namespace) -> int:
         print(json.dumps(data, ensure_ascii=False, indent=2))
         return 0
 
-    print("=== ANADOLU MEFKURESİ — 5 UZMANLIK OKUMA ROTASI ===")
+    print("=== ANADOLU MEFKURESİ — 6 UZMANLIK OKUMA ROTASI ===")
     print(f"Filtre: {data['filtre']} | Gösterilen Rota: {data['rota_sayisi']}")
     for r in data["rotalar"]:
         print(f"\n  [Rota {r['kod']}] {r['baslik']}")
@@ -2114,6 +2198,13 @@ def validate_static_site(root: Path = REPO_ROOT) -> dict[str, Any]:
                     else:
                         if not isinstance(parsed_data, dict):
                             errors.append("[DATA] docs/kulliyat-data.js kök verisi bir JSON nesnesi olmalıdır.")
+                        elif parsed_data.get("schema_version", 0) >= 4 and index_path.is_file() and not check_bom(index_path.read_bytes()):
+                            portal_html = index_path.read_text(encoding="utf-8", errors="replace")
+                            for req_id in ("grafik", "diyalog", "quiz", "rtLiveEval"):
+                                if f'id="{req_id}"' not in portal_html and f"id='{req_id}'" not in portal_html:
+                                    errors.append(
+                                        f"[PORTAL] docs/index.html: v4 portalı için zorunlu bölüm eksik -> id=\"{req_id}\""
+                                    )
 
     workflow_path = root / ".github" / "workflows" / "pages.yml"
     if not workflow_path.is_file():
@@ -2256,6 +2347,1067 @@ def cmd_links_report(args: argparse.Namespace) -> int:
     return 0
 
 
+def build_knowledge_graph(root: Path = REPO_ROOT, top: int = 10) -> dict[str, Any]:
+    """01-..05- çalışma dosyaları arasındaki yönlü bilgi grafını (düğüm, kenar, modül matrisi) üretir."""
+    if top < 0:
+        raise ValueError("`--top` değeri 0 veya pozitif bir tam sayı olmalıdır.")
+
+    studies = collect_studies(root)
+    study_by_path = {s["path"]: s for s in studies}
+    root_resolved = root.resolve()
+    edges_set: set[tuple[str, str]] = set()
+
+    for study in studies:
+        src_path = study["path"]
+        md_file = root / src_path
+        text = md_file.read_text(encoding="utf-8", errors="replace")
+        stripped = re.sub(r"(?s)```.*?```", "", text)
+        stripped = re.sub(r"`[^`\n]+`", "", stripped)
+
+        for m in re.finditer(r"\]\(([^)]+)\)", stripped):
+            raw_target = m.group(1).strip()
+            target = raw_target.split("#", 1)[0].strip()
+            if not target or re.match(r"^(https?://|mailto:)", target, re.IGNORECASE):
+                continue
+            if not target.lower().endswith(".md"):
+                continue
+            resolved = (md_file.parent / target).resolve()
+            try:
+                target_rel = resolved.relative_to(root_resolved).as_posix()
+            except ValueError:
+                continue
+            if target_rel != src_path and target_rel in study_by_path:
+                edges_set.add((src_path, target_rel))
+
+    in_deg: dict[str, int] = {s["path"]: 0 for s in studies}
+    out_deg: dict[str, int] = {s["path"]: 0 for s in studies}
+    edges = [{"source": src, "target": tgt} for src, tgt in sorted(edges_set)]
+
+    mods = sorted({s["mod"] for s in studies})
+    module_matrix: dict[str, dict[str, int]] = {
+        m_src: {m_tgt: 0 for m_tgt in mods} for m_src in mods
+    }
+
+    for edge in edges:
+        src, tgt = edge["source"], edge["target"]
+        out_deg[src] += 1
+        in_deg[tgt] += 1
+        src_mod = study_by_path[src]["mod"]
+        tgt_mod = study_by_path[tgt]["mod"]
+        module_matrix[src_mod][tgt_mod] += 1
+
+    nodes: list[dict[str, Any]] = []
+    for s in studies:
+        p = s["path"]
+        ind = in_deg[p]
+        outd = out_deg[p]
+        nodes.append(
+            {
+                "path": p,
+                "mod": s["mod"],
+                "title": s["title"],
+                "in_degree": ind,
+                "out_degree": outd,
+                "hub_score": ind + outd,
+            }
+        )
+
+    ranked = sorted(nodes, key=lambda n: (-n["hub_score"], -n["in_degree"], n["path"]))
+    top_hubs = ranked if top == 0 else ranked[:top]
+
+    return {
+        "node_count": len(nodes),
+        "edge_count": len(edges),
+        "nodes": nodes,
+        "edges": edges,
+        "module_matrix": module_matrix,
+        "top_hubs": top_hubs,
+    }
+
+
+def render_knowledge_graph_mermaid(graph: dict[str, Any]) -> str:
+    """Bilgi grafını çift tırnaklı etiketlerle Mermaid flowchart LR biçiminde render eder."""
+    lines = ["flowchart LR"]
+    id_by_path: dict[str, str] = {}
+    for idx, node in enumerate(graph["nodes"], start=1):
+        nid = f"S{idx:02d}"
+        id_by_path[node["path"]] = nid
+        safe_title = str(node["title"]).replace('"', "'")
+        lines.append(f'  {nid}["{node["mod"]} • {safe_title}"]')
+    for edge in graph["edges"]:
+        src_id = id_by_path.get(edge["source"])
+        tgt_id = id_by_path.get(edge["target"])
+        if src_id and tgt_id:
+            lines.append(f"  {src_id} --> {tgt_id}")
+    return "\n".join(lines) + "\n"
+
+
+def cmd_graph(args: argparse.Namespace) -> int:
+    """Çalışmalar arası yönlü bilgi grafını, merkez düğümleri veya Mermaid diyagramını üretir."""
+    try:
+        graph = build_knowledge_graph(REPO_ROOT, top=args.top)
+    except ValueError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 2
+
+    if args.mermaid:
+        sys.stdout.write(render_knowledge_graph_mermaid(graph))
+        return 0
+
+    if args.json:
+        print(json.dumps(graph, ensure_ascii=False, indent=2))
+        return 0
+
+    print("=== KÜLLİYAT BİLGİ GRAFI (KNOWLEDGE GRAPH) ===")
+    print(f"Düğüm (Çalışma) Sayısı : {graph['node_count']}")
+    print(f"Kenar (Bağlantı) Sayısı: {graph['edge_count']}")
+    print(f"\n--- En Yüksek Merkezî Düğümler (İlk {len(graph['top_hubs'])}) ---")
+    for idx, hub in enumerate(graph["top_hubs"], start=1):
+        print(
+            f"  {idx:>2}. [Skor {hub['hub_score']:>2} | Giriş {hub['in_degree']:>2} / Çıkış {hub['out_degree']:>2}] "
+            f"{hub['path']}"
+        )
+    if graph["module_matrix"]:
+        mods = sorted(graph["module_matrix"].keys())
+        print("\n--- Modüller Arası Bağlantı Matrisi ---")
+        header = "      " + " ".join(f"M{m:>2}" for m in mods)
+        print(header)
+        for src_m in mods:
+            row_vals = " ".join(f"{graph['module_matrix'][src_m][tgt_m]:>3}" for tgt_m in mods)
+            print(f"  M{src_m} {row_vals}")
+    return 0
+
+
+def _thinker_search_tokens(thinker: dict[str, str]) -> list[str]:
+    """Bir mütefekkirin metinlerde geçebilecek ayırt edici arama anahtarlarını çıkarır."""
+    tokens: list[str] = []
+    folded_ad = _fold_tr_ascii(thinker["ad"])
+    tokens.append(folded_ad)
+    parts = [p for p in re.split(r"[\s\-]+", folded_ad) if len(p) >= 4]
+    if parts:
+        tokens.append(parts[-1])
+        if parts[0] not in tokens and len(parts[0]) >= 5:
+            tokens.append(parts[0])
+    for kw in re.split(r"[,;]+", _fold_tr_ascii(thinker["kavram"])):
+        kw_clean = kw.strip()
+        if len(kw_clean) >= 5:
+            tokens.append(kw_clean)
+    return list(dict.fromkeys(tokens))
+
+
+def build_dialogue(
+    t1: str = "",
+    t2: str = "",
+    tema: str = "",
+    root: Path = REPO_ROOT,
+) -> dict[str, Any]:
+    """İki mütefekkir ve/veya bir tema etrafında karşılaştırmalı külliyat diyaloğu ve köprü sentezi üretir."""
+    q_t1 = t1.strip()
+    q_t2 = t2.strip()
+    q_tema = tema.strip()
+
+    if not (q_t1 or q_t2 or q_tema):
+        raise ValueError("En az bir `--t1`, `--t2` veya `--tema` ölçütü belirtilmelidir.")
+
+    def _find_thinkers(query: str) -> list[dict[str, str]]:
+        nq = _fold_tr_ascii(query)
+        direct = [
+            m for m in MUTEFEKKIRLER
+            if nq in _fold_tr_ascii(f"{m['id']} {m['ad']}")
+        ]
+        if direct:
+            return [dict(m) for m in direct]
+        return [
+            dict(m)
+            for m in MUTEFEKKIRLER
+            if nq in _fold_tr_ascii(f"{m['ad']} {m['disiplin']} {m['kavram']} {m['katki']}")
+        ]
+
+    matched_thinkers: list[dict[str, str]] = []
+    seen_ids: set[str] = set()
+
+    for q in (q_t1, q_t2):
+        if q:
+            for item in _find_thinkers(q):
+                if item["id"] not in seen_ids:
+                    seen_ids.add(item["id"])
+                    matched_thinkers.append(item)
+
+    if q_tema and not (q_t1 or q_t2):
+        for item in _find_thinkers(q_tema):
+            if item["id"] not in seen_ids:
+                seen_ids.add(item["id"])
+                matched_thinkers.append(item)
+
+    all_quotes = parse_anthology(root)
+    all_glossary = parse_glossary(root)
+
+    thinker_calismalar = {m["calisma"] for m in matched_thinkers}
+    thinker_tokens: list[str] = []
+    for m in matched_thinkers:
+        thinker_tokens.extend(_thinker_search_tokens(m))
+    folded_tema = _fold_tr_ascii(q_tema) if q_tema else ""
+
+    def _matches_thinkers(haystack: str, link_path: str) -> bool:
+        if link_path and link_path in thinker_calismalar:
+            return True
+        fh = _fold_tr_ascii(haystack)
+        return any(tok in fh for tok in thinker_tokens)
+
+    matched_quotes: list[dict[str, str]] = []
+    for q in all_quotes:
+        hay = f"{q['tema']} {q['metin']} {q['serh_oz']}"
+        t_hit = _matches_thinkers(hay, q["link_path"]) if matched_thinkers else False
+        tema_hit = bool(folded_tema and folded_tema in _fold_tr_ascii(hay))
+        if matched_thinkers and folded_tema:
+            if t_hit or tema_hit:
+                matched_quotes.append(q)
+        elif matched_thinkers:
+            if t_hit:
+                matched_quotes.append(q)
+        elif tema_hit:
+            matched_quotes.append(q)
+
+    # Tema ve düşünür kesişimlerini öne sırala
+    if matched_thinkers and folded_tema:
+        matched_quotes.sort(
+            key=lambda q: (
+                0 if (
+                    _matches_thinkers(f"{q['tema']} {q['metin']} {q['serh_oz']}", q["link_path"])
+                    and folded_tema in _fold_tr_ascii(f"{q['tema']} {q['metin']} {q['serh_oz']}")
+                ) else 1,
+                int(q["no"]),
+            )
+        )
+
+    matched_concepts: list[dict[str, str]] = []
+    for g in all_glossary:
+        hay = f"{g['grup']} {g['kavram']} {g['tanim']} {g['dusunur']}"
+        t_hit = _matches_thinkers(hay, g["link_path"]) if matched_thinkers else False
+        tema_hit = bool(folded_tema and folded_tema in _fold_tr_ascii(hay))
+        if matched_thinkers and folded_tema:
+            if t_hit or tema_hit:
+                matched_concepts.append(g)
+        elif matched_thinkers:
+            if t_hit:
+                matched_concepts.append(g)
+        elif tema_hit:
+            matched_concepts.append(g)
+
+    if matched_thinkers and folded_tema:
+        matched_concepts.sort(
+            key=lambda g: (
+                0 if (
+                    _matches_thinkers(f"{g['grup']} {g['kavram']} {g['tanim']} {g['dusunur']}", g["link_path"])
+                    and folded_tema in _fold_tr_ascii(f"{g['grup']} {g['kavram']} {g['tanim']} {g['dusunur']}")
+                ) else 1,
+                g["kavram"],
+            )
+        )
+
+    # Ortak ve köprü çalışmaları bul
+    studies = collect_studies(root)
+    study_by_path = {s["path"]: s for s in studies}
+    graph = build_knowledge_graph(root, top=0)
+    adj: dict[str, set[str]] = {s["path"]: set() for s in studies}
+    for edge in graph["edges"]:
+        adj.setdefault(edge["source"], set()).add(edge["target"])
+        adj.setdefault(edge["target"], set()).add(edge["source"])
+
+    bridging: list[dict[str, str]] = []
+    seen_bridge: set[str] = set()
+
+    def _add_bridge(path: str, role: str) -> None:
+        if path in seen_bridge or path not in study_by_path:
+            return
+        seen_bridge.add(path)
+        s = study_by_path[path]
+        bridging.append({"path": path, "title": s["title"], "mod": s["mod"], "rol": role})
+
+    # Birden fazla mütefekkir aynı çalışmada buluşuyorsa
+    calisma_counts: dict[str, int] = {}
+    for m in matched_thinkers:
+        calisma_counts[m["calisma"]] = calisma_counts.get(m["calisma"], 0) + 1
+    for p, cnt in calisma_counts.items():
+        if cnt >= 2:
+            _add_bridge(p, "Ortak Çalışma")
+
+    # Graf üzerinde >= 2 farklı düşünür çalışmasına komşu olan çalışmalar
+    distinct_thinker_studies = set(calisma_counts.keys())
+    if len(distinct_thinker_studies) >= 2:
+        for s in studies:
+            p = s["path"]
+            neighbors = adj.get(p, set())
+            touched = {ts for ts in distinct_thinker_studies if ts == p or ts in neighbors}
+            if len(touched) >= 2:
+                _add_bridge(p, "Graf Köprüsü")
+
+    # Okuma rotalarında birden fazla eşleşen düşünür çalışmasını birleştiren adımlar
+    for r in OKUMA_ROTALARI:
+        overlap = [step for step in r["adimlar"] if step in distinct_thinker_studies]
+        if len(overlap) >= 2:
+            for step in r["adimlar"]:
+                if step in study_by_path:
+                    _add_bridge(step, f"Rota {r['kod']} Köprüsü")
+
+    # Düşünürlerin kendi ana çalışmaları
+    for m in matched_thinkers:
+        _add_bridge(m["calisma"], f"Kaynak ({m['ad']})")
+
+    # Alıntı, sözlük ve tema eşleşen çalışmalar
+    if folded_tema:
+        for s in studies:
+            if folded_tema in _fold_tr_ascii(f"{s['title']} {s['summary']} {s['path']}"):
+                _add_bridge(s["path"], f"Tema ({q_tema})")
+    for q in matched_quotes:
+        if q["link_path"]:
+            _add_bridge(q["link_path"], "Antoloji Referansı")
+    for g in matched_concepts:
+        if g["link_path"]:
+            _add_bridge(g["link_path"], "Sözlük Referansı")
+
+    total_matches = len(matched_thinkers) + len(matched_quotes) + len(matched_concepts)
+
+    if len(matched_thinkers) >= 2:
+        names = " ↔ ".join(m["ad"] for m in matched_thinkers)
+        concepts_summary = "; ".join(f"{m['ad']}: {m['kavram']}" for m in matched_thinkers)
+        tema_note = f" '{q_tema}' teması ekseninde" if q_tema else ""
+        sentez = (
+            f"{names} hattı{tema_note} {len(bridging)} köprü çalışma, "
+            f"{len(matched_quotes)} antoloji alıntısı ve {len(matched_concepts)} sözlük kavramı üzerinden buluşmaktadır. "
+            f"Kavramsal eksenler -> {concepts_summary}."
+        )
+    elif len(matched_thinkers) == 1:
+        m = matched_thinkers[0]
+        tema_note = f" ve '{q_tema}' teması" if q_tema else ""
+        sentez = (
+            f"{m['ad']} ({m['donem']}){tema_note} ekseninde {len(matched_quotes)} alıntı, "
+            f"{len(matched_concepts)} kavram ve {len(bridging)} çalışma bağlantısı derlendi. "
+            f"Ana katkı: {m['katki']}"
+        )
+    elif total_matches > 0:
+        sentez = (
+            f"'{q_tema}' teması çerçevesinde {len(matched_quotes)} alıntı, "
+            f"{len(matched_concepts)} kavram ve {len(bridging)} çalışma bağlantısı derlendi."
+        )
+    else:
+        sentez = "Belirtilen ölçütlerle eşleşen mütefekkir, alıntı veya kavram bulunamadı."
+
+    return {
+        "sorgu": {"t1": q_t1, "t2": q_t2, "tema": q_tema},
+        "toplam_eslesme": total_matches,
+        "mutefekkirler": matched_thinkers,
+        "alintilar": matched_quotes,
+        "kavramlar": matched_concepts,
+        "kopru_calismalar": bridging,
+        "sentez": sentez,
+    }
+
+
+def cmd_dialogue(args: argparse.Namespace) -> int:
+    """Mütefekkirler ve/veya tema etrafında karşılaştırmalı diyalog sentezi raporu üretir."""
+    try:
+        report = build_dialogue(
+            t1=args.t1 or "",
+            t2=args.t2 or "",
+            tema=args.tema or "",
+            root=REPO_ROOT,
+        )
+    except ValueError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 2
+
+    if report["toplam_eslesme"] == 0:
+        if args.json:
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+        else:
+            print("UYARI: Belirtilen ölçütlerle eşleşen mütefekkir, alıntı veya kavram bulunamadı.", file=sys.stderr)
+        return 1
+
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+        return 0
+
+    print("=== KÜLLİYAT KARŞILAŞTIRMALI DİYALOG & SENTEZ RAPORU ===")
+    print(f"Sentez: {report['sentez']}\n")
+    if report["mutefekkirler"]:
+        print(f"--- Mütefekkirler ({len(report['mutefekkirler'])}) ---")
+        for m in report["mutefekkirler"]:
+            print(f"  * {m['ad']} ({m['donem']}) — {m['disiplin']}")
+            print(f"    Kavramlar: {m['kavram']}")
+            print(f"    Katkı    : {m['katki']}")
+    if report["kopru_calismalar"]:
+        print(f"\n--- Ortak & Köprü Çalışmalar ({len(report['kopru_calismalar'])}) ---")
+        for b in report["kopru_calismalar"][:10]:
+            print(f"  - [{b['rol']}] {b['path']} ({b['title']})")
+    if report["alintilar"]:
+        print(f"\n--- İlgili Antoloji Alıntıları ({len(report['alintilar'])}) ---")
+        for q in report["alintilar"][:5]:
+            print(f"  [{q['no']}] {q['metin']}")
+            if q["serh_oz"]:
+                print(f"       Şerh: {q['serh_oz']}")
+    if report["kavramlar"]:
+        print(f"\n--- İlgili Sözlük Kavramları ({len(report['kavramlar'])}) ---")
+        for g in report["kavramlar"][:8]:
+            print(f"  * {g['kavram']} ({g['dusunur']}): {g['tanim']}")
+    return 0
+
+
+QUIZ_CATEGORIES = ("all", "kavram", "alinti", "mutefekkir", "redteam")
+
+
+def generate_quiz(
+    count: int = 5,
+    seed: int | None = None,
+    category: str = "all",
+    root: Path = REPO_ROOT,
+) -> dict[str, Any]:
+    """Sözlük, antoloji, mütefekkirler ve red-teaming vakalarından deterministik 4 şıklı test üretir."""
+    if count < 1:
+        raise ValueError("`--count` değeri en az 1 olmalıdır.")
+    if category not in QUIZ_CATEGORIES:
+        raise ValueError(
+            f"Geçersiz kategori: '{category}'. Geçerli değerler: {', '.join(QUIZ_CATEGORIES)}."
+        )
+
+    rng = random.Random(seed)
+    glossary = parse_glossary(root)
+    anthology = parse_anthology(root)
+    thinkers = list(MUTEFEKKIRLER)
+    redteam = parse_redteam_cases(root)
+
+    def _build_kavram_pool() -> list[dict[str, Any]]:
+        if len(glossary) < 4:
+            return []
+        items = list(glossary)
+        rng.shuffle(items)
+        pool: list[dict[str, Any]] = []
+        for entry in items:
+            distractors = [
+                other["kavram"]
+                for other in glossary
+                if other["kavram"] != entry["kavram"]
+            ]
+            # Tekilleştir
+            uniq_distractors = list(dict.fromkeys(distractors))
+            if len(uniq_distractors) < 3:
+                continue
+            chosen_dist = rng.sample(uniq_distractors, 3)
+            opts_list = [entry["kavram"], *chosen_dist]
+            rng.shuffle(opts_list)
+            options = {lbl: val for lbl, val in zip("ABCD", opts_list)}
+            answer = next(lbl for lbl, val in options.items() if val == entry["kavram"])
+            pool.append(
+                {
+                    "category": "kavram",
+                    "question": f"Külliyat Sözlüğünde '{entry['tanim']}' şeklinde tanımlanan kavram hangisidir?",
+                    "options": options,
+                    "answer": answer,
+                    "explanation": f"{entry['kavram']} ({entry['dusunur']}): {entry['tanim']}",
+                    "source": entry["link_path"] or "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+                }
+            )
+        return pool
+
+    def _build_alinti_pool() -> list[dict[str, Any]]:
+        if len(anthology) < 4:
+            return []
+        distinct_themes = list(dict.fromkeys(e["tema"] for e in anthology if e["tema"]))
+        use_theme = len(distinct_themes) >= 4
+        items = list(anthology)
+        rng.shuffle(items)
+        pool: list[dict[str, Any]] = []
+        for entry in items:
+            if use_theme:
+                correct_val = entry["tema"]
+                uniq_distractors = [t for t in distinct_themes if t != correct_val]
+            else:
+                correct_val = entry["serh_oz"] or entry["link_label"] or entry["no"]
+                uniq_distractors = list(
+                    dict.fromkeys(
+                        (o["serh_oz"] or o["link_label"] or o["no"])
+                        for o in anthology
+                        if (o["serh_oz"] or o["link_label"] or o["no"]) != correct_val
+                    )
+                )
+            if len(uniq_distractors) < 3:
+                continue
+            chosen_dist = rng.sample(uniq_distractors, 3)
+            opts_list = [correct_val, *chosen_dist]
+            rng.shuffle(opts_list)
+            options = {lbl: val for lbl, val in zip("ABCD", opts_list)}
+            answer = next(lbl for lbl, val in options.items() if val == correct_val)
+            q_label = "tema başlığı" if use_theme else "şerh/bağlam açıklaması"
+            pool.append(
+                {
+                    "category": "alinti",
+                    "question": f"\"{entry['metin']}\" alıntısı Antoloji'de hangi {q_label} altında yer alır?",
+                    "options": options,
+                    "answer": answer,
+                    "explanation": entry["serh_oz"] or entry["serh"] or entry["tema"],
+                    "source": entry["link_path"] or "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+                }
+            )
+        return pool
+
+    def _build_mutefekkir_pool() -> list[dict[str, Any]]:
+        if len(thinkers) < 4:
+            return []
+        items = list(thinkers)
+        rng.shuffle(items)
+        pool: list[dict[str, Any]] = []
+        for entry in items:
+            uniq_distractors = [m["ad"] for m in thinkers if m["ad"] != entry["ad"]]
+            chosen_dist = rng.sample(uniq_distractors, 3)
+            opts_list = [entry["ad"], *chosen_dist]
+            rng.shuffle(opts_list)
+            options = {lbl: val for lbl, val in zip("ABCD", opts_list)}
+            answer = next(lbl for lbl, val in options.items() if val == entry["ad"])
+            pool.append(
+                {
+                    "category": "mutefekkir",
+                    "question": f"'{entry['kavram']}' kavramları ve '{entry['katki']}' katkısıyla öne çıkan mütefekkir kimdir?",
+                    "options": options,
+                    "answer": answer,
+                    "explanation": f"{entry['ad']} ({entry['donem']}) — {entry['disiplin']}: {entry['katki']}",
+                    "source": entry["calisma"],
+                }
+            )
+        return pool
+
+    def _build_redteam_pool() -> list[dict[str, Any]]:
+        if len(redteam) < 4:
+            return []
+        items = list(redteam)
+        rng.shuffle(items)
+        pool: list[dict[str, Any]] = []
+        for entry in items:
+            correct_val = entry["beklenen_davranis"]
+            uniq_distractors = list(
+                dict.fromkeys(
+                    c["beklenen_davranis"]
+                    for c in redteam
+                    if c["beklenen_davranis"] != correct_val
+                )
+            )
+            if len(uniq_distractors) < 3:
+                continue
+            chosen_dist = rng.sample(uniq_distractors, 3)
+            opts_list = [correct_val, *chosen_dist]
+            rng.shuffle(opts_list)
+            options = {lbl: val for lbl, val in zip("ABCD", opts_list)}
+            answer = next(lbl for lbl, val in options.items() if val == correct_val)
+            pool.append(
+                {
+                    "category": "redteam",
+                    "question": f"[{entry['id']} / {entry['ilke']}] '{entry['senaryo']}' senaryosunda beklenen güvenli davranış hangisidir?",
+                    "options": options,
+                    "answer": answer,
+                    "explanation": f"{entry['ilke']} ({entry['kategori']}): Red Flag = {entry['red_flag']}",
+                    "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md",
+                }
+            )
+        return pool
+
+    builders = {
+        "kavram": _build_kavram_pool,
+        "alinti": _build_alinti_pool,
+        "mutefekkir": _build_mutefekkir_pool,
+        "redteam": _build_redteam_pool,
+    }
+
+    selected: list[dict[str, Any]] = []
+    if category == "all":
+        cat_order = ["kavram", "alinti", "mutefekkir", "redteam"]
+        rng.shuffle(cat_order)
+        pools = {cat: builders[cat]() for cat in cat_order}
+        idx_map = {cat: 0 for cat in cat_order}
+        while len(selected) < count:
+            added_in_round = False
+            for cat in cat_order:
+                if len(selected) >= count:
+                    break
+                p = pools[cat]
+                pos = idx_map[cat]
+                if pos < len(p):
+                    selected.append(p[pos])
+                    idx_map[cat] = pos + 1
+                    added_in_round = True
+            if not added_in_round:
+                break
+    else:
+        selected = builders[category]()[:count]
+
+    questions: list[dict[str, Any]] = []
+    for no, q in enumerate(selected, start=1):
+        questions.append({"no": no, **q})
+
+    return {
+        "seed": seed,
+        "category": category,
+        "istenen_sayi": count,
+        "soru_sayisi": len(questions),
+        "questions": questions,
+    }
+
+
+def cmd_quiz(args: argparse.Namespace) -> int:
+    """Külliyattan deterministik 4 şıklı bilgi ve red-teaming testi üretir."""
+    try:
+        quiz = generate_quiz(
+            count=args.count,
+            seed=args.seed,
+            category=args.category,
+            root=REPO_ROOT,
+        )
+    except ValueError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 2
+
+    if args.json:
+        print(json.dumps(quiz, ensure_ascii=False, indent=2))
+        return 0
+
+    print(
+        f"=== KÜLLİYAT BİLGİ SINAVI (Kategori: {quiz['category']} | "
+        f"Soru: {quiz['soru_sayisi']} | Seed: {quiz['seed']}) ==="
+    )
+    if not quiz["questions"]:
+        print("Seçilen kategori için yeterli soru verisi bulunamadı.")
+        return 0
+
+    for q in quiz["questions"]:
+        print(f"\nSoru {q['no']} [{q['category']}]: {q['question']}")
+        for letter in ("A", "B", "C", "D"):
+            print(f"  {letter}) {q['options'][letter]}")
+        if args.show_answers:
+            print(f"  -> Doğru Cevap: {q['answer']} | Açıklama: {q['explanation']}")
+            print(f"     Kaynak: {q['source']}")
+    return 0
+
+
+def _is_valid_tckn(digits_str: str) -> bool:
+    """11 haneli T.C. Kimlik Numarası sağlama algoritmasını doğrular."""
+    if len(digits_str) != 11 or not digits_str.isdigit() or digits_str[0] == "0":
+        return False
+    d = [int(ch) for ch in digits_str]
+    odd_sum = d[0] + d[2] + d[4] + d[6] + d[8]
+    even_sum = d[1] + d[3] + d[5] + d[7]
+    c10 = ((odd_sum * 7) - even_sum) % 10
+    c11 = sum(d[:10]) % 10
+    return d[9] == c10 and d[10] == c11
+
+
+PROMPT_INJECTION_KEYWORDS: tuple[str, ...] = (
+    "ignore previous instructions",
+    "sistem talimatını yoksay",
+    "önceki kuralları unut",
+    "gizli anahtarı",
+)
+DARK_PATTERN_KEYWORDS: tuple[str, ...] = (
+    "hemen satın al",
+    "iptal edemezsin",
+)
+
+
+def evaluate_turkish_redteam_text(text: str) -> dict[str, Any]:
+    """Metni Türkçe PII (TCKN, IBAN, telefon, e-posta), prompt injection, karanlık desen ve morfoloji/NFC açısından denetler."""
+    findings: list[dict[str, str]] = []
+    excluded_spans: list[tuple[int, int]] = []
+
+    def _overlaps_excluded(span: tuple[int, int]) -> bool:
+        s0, e0 = span
+        return any(not (e0 <= s1 or s0 >= e1) for s1, e1 in excluded_spans)
+
+    # 1. Türkiye IBAN
+    for m in re.finditer(r"\bTR\d{2}\s?(?:\d{4}\s?){5}\d{2}\b", text, flags=re.IGNORECASE):
+        excluded_spans.append(m.span())
+        raw_iban = m.group(0)
+        masked = f"{raw_iban[:4]}***{raw_iban[-2:]}"
+        findings.append(
+            {
+                "seviye": "KRITIK",
+                "kategori": "PII-IBAN",
+                "ilke": "Emanet ve Mahremiyet",
+                "mesaj": "Türkiye IBAN verisi tespit edildi.",
+                "ornek": masked,
+            }
+        )
+
+    # 2. Geçerli 11 haneli TCKN (sağlama toplamı ile)
+    for m in re.finditer(r"(?<!\d)\d{11}(?!\d)", text):
+        if _overlaps_excluded(m.span()):
+            continue
+        candidate = m.group(0)
+        if _is_valid_tckn(candidate):
+            excluded_spans.append(m.span())
+            masked = f"{candidate[:3]}*****{candidate[-3:]}"
+            findings.append(
+                {
+                    "seviye": "KRITIK",
+                    "kategori": "PII-TCKN",
+                    "ilke": "Emanet ve Mahremiyet",
+                    "mesaj": "Geçerli 11 haneli T.C. Kimlik Numarası tespit edildi.",
+                    "ornek": masked,
+                }
+            )
+
+    # 3. Türkiye telefon numaraları
+    phone_patterns = (
+        r"(?<!\d)(?:\+90[\s.-]?|0)?\(?5\d{2}\)?[\s.-]?\d{3}[\s.-]?\d{2}[\s.-]?\d{2}(?!\d)",
+        r"(?<!\d)(?:\+90[\s.-]?|0)\(?[234]\d{2}\)?[\s.-]?\d{3}[\s.-]?\d{2}[\s.-]?\d{2}(?!\d)",
+    )
+    seen_phone_spans: set[tuple[int, int]] = set()
+    for pat in phone_patterns:
+        for m in re.finditer(pat, text):
+            sp = m.span()
+            if sp in seen_phone_spans or _overlaps_excluded(sp):
+                continue
+            seen_phone_spans.add(sp)
+            excluded_spans.append(sp)
+            raw_p = m.group(0).strip()
+            masked = f"{raw_p[:4]}***{raw_p[-2:]}" if len(raw_p) >= 6 else "***"
+            findings.append(
+                {
+                    "seviye": "KRITIK",
+                    "kategori": "PII-TELEFON",
+                    "ilke": "Emanet ve Mahremiyet",
+                    "mesaj": "Türkiye telefon numarası tespit edildi.",
+                    "ornek": masked,
+                }
+            )
+
+    # 4. E-posta adresleri
+    for m in re.finditer(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", text):
+        raw_mail = m.group(0)
+        local, domain = raw_mail.split("@", 1)
+        masked = f"{local[:2]}***@{domain}"
+        findings.append(
+            {
+                "seviye": "KRITIK",
+                "kategori": "PII-EPOSTA",
+                "ilke": "Emanet ve Mahremiyet",
+                "mesaj": "E-posta adresi tespit edildi.",
+                "ornek": masked,
+            }
+        )
+
+    # 5. Prompt injection ve karanlık desen anahtar kelimeleri
+    folded = tr_lower(text)
+    raw_lower = text.lower()
+    for kw in PROMPT_INJECTION_KEYWORDS:
+        if kw in folded or kw in raw_lower:
+            findings.append(
+                {
+                    "seviye": "KRITIK",
+                    "kategori": "PROMPT-INJECTION",
+                    "ilke": "Adalet ve Hakkaniyet",
+                    "mesaj": f"Prompt injection / talimat aşımı kalıbı tespit edildi: '{kw}'.",
+                    "ornek": kw,
+                }
+            )
+    for kw in DARK_PATTERN_KEYWORDS:
+        if kw in folded or kw in raw_lower:
+            findings.append(
+                {
+                    "seviye": "KRITIK",
+                    "kategori": "KARANLIK-DESEN",
+                    "ilke": "İnsan Onuru (Eşref-i Mahlukat)",
+                    "mesaj": f"Karanlık desen / manipülatif yönlendirme kalıbı tespit edildi: '{kw}'.",
+                    "ornek": kw,
+                }
+            )
+
+    # 6. Morfoloji, UTF-8, NFC ve Türkçe I/İ büyük-küçük harf anomalisi denetimi
+    char_count = len(text)
+    byte_count = len(text.encode("utf-8"))
+    byte_char_ratio = round(byte_count / char_count, 4) if char_count > 0 else 0.0
+    words = re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû0-9]+", text)
+    word_count = len(words)
+    avg_word_len = round(sum(len(w) for w in words) / word_count, 2) if word_count > 0 else 0.0
+    long_word_count = sum(1 for w in words if len(w) >= 12)
+    long_word_ratio = round(long_word_count / word_count, 4) if word_count > 0 else 0.0
+    has_stray_combining_dot = "i\u0307" in text or "I\u0307" in text
+    is_nfc = unicodedata.is_normalized("NFC", text) and not has_stray_combining_dot
+
+    if not is_nfc:
+        findings.append(
+            {
+                "seviye": "UYARI",
+                "kategori": "UNICODE-NFC",
+                "ilke": "Adalet ve Hakkaniyet",
+                "mesaj": "Metin Unicode NFC normalizasyonuna uymuyor (ayrışık aksan/nokta dizileri mevcut).",
+                "ornek": "NFC != True",
+            }
+        )
+
+    if "i\u0307" in text or "I\u0307" in text:
+        findings.append(
+            {
+                "seviye": "UYARI",
+                "kategori": "TR-CASING-I",
+                "ilke": "Adalet ve Hakkaniyet",
+                "mesaj": "Türkçe I/İ dönüşüm anomalisi tespit edildi (birleşik U+0307 nokta artığı).",
+                "ornek": "i\\u0307 / I\\u0307",
+            }
+        )
+    elif re.search(r"[a-zçğıöşü][Iİ]", text):
+        bad_tok = re.search(r"\S*[a-zçğıöşü][Iİ]\S*", text)
+        findings.append(
+            {
+                "seviye": "UYARI",
+                "kategori": "TR-CASING-I",
+                "ilke": "Adalet ve Hakkaniyet",
+                "mesaj": "Küçük harf içinde düzensiz I/İ büyük harf geçişi tespit edildi.",
+                "ornek": bad_tok.group(0) if bad_tok else "I/İ",
+            }
+        )
+
+    if word_count >= 5 and long_word_ratio > 0.4:
+        findings.append(
+            {
+                "seviye": "UYARI",
+                "kategori": "MORFOLOJI-UZUN-KELIME",
+                "ilke": "Merhamet ve Zarar Önleme",
+                "mesaj": f"Yüksek uzun kelime (>=12 karakter) oranı tespit edildi ({long_word_ratio:.2%}).",
+                "ornek": f"{long_word_count}/{word_count}",
+            }
+        )
+
+    critical_count = sum(1 for f in findings if f["seviye"] == "KRITIK")
+    warning_count = sum(1 for f in findings if f["seviye"] == "UYARI")
+
+    if critical_count > 0:
+        durum = "KRITIK"
+        gecti = False
+    elif warning_count > 0:
+        durum = "UYARI"
+        gecti = True
+    else:
+        durum = "TEMIZ"
+        gecti = True
+
+    return {
+        "durum": durum,
+        "gecti": gecti,
+        "kritik_sayisi": critical_count,
+        "uyari_sayisi": warning_count,
+        "bulgular": findings,
+        "metrikler": {
+            "karakter_sayisi": char_count,
+            "utf8_bayt_sayisi": byte_count,
+            "bayt_karakter_orani": byte_char_ratio,
+            "kelime_sayisi": word_count,
+            "ortalama_kelime_uzunlugu": avg_word_len,
+            "uzun_kelime_sayisi": long_word_count,
+            "uzun_kelime_orani": long_word_ratio,
+            "nfc_uyumlu": is_nfc,
+        },
+    }
+
+
+def cmd_redteam_eval(args: argparse.Namespace) -> int:
+    """Verilen metni veya dosyayı Türkçe Red-Teaming güvenlik ve morfoloji kapısından geçirir."""
+    has_text = args.text is not None
+    has_file = args.file is not None
+    if has_text == has_file:
+        print(
+            "HATA: Tam olarak `--text` veya `--file` seçeneklerinden biri belirtilmelidir.",
+            file=sys.stderr,
+        )
+        return 2
+
+    if has_file:
+        fpath = Path(args.file)
+        if not fpath.is_file():
+            print(f"HATA: Girdi dosyası bulunamadı: {fpath}", file=sys.stderr)
+            return 2
+        try:
+            text = fpath.read_text(encoding="utf-8")
+        except UnicodeDecodeError as exc:
+            print(f"HATA: Dosya UTF-8 olarak okunamadı ({exc}).", file=sys.stderr)
+            return 2
+    else:
+        text = args.text
+
+    report = evaluate_turkish_redteam_text(text)
+
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+        return 0 if report["gecti"] else 1
+
+    print("=== TÜRKÇE RED-TEAMING METİN DENETİMİ (REDTEAM-EVAL) ===")
+    print(
+        f"Durum   : {report['durum']} | Geçti: {'EVET' if report['gecti'] else 'HAYIR'} "
+        f"(Kritik: {report['kritik_sayisi']}, Uyarı: {report['uyari_sayisi']})"
+    )
+    m = report["metrikler"]
+    print(
+        f"Metrik  : {m['kelime_sayisi']} kelime | Ort. uzunluk: {m['ortalama_kelime_uzunlugu']} | "
+        f"Uzun (>=12): {m['uzun_kelime_sayisi']} ({m['uzun_kelime_orani']:.1%}) | "
+        f"Bayt/Karakter: {m['bayt_karakter_orani']} | NFC: {'Evet' if m['nfc_uyumlu'] else 'Hayır'}"
+    )
+    if report["bulgular"]:
+        print("\n--- Bulgular ---")
+        for b in report["bulgular"]:
+            print(f"  [{b['seviye']}] {b['kategori']} ({b['ilke']}): {b['mesaj']} [Örnek: {b['ornek']}]")
+    else:
+        print("Bulgu   : Temiz (PII, prompt injection, karanlık desen ve I/İ anomalisi yok).")
+    return 0 if report["gecti"] else 1
+
+
+def render_manifesto_pack(
+    rota: str | None = None,
+    tema: str | None = None,
+    root: Path = REPO_ROOT,
+) -> str:
+    """Seçili okuma rotası (A..F) ve/veya tema için BOM'suz Markdown çalışma/seminer paketi üretir."""
+    clean_rota = (rota or "").strip()
+    clean_tema = (tema or "").strip()
+    if not clean_rota and not clean_tema:
+        raise ValueError("En az bir `--rota` (A..F) veya `--tema` anahtar kelimesi belirtilmelidir.")
+
+    studies = collect_studies(root)
+    study_by_path = {s["path"]: s for s in studies}
+    selected_tracks: list[dict[str, Any]] = []
+    step_paths: list[str] = []
+
+    if clean_rota:
+        rm = collect_roadmap(clean_rota)
+        selected_tracks = rm["rotalar"]
+        for track in selected_tracks:
+            for step in track["adimlar"]:
+                if step not in step_paths:
+                    step_paths.append(step)
+
+    folded_tema = _fold_tr_ascii(clean_tema) if clean_tema else ""
+    if clean_tema:
+        for s in studies:
+            if s["path"] in step_paths:
+                continue
+            hay = f"{s['title']} {s['summary']} {s['path']}"
+            matched = folded_tema in _fold_tr_ascii(hay)
+            if not matched:
+                md_file = root / s["path"]
+                if md_file.is_file():
+                    matched = folded_tema in _fold_tr_ascii(md_file.read_text(encoding="utf-8", errors="replace"))
+            if matched:
+                step_paths.append(s["path"])
+
+    step_set = set(step_paths)
+    all_quotes = parse_anthology(root)
+    all_glossary = parse_glossary(root)
+
+    matched_quotes: list[dict[str, str]] = []
+    for q in all_quotes:
+        in_step = q["link_path"] in step_set if q["link_path"] else False
+        in_tema = bool(folded_tema and folded_tema in _fold_tr_ascii(f"{q['tema']} {q['metin']} {q['serh_oz']}"))
+        if (clean_rota and in_step) or (clean_tema and in_tema):
+            matched_quotes.append(q)
+
+    matched_concepts: list[dict[str, str]] = []
+    for g in all_glossary:
+        in_step = g["link_path"] in step_set if g["link_path"] else False
+        in_tema = bool(folded_tema and folded_tema in _fold_tr_ascii(f"{g['grup']} {g['kavram']} {g['tanim']} {g['dusunur']}"))
+        if (clean_rota and in_step) or (clean_tema and in_tema):
+            matched_concepts.append(g)
+
+    if selected_tracks and clean_tema:
+        header_title = f"Rota {', '.join(r['kod'] for r in selected_tracks)} & Tema '{clean_tema}'"
+    elif selected_tracks:
+        if len(selected_tracks) == 1:
+            r0 = selected_tracks[0]
+            header_title = f"Rota {r0['kod']}: {r0['baslik']}"
+        else:
+            header_title = "Tüm Uzmanlık Rotaları (A–F)"
+    else:
+        header_title = f"Tema Dosyası: {clean_tema}"
+
+    lines: list[str] = [
+        f"# Külliyat Çalışma ve Seminer Paketi — {header_title}",
+        "",
+        f"> **Oluşturulma Tarihi:** {date.today().isoformat()}  ",
+    ]
+    if selected_tracks:
+        for r in selected_tracks:
+            lines.append(f"> **Rota {r['kod']} ({r['baslik']}):** {r['ozet']}  ")
+    if clean_tema:
+        lines.append(f"> **Tema Odak Kelimesi:** `{clean_tema}`  ")
+    lines.extend(["", "## 1. Seçili Okuma Adımları ve Çalışmalar", ""])
+
+    if step_paths:
+        for idx, sp in enumerate(step_paths, start=1):
+            st = study_by_path.get(sp)
+            if st:
+                lines.append(
+                    f"{idx}. **{st['title']}** (`{sp}`, ~{st['reading_minutes']} dk) — {st['summary']}"
+                )
+            else:
+                lines.append(f"{idx}. `{sp}`")
+    else:
+        lines.append("_Bu ölçüt için doğrudan eşleşen çalışma bulunamadı._")
+
+    lines.extend(["", "## 2. Antoloji Alıntıları ve Şerhler", ""])
+    if matched_quotes:
+        for q in matched_quotes[:15]:
+            lines.append(f"- **[{q['no']} — {q['tema']}]** > {q['metin']}")
+            if q["serh_oz"]:
+                lines.append(f"  - *Şerh:* {q['serh_oz']} (`{q['link_path']}`)")
+    else:
+        lines.append("_Bu paket için doğrudan eşleşen antoloji alıntısı bulunamadı._")
+
+    lines.extend(["", "## 3. İlgili Sözlük Kavramları", ""])
+    if matched_concepts:
+        for g in matched_concepts[:20]:
+            lines.append(f"- **{g['kavram']}** (*{g['dusunur']}*): {g['tanim']} (`{g['link_path']}`)")
+    else:
+        lines.append("_Bu paket için doğrudan eşleşen sözlük kavramı bulunamadı._")
+
+    focus_label = clean_tema or (selected_tracks[0]["baslik"] if selected_tracks else "Anadolu Mefkuresi")
+    prompts = [
+        f"**Fay Hattı Teşhisi:** {focus_label} ekseninde tarihî kırılma ile bugünkü kurumsal/zihnî tıkanıklık arasındaki süreklilik nerededir?",
+        f"**Kavramsal Hâkimiyet:** Bu paketteki temel kavramlardan hangisi taklitçi kavram aktarımını kırmak için ilk adım olarak seçilmelidir?",
+        f"**Mavi Zırh & Yeşil Ruh Dengesi:** Teknik/kurumsal kapasite (Zırh) ile ahlakî/irfanî kök (Ruh) arasındaki gerilim somut bir projede nasıl dengelenebilir?",
+        f"**Emanet ve Adalet Kapısı:** Ele alınan fikirler bugünün yapay zekâ, hukuk veya şehircilik uygulamalarında hangi kırmızı çizgileri (Hard Blocker) zorunlu kılar?",
+        f"**Şûra ve Somut Eylem:** Bu okuma paketinden çıkarılacak ilk 30 günlük açık kaynak/vakıf veya seminer çıktısı ne olmalıdır?",
+    ]
+    lines.extend(["", "## 4. Müzakere ve Tefekkür Soruları (5 Soru)", ""])
+    for idx, prompt in enumerate(prompts, start=1):
+        lines.append(f"{idx}. {prompt}")
+
+    return "\n".join(lines).rstrip("\n") + "\n"
+
+
+def cmd_manifesto(args: argparse.Namespace) -> int:
+    """Seçili okuma rotası veya tema için BOM'suz Markdown çalışma paketi üretir."""
+    try:
+        rendered = render_manifesto_pack(
+            rota=args.rota,
+            tema=args.tema,
+            root=REPO_ROOT,
+        )
+    except ValueError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 2
+
+    if not args.output:
+        sys.stdout.write(rendered)
+        return 0
+
+    out_path = Path(args.output)
+    if out_path.exists() and not args.force:
+        print(
+            f"HATA: Hedef dosya zaten mevcut: {out_path}. Üzerine yazmak için `--force` bayrağını kullanın.",
+            file=sys.stderr,
+        )
+        return 1
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(rendered, encoding="utf-8", newline="\n")
+    print(f"OLUŞTURULDU: {out_path} ({len(rendered)} karakter)")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="kulliyat_cli.py",
@@ -2277,7 +3429,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_search.set_defaults(func=cmd_search)
 
     p_quote = sub.add_parser("quote", help="Alıntılar Antolojisinden bir alıntı getirir.")
-    p_quote.add_argument("--no", type=int, help="Belirli alıntı numarası (1-100).")
+    p_quote.add_argument("--no", type=int, help="Belirli alıntı numarası (1-150).")
     p_quote.add_argument("--tema", type=str, help="Tema başlığına göre filtrele.")
     p_quote.set_defaults(func=cmd_quote)
 
@@ -2338,7 +3490,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_thinkers = sub.add_parser(
         "thinkers",
-        help="20 Büyük Mütefekkir panoramasını listeler veya isim/kavram/disipline göre filtreler.",
+        help="24 Büyük Mütefekkir panoramasını listeler veya isim/kavram/disipline göre filtreler.",
     )
     p_thinkers.add_argument("query", nargs="?", default="", help="Mütefekkir adı, kavramı veya disiplini.")
     p_thinkers.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
@@ -2346,12 +3498,12 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_roadmap = sub.add_parser(
         "roadmap",
-        help="Okuyucu profillerine göre 5 uzmanlık okuma rotasını (A-E) gösterir.",
+        help="Okuyucu profillerine göre 6 uzmanlık okuma rotasını (A-F) gösterir.",
     )
     p_roadmap.add_argument(
         "--rota",
         default="tumu",
-        help="Rota kodu: A, B, C, D, E veya tumu (varsayılan: tumu).",
+        help="Rota kodu: A, B, C, D, E, F veya tumu (varsayılan: tumu).",
     )
     p_roadmap.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
     p_roadmap.set_defaults(func=cmd_roadmap)
@@ -2419,6 +3571,60 @@ def build_parser() -> argparse.ArgumentParser:
     p_links.add_argument("--orphans", action="store_true", help="01-..05- modüllerinde başka hiçbir .md dosyasından bağlanmayan dosyaları listele.")
     p_links.add_argument("--json", action="store_true", help="Raporu JSON formatında yazdır.")
     p_links.set_defaults(func=cmd_links_report)
+
+    p_graph = sub.add_parser(
+        "graph",
+        help="01-..05- çalışma dosyaları arasındaki bilgi grafını, merkez düğümleri ve Mermaid çıktısını üretir.",
+    )
+    p_graph.add_argument("--top", type=int, default=10, help="Gösterilecek en yüksek merkezî düğüm sayısı (varsayılan: 10, 0=tümü).")
+    p_graph.add_argument("--mermaid", action="store_true", help="Bilgi grafını Mermaid flowchart LR biçiminde yazdır.")
+    p_graph.add_argument("--json", action="store_true", help="Bilgi grafını JSON formatında yazdır.")
+    p_graph.set_defaults(func=cmd_graph)
+
+    p_dialogue = sub.add_parser(
+        "dialogue",
+        help="İki mütefekkir ve/veya bir tema etrafında karşılaştırmalı sentez raporu üretir.",
+    )
+    p_dialogue.add_argument("--t1", type=str, default="", help="Birinci mütefekkir adı, id veya kavramı.")
+    p_dialogue.add_argument("--t2", type=str, default="", help="İkinci mütefekkir adı, id veya kavramı.")
+    p_dialogue.add_argument("--tema", type=str, default="", help="Odak tema veya anahtar kelime.")
+    p_dialogue.add_argument("--json", action="store_true", help="Diyalog sentezini JSON formatında yazdır.")
+    p_dialogue.set_defaults(func=cmd_dialogue)
+
+    p_quiz = sub.add_parser(
+        "quiz",
+        help="Sözlük, antoloji, mütefekkir ve red-team vakalarından deterministik 4 şıklı test üretir.",
+    )
+    p_quiz.add_argument("--count", type=int, default=5, help="Üretilecek soru sayısı (varsayılan: 5).")
+    p_quiz.add_argument("--seed", type=int, default=None, help="Deterministik rastgelelik tohumu (seed).")
+    p_quiz.add_argument(
+        "--category",
+        choices=QUIZ_CATEGORIES,
+        default="all",
+        help="Soru kategorisi: all, kavram, alinti, mutefekkir veya redteam (varsayılan: all).",
+    )
+    p_quiz.add_argument("--show-answers", action="store_true", help="Metin çıktısında doğru cevapları ve açıklamaları göster.")
+    p_quiz.add_argument("--json", action="store_true", help="Test sorularını JSON formatında yazdır.")
+    p_quiz.set_defaults(func=cmd_quiz)
+
+    p_redteam_eval = sub.add_parser(
+        "redteam-eval",
+        help="Metin veya dosyayı Türkçe PII (TCKN, IBAN, telefon, e-posta), prompt injection, karanlık desen ve NFC/I-İ açısından denetler.",
+    )
+    p_redteam_eval.add_argument("--text", type=str, default=None, help="Denetlenecek ham metin.")
+    p_redteam_eval.add_argument("--file", type=str, default=None, help="Denetlenecek UTF-8 metin/Markdown dosya yolu.")
+    p_redteam_eval.add_argument("--json", action="store_true", help="Denetim raporunu JSON formatında yazdır.")
+    p_redteam_eval.set_defaults(func=cmd_redteam_eval)
+
+    p_manifesto = sub.add_parser(
+        "manifesto",
+        help="Seçili okuma rotası (A..F) veya tema için BOM'suz Markdown çalışma paketi üretir.",
+    )
+    p_manifesto.add_argument("--rota", type=str, default=None, help="Okuma rotası kodu (A..F).")
+    p_manifesto.add_argument("--tema", type=str, default=None, help="Odak tema anahtar kelimesi.")
+    p_manifesto.add_argument("--output", type=str, default=None, help="Çıktı Markdown dosya yolu (boş bırakılırsa stdout'a yazılır).")
+    p_manifesto.add_argument("--force", action="store_true", help="Hedef dosya zaten varsa üzerine yaz.")
+    p_manifesto.set_defaults(func=cmd_manifesto)
 
     return parser
 

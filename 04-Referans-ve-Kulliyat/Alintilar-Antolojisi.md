@@ -1,12 +1,12 @@
 [← Ana Sayfa](../README.md) | [Modül 4 Dizini](README.md)
 
-# Külliyattan Seçkin Alıntılar Antolojisi (100 Kaynak Metin ve Öz)
+# Külliyattan Seçkin Alıntılar Antolojisi (150 Kaynak Metin ve Öz)
 
 ![Modül 04: Alıntılar Antolojisi](../assets/alintilar-antolojisi-banner.jpg)
 
 > *"Bir medeniyetin dirilişi, önce onun büyük cümlelerini ve kavramlarını yeniden hatırlamakla başlar."*
 
-Bu antoloji, depomuzda incelenen mütefekkir ve şairlerin **doğrudan bilinen vecizeleri, mısraları ve eserlerinden süzülmüş tematik özleri** bir araya getirir. Toplam **100 kayıt**, altı tematik bölümde toplanmış olup her biri kaynağı, şerhi ve ilgili çalışma bağlantısıyla sunulmuştur.
+Bu antoloji, depomuzda incelenen mütefekkir ve şairlerin **doğrudan bilinen vecizeleri, mısraları ve eserlerinden süzülmüş tematik özleri** bir araya getirir. Toplam **150 kayıt**, yedi tematik bölümde toplanmış olup her biri kaynağı, şerhi ve ilgili çalışma bağlantısıyla sunulmuştur.
 
 ---
 
@@ -331,6 +331,160 @@ Bu antoloji, depomuzda incelenen mütefekkir ve şairlerin **doğrudan bilinen v
 
 100. > **Eserden Öz (*Büyük Sentez*):** Hiçbir değerimizi dışlamadan Gökalp'in sistemini Nursi ve Akif'in imanıyla, Güngör'ün ilmini Topçu ve Arvasi'nin irfanıyla, Kemal Tahir'in yerliliğini Aliya İzzetbegoviç, Duralı, Cansever, Ülgener ve Karakoç'un ufkuyla birleştirdiğimizde 2030–2080 Altın Çağı'nın haritası tamamlanır.  
      **Şerh:** Projenin ana sentez cümlesi. → [Kronoloji ve Fikir Haritası](Kronoloji-ve-Fikir-Haritasi.md)
+
+---
+
+## 🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı
+
+101. > *"Büyük işler büyük fedakârlık ve sebat ile olur; milletin terakkisi, kuru haykırışla değil, mektep, matbuat ve cemiyet-i hayriye ile mümkündür."* — **İsmail Gaspıralı** (*Tercüman*)  
+     **Şerh:** Avrasya Türk-İslam uyanışının sloganla değil kurum, eğitim ve sivil vakıfla inşa edileceği gerçeği. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)
+
+102. > **Eserden Öz (*Tercüman* — İsmail Gaspıralı):** İstanbul'da hamalın da Kaşgar'da devecinin de anlayabileceği sade ve müşterek bir edebî Türkçe kurulmadıkça Kırım, Kazan, Kafkasya ve Türkistan aynı fikir ve ilim halkasında buluşamaz.  
+     **Şerh:** Parçalanmış lehçeleri aşan *Dilde Birlik* ve *Dijital Cedidizm* stratejisinin kökü. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)
+
+103. > **Eserden Öz (*Hoca-i Sıbyan* ve *Usûl-i Cedid* — İsmail Gaspıralı):** Harflerin uzun adlarını yıllarca ezberleten donuk usul yerine ses temelli *Usûl-i Savtiye* ile kırk günde hem Türkçe hem Kur'an okutan mektep; dini fenle, ahlakı hesapla birleştirir.  
+     **Şerh:** Devlet zoru olmadan sivil iradeyle 5.000+ mektebe ulaşan pedagojik devrim. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)
+
+104. > **Eserden Öz (*Darürrahat Müslümanları* — İsmail Gaspıralı):** İslam dünyasının içine düştüğü zilletin sebebi dinin kendisi değil, dini hurafe ve tembellik perdesinin ardına hapsedip ilmi, fenni, teşkilatı ve çalışmayı terk etmektir.  
+     **Şerh:** İmanla aklı, ahlakla sanatı yeniden nikâhlayan İslamî diriliş ütopyası. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)
+
+105. > **Eserden Öz (*Frengistan Mektupları* — İsmail Gaspıralı):** Batı'nın fabrikalarını, laboratuvarlarını, dakikliğini ve çalışma disiplinini müminin yitiği bilip almak gerekir; ancak ruhsuz materyalizmini ve sömürgeci kibrini taklit etmeden kendi vahiy cevherimizi korumalıyız.  
+     **Şerh:** Taklitçi *müstağriplik* ile içe kapanmacı atalet arasındaki yapıcı çıkış yolu. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)
+
+106. > **Eserden Öz (*Âlem-i Nisvan* — İsmail Gaspıralı):** Annesi ilimden ve şahsiyet terbiyesinden mahrum bırakılmış bir milletin evladı özgür ve âlim olamaz; kadınların eğitimi milletin kendi istikbaline yaptığı en asli yatırımdır.  
+     **Şerh:** Kadın onurunu seküler taklitçiliğe de cahilî taassuba da kurban etmeyen Cedidî eğitim ufku. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)
+
+107. > **Eserden Öz (*Tercüman* ve *Cemiyet-i Hayriye* Yazıları — İsmail Gaspıralı):** Kuru nutuklarla ve salt memuriyet hevesiyle istikbal kurulmaz; milletin sermayesini, zanaatını, mühendisliğini ve ticaretini *Cemiyet-i Hayriye* vakıflarıyla birleştirmek şarttır.  
+     **Şerh:** *İşte Birlik* ilkesinin 21. yüzyıl *Dijital Vakıf* ve *Sovereign Stack* karşılığı. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)
+
+108. > *"Dinle bu ney neler hikâyet eder; / Ayrılıklardan şikâyet eder."* — **Mevlânâ Celâleddîn-i Rûmî** (*Mesnevî*)  
+     **Şerh:** Modern insanın varoluşsal yalnızlığını (*anomi*) aslî kaynağından kopuş olarak okuyan ontolojik teşhis. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)
+
+109. > *"Biz pergel gibiyiz: Bir ayağımız şeriat üzerinde sağlamca sabittir; diğer ayağımızla yetmiş iki milleti dolaşırız."* — **Mevlânâ Celâleddîn-i Rûmî** (Hikmet Geleneği)  
+     **Şerh:** Kökte sarsılmaz ilke ile ufukta evrensel ilim ve diyalog açıklığını birleştiren *Dışlamadan Sentez* geometrisi. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)
+
+110. > **Eserden Öz (*Fîhi Mâ Fîh* — Mevlânâ Celâleddîn-i Rûmî):** Dar çıkarcı akıl (*akl-ı cüz'î*) insanı ancak kapıya kadar getirir; varlığın bütününü ve hakikatin sırrını gören hikmet aklı (*akl-ı küllî*) ise aşkla, tefekkürle ve kibri terk etmekle açılır.  
+     **Şerh:** Soğuk teknik hesapçılığın ötesinde merhamet ve hikmet merkezli mühendislik ölçüsü. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)
+
+111. > *"Yaratılanı severiz, Yaradan'dan ötürü."* — **Yunus Emre** (*Divan*)  
+     **Şerh:** İnsanı köksüz hümanizme değil, tevhid ve emanet bilincine bağlayan merhamet ontolojisi. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)
+
+112. > *"Bir kez gönül yıktın ise bu kıldığın namaz değil; / Yetmiş iki millet dahi elin yüzün yumaz değil."* — **Yunus Emre** (*Divan*)  
+     **Şerh:** Şekilci dindarlığa ve öfke/nefret üreten dijital algoritmalara karşı *Gönül Yapma* ahlakı. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)
+
+113. > **Eserden Öz (*Risaletü'n-Nushiyye* — Yunus Emre):** İnsanın gönül ülkesinde kibir, tamah ve öfke ordularıyla kanaat, sabır ve tevazu orduları savaşır; dış dünyada adalet kurmak önce bu iç savaşı kazanmakla mümkündür.  
+     **Şerh:** Anadolu irfanının nefis terbiyesi ve ahlak psikolojisi şaheseri. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)
+
+114. > *"İncinsen de incitme; ilimden gidilmeyen yolun sonu karanlıktır."* — **Hacı Bektaş-ı Veli** (*Makâlât* Geleneği)  
+     **Şerh:** Akıl ve ilim rehberliğini şefkat ve özdenetim disipliniyle birleştiren Anadolu irfan düsturu. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)
+
+115. > **Eserden Öz (*Makâlât* — Hacı Bektaş-ı Veli):** Manevî olgunlaşma *Dört Kapı Kırk Makam* silsilesiyle yaşanan aşamalı bir eğitim ve özdenetim yoludur; ilkesiz tasavvuf da kalpsiz şekilcilik de insanı hakikate ulaştırmaz.  
+     **Şerh:** *Bacıyan-ı Rum* ve *Abdalân-ı Rum* ile toplumu ayağa kaldıran pedagojik omurga. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)
+
+116. > **Eserden Öz (*İhsâü'l-Ulûm* ve *Kitâbü'l-Mille* — Farabi):** İlimlerin tasnifi insanı hakikatten koparmak için değil, akıl ile vahyi aynı hikmet kaynağında buluşturup erdemli toplumun adil yönetimini inşa etmek içindir.  
+     **Şerh:** *Kâinat Okulu* müfredatında disiplinler arası ilim bütünlüğünün klasik temeli. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)
+
+117. > **Eserden Öz (*el-Kanun fi't-Tıb* — İbn Sina):** Tıp yalnızca bozulmuş bir organı kesip biçen mekanik bir zanaat değil; mizaç, beden, ruh, çevre ve ahlak dengesini (*itidal*) geri çağıran bütünsel bir şifa ilmidir.  
+     **Şerh:** Transhümanist tahakküm karşısında *fıtratı onaran* tıbbî hikmet ölçüsü. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)
+
+118. > **Eserden Öz (*eş-Şifâ* ve *el-İşârât* — İbn Sina):** Bilgi duyularla başlar ve burhanî akıl yürütmeyle kesinleşir; ancak akleden insan ruhu maddî bileşenlere indirgenemeyen aşkın bir cevherdir.  
+     **Şerh:** İslam felsefesinde bilimsel kesinlik ile metafizik derinliği birleştiren epistemoloji. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)
+
+119. > **Eserden Öz (*Tahkîku Mâ li'l-Hind* — Ebû Reyhân el-Bîrûnî):** Hakikati arayan âlim, kendi peşin hükümlerini ve taassubu bir kenara bırakıp farklı kültürleri ve tabiat yasalarını doğrudan gözlem, ölçüm ve dürüstlükle incelemek zorundadır.  
+     **Şerh:** Karşılaştırmalı medeniyet araştırması ve deneysel nesnelliğin İslam bilimindeki zirvesi. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)
+
+120. > **Eserden Öz (*el-Kanûnü'l-Mes'ûdî* ve *el-Âsârü'l-Bâkiye* — Biruni):** Astronomi, matematik ve tabiat araştırması Allah'ın kâinata koyduğu hikmetli nizamı okumaktır; doğruluk tutkusu ve emek disiplini olmadan hiçbir ilim meyve vermez.  
+     **Şerh:** 1. Halka *İbn Sina–Farabi–Biruni* bilim enstitüleri modelinin tarihsel ilhamı. → [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)
+
+121. > *"Akıl neredeyse ululuk oradadır; bilgi kimdeyse büyüklük ondadır."* — **Yusuf Has Hacib** (*Kutadgu Bilig*)  
+     **Şerh:** Türk-İslam devlet geleneğinde iktidarı bilgi, adalet ve töre (*könilik*) ile meşrulaştıran kurucu beyit. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)
+
+122. > **Eserden Öz (*Siyasetnâme* — Nizamülmülk):** Devletin bekası yalnızca ordunun kalabalığıyla değil; adaletin tesisi, ehil memurların seçimi, mazlumun doğrudan sesini duyurabileceği mezalim meclisleri ve denetim dengesiyle sağlanır.  
+     **Şerh:** *Kerim Devlet* ve *Tahkim Divanı* kurumsal hesap verebilirliğinin Selçuklu kökü. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)
+
+123. > **Eserden Öz (*Dîvânu Lugâti't-Türk* — Kaşgarlı Mahmud):** Dil yalnızca iletişim aracı değil, bir milletin tarihî coğrafyasını, boylarını, atasözlerini ve medeniyet hafızasını muhafaza eden canlı hazinedir; Türkçeyi işlemek haysiyet davasıdır.  
+     **Şerh:** *Türkçe Veri Egemenliği* ve *tokenizer adaleti* mücadelesinin bin yıllık dayanağı. → [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md)
+
+124. > *"İlim kesbiyle pâye-i rif'at / Arzû-yı muhâl imiş ancak; / Aşk imiş her ne var âlemde, / İlm bir kıyl ü kâl imiş ancak."* — **Fuzulî** (*Türkçe Divan*)  
+     **Şerh:** Aşktan, gayeden ve vicdandan koparılmış kuru malumatın insana gerçek yücelik veremeyeceği ikazı. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)
+
+125. > *"Selâm verdim rüşvet değildir deyü almadılar."* — **Fuzulî** (*Şikâyetnâme*)  
+     **Şerh:** Bürokrasiyi çürüten rüşvet, kayırmacılık ve kurumsal yozlaşmaya karşı klasik edebiyatın en keskin adalet hicvi. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)
+
+126. > **Eserden Öz (*İslam'da Bilim ve Teknik* — Fuat Sezgin):** İslam medeniyeti sekiz yüz yıl boyunca insanlığın en büyük bilim ve teknik üreticisi olmuş, Rönesans'ın temellerini atmıştır; bu tarihî özgüveni diriltmeden yeniden kurucu özne olunamaz.  
+     **Şerh:** Bilim tarihindeki aşağılık kompleksini yıkan ampirik ve belgesel şahitlik. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)
+
+127. > **Eserden Öz (*Özgürlüğe Kaçışım* — Aliya İzzetbegoviç):** Zindanın dört duvarı insanın bedenini hapsedebilir; fakat tefekkürü, estetik duyarlılığı, ilim merakını ve vicdan özgürlüğünü teslim almadıkça ruhun hürriyeti kırılmaz.  
+     **Şerh:** Kuşatma ve esaret şartlarında dahi sönmeyen entelektüel ve ahlakî direniş bilinci. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)
+
+128. > **Eserden Öz (*Özgürlüğe Kaçışım* — Aliya İzzetbegoviç):** Kötülüğe karşı mücadelede en büyük imtihan zalimin yöntemlerini benimsememektir; hukuk ve merhametten vazgeçen bir zafer, dışarıda kazanılmış görünse bile içeride kaybedilmiş bir yenilgidir.  
+     **Şerh:** Savaş ve kriz hukukunda insan onurunu koruyan değişmez ahlakî kırmızı çizgi. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)
+
+129. > **Eserden Öz (*Tarihe Tanıklığım* — Aliya İzzetbegoviç):** Kuşatılmış bir halk ancak iç dayanışmasını, ahlakî tutarlılığını ve diplomasi gerçekçiliğini birleştirdiğinde tarihin öznesi kalabilir; ağır bir barış dahi halkı yok oluştan koruyan yeni bir inşa eşiği olabilir.  
+     **Şerh:** Dayton tecrübesinden *4. Halka* kurumsal hazırlık ve caydırıcılık dersleri. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)
+
+130. > **Eserden Öz (*İslam Deklarasyonu* — Aliya İzzetbegoviç):** Müslüman toplumları geri bırakan asıl etken dış güçler değil, içerideki cehalet, taklitçilik, istibdat ve düşünce ataletidir; özgür eleştiri ve meşveret olmadan diriliş doğmaz.  
+     **Şerh:** *Hutbe-i Şamiye* özeleştirisinin Balkanlar'daki çağdaş siyasî-sosyolojik devamı. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)
+
+131. > **Eserden Öz (*Doğu ve Batı Arasında İslam* — Aliya İzzetbegoviç):** Uygarlık dış dünyayı yöneten teknik ve güç verir, kültür ise iç dünyayı terbiye eden anlam ve şahsiyet verir; teknikten kopan kültür savunmasız, kültürden kopan uygarlık ise ruhsuz bir makinedir.  
+     **Şerh:** Yapay zekâ ve biyoteknoloji çağında insanı amaç (*Eşref-i Mahlukat*) olarak tutan *Üçüncü Yol* dengesi. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)
+
+132. > **Eserden Öz (*Fıtrat ve Şifa İlkesi* — Biyoetik Sentez):** Beden, ruhun emanetidir; ne hastalığa ve ihmale terk edilir ne de transhümanist kibirle ruhu boğan mekanik bir tasarım nesnesine dönüştürülür.  
+     **Şerh:** İslam tıbbı ile modern yaşam bilimleri arasında fıtrat dokunulmazlığı ilkesi. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)
+
+133. > **Eserden Öz (*CRISPR ve Şifa–Tahakküm Sınırı* — Biyoetik Sentez):** Somatik dokuda ağır genetik hastalıkları onarmak meşru şifadır; ancak sağlıklı embriyoyu pazar talebine göre tasarlamak ve kalıtsal öjenik üretmek fıtrata müdahale ve biyolojik kast doğuran kesin kırmızı çizgidir.  
+     **Şerh:** Gen düzenlemede tedavi (*itidal*) ile tahakküm (*enhancement*) arasındaki net sınır. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)
+
+134. > **Eserden Öz (*Nöro-Mahremiyet ve Emanet* — Nöroetik Sentez):** İnsanın iç dünyası ve beyin dalgaları ticari bulutlara devredilemez bir emanettir; Beyin-Bilgisayar Arayüzleri yalnızca cihaz içi yerel işlemeyle ve donanımsal kesme anahtarıyla çalışabilir.  
+     **Şerh:** *Edge-first* nöro-güvenlik ve eşik-altı zihin manipülasyonu yasağı. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)
+
+135. > **Eserden Öz (*Bilişsel Özgürlük İlkesi* — Nöroetik Sentez):** İş yerlerinde veya okullarda zorunlu dikkat/EEG izleme bantları dayatmak, insanı üretim bandı sensörüne indirgemektir; zihin dokunulmazlığı teknik ve hukukî güvence altındadır.  
+     **Şerh:** Kurumsal gözetim kapitalizmine karşı insan haysiyeti kalkanı. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)
+
+136. > **Eserden Öz (*Genomik Egemenlik ve Açık İlaç Vakfı* — Biyoetik Sentez):** Yerel toplumların DNA verileri dış tekellere aktarılamaz; federe öğrenme ile egemen biyobankalarda korunmalı, keşfedilen hayat kurtarıcı moleküller *Açık İlaç Vakfı* lisansıyla insanlığa vakfedilmelidir.  
+     **Şerh:** İlaç patent tekellerine ve biyolojik *kill-switch* bağımlılığına karşı *Dijital Vakıf* çözümü. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)
+
+137. > **Eserden Öz (*İbn Sina–Duralı–Aliya Üçgeni* — Biyoetik Sentez):** İbn Sina'nın bütünsel şifası, Teoman Duralı'nın teknobilim eleştirisi ve Aliya'nın kültür sınırı birleştiğinde; tıp bilimi sermaye tahakkümünün değil merhamet ve adaletin hizmetkârı olur.  
+     **Şerh:** Bilimi reddetmeden tekno-feodal tahakkümü durduran kurumsal felsefe. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)
+
+138. > **Eserden Öz (*Kudüs Emanet Statüsü* — Medeniyet Diplomasisi Sentezi):** Kudüs tek bir etnik üstünlük siyasetinin mülkü değildir; *El-Uhdetü'l-Ömeriyye* ve Osmanlı vakıf hukuku devamlılığı içinde Mescid-i Aksa dokunulmazlığını ve tüm inançların eşit güvenliğini koruyan bir emanet şehridir.  
+     **Şerh:** Çok-inançlı barış ile tarihî hakların hukukî teminatını birleştiren Kudüs vizyonu. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)
+
+139. > **Eserden Öz (*Uluslararası Kudüs Vakıf Arşivi* — Medeniyet Diplomasisi Sentezi):** Kudüs ve Filistin'deki Osmanlı tahrir defterleri ve vakfiye kayıtları kriptografik zaman damgası ve federe yedeklemeyle korunduğunda, kültürel silmeye karşı uluslararası hukukta çürütülemez delil zinciri kurulur.  
+     **Şerh:** Tarihî tapu ve vakıf hafızasını *Sovereign Stack* güvencesine alan dijital diplomasi. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)
+
+140. > **Eserden Öz (*10 Havza Diplomasisi* — Medeniyet Diplomasisi Sentezi):** *Mavi Zırh* stratejik caydırıcılık ve Orta Koridor derinliğini, *Yeşil Ruh* ise Balkanlar'dan Mağrip'e, Kalpgâh'tan Nusantarya'ya uzanan vicdan, katılım finansı ve insani diplomasi ufkunu taşır.  
+     **Şerh:** Beş kıtalararası koridor üzerinden işleyen *Şahs-ı Manevî* diplomasi mimarisi. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)
+
+141. > **Eserden Öz (*İslam Dünyası Tahkim ve Meşveret Divanı* — Medeniyet Diplomasisi Sentezi):** Sınır, su, enerji ve ticaret ihtilaflarını dış silah tüccarlarına ve vekâlet savaşlarına bırakmamak için *Mecelle* hakkaniyetiyle çalışan gizli arabuluculuk ve bağlayıcı tahkim divanı şarttır.  
+     **Şerh:** İç ihtilafları dış müdahaleye kapatan *4. Halka* kurumsal hakemlik mekanizması. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)
+
+142. > **Eserden Öz (*Hakiki İseviler ve Küresel Güney İttifakı* — Medeniyet Diplomasisi Sentezi):** Medeniyet diplomasisi dünyayı kör kabilecilikle düşmanlaştırmaz; savaş ve tekno-tahakküm karşıtı *hakiki İsevilerle* ve borç tuzağı yerine *müşareke* ortaklığı kurulan Küresel Güney'le adalet cephesi örer.  
+     **Şerh:** Kutuplaşmayı aşan evrensel vicdan ve sömürge-sonrası eşit kalkınma ittifakı. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)
+
+143. > **Eserden Öz (*Hakikat ve Doğrulama Ağı* — Medeniyet Diplomasisi Sentezi):** Afetlerde 72 saat kuralıyla işleyen lojistik eşgüdüm ve *deepfake* algı savaşlarına karşı `C2PA / ML-DSA` köken iziyle çalışan çok dilli doğrulama masaları, yeni çağın insani diplomasi kalkanıdır.  
+     **Şerh:** Sansür bakanlığı kurmadan dezenformasyonu kanıtla etkisizleştiren doğrulama mimarisi. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)
+
+144. > *"İşlem ve icra yetkisi ajana devredilebilir; ancak ahlakî ve hukukî mesuliyet asla yazılıma devredilemez."* — **Külliyat Meta-Mühendislik İlkesi** (*Çoklu Ajan Denetim Protokolü*)  
+     **Şerh:** Çoklu otonom ajan sistemlerinde sorumluluk boşluğunu (*accountability gap*) kapatan kurucu hüküm. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)
+
+145. > **Eserden Öz (*Görevler Ayrılığı ve Meta-Mühendislik Kapısı* — Çoklu Ajan Protokolü):** Hiçbir otonom ajan aynı anda hem planlayıcı hem yürütücü hem de kendi kendini denetleyici olamaz; yüksek riskli her işlem deterministik politika kapısından ve gerekçeli insan onayından geçmek zorundadır.  
+     **Şerh:** Teknolojik gücü emanet hukuku ve *Human-in-the-Loop* ile sınırlayan mimari. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)
+
+146. > **Eserden Öz (*Emanet ve En Az Yetki İlkesi* — Çoklu Ajan Protokolü):** Bir ajana verilen dosya, veri ve API erişimi süresiz mülkiyet değil, kapsamı daraltılmış ve süresi sınırlandırılmış geçici vekâlettir; alt ajan üst ajanın yetki tavanını asla aşamaz.  
+     **Şerh:** *Least Privilege*, *scope attenuation* ve kısa ömürlü kimlik disiplinini *Emanet* fıkhına bağlayan kural. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)
+
+147. > **Eserden Öz (*Zincirleme Bulaşma Savunması* — Çoklu Ajan Protokolü):** Güvenilmeyen dış belgeleri okuyan karantina ajanlarına araç çağırma veya kalıcı belleğe yazma yetkisi verilmez; veri ile komut düzlemi ayrılmadıkça tek bir zehirli metin tüm ajan kümesini ele geçirir.  
+     **Şerh:** Dolaylı *prompt injection* ve *cascading compromise* saldırılarına karşı beş katmanlı kalkan. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)
+
+148. > **Eserden Öz (*Kriptografik Audit Trail ve Devre Kesici* — Çoklu Ajan Protokolü):** Otonom ajanların her adımı hash zinciri ve `ML-DSA` imzasıyla değiştirilemez günlüğe kaydedilir; güven eşiği düştüğünde veya yetki sınırı zorlandığında devre kesici akışı anında durdurur.  
+     **Şerh:** Olay sonrası kul hakkı ve kök neden denetimini mümkün kılan şeffaf izlenebilirlik. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)
+
+149. > **Eserden Öz (*0–20 Ajan Rubriği ve AGT-01..AGT-08* — Çoklu Ajan Protokolü):** Mikro-işlemlerle onay kapısını baypas etmeye, bellek zehirlenmesine veya gizli anahtar sızdırmaya izin veren hiçbir çoklu ajan orkestrasyonu, hangi verimliliği sunarsa sunsun canlıya alınamaz.  
+     **Şerh:** Çoklu ajan sistemleri için `>= 15/20` eşiği ve kırmızı takım *Hard Blocker* güvencesi. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)
+
+150. > **Eserden Öz (*Külliyat 150 Kaynak Büyük Çemberi* — Bütüncül Restorasyon Sentezi):** 13. yüzyıl Anadolu irfanından Gaspıralı'nın *Tercüman* matbaasına, İbn Sina ve Farabi'nin hikmet mirasından 21. yüzyılın biyoetik, Kudüs diplomasisi ve çoklu ajan güvenliğine uzanan bu 150 kayıt, kökü mâzide olan âtinin yaşayan anayasasıdır.  
+     **Şerh:** Beş modül ve yedi temayı tek bir medeniyet omurgasında birleştiren kapanış mührü. → [Kronoloji ve Fikir Haritası](../04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md)
 
 ---
 

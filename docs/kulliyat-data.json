@@ -1,5 +1,5 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "stats": {
     "modul_sayisi": 5,
     "moduller": [
@@ -9,13 +9,13 @@
       "04-Referans-ve-Kulliyat",
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi"
     ],
-    "markdown_dosyasi": 49,
+    "markdown_dosyasi": 60,
     "gorsel_sayisi": 16,
-    "toplam_satir": 8091,
-    "toplam_kelime": 102650,
-    "alinti_oz_satiri": 399,
-    "antoloji_kaydi": 100,
-    "sozluk_kavrami": 100,
+    "toplam_satir": 10044,
+    "toplam_kelime": 132767,
+    "alinti_oz_satiri": 497,
+    "antoloji_kaydi": 150,
+    "sozluk_kavrami": 130,
     "bolum_detaylari": {
       ".github": {
         "dosya": 5,
@@ -23,39 +23,44 @@
         "kelime": 1003
       },
       "01-Fay-Hatti-ve-Kriz": {
-        "dosya": 5,
-        "satir": 886,
-        "kelime": 11437
+        "dosya": 6,
+        "satir": 1122,
+        "kelime": 15364
       },
       "02-Anadolu-Sentezi-ve-Restorasyon": {
-        "dosya": 9,
-        "satir": 1544,
-        "kelime": 20009
+        "dosya": 10,
+        "satir": 1780,
+        "kelime": 23894
       },
       "03-Gelecek-Projeksiyonu-ve-Teknoloji": {
-        "dosya": 9,
-        "satir": 1675,
-        "kelime": 23270
+        "dosya": 11,
+        "satir": 2095,
+        "kelime": 30753
       },
       "04-Referans-ve-Kulliyat": {
         "dosya": 5,
-        "satir": 894,
-        "kelime": 13282
+        "satir": 1123,
+        "kelime": 18113
       },
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi": {
-        "dosya": 6,
-        "satir": 1380,
-        "kelime": 16567
+        "dosya": 7,
+        "satir": 1722,
+        "kelime": 20393
       },
       "Kök / Topluluk": {
         "dosya": 6,
-        "satir": 1356,
-        "kelime": 15102
+        "satir": 1454,
+        "kelime": 16791
+      },
+      "examples": {
+        "dosya": 4,
+        "satir": 224,
+        "kelime": 2524
       },
       "templates": {
-        "dosya": 4,
-        "satir": 202,
-        "kelime": 1980
+        "dosya": 6,
+        "satir": 370,
+        "kelime": 3932
       }
     }
   },
@@ -70,6 +75,17 @@
       "reading_minutes": 13,
       "banner": "assets/modul-01-fay-hatti.jpg",
       "summary": "Hars (Millî Kültür) • Medeniyet (Uluslararası Teknik) • Türkleşmek–İslamlaşmak–Muasırlaşmak • Durkheimcı Pozitivizm • İctimai Vicdan ve Mefkure vs. Vahiy • Serbest vs. Mecburi Kültür Değişmesi • Yazılım/Yapay Zekâ Çağında Hars–Medeniyet Geçirgenliği"
+    },
+    {
+      "mod": "01",
+      "module_label": "01 • Fay Hattı ve Kriz",
+      "dir": "01-Fay-Hatti-ve-Kriz",
+      "path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+      "title": "İsmail Gaspıralı ve Avrasya Uyanış Hattı: Bahçesaray'dan Kızılelma'ya *\"Dilde, Fikirde, İşte Birlik\"*",
+      "words": 3836,
+      "reading_minutes": 19,
+      "banner": "assets/modul-01-fay-hatti.jpg",
+      "summary": "İsmail Gaspıralı (1851–1914) • Tercüman Gazetesi • Dilde, Fikirde, İşte Birlik • Usûl-i Cedid (Ses Temelli Pedagoji) • Usûl-i Savtiye • Darürrahat Müslümanları • Müşterek Edebî Türkçe • Cedidizm • Mavi Zırh Kuşağı (Kırım–İdil-Ural–Türkistan–Kafkasya–Anadolu) • Dijital Cedidizm ve Çok Dilli Türkçe LLM"
     },
     {
       "mod": "01",
@@ -163,6 +179,17 @@
       "mod": "02",
       "module_label": "02 • Anadolu Sentezi",
       "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
+      "path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md",
+      "title": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü: 13. Yüzyıl Restorasyonundan Dijital Çağın Merhamet Mühendisliğine",
+      "words": 3743,
+      "reading_minutes": 19,
+      "banner": "assets/modul-02-anadolu-sentezi.jpg",
+      "summary": "13. Yüzyıl Anadolu Bunalımı • Mevlânâ Celâleddîn-i Rûmî (Mesnevî, Fîhi Mâ Fîh) • Pergel Metaforu ve Yeni Söz Cesaretinin Felsefesi • Yunus Emre (Divan, Risaletü'n-Nushiyye) • Gönül Dili ve Öz Türkçe • İlim Kendin Bilmektir Epistemolojisi • Dörtlü İrfan Omurgası (Mevlânâ–Yunus–Hacı Bektaş-ı Veli–Ahî Evran) • Dört Kapı Kırk Makam ve Fütüvvet • Dijital Anomi ve Merhamet Temelli Meta-Mühendislik"
+    },
+    {
+      "mod": "02",
+      "module_label": "02 • Anadolu Sentezi",
+      "dir": "02-Anadolu-Sentezi-ve-Restorasyon",
       "path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
       "title": "Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş",
       "words": 2297,
@@ -191,6 +218,17 @@
       "reading_minutes": 12,
       "banner": "assets/kerim-sehir-mimari-banner.jpg",
       "summary": "Kökü Mâzide Olan Âti • İmtidad (Süreklilik) • Devam Ederek Değişmek • Aziz İstanbul ve Eğil Dağlar • Beş Şehir ve Huzur • İhsan, Mümtaz ve Nuran • Kültürel Hafıza Olarak Musiki, Mimari ve Dil • Dijital Tek-Tipleşmeye Karşı Estetik Savunma"
+    },
+    {
+      "mod": "03",
+      "module_label": "03 • Gelecek & Teknoloji",
+      "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
+      "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+      "title": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "words": 3660,
+      "reading_minutes": 18,
+      "banner": "assets/yapay-zeka-etik-banner.jpg",
+      "summary": "Eşref-i Mahlukat • Fıtrat Dokunulmazlığı • Transhümanizm Eleştirisi • CRISPR ve Şifa–Tahakküm Sınırı • Beyin-Bilgisayar Arayüzleri (BCI) • Nöro-Mahremiyet (Emanet) • İbn Sina–Duralı–Aliya Diyaloğu • Genom Veri Egemenliği • Açık İlaç Vakfı (2030–2080)"
     },
     {
       "mod": "03",
@@ -235,6 +273,17 @@
       "reading_minutes": 15,
       "banner": "assets/modul-03-dijital-akinci.jpg",
       "summary": "Çağdaş Küresel Medeniyet • Sorun Çağının Anatomisi • Omurgasızlaştırılmış Türklük • Bilim vs. Teknobilim • Platform Kapitalizmi ve Tekno-Feodalizm • Hikmet Merkezli Ar-Ge Finansmanı • 7 İlkeli Bilim Felsefesi Bildirgesi"
+    },
+    {
+      "mod": "03",
+      "module_label": "03 • Gelecek & Teknoloji",
+      "dir": "03-Gelecek-Projeksiyonu-ve-Teknoloji",
+      "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+      "title": "Medeniyet Diplomasisi: Kudüs, Balkanlar ve Küresel Adalet",
+      "words": 3676,
+      "reading_minutes": 18,
+      "banner": "assets/sura-birligi-mimarisi.jpg",
+      "summary": "10 Havza Diplomasisi (Mavi Zırh + Yeşil Ruh) • Kudüs Emanet Statüsü • Balkanlar–Anadolu–Kafkasya–Türkistan–Nusantarya Koridorları • İslam Dünyası Tahkim ve Meşveret Divanı • Hakiki İseviler ve Küresel Güney İttifakı • İnsani Diplomasi ve Afet Eşgüdümü • Hakikat ve Doğrulama Ağı"
     },
     {
       "mod": "03",
@@ -285,11 +334,11 @@
       "module_label": "04 • Referans & Külliyat",
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
-      "title": "Külliyattan Seçkin Alıntılar Antolojisi (100 Kaynak Metin ve Öz)",
-      "words": 4060,
-      "reading_minutes": 20,
+      "title": "Külliyattan Seçkin Alıntılar Antolojisi (150 Kaynak Metin ve Öz)",
+      "words": 6564,
+      "reading_minutes": 33,
       "banner": "assets/alintilar-antolojisi-banner.jpg",
-      "summary": "Bu antoloji, depomuzda incelenen mütefekkir ve şairlerin doğrudan bilinen vecizeleri, mısraları ve eserlerinden süzülmüş tematik özleri bir araya getirir. Toplam 100 kayıt, altı tematik bölümde top..."
+      "summary": "Bu antoloji, depomuzda incelenen mütefekkir ve şairlerin doğrudan bilinen vecizeleri, mısraları ve eserlerinden süzülmüş tematik özleri bir araya getirir. Toplam 150 kayıt, yedi tematik bölümde top..."
     },
     {
       "mod": "04",
@@ -297,10 +346,10 @@
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
       "title": "Kavramlar Sözlüğü",
-      "words": 3424,
-      "reading_minutes": 17,
+      "words": 4571,
+      "reading_minutes": 23,
       "banner": "assets/kavramlar-ve-kronoloji.jpg",
-      "summary": "Bu sözlük, depodaki beş modülde geçen 100 temel kavramı alfabetik sırada özetler, öne çıkan düşünürle eşleştirir ve doğrudan ilgili çalışma dosyasına bağlar."
+      "summary": "Bu sözlük, depodaki beş modülde geçen 130 temel kavramı alfabetik sırada özetler, öne çıkan düşünürle eşleştirir ve doğrudan ilgili çalışma dosyasına bağlar."
     },
     {
       "mod": "04",
@@ -308,10 +357,10 @@
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
       "title": "Kronoloji ve Fikir Haritası (Klasik Köklerden 2080'e)",
-      "words": 2356,
-      "reading_minutes": 12,
+      "words": 2789,
+      "reading_minutes": 14,
       "banner": "assets/kavramlar-ve-kronoloji.jpg",
-      "summary": "Bu sayfa, 13. yüzyıl Ahîlik ve İbn Haldun köklerinden 1839 Tanzimat fay kırığına, 20. yüzyıl Anadolu sentezinden 2025–2080 dijital egemenlik ve Altın Çağ projeksiyonuna uzanan temel kırılmaları kro..."
+      "summary": "Bu sayfa, 10. yüzyıl Farabi ve 1069 Kutadgu Bilig köklerinden 13. yüzyıl Anadolu irfanına, 1839 Tanzimat fay kırığından 1883 Tercüman uyanışına, 20. yüzyıl sentezinden 2026+ çoklu ajan ve biyoetik..."
     },
     {
       "mod": "04",
@@ -319,10 +368,10 @@
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
       "title": "Okuma Yol Haritası ve Müfredat Rehberi",
-      "words": 3182,
-      "reading_minutes": 16,
+      "words": 3926,
+      "reading_minutes": 20,
       "banner": "assets/kavramlar-ve-kronoloji.jpg",
-      "summary": "Bu rehber, deponun içeriğini yalnızca hızlıca gözden geçirmek için değil; bireysel okuma, üniversite fikir halkaları ve teknoloji/mühendislik ekipleri için 5 uzmanlık rotası, 52 kanonik birincil ka..."
+      "summary": "Bu rehber, deponun içeriğini yalnızca hızlıca gözden geçirmek için değil; bireysel okuma, üniversite fikir halkaları ve teknoloji/mühendislik ekipleri için 6 uzmanlık rotası, 65 kanonik birincil ka..."
     },
     {
       "mod": "05",
@@ -345,6 +394,17 @@
       "reading_minutes": 12,
       "banner": "assets/yapay-zeka-etik-banner.jpg",
       "summary": "Etik Denetim Rubriği (0–5) • Makine Okunur Model Kartı (YAML/JSON) • 12 Vakalı Türkçe Red-Teaming Matrisi • CI/CD Etik Kapısı • Alan Denetimleri (Sağlık, Eğitim, Belediye) • Human-in-the-Loop Sınırları"
+    },
+    {
+      "mod": "05",
+      "module_label": "05 • Uygulama Atölyesi",
+      "dir": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi",
+      "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md",
+      "title": "Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü",
+      "words": 3653,
+      "reading_minutes": 18,
+      "banner": "assets/sovereign-stack-banner.jpg",
+      "summary": "Multi-Agent Orchestration • Emanet ve En Az Yetki (Least Privilege) • Sandbox İzolasyonu • Human-in-the-Loop Onay Kapıları (Approval Gates) • Prompt Injection ve Zincirleme Bulaşma (Cascading Compromise) • Değiştirilemez Kriptografik Audit Trail • 0–20 Ajan Rubriği • AGT-01..AGT-08 Red-Team Matrisi • Ajan Yetki Politikası Şeması (YAML/JSON)"
     },
     {
       "mod": "05",
@@ -1280,9 +1340,467 @@
       "serh_oz": "Projenin ana sentez cümlesi.",
       "link_label": "Kronoloji ve Fikir Haritası",
       "link_path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md"
+    },
+    {
+      "no": "101",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "*\"Büyük işler büyük fedakârlık ve sebat ile olur; milletin terakkisi, kuru haykırışla değil, mektep, matbuat ve cemiyet-i hayriye ile mümkündür.\"* — **İsmail Gaspıralı** (*Tercüman*)",
+      "serh": "**Şerh:** Avrasya Türk-İslam uyanışının sloganla değil kurum, eğitim ve sivil vakıfla inşa edileceği gerçeği. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)",
+      "serh_oz": "Avrasya Türk-İslam uyanışının sloganla değil kurum, eğitim ve sivil vakıfla inşa edileceği gerçeği.",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "no": "102",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Tercüman* — İsmail Gaspıralı):** İstanbul'da hamalın da Kaşgar'da devecinin de anlayabileceği sade ve müşterek bir edebî Türkçe kurulmadıkça Kırım, Kazan, Kafkasya ve Türkistan aynı fikir ve ilim halkasında buluşamaz.",
+      "serh": "**Şerh:** Parçalanmış lehçeleri aşan *Dilde Birlik* ve *Dijital Cedidizm* stratejisinin kökü. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)",
+      "serh_oz": "Parçalanmış lehçeleri aşan *Dilde Birlik* ve *Dijital Cedidizm* stratejisinin kökü.",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "no": "103",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Hoca-i Sıbyan* ve *Usûl-i Cedid* — İsmail Gaspıralı):** Harflerin uzun adlarını yıllarca ezberleten donuk usul yerine ses temelli *Usûl-i Savtiye* ile kırk günde hem Türkçe hem Kur'an okutan mektep; dini fenle, ahlakı hesapla birleştirir.",
+      "serh": "**Şerh:** Devlet zoru olmadan sivil iradeyle 5.000+ mektebe ulaşan pedagojik devrim. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)",
+      "serh_oz": "Devlet zoru olmadan sivil iradeyle 5.000+ mektebe ulaşan pedagojik devrim.",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "no": "104",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Darürrahat Müslümanları* — İsmail Gaspıralı):** İslam dünyasının içine düştüğü zilletin sebebi dinin kendisi değil, dini hurafe ve tembellik perdesinin ardına hapsedip ilmi, fenni, teşkilatı ve çalışmayı terk etmektir.",
+      "serh": "**Şerh:** İmanla aklı, ahlakla sanatı yeniden nikâhlayan İslamî diriliş ütopyası. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)",
+      "serh_oz": "İmanla aklı, ahlakla sanatı yeniden nikâhlayan İslamî diriliş ütopyası.",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "no": "105",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Frengistan Mektupları* — İsmail Gaspıralı):** Batı'nın fabrikalarını, laboratuvarlarını, dakikliğini ve çalışma disiplinini müminin yitiği bilip almak gerekir; ancak ruhsuz materyalizmini ve sömürgeci kibrini taklit etmeden kendi vahiy cevherimizi korumalıyız.",
+      "serh": "**Şerh:** Taklitçi *müstağriplik* ile içe kapanmacı atalet arasındaki yapıcı çıkış yolu. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)",
+      "serh_oz": "Taklitçi *müstağriplik* ile içe kapanmacı atalet arasındaki yapıcı çıkış yolu.",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "no": "106",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Âlem-i Nisvan* — İsmail Gaspıralı):** Annesi ilimden ve şahsiyet terbiyesinden mahrum bırakılmış bir milletin evladı özgür ve âlim olamaz; kadınların eğitimi milletin kendi istikbaline yaptığı en asli yatırımdır.",
+      "serh": "**Şerh:** Kadın onurunu seküler taklitçiliğe de cahilî taassuba da kurban etmeyen Cedidî eğitim ufku. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)",
+      "serh_oz": "Kadın onurunu seküler taklitçiliğe de cahilî taassuba da kurban etmeyen Cedidî eğitim ufku.",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "no": "107",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Tercüman* ve *Cemiyet-i Hayriye* Yazıları — İsmail Gaspıralı):** Kuru nutuklarla ve salt memuriyet hevesiyle istikbal kurulmaz; milletin sermayesini, zanaatını, mühendisliğini ve ticaretini *Cemiyet-i Hayriye* vakıflarıyla birleştirmek şarttır.",
+      "serh": "**Şerh:** *İşte Birlik* ilkesinin 21. yüzyıl *Dijital Vakıf* ve *Sovereign Stack* karşılığı. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)",
+      "serh_oz": "*İşte Birlik* ilkesinin 21. yüzyıl *Dijital Vakıf* ve *Sovereign Stack* karşılığı.",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "no": "108",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "*\"Dinle bu ney neler hikâyet eder; / Ayrılıklardan şikâyet eder.\"* — **Mevlânâ Celâleddîn-i Rûmî** (*Mesnevî*)",
+      "serh": "**Şerh:** Modern insanın varoluşsal yalnızlığını (*anomi*) aslî kaynağından kopuş olarak okuyan ontolojik teşhis. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Modern insanın varoluşsal yalnızlığını (*anomi*) aslî kaynağından kopuş olarak okuyan ontolojik teşhis.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "109",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "*\"Biz pergel gibiyiz: Bir ayağımız şeriat üzerinde sağlamca sabittir; diğer ayağımızla yetmiş iki milleti dolaşırız.\"* — **Mevlânâ Celâleddîn-i Rûmî** (Hikmet Geleneği)",
+      "serh": "**Şerh:** Kökte sarsılmaz ilke ile ufukta evrensel ilim ve diyalog açıklığını birleştiren *Dışlamadan Sentez* geometrisi. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Kökte sarsılmaz ilke ile ufukta evrensel ilim ve diyalog açıklığını birleştiren *Dışlamadan Sentez* geometrisi.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "110",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Fîhi Mâ Fîh* — Mevlânâ Celâleddîn-i Rûmî):** Dar çıkarcı akıl (*akl-ı cüz'î*) insanı ancak kapıya kadar getirir; varlığın bütününü ve hakikatin sırrını gören hikmet aklı (*akl-ı küllî*) ise aşkla, tefekkürle ve kibri terk etmekle açılır.",
+      "serh": "**Şerh:** Soğuk teknik hesapçılığın ötesinde merhamet ve hikmet merkezli mühendislik ölçüsü. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Soğuk teknik hesapçılığın ötesinde merhamet ve hikmet merkezli mühendislik ölçüsü.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "111",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "*\"Yaratılanı severiz, Yaradan'dan ötürü.\"* — **Yunus Emre** (*Divan*)",
+      "serh": "**Şerh:** İnsanı köksüz hümanizme değil, tevhid ve emanet bilincine bağlayan merhamet ontolojisi. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "İnsanı köksüz hümanizme değil, tevhid ve emanet bilincine bağlayan merhamet ontolojisi.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "112",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "*\"Bir kez gönül yıktın ise bu kıldığın namaz değil; / Yetmiş iki millet dahi elin yüzün yumaz değil.\"* — **Yunus Emre** (*Divan*)",
+      "serh": "**Şerh:** Şekilci dindarlığa ve öfke/nefret üreten dijital algoritmalara karşı *Gönül Yapma* ahlakı. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Şekilci dindarlığa ve öfke/nefret üreten dijital algoritmalara karşı *Gönül Yapma* ahlakı.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "113",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Risaletü'n-Nushiyye* — Yunus Emre):** İnsanın gönül ülkesinde kibir, tamah ve öfke ordularıyla kanaat, sabır ve tevazu orduları savaşır; dış dünyada adalet kurmak önce bu iç savaşı kazanmakla mümkündür.",
+      "serh": "**Şerh:** Anadolu irfanının nefis terbiyesi ve ahlak psikolojisi şaheseri. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Anadolu irfanının nefis terbiyesi ve ahlak psikolojisi şaheseri.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "114",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "*\"İncinsen de incitme; ilimden gidilmeyen yolun sonu karanlıktır.\"* — **Hacı Bektaş-ı Veli** (*Makâlât* Geleneği)",
+      "serh": "**Şerh:** Akıl ve ilim rehberliğini şefkat ve özdenetim disipliniyle birleştiren Anadolu irfan düsturu. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Akıl ve ilim rehberliğini şefkat ve özdenetim disipliniyle birleştiren Anadolu irfan düsturu.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "115",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Makâlât* — Hacı Bektaş-ı Veli):** Manevî olgunlaşma *Dört Kapı Kırk Makam* silsilesiyle yaşanan aşamalı bir eğitim ve özdenetim yoludur; ilkesiz tasavvuf da kalpsiz şekilcilik de insanı hakikate ulaştırmaz.",
+      "serh": "**Şerh:** *Bacıyan-ı Rum* ve *Abdalân-ı Rum* ile toplumu ayağa kaldıran pedagojik omurga. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "*Bacıyan-ı Rum* ve *Abdalân-ı Rum* ile toplumu ayağa kaldıran pedagojik omurga.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "116",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*İhsâü'l-Ulûm* ve *Kitâbü'l-Mille* — Farabi):** İlimlerin tasnifi insanı hakikatten koparmak için değil, akıl ile vahyi aynı hikmet kaynağında buluşturup erdemli toplumun adil yönetimini inşa etmek içindir.",
+      "serh": "**Şerh:** *Kâinat Okulu* müfredatında disiplinler arası ilim bütünlüğünün klasik temeli. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "*Kâinat Okulu* müfredatında disiplinler arası ilim bütünlüğünün klasik temeli.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "117",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*el-Kanun fi't-Tıb* — İbn Sina):** Tıp yalnızca bozulmuş bir organı kesip biçen mekanik bir zanaat değil; mizaç, beden, ruh, çevre ve ahlak dengesini (*itidal*) geri çağıran bütünsel bir şifa ilmidir.",
+      "serh": "**Şerh:** Transhümanist tahakküm karşısında *fıtratı onaran* tıbbî hikmet ölçüsü. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)",
+      "serh_oz": "Transhümanist tahakküm karşısında *fıtratı onaran* tıbbî hikmet ölçüsü.",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "no": "118",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*eş-Şifâ* ve *el-İşârât* — İbn Sina):** Bilgi duyularla başlar ve burhanî akıl yürütmeyle kesinleşir; ancak akleden insan ruhu maddî bileşenlere indirgenemeyen aşkın bir cevherdir.",
+      "serh": "**Şerh:** İslam felsefesinde bilimsel kesinlik ile metafizik derinliği birleştiren epistemoloji. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "İslam felsefesinde bilimsel kesinlik ile metafizik derinliği birleştiren epistemoloji.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "119",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Tahkîku Mâ li'l-Hind* — Ebû Reyhân el-Bîrûnî):** Hakikati arayan âlim, kendi peşin hükümlerini ve taassubu bir kenara bırakıp farklı kültürleri ve tabiat yasalarını doğrudan gözlem, ölçüm ve dürüstlükle incelemek zorundadır.",
+      "serh": "**Şerh:** Karşılaştırmalı medeniyet araştırması ve deneysel nesnelliğin İslam bilimindeki zirvesi. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "Karşılaştırmalı medeniyet araştırması ve deneysel nesnelliğin İslam bilimindeki zirvesi.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "120",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*el-Kanûnü'l-Mes'ûdî* ve *el-Âsârü'l-Bâkiye* — Biruni):** Astronomi, matematik ve tabiat araştırması Allah'ın kâinata koyduğu hikmetli nizamı okumaktır; doğruluk tutkusu ve emek disiplini olmadan hiçbir ilim meyve vermez.",
+      "serh": "**Şerh:** 1. Halka *İbn Sina–Farabi–Biruni* bilim enstitüleri modelinin tarihsel ilhamı. → [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)",
+      "serh_oz": "1. Halka *İbn Sina–Farabi–Biruni* bilim enstitüleri modelinin tarihsel ilhamı.",
+      "link_label": "İttihad-ı İslâm Haritası",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+    },
+    {
+      "no": "121",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "*\"Akıl neredeyse ululuk oradadır; bilgi kimdeyse büyüklük ondadır.\"* — **Yusuf Has Hacib** (*Kutadgu Bilig*)",
+      "serh": "**Şerh:** Türk-İslam devlet geleneğinde iktidarı bilgi, adalet ve töre (*könilik*) ile meşrulaştıran kurucu beyit. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
+      "serh_oz": "Türk-İslam devlet geleneğinde iktidarı bilgi, adalet ve töre (*könilik*) ile meşrulaştıran kurucu beyit.",
+      "link_label": "Kemal Tahir ve Kerim Devlet",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+    },
+    {
+      "no": "122",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Siyasetnâme* — Nizamülmülk):** Devletin bekası yalnızca ordunun kalabalığıyla değil; adaletin tesisi, ehil memurların seçimi, mazlumun doğrudan sesini duyurabileceği mezalim meclisleri ve denetim dengesiyle sağlanır.",
+      "serh": "**Şerh:** *Kerim Devlet* ve *Tahkim Divanı* kurumsal hesap verebilirliğinin Selçuklu kökü. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)",
+      "serh_oz": "*Kerim Devlet* ve *Tahkim Divanı* kurumsal hesap verebilirliğinin Selçuklu kökü.",
+      "link_label": "Medeniyet Diplomasisi ve Kudüs Emaneti",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "no": "123",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Dîvânu Lugâti't-Türk* — Kaşgarlı Mahmud):** Dil yalnızca iletişim aracı değil, bir milletin tarihî coğrafyasını, boylarını, atasözlerini ve medeniyet hafızasını muhafaza eden canlı hazinedir; Türkçeyi işlemek haysiyet davasıdır.",
+      "serh": "**Şerh:** *Türkçe Veri Egemenliği* ve *tokenizer adaleti* mücadelesinin bin yıllık dayanağı. → [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md)",
+      "serh_oz": "*Türkçe Veri Egemenliği* ve *tokenizer adaleti* mücadelesinin bin yıllık dayanağı.",
+      "link_label": "Türkçe Veri Egemenliği ve Külliyat LLM Rehberi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+    },
+    {
+      "no": "124",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "*\"İlim kesbiyle pâye-i rif'at / Arzû-yı muhâl imiş ancak; / Aşk imiş her ne var âlemde, / İlm bir kıyl ü kâl imiş ancak.\"* — **Fuzulî** (*Türkçe Divan*)",
+      "serh": "**Şerh:** Aşktan, gayeden ve vicdandan koparılmış kuru malumatın insana gerçek yücelik veremeyeceği ikazı. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Aşktan, gayeden ve vicdandan koparılmış kuru malumatın insana gerçek yücelik veremeyeceği ikazı.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "125",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "*\"Selâm verdim rüşvet değildir deyü almadılar.\"* — **Fuzulî** (*Şikâyetnâme*)",
+      "serh": "**Şerh:** Bürokrasiyi çürüten rüşvet, kayırmacılık ve kurumsal yozlaşmaya karşı klasik edebiyatın en keskin adalet hicvi. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
+      "serh_oz": "Bürokrasiyi çürüten rüşvet, kayırmacılık ve kurumsal yozlaşmaya karşı klasik edebiyatın en keskin adalet hicvi.",
+      "link_label": "Kemal Tahir ve Kerim Devlet",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+    },
+    {
+      "no": "126",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*İslam'da Bilim ve Teknik* — Fuat Sezgin):** İslam medeniyeti sekiz yüz yıl boyunca insanlığın en büyük bilim ve teknik üreticisi olmuş, Rönesans'ın temellerini atmıştır; bu tarihî özgüveni diriltmeden yeniden kurucu özne olunamaz.",
+      "serh": "**Şerh:** Bilim tarihindeki aşağılık kompleksini yıkan ampirik ve belgesel şahitlik. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "Bilim tarihindeki aşağılık kompleksini yıkan ampirik ve belgesel şahitlik.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "127",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Özgürlüğe Kaçışım* — Aliya İzzetbegoviç):** Zindanın dört duvarı insanın bedenini hapsedebilir; fakat tefekkürü, estetik duyarlılığı, ilim merakını ve vicdan özgürlüğünü teslim almadıkça ruhun hürriyeti kırılmaz.",
+      "serh": "**Şerh:** Kuşatma ve esaret şartlarında dahi sönmeyen entelektüel ve ahlakî direniş bilinci. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)",
+      "serh_oz": "Kuşatma ve esaret şartlarında dahi sönmeyen entelektüel ve ahlakî direniş bilinci.",
+      "link_label": "Aliya İzzetbegoviç ve Üçüncü Yol",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+    },
+    {
+      "no": "128",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Özgürlüğe Kaçışım* — Aliya İzzetbegoviç):** Kötülüğe karşı mücadelede en büyük imtihan zalimin yöntemlerini benimsememektir; hukuk ve merhametten vazgeçen bir zafer, dışarıda kazanılmış görünse bile içeride kaybedilmiş bir yenilgidir.",
+      "serh": "**Şerh:** Savaş ve kriz hukukunda insan onurunu koruyan değişmez ahlakî kırmızı çizgi. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)",
+      "serh_oz": "Savaş ve kriz hukukunda insan onurunu koruyan değişmez ahlakî kırmızı çizgi.",
+      "link_label": "Aliya İzzetbegoviç ve Üçüncü Yol",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+    },
+    {
+      "no": "129",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Tarihe Tanıklığım* — Aliya İzzetbegoviç):** Kuşatılmış bir halk ancak iç dayanışmasını, ahlakî tutarlılığını ve diplomasi gerçekçiliğini birleştirdiğinde tarihin öznesi kalabilir; ağır bir barış dahi halkı yok oluştan koruyan yeni bir inşa eşiği olabilir.",
+      "serh": "**Şerh:** Dayton tecrübesinden *4. Halka* kurumsal hazırlık ve caydırıcılık dersleri. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)",
+      "serh_oz": "Dayton tecrübesinden *4. Halka* kurumsal hazırlık ve caydırıcılık dersleri.",
+      "link_label": "Aliya İzzetbegoviç ve Üçüncü Yol",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+    },
+    {
+      "no": "130",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*İslam Deklarasyonu* — Aliya İzzetbegoviç):** Müslüman toplumları geri bırakan asıl etken dış güçler değil, içerideki cehalet, taklitçilik, istibdat ve düşünce ataletidir; özgür eleştiri ve meşveret olmadan diriliş doğmaz.",
+      "serh": "**Şerh:** *Hutbe-i Şamiye* özeleştirisinin Balkanlar'daki çağdaş siyasî-sosyolojik devamı. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)",
+      "serh_oz": "*Hutbe-i Şamiye* özeleştirisinin Balkanlar'daki çağdaş siyasî-sosyolojik devamı.",
+      "link_label": "Aliya İzzetbegoviç ve Üçüncü Yol",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+    },
+    {
+      "no": "131",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Doğu ve Batı Arasında İslam* — Aliya İzzetbegoviç):** Uygarlık dış dünyayı yöneten teknik ve güç verir, kültür ise iç dünyayı terbiye eden anlam ve şahsiyet verir; teknikten kopan kültür savunmasız, kültürden kopan uygarlık ise ruhsuz bir makinedir.",
+      "serh": "**Şerh:** Yapay zekâ ve biyoteknoloji çağında insanı amaç (*Eşref-i Mahlukat*) olarak tutan *Üçüncü Yol* dengesi. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)",
+      "serh_oz": "Yapay zekâ ve biyoteknoloji çağında insanı amaç (*Eşref-i Mahlukat*) olarak tutan *Üçüncü Yol* dengesi.",
+      "link_label": "Aliya İzzetbegoviç ve Üçüncü Yol",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+    },
+    {
+      "no": "132",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Fıtrat ve Şifa İlkesi* — Biyoetik Sentez):** Beden, ruhun emanetidir; ne hastalığa ve ihmale terk edilir ne de transhümanist kibirle ruhu boğan mekanik bir tasarım nesnesine dönüştürülür.",
+      "serh": "**Şerh:** İslam tıbbı ile modern yaşam bilimleri arasında fıtrat dokunulmazlığı ilkesi. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)",
+      "serh_oz": "İslam tıbbı ile modern yaşam bilimleri arasında fıtrat dokunulmazlığı ilkesi.",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "no": "133",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*CRISPR ve Şifa–Tahakküm Sınırı* — Biyoetik Sentez):** Somatik dokuda ağır genetik hastalıkları onarmak meşru şifadır; ancak sağlıklı embriyoyu pazar talebine göre tasarlamak ve kalıtsal öjenik üretmek fıtrata müdahale ve biyolojik kast doğuran kesin kırmızı çizgidir.",
+      "serh": "**Şerh:** Gen düzenlemede tedavi (*itidal*) ile tahakküm (*enhancement*) arasındaki net sınır. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)",
+      "serh_oz": "Gen düzenlemede tedavi (*itidal*) ile tahakküm (*enhancement*) arasındaki net sınır.",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "no": "134",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Nöro-Mahremiyet ve Emanet* — Nöroetik Sentez):** İnsanın iç dünyası ve beyin dalgaları ticari bulutlara devredilemez bir emanettir; Beyin-Bilgisayar Arayüzleri yalnızca cihaz içi yerel işlemeyle ve donanımsal kesme anahtarıyla çalışabilir.",
+      "serh": "**Şerh:** *Edge-first* nöro-güvenlik ve eşik-altı zihin manipülasyonu yasağı. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)",
+      "serh_oz": "*Edge-first* nöro-güvenlik ve eşik-altı zihin manipülasyonu yasağı.",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "no": "135",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Bilişsel Özgürlük İlkesi* — Nöroetik Sentez):** İş yerlerinde veya okullarda zorunlu dikkat/EEG izleme bantları dayatmak, insanı üretim bandı sensörüne indirgemektir; zihin dokunulmazlığı teknik ve hukukî güvence altındadır.",
+      "serh": "**Şerh:** Kurumsal gözetim kapitalizmine karşı insan haysiyeti kalkanı. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)",
+      "serh_oz": "Kurumsal gözetim kapitalizmine karşı insan haysiyeti kalkanı.",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "no": "136",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Genomik Egemenlik ve Açık İlaç Vakfı* — Biyoetik Sentez):** Yerel toplumların DNA verileri dış tekellere aktarılamaz; federe öğrenme ile egemen biyobankalarda korunmalı, keşfedilen hayat kurtarıcı moleküller *Açık İlaç Vakfı* lisansıyla insanlığa vakfedilmelidir.",
+      "serh": "**Şerh:** İlaç patent tekellerine ve biyolojik *kill-switch* bağımlılığına karşı *Dijital Vakıf* çözümü. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)",
+      "serh_oz": "İlaç patent tekellerine ve biyolojik *kill-switch* bağımlılığına karşı *Dijital Vakıf* çözümü.",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "no": "137",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*İbn Sina–Duralı–Aliya Üçgeni* — Biyoetik Sentez):** İbn Sina'nın bütünsel şifası, Teoman Duralı'nın teknobilim eleştirisi ve Aliya'nın kültür sınırı birleştiğinde; tıp bilimi sermaye tahakkümünün değil merhamet ve adaletin hizmetkârı olur.",
+      "serh": "**Şerh:** Bilimi reddetmeden tekno-feodal tahakkümü durduran kurumsal felsefe. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)",
+      "serh_oz": "Bilimi reddetmeden tekno-feodal tahakkümü durduran kurumsal felsefe.",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "no": "138",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Kudüs Emanet Statüsü* — Medeniyet Diplomasisi Sentezi):** Kudüs tek bir etnik üstünlük siyasetinin mülkü değildir; *El-Uhdetü'l-Ömeriyye* ve Osmanlı vakıf hukuku devamlılığı içinde Mescid-i Aksa dokunulmazlığını ve tüm inançların eşit güvenliğini koruyan bir emanet şehridir.",
+      "serh": "**Şerh:** Çok-inançlı barış ile tarihî hakların hukukî teminatını birleştiren Kudüs vizyonu. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)",
+      "serh_oz": "Çok-inançlı barış ile tarihî hakların hukukî teminatını birleştiren Kudüs vizyonu.",
+      "link_label": "Medeniyet Diplomasisi ve Kudüs Emaneti",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "no": "139",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Uluslararası Kudüs Vakıf Arşivi* — Medeniyet Diplomasisi Sentezi):** Kudüs ve Filistin'deki Osmanlı tahrir defterleri ve vakfiye kayıtları kriptografik zaman damgası ve federe yedeklemeyle korunduğunda, kültürel silmeye karşı uluslararası hukukta çürütülemez delil zinciri kurulur.",
+      "serh": "**Şerh:** Tarihî tapu ve vakıf hafızasını *Sovereign Stack* güvencesine alan dijital diplomasi. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)",
+      "serh_oz": "Tarihî tapu ve vakıf hafızasını *Sovereign Stack* güvencesine alan dijital diplomasi.",
+      "link_label": "Medeniyet Diplomasisi ve Kudüs Emaneti",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "no": "140",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*10 Havza Diplomasisi* — Medeniyet Diplomasisi Sentezi):** *Mavi Zırh* stratejik caydırıcılık ve Orta Koridor derinliğini, *Yeşil Ruh* ise Balkanlar'dan Mağrip'e, Kalpgâh'tan Nusantarya'ya uzanan vicdan, katılım finansı ve insani diplomasi ufkunu taşır.",
+      "serh": "**Şerh:** Beş kıtalararası koridor üzerinden işleyen *Şahs-ı Manevî* diplomasi mimarisi. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)",
+      "serh_oz": "Beş kıtalararası koridor üzerinden işleyen *Şahs-ı Manevî* diplomasi mimarisi.",
+      "link_label": "Medeniyet Diplomasisi ve Kudüs Emaneti",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "no": "141",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*İslam Dünyası Tahkim ve Meşveret Divanı* — Medeniyet Diplomasisi Sentezi):** Sınır, su, enerji ve ticaret ihtilaflarını dış silah tüccarlarına ve vekâlet savaşlarına bırakmamak için *Mecelle* hakkaniyetiyle çalışan gizli arabuluculuk ve bağlayıcı tahkim divanı şarttır.",
+      "serh": "**Şerh:** İç ihtilafları dış müdahaleye kapatan *4. Halka* kurumsal hakemlik mekanizması. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)",
+      "serh_oz": "İç ihtilafları dış müdahaleye kapatan *4. Halka* kurumsal hakemlik mekanizması.",
+      "link_label": "Medeniyet Diplomasisi ve Kudüs Emaneti",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "no": "142",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Hakiki İseviler ve Küresel Güney İttifakı* — Medeniyet Diplomasisi Sentezi):** Medeniyet diplomasisi dünyayı kör kabilecilikle düşmanlaştırmaz; savaş ve tekno-tahakküm karşıtı *hakiki İsevilerle* ve borç tuzağı yerine *müşareke* ortaklığı kurulan Küresel Güney'le adalet cephesi örer.",
+      "serh": "**Şerh:** Kutuplaşmayı aşan evrensel vicdan ve sömürge-sonrası eşit kalkınma ittifakı. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)",
+      "serh_oz": "Kutuplaşmayı aşan evrensel vicdan ve sömürge-sonrası eşit kalkınma ittifakı.",
+      "link_label": "Medeniyet Diplomasisi ve Kudüs Emaneti",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "no": "143",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Hakikat ve Doğrulama Ağı* — Medeniyet Diplomasisi Sentezi):** Afetlerde 72 saat kuralıyla işleyen lojistik eşgüdüm ve *deepfake* algı savaşlarına karşı `C2PA / ML-DSA` köken iziyle çalışan çok dilli doğrulama masaları, yeni çağın insani diplomasi kalkanıdır.",
+      "serh": "**Şerh:** Sansür bakanlığı kurmadan dezenformasyonu kanıtla etkisizleştiren doğrulama mimarisi. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)",
+      "serh_oz": "Sansür bakanlığı kurmadan dezenformasyonu kanıtla etkisizleştiren doğrulama mimarisi.",
+      "link_label": "Medeniyet Diplomasisi ve Kudüs Emaneti",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "no": "144",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "*\"İşlem ve icra yetkisi ajana devredilebilir; ancak ahlakî ve hukukî mesuliyet asla yazılıma devredilemez.\"* — **Külliyat Meta-Mühendislik İlkesi** (*Çoklu Ajan Denetim Protokolü*)",
+      "serh": "**Şerh:** Çoklu otonom ajan sistemlerinde sorumluluk boşluğunu (*accountability gap*) kapatan kurucu hüküm. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)",
+      "serh_oz": "Çoklu otonom ajan sistemlerinde sorumluluk boşluğunu (*accountability gap*) kapatan kurucu hüküm.",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+    },
+    {
+      "no": "145",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Görevler Ayrılığı ve Meta-Mühendislik Kapısı* — Çoklu Ajan Protokolü):** Hiçbir otonom ajan aynı anda hem planlayıcı hem yürütücü hem de kendi kendini denetleyici olamaz; yüksek riskli her işlem deterministik politika kapısından ve gerekçeli insan onayından geçmek zorundadır.",
+      "serh": "**Şerh:** Teknolojik gücü emanet hukuku ve *Human-in-the-Loop* ile sınırlayan mimari. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)",
+      "serh_oz": "Teknolojik gücü emanet hukuku ve *Human-in-the-Loop* ile sınırlayan mimari.",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+    },
+    {
+      "no": "146",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Emanet ve En Az Yetki İlkesi* — Çoklu Ajan Protokolü):** Bir ajana verilen dosya, veri ve API erişimi süresiz mülkiyet değil, kapsamı daraltılmış ve süresi sınırlandırılmış geçici vekâlettir; alt ajan üst ajanın yetki tavanını asla aşamaz.",
+      "serh": "**Şerh:** *Least Privilege*, *scope attenuation* ve kısa ömürlü kimlik disiplinini *Emanet* fıkhına bağlayan kural. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)",
+      "serh_oz": "*Least Privilege*, *scope attenuation* ve kısa ömürlü kimlik disiplinini *Emanet* fıkhına bağlayan kural.",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+    },
+    {
+      "no": "147",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Zincirleme Bulaşma Savunması* — Çoklu Ajan Protokolü):** Güvenilmeyen dış belgeleri okuyan karantina ajanlarına araç çağırma veya kalıcı belleğe yazma yetkisi verilmez; veri ile komut düzlemi ayrılmadıkça tek bir zehirli metin tüm ajan kümesini ele geçirir.",
+      "serh": "**Şerh:** Dolaylı *prompt injection* ve *cascading compromise* saldırılarına karşı beş katmanlı kalkan. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)",
+      "serh_oz": "Dolaylı *prompt injection* ve *cascading compromise* saldırılarına karşı beş katmanlı kalkan.",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+    },
+    {
+      "no": "148",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Kriptografik Audit Trail ve Devre Kesici* — Çoklu Ajan Protokolü):** Otonom ajanların her adımı hash zinciri ve `ML-DSA` imzasıyla değiştirilemez günlüğe kaydedilir; güven eşiği düştüğünde veya yetki sınırı zorlandığında devre kesici akışı anında durdurur.",
+      "serh": "**Şerh:** Olay sonrası kul hakkı ve kök neden denetimini mümkün kılan şeffaf izlenebilirlik. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)",
+      "serh_oz": "Olay sonrası kul hakkı ve kök neden denetimini mümkün kılan şeffaf izlenebilirlik.",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+    },
+    {
+      "no": "149",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*0–20 Ajan Rubriği ve AGT-01..AGT-08* — Çoklu Ajan Protokolü):** Mikro-işlemlerle onay kapısını baypas etmeye, bellek zehirlenmesine veya gizli anahtar sızdırmaya izin veren hiçbir çoklu ajan orkestrasyonu, hangi verimliliği sunarsa sunsun canlıya alınamaz.",
+      "serh": "**Şerh:** Çoklu ajan sistemleri için `>= 15/20` eşiği ve kırmızı takım *Hard Blocker* güvencesi. → [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md)",
+      "serh_oz": "Çoklu ajan sistemleri için `>= 15/20` eşiği ve kırmızı takım *Hard Blocker* güvencesi.",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+    },
+    {
+      "no": "150",
+      "tema": "🌍 7. Avrasya Uyanışı, Medeniyet Diplomasisi, Fıtrat ve Çoklu Ajan Çağı",
+      "metin": "**Eserden Öz (*Külliyat 150 Kaynak Büyük Çemberi* — Bütüncül Restorasyon Sentezi):** 13. yüzyıl Anadolu irfanından Gaspıralı'nın *Tercüman* matbaasına, İbn Sina ve Farabi'nin hikmet mirasından 21. yüzyılın biyoetik, Kudüs diplomasisi ve çoklu ajan güvenliğine uzanan bu 150 kayıt, kökü mâzide olan âtinin yaşayan anayasasıdır.",
+      "serh": "**Şerh:** Beş modül ve yedi temayı tek bir medeniyet omurgasında birleştiren kapanış mührü. → [Kronoloji ve Fikir Haritası](../04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md)",
+      "serh_oz": "Beş modül ve yedi temayı tek bir medeniyet omurgasında birleştiren kapanış mührü.",
+      "link_label": "Kronoloji ve Fikir Haritası",
+      "link_path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md"
     }
   ],
   "glossary": [
+    {
+      "grup": "A – D",
+      "kavram": "Açık İlaç Vakfı",
+      "tanim": "Hayati ilaç, aşı ve moleküler keşifleri tekelci patent duvarlarından çıkarıp 10 Havza ve Küresel Güney'e maliyetine yakın üretimle sunan *Dijital Vakıf* sağlık konsorsiyumu.",
+      "dusunur": "Güncel Sentez",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
     {
       "grup": "A – D",
       "kavram": "Açık Kaynak Kamu Malı",
@@ -1309,6 +1827,14 @@
     },
     {
       "grup": "A – D",
+      "kavram": "Ajan Yetki Sınırı (Least Privilege)",
+      "tanim": "Çoklu otonom ajan sistemlerinde her ajana yalnızca görevi için zorunlu asgarî araç, veri ve kısa ömürlü vekâlet yetkisinin (*default-deny*) tanınması ilkesi.",
+      "dusunur": "Meta-Mühendislik",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetimi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+    },
+    {
+      "grup": "A – D",
       "kavram": "Akıncı Mühendis",
       "tanim": "Yalnızca teknik kod yazan değil; stratejik bağımsızlık, medeniyet hafızası ve ahlakî sorumluluk bilinciyle teknoloji geliştiren 21. yüzyıl öncüsü.",
       "dusunur": "Güncel Sentez",
@@ -1322,6 +1848,14 @@
       "dusunur": "Güncel Sentez",
       "link_label": "Yapay Zeka ve Meta-Mühendislik",
       "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+    },
+    {
+      "grup": "A – D",
+      "kavram": "Algoritmik Şûra Denetimi",
+      "tanim": "Çoklu ajan orkestrasyonlarında planlama, yürütme ve doğrulama rollerini birbirinden ayırarak (*Görevler Ayrılığı*) tek merkezli körlüğü ve keyfî otomasyonu önleyen meşveret denetimi.",
+      "dusunur": "Meta-Mühendislik",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetimi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
     },
     {
       "grup": "A – D",
@@ -1389,11 +1923,27 @@
     },
     {
       "grup": "A – D",
+      "kavram": "Biyolojik Egemenlik",
+      "tanim": "Genetik ve klinik verilerin (*biyobanka*) dış bulut tekellerine devredilmeden federe şifreli altyapıda tutulması ve hayati ilaç/biyoteknoloji tedarikinde *kill-switch* bağımlılığının aşılması.",
+      "dusunur": "Güncel Sentez",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "grup": "A – D",
       "kavram": "Büyük Doğu",
       "tanim": "20. yüzyılda taklitçi Batıcılık karşısında Anadolu gençliğinin ruhundaki ezikliği yırtan, özgüven ve aksiyon heyecanı aşılayan fikir ve sanat hareketi.",
       "dusunur": "Necip Fazıl Kısakürek",
       "link_label": "Büyük Doğu ve Diriliş",
       "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+    },
+    {
+      "grup": "A – D",
+      "kavram": "Cedidizm (Usûl-i Cedid)",
+      "tanim": "İsmail Gaspıralı öncülüğünde 1884'te Bahçesaray'dan Türkistan'a yayılan; ses temelli pedagoji (*Usûl-i Savtiye*), Kur'an–fen birliği, kadın eğitimi ve matbuatla sivil ihya sağlayan yenileşme hareketi.",
+      "dusunur": "İsmail Gaspıralı",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
     },
     {
       "grup": "A – D",
@@ -1405,11 +1955,35 @@
     },
     {
       "grup": "A – D",
+      "kavram": "Çoklu Ajan Hesap Verebilirliği",
+      "tanim": "Otonom ajan zincirlerinde işlem yetkisi yazılıma devredilse dahi hukukî ve ahlakî mesuliyetin `ML-DSA` imzalı *hash-chain* denetim iziyle insan emanet sahibinde sabit kalması ilkesi.",
+      "dusunur": "Meta-Mühendislik",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetimi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+    },
+    {
+      "grup": "A – D",
+      "kavram": "Darürrahat Tasavvuru",
+      "tanim": "İsmail Gaspıralı'nın aynı adlı eserinde betimlediği; ilim, hijyen, güneş enerjisi, kadın haysiyeti, vakıf adaleti ve şûranın imanla birleştiği ideal İslam medeniyeti ufku.",
+      "dusunur": "İsmail Gaspıralı",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "grup": "A – D",
       "kavram": "Devam Ederek Değişmek",
       "tanim": "Tarihî hafızayı, dili ve şehir estetiğini koparmadan yenilenmeyi; köksüz kopuş ile donuk taklidi aynı anda aşmayı öngören kültür sürekliliği ilkesi.",
       "dusunur": "Ahmet Hamdi Tanpınar",
       "link_label": "Yahya Kemal ve Tanpınar: Estetik ve Hafıza",
       "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+    },
+    {
+      "grup": "A – D",
+      "kavram": "Dijital Cedidizm",
+      "tanim": "Gaspıralı'nın *Tercüman* ve *Usûl-i Cedid* hamlesinin 21. yüzyılda çok dilli Türkçe/Türkî LLM, *Kâinat Okulu* ve *Sovereign Stack* ortaklığıyla yeniden üretilmesi stratejisi.",
+      "dusunur": "İsmail Gaspıralı / Güncel Sentez",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
     },
     {
       "grup": "A – D",
@@ -1429,11 +2003,27 @@
     },
     {
       "grup": "A – D",
+      "kavram": "Dilde, Fikirde, İşte Birlik",
+      "tanim": "Kırım'dan Kaşgar'a ve İstanbul'a uzanan ortak edebî Türkçe, müşterek ıslahat şuuru ve *Cemiyet-i Hayriye* iktisat dayanışmasını birleştiren kurucu Avrasya uyanış şiarı.",
+      "dusunur": "İsmail Gaspıralı",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "grup": "A – D",
       "kavram": "Diriliş",
       "tanim": "Medeniyetin köklü metafizik özüne dayanarak çağın şartları içinde zihnen, ahlaken ve kurumsal olarak yeniden doğuşu.",
       "dusunur": "Sezai Karakoç",
       "link_label": "Büyük Doğu ve Diriliş",
       "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+    },
+    {
+      "grup": "A – D",
+      "kavram": "Dört Kapı Kırk Makam",
+      "tanim": "Hacı Bektaş-ı Veli'nin *Makâlât*'ta sistemleştirdiği; *Şeriat, Tarikat, Marifet ve Hakikat* aşamalarıyla bireyi ve toplumu kademeli ahlakî olgunluğa ulaştıran irfan pedagojisi.",
+      "dusunur": "Hacı Bektaş-ı Veli",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
     },
     {
       "grup": "E – K",
@@ -1477,6 +2067,14 @@
     },
     {
       "grup": "E – K",
+      "kavram": "Eşref-i Mahlukat Sınırı (Biyoetik)",
+      "tanim": "İnsanı sipariş edilen bir genetik ürüne, klonlama nesnesine veya nöro-puanlama aracına indirgeyen müdahaleleri kesin kırmızı çizgiyle yasaklayan biyoetik dokunulmazlık sınırı.",
+      "dusunur": "İbn Sina, Duralı, Aliya",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "grup": "E – K",
       "kavram": "Etik Denetim Rubriği",
       "tanim": "Adalet, Merhamet, Emanet ve İnsan Onuru ilkelerini her yapay zekâ sürümü öncesinde 0–5 puanla ölçen Meta-Mühendislik standardı.",
       "dusunur": "Uygulama Atölyesi",
@@ -1490,6 +2088,14 @@
       "dusunur": "Bediüzzaman Said Nursi",
       "link_label": "Nursi-Akif Hattı",
       "link_path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+    },
+    {
+      "grup": "E – K",
+      "kavram": "Fıtrat Mühendisliği",
+      "tanim": "Tedavi (*şifa*) sınırını aşarak embriyo tasarımı, kalıtsal öjenik veya beyin manipülasyonuyla insanın yaratılış özünü değiştirmeye yönelen tekno-tahakküm eğilimi (ve buna karşı konulan etik kalkan).",
+      "dusunur": "İbn Sina, Duralı, Güncel Sentez",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
     },
     {
       "grup": "E – K",
@@ -1517,11 +2123,27 @@
     },
     {
       "grup": "E – K",
+      "kavram": "Gönül Dili (Yunus Emre)",
+      "tanim": "Yüksek tevhid, ahlak ve varlık metafiziğini saray ve medrese duvarlarının dışına çıkarıp Öz Türkçe ile Anadolu halkının kalbine nakşeden irfan üslubu.",
+      "dusunur": "Yunus Emre",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "grup": "E – K",
       "kavram": "Hâdimü'l-Haremeyn Şuuru",
       "tanim": "Güç ve teknolojiyi hükmetme ve sömürme için değil, mukaddesata ve mazlumlara hizmet etmek için kullanma devlet ahlakı.",
       "dusunur": "Osmanlı Geleneği / Arvasi",
       "link_label": "Dijital Çağda Kızılelma",
       "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+    },
+    {
+      "grup": "E – K",
+      "kavram": "Hakiki İsevilerle Barış İttifakı",
+      "tanim": "Said Nursi'nin öngördüğü üzere; küresel tekno-tahakküm, savaş ve fıtrat bozumuna karşı vicdanlı Hristiyan topluluklar ve Küresel Güney'le kurulan adalet ve insan onuru cephesi.",
+      "dusunur": "Bediüzzaman Said Nursi",
+      "link_label": "Medeniyet Diplomasisi: Kudüs, Balkanlar ve Küresel Adalet",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
     },
     {
       "grup": "E – K",
@@ -1557,6 +2179,14 @@
     },
     {
       "grup": "E – K",
+      "kavram": "Hukuk-Ahlak Dengesi",
+      "tanim": "Aliya İzzetbegoviç'in *Üçüncü Yol* düşüncesinde dışsal adalet düzenini (*hukuk*) içsel vicdan terbiyesiyle (*ahlak*) dengeleyerek zulmü ve mekanikliği aşan sentez ölçüsü.",
+      "dusunur": "Aliya İzzetbegoviç",
+      "link_label": "Aliya İzzetbegoviç ve Doğu-Batı Arasında İslam",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+    },
+    {
+      "grup": "E – K",
       "kavram": "Human-in-the-Loop",
       "tanim": "Hayatı, hukuku ve onuru ilgilendiren kritik yapay zekâ kararlarında son sözün ve ahlakî mesuliyetin daima insanda kalması ilkesi.",
       "dusunur": "Meta-Mühendislik",
@@ -1586,6 +2216,22 @@
       "dusunur": "Seyyid Ahmet Arvasi",
       "link_label": "Arvasi ve Türk-İslam Ülküsü",
       "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+    },
+    {
+      "grup": "E – K",
+      "kavram": "İlm-i Umran",
+      "tanim": "İbn Haldun'un *Mukaddime*'de kurduğu; devlet, iktisat, coğrafya, asabiyet ve şehirleşmeyi sebep-sonuç kanunlarıyla inceleyen kurucu medeniyet sosyolojisi.",
+      "dusunur": "İbn Haldun",
+      "link_label": "Kerim Devlet ve Yerlilik",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+    },
+    {
+      "grup": "E – K",
+      "kavram": "İnsan Onay Kapısı (Approval Gate)",
+      "tanim": "Çoklu ajan sistemlerinde finans, sağlık, hukuk ve kritik altyapıyı etkileyen yazma/icra adımlarından önce gerekçeli insan imzasını zorunlu kılan denetim eşiği.",
+      "dusunur": "Meta-Mühendislik",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetimi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
     },
     {
       "grup": "E – K",
@@ -1717,6 +2363,14 @@
     },
     {
       "grup": "E – K",
+      "kavram": "Kudüs Emaneti",
+      "tanim": "*El-Uhdetü'l-Ömeriyye* ve Osmanlı vakıf hukuku devamlılığında Mescid-i Aksa dokunulmazlığını, dijital tapu/vakfiye arşivini ve çok-inançlı adil barışı güvenceleyen uluslararası statü.",
+      "dusunur": "Hz. Ömer, Osmanlı Vakıf Hukuku",
+      "link_label": "Medeniyet Diplomasisi: Kudüs, Balkanlar ve Küresel Adalet",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "grup": "E – K",
       "kavram": "Kültürel Hizalama",
       "tanim": "Yapay zekâ modellerinin ithal değer yargılarını değil; yerli dilin inceliklerini, Anadolu irfanının ahlakını ve adalet hassasiyetini gözetmesi.",
       "dusunur": "Meta-Mühendislik",
@@ -1762,6 +2416,14 @@
       "dusunur": "Ahmet Cevdet Paşa",
       "link_label": "Tanzimat Aydını ve Yabancılaşma",
       "link_path": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+    },
+    {
+      "grup": "L – R",
+      "kavram": "Medeniyet Diplomasisi",
+      "tanim": "Çıkar çatışması ve vekâlet savaşları yerine *Mavi Zırh* caydırıcılığı ile *Yeşil Ruh* vicdanını birleştiren; 5 kıtalararası koridor, insani eşgüdüm ve *Hakikat Ağı* eksenli dış politika doktrini.",
+      "dusunur": "Said Nursi, Aliya / Güncel Sentez",
+      "link_label": "Medeniyet Diplomasisi: Kudüs, Balkanlar ve Küresel Adalet",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
     },
     {
       "grup": "L – R",
@@ -1813,6 +2475,14 @@
     },
     {
       "grup": "L – R",
+      "kavram": "Mizan-ı Adl",
+      "tanim": "Varlıktaki denge (*mizan*) ile toplumsal hukuk ve algoritmik adaleti (*her şeyi yerli yerine koyma*) birleştiren kadim ölçü ve hakkaniyet terazisi.",
+      "dusunur": "Mevlânâ, Kınalızâde",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "grup": "L – R",
       "kavram": "Model Kartı (Model Card)",
       "tanim": "Yapay zekâ modelinin amacı, veri kaynakları, sınırları, Red-Teaming özeti ve etik rubrik puanını belgeleyen şeffaflık kimliği.",
       "dusunur": "Meta-Mühendislik",
@@ -1861,6 +2531,14 @@
     },
     {
       "grup": "L – R",
+      "kavram": "Nöro-Mahremiyet",
+      "tanim": "Beyin-Bilgisayar Arayüzleri (BCI) çağında zihnin, sinir sinyallerinin ve iç düşüncelerin *emanet* sayılıp yerel işlem (*edge-first*) ve fiziksel kesme anahtarıyla korunması dokunulmazlığı.",
+      "dusunur": "Meta-Mühendislik",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "grup": "L – R",
       "kavram": "Omurgasızlaştırılmış Türklük",
       "tanim": "Tarihî hafızasını, dilini ve ahlakî direncini yitirerek küresel sermaye sistemi içinde erime tehlikesi yaşayan toplum durumu.",
       "dusunur": "Şaban Teoman Duralı",
@@ -1874,6 +2552,14 @@
       "dusunur": "Yusuf Akçura",
       "link_label": "Üç Tarz-ı Siyaset ve Fikir Akımları",
       "link_path": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+    },
+    {
+      "grup": "L – R",
+      "kavram": "Otonom Ajan Kum Havuzu (Sandbox)",
+      "tanim": "Güvenilmeyen belge veya kod işleyen yapay zekâ ajanlarının `gVisor` / `Kata` mikro-VM içinde sıfır dış ağ çıkışı (*zero-egress*) ve adım/bütçe tavanıyla yalıtılması standardı.",
+      "dusunur": "Meta-Mühendislik",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetimi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
     },
     {
       "grup": "L – R",
@@ -1906,6 +2592,14 @@
       "dusunur": "Sovereign Stack",
       "link_label": "Egemenlik Yığını Mimarisi",
       "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+    },
+    {
+      "grup": "L – R",
+      "kavram": "Rıza Şehri",
+      "tanim": "Anadolu irfanı ve fütüvvet geleneğinde *\"incinsen de incitme\"* ve gönül yapma düsturuyla kimsenin haksızlığa uğramadığı manevî ve toplumsal barış yurdu tasavvuru.",
+      "dusunur": "Hacı Bektaş-ı Veli, Yunus Emre",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
     },
     {
       "grup": "L – R",
@@ -1949,6 +2643,22 @@
     },
     {
       "grup": "S – Z",
+      "kavram": "Şifa vs. Tahakküm Sınırı",
+      "tanim": "Biyoteknoloji ve CRISPR uygulamalarında hastalığı iyileştiren somatik tedaviyi (*şifa*) teşvik edip, kalıtsal öjenik tasarım ve biyolojik sömürgeciliği (*tahakküm*) yasaklayan ölçüt.",
+      "dusunur": "İbn Sina, Duralı",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "grup": "S – Z",
+      "kavram": "Şûra Tahkim Divanı",
+      "tanim": "10 Havza devletleri arasındaki sınır, su, ticaret ve veri ihtilaflarını *Mecelle* hakkaniyetiyle 30–60–90 günlük arabuluculuk ve bağlayıcı kararla çözen kurumsal hakemlik divanı.",
+      "dusunur": "Ahmet Cevdet Paşa, Said Nursi",
+      "link_label": "Medeniyet Diplomasisi: Kudüs, Balkanlar ve Küresel Adalet",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "grup": "S – Z",
       "kavram": "Şûra Yönetişimi",
       "tanim": "Açık kaynak topluluklarında ve dijital vakıflarda keyfî tekelciliği önleyen, liyakat, istişare, şeffaf oylama ve vekâlet denetimine dayalı karar alma protokolü.",
       "dusunur": "Said Nursi / Güncel Sentez",
@@ -1989,6 +2699,14 @@
     },
     {
       "grup": "S – Z",
+      "kavram": "Tercüman Geleneği",
+      "tanim": "Bahçesaray'dan Kaşgar'a ve İstanbul'a otuz bir yıl kesintisiz yayınla tüm Türk-İslam dünyasında ortak okur kamusu ve müşterek edebî dil kuran sivil matbuat mektebi.",
+      "dusunur": "İsmail Gaspıralı",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "grup": "S – Z",
       "kavram": "Tevhidî Şehir Tasavvuru",
       "tanim": "Şehri birbirinden kopuk rant parsellerine bölmek yerine; insan, tabiat, mahremiyet ve aşkın anlam arasında birlik kuran İslamî şehircilik anlayışı.",
       "dusunur": "Turgut Cansever",
@@ -2002,6 +2720,14 @@
       "dusunur": "Türkçe Bilişim Mühendisliği",
       "link_label": "Türkçe Veri Egemenliği ve Külliyat LLM Rehberi",
       "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+    },
+    {
+      "grup": "S – Z",
+      "kavram": "Transhümanizm Eleştirisi",
+      "tanim": "İnsanı \"güncellenecek kusurlu donanım\" sayıp kalıtsal biyolojik kast ve anlam yitimi doğuran ideolojiye karşı *fıtrat* ve *Eşref-i Mahlukat* temelli felsefî itiraz.",
+      "dusunur": "Şaban Teoman Duralı, Aliya",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
     },
     {
       "grup": "S – Z",
@@ -2045,6 +2771,14 @@
     },
     {
       "grup": "S – Z",
+      "kavram": "Üçüncü Yol (Aliya)",
+      "tanim": "Dünyadan kopuk saf ruhçuluk ile vicdanı inkâr eden saf materyalizmi aşarak insanın beden–ruh, bilim–ahlak ve hukuk–vicdan bütünlüğünü kuran İslamî sentez.",
+      "dusunur": "Aliya İzzetbegoviç",
+      "link_label": "Aliya İzzetbegoviç ve Doğu-Batı Arasında İslam",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+    },
+    {
+      "grup": "S – Z",
       "kavram": "Üretici Zihniyet",
       "tanim": "Anadolu esnaf ve fütüvvet geleneğinde tembelliği ve haksız rantı reddedip el emeğini, meslek haysiyetini ve toplumsal hizmeti merkeze alan iktisat ruhu.",
       "dusunur": "Sabri Ülgener",
@@ -2082,6 +2816,22 @@
       "dusunur": "Akif, Said Nursi",
       "link_label": "Nursi-Akif Hattı",
       "link_path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+    },
+    {
+      "grup": "S – Z",
+      "kavram": "Yetki Eskalasyonu Koruması",
+      "tanim": "Ajanların devrettiği vekâlet jetonlarını daraltarak (*scope attenuation*) alt ajanın üst ajan veya servis hesabı yetkisiyle gizli veriye sıçramasını (*Confused Deputy*) engelleyen OPA güvenlik katmanı.",
+      "dusunur": "Meta-Mühendislik",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetimi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+    },
+    {
+      "grup": "S – Z",
+      "kavram": "Zincirleme Enjeksiyon Savunması",
+      "tanim": "Dolaylı *prompt injection* saldırılarının ajanlar arası kuyruk ve kalıcı bellek üzerinden yayılmasını (*cascading compromise*) sıfır araç yetkili karantina okuyucu ve katı JSON sözleşmesiyle kesen savunma.",
+      "dusunur": "Meta-Mühendislik",
+      "link_label": "Çoklu Ajan Sistemleri ve Otonom AI Denetimi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
     }
   ],
   "thinkers": [
@@ -2264,6 +3014,42 @@
       "kavram": "Çağdaş Küresel Medeniyet, Hikmet",
       "katki": "Küresel sermaye ve teknobilim tahakkümüne karşı hikmet merkezli yeni bilim felsefesini savundu.",
       "calisma": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+    },
+    {
+      "id": "farabi",
+      "ad": "Farabi",
+      "disiplin": "Siyaset & Medeniyet Felsefesi",
+      "donem": "872–950",
+      "kavram": "El-Medînetü'l-Fâzıla, Erdemli Şehir, Hikmet",
+      "katki": "İslam siyaset ve şehir felsefesinde bilgi, adalet ve gönüllü dayanışmaya dayalı erdemli toplum modelini kurdu.",
+      "calisma": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+    },
+    {
+      "id": "mevlana",
+      "ad": "Mevlânâ Celâleddîn-i Rûmî",
+      "disiplin": "Tasavvuf & İrfan Felsefesi",
+      "donem": "1207–1273",
+      "kavram": "Mesnevî, Aşk ve Rahmet Nazarı, Yeni Söz",
+      "katki": "13. yüzyıl Anadolu bunalımında kalbi kibirden arındıran, varlığa rahmetle bakan evrensel irfan dilini inşa etti.",
+      "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "id": "ismail-gaspirali",
+      "ad": "İsmail Gaspıralı",
+      "disiplin": "Eğitim, Matbuat & Avrasya Birliği",
+      "donem": "1851–1914",
+      "kavram": "Dilde, Fikirde, İşte Birlik; Usûl-i Cedid",
+      "katki": "Kırım'dan Türkistan ve Anadolu'ya uzanan Mavi Zırh uyanışını eğitim ve ortak dil reformuyla başlattı.",
+      "calisma": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "id": "aliya-izzetbegovic",
+      "ad": "Aliya İzzetbegoviç",
+      "disiplin": "Felsefe, Hukuk & Devlet Aklı",
+      "donem": "1925–2003",
+      "kavram": "Üçüncü Yol, Kültür–Uygarlık Dengesi, Ahlak–Hukuk",
+      "katki": "Doğu'nun pasif ruhçuluğu ile Batı'nın maddeci teknokrasisini aşan İslamî Üçüncü Yol sentezini kurdu.",
+      "calisma": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
     }
   ],
   "roadmaps": [
@@ -2319,6 +3105,21 @@
       "adimlar": [
         "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
         "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md",
+        "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      ]
+    },
+    {
+      "kod": "F",
+      "baslik": "Medeniyet Diplomasisi, 10 Havza ve Şûra Birliği",
+      "hedef_kitle": "Diplomatlar, stratejistler, uluslararası ilişkiler ve Avrasya–İslam dünyası araştırmacıları",
+      "ozet": "İsmail Gaspıralı'nın Avrasya uyanışından Aliya'nın Üçüncü Yoluna, 10 Havza ve 4 Halkalı Şûra diplomasisinden Siber-Uzay egemenliğine uzanan stratejik rota.",
+      "adimlar": [
+        "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
+        "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+        "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md",
+        "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+        "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
         "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
       ]
     }
@@ -2748,5 +3549,1838 @@
       "summary": "[Üç Tarz-ı Siyaset](../01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md) ve [Kronoloji ve Fikir Haritası](../04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md) üzerinden bir fikrî kavramın 19. yüzyıldan 21. yüzyıla geçirdiği anlam dönüşümünü karşıt tezlerle tarafsız biçimde haritalayan açık kaynak araştırma asistanı.",
       "acceptance_gate": "Her tarihsel kavram değişimi için en az 2 farklı dönem çalışmasından doğrulanabilir bağlantı göstermesi ve tek taraflı indirgemeci özet üretmemesi"
     }
-  ]
+  ],
+  "havzalar": [
+    {
+      "id": "mavi-anadolu",
+      "kanat": "mavi",
+      "kanat_adi": "Mavi Zırh",
+      "havza": "Anadolu & Trakya (Kilit Taşı)",
+      "ulkeler": "Türkiye (Anadolu & Trakya)",
+      "hafiza": "Boğazlar, savunma ve mühendislik ekosistemi, Selçuklu–Osmanlı–Cumhuriyet devlet tecrübesi",
+      "rol": "Mavi Zırh ile Yeşil Ruh'un kesişim noktası; teknoloji, diplomasi, Kâinat Okulu ve meşveret köprüsü"
+    },
+    {
+      "id": "mavi-kafkasya",
+      "kanat": "mavi",
+      "kanat_adi": "Mavi Zırh",
+      "havza": "Kafkasya",
+      "ulkeler": "Azerbaycan",
+      "hafiza": "Hazar geçişi, enerji ve Orta Koridor kapısı, köklü edebiyat ve devlet geleneği",
+      "rol": "Anadolu'yu Türkistan'a bağlayan stratejik enerji, veri ve lojistik boğazı"
+    },
+    {
+      "id": "mavi-turkistan",
+      "kanat": "mavi",
+      "kanat_adi": "Mavi Zırh",
+      "havza": "Türkistan",
+      "ulkeler": "Kazakistan, Özbekistan, Türkmenistan, Kırgızistan",
+      "hafiza": "Semerkand–Buhara–Yesi ilim mirası, Avrasya derinliği, enerji ve nadir element kaynakları",
+      "rol": "Stratejik üretim, uzay/uydu, nadir elementler, tarım ve yüksek teknoloji derinliği"
+    },
+    {
+      "id": "mavi-kuzey-dogu",
+      "kanat": "mavi",
+      "kanat_adi": "Mavi Zırh",
+      "havza": "Kuzey & Doğu Hafıza",
+      "ulkeler": "Kırım, İdil-Ural (Tataristan & Başkurdistan), Doğu Türkistan",
+      "hafiza": "İsmail Gaspıralı'nın 'Dilde, fikirde, işte birlik' mirası; Kaşgarlı Mahmud ve Kutadgu Bilig yurdu",
+      "rol": "Kültürel-dilbilimsel süreklilik, ilmî hafıza ve insan onuru temelli vicdan sorumluluğu"
+    },
+    {
+      "id": "yesil-balkanlar",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "havza": "Balkanlar / Rumeli",
+      "ulkeler": "Bosna-Hersek, Arnavutluk, Kosova, Sancak & Rumeli havzası",
+      "hafiza": "Avrupa'nın kalbinde çok kültürlü bir arada yaşama tecrübesi, Aliya İzzetbegoviç çizgisi ve vakıf estetiği",
+      "rol": "Avrupa ile medeniyet diyaloğu, hukuk ve estetik köprüsü"
+    },
+    {
+      "id": "yesil-magrip",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "havza": "Mağrip & Kuzey Afrika",
+      "ulkeler": "Fas, Cezayir, Tunus, Libya, Mısır",
+      "hafiza": "Cebelitarık–Süveyş deniz kapıları, Ezher–Kayrevan–Karaviyyin ilim merkezleri, güneş enerjisi ve genç nüfus",
+      "rol": "Akdeniz güvenliği, temiz enerji üretimi, klasik ilim ve deniz ticareti hattı"
+    },
+    {
+      "id": "yesil-sahel-dogu-afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "havza": "Sahel & Doğu Afrika",
+      "ulkeler": "Moritanya, Mali, Nijer, Çad, Sudan, Somali, Cibuti",
+      "hafiza": "Kızıldeniz–Babülmendep geçidi, geniş tarım alanları ve hızla büyüyen genç demografi",
+      "rol": "Sömürgecilik sonrası adil kalkınma, gıda güvenliği, sağlık ve eğitim ortaklığı"
+    },
+    {
+      "id": "yesil-kalbgah-horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "havza": "Kalbgâh & Horasan",
+      "ulkeler": "Suudi Arabistan, Filistin, Ürdün, Suriye, Lübnan, Irak, Körfez Ülkeleri, Yemen, İran, Afganistan",
+      "hafiza": "Haremeyn ve Kudüs'ün manevi merkeziyeti, enerji/sermaye birikimi, kadim felsefe ve medrese havzaları",
+      "rol": "Manevi birlik, katılım finansı sermayesi; mezhepçilik ve istibdadı aşan Şûra ve kardeşlik sınavı"
+    },
+    {
+      "id": "yesil-guney-asya",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "havza": "Güney Asya",
+      "ulkeler": "Pakistan, Bangladeş (Bengal)",
+      "hafiza": "400+ milyonluk dinamik nüfus; Pakistan'ın savunma/yazılım gücü, Bangladeş'in üretim ve deniz ticareti",
+      "rol": "Savunma–mühendislik ortaklığı, geniş yazılım/insan kaynağı ve Hint Okyanusu lojistiği"
+    },
+    {
+      "id": "yesil-nusantarya",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "havza": "Nusantarya (Güneydoğu Asya)",
+      "ulkeler": "Endonezya, Malezya, Brunei",
+      "hafiza": "Malakka Boğazı, Malezya'nın İslamî finans ve yarı iletken ekosistemi, Endonezya'nın demografik ve demokratik ağırlığı",
+      "rol": "Hint–Pasifik ticareti, küresel katılım finansı standartları ve yüksek teknoloji/çip ortaklığı"
+    }
+  ],
+  "sura_halkalari": [
+    {
+      "halka": 1,
+      "baslik": "İlim, Dil ve Eğitim Birliği",
+      "alt_baslik": "Bugünden Başlayabilen Çekirdek",
+      "ozet": "İbn Sina–Farabi–Biruni öğrenci ve akademisyen değişim ağları, denk diploma, Kâinat Okulu ortak araştırma enstitüleri ve çok dilli açık kaynak etik yapay zekâ veri külliyatı."
+    },
+    {
+      "halka": 2,
+      "baslik": "İktisat, Lojistik ve Adil Finans Birliği",
+      "alt_baslik": "Ortak Refah Zemini",
+      "ozet": "Millî paralarla ticaret ve faizsiz katılım finansı takas odası, Malakka–Hint Okyanusu–Kızıldeniz–Orta Koridor–Balkanlar kesintisiz ticaret hattı, ortak gıda/enerji/ilaç güvence fonları ve Dijital Vakıf modeli."
+    },
+    {
+      "halka": 3,
+      "baslik": "Teknoloji, Siber Kalkan ve Savunma Ortaklığı",
+      "alt_baslik": "Egemenlik Yığını",
+      "ozet": "Türkiye, Azerbaycan, Kazakistan, Özbekistan, Pakistan, Malezya ve Endonezya öncülüğünde ortak RISC-V/çip tasarımı, LEO uydu haberleşme ağı, ortak Siber Müdahale Merkezi (CERT) ve kill-switch bağımlılığı olmayan Sovereign Stack bulut altyapısı."
+    },
+    {
+      "halka": 4,
+      "baslik": "Siyasî Meşveret ve Kriz Çözüm Şûrası",
+      "alt_baslik": "Konfederatif Çatı",
+      "ozet": "Sınır, su ve mezhep ihtilaflarını kendi içinde çözen İslam Dünyası Tahkim ve Meşveret Divanı, ortak insani yardım/afet müdahale mekanizması ve hakiki İseviler ile adalet yanlısı tüm halklarla küresel barış diplomasisi."
+    }
+  ],
+  "knowledge_graph": {
+    "node_count": 34,
+    "edge_count": 329,
+    "nodes": [
+      {
+        "path": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md",
+        "mod": "01",
+        "title": "Gökalp Sosyolojisi ve Pozitivizm Çıkmazı",
+        "in_degree": 10,
+        "out_degree": 4,
+        "hub_score": 14
+      },
+      {
+        "path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "mod": "01",
+        "title": "İsmail Gaspıralı ve Avrasya Uyanış Hattı: Bahçesaray'dan Kızılelma'ya *\"Dilde, Fikirde, İşte Birlik\"*",
+        "in_degree": 4,
+        "out_degree": 10,
+        "hub_score": 14
+      },
+      {
+        "path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md",
+        "mod": "01",
+        "title": "Nursi-Akif Hattı: Materyalizme Karşı Direniş",
+        "in_degree": 11,
+        "out_degree": 4,
+        "hub_score": 15
+      },
+      {
+        "path": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md",
+        "mod": "01",
+        "title": "Tanzimat Aydını ve Yabancılaşma Sendromu",
+        "in_degree": 9,
+        "out_degree": 2,
+        "hub_score": 11
+      },
+      {
+        "path": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
+        "mod": "01",
+        "title": "Üç Tarz-ı Siyaset ve Fikir Akımları Çarpışması",
+        "in_degree": 9,
+        "out_degree": 6,
+        "hub_score": 15
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+        "mod": "02",
+        "title": "Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı",
+        "in_degree": 12,
+        "out_degree": 9,
+        "hub_score": 21
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+        "mod": "02",
+        "title": "Aliya İzzetbegoviç ve Doğu-Batı Arasında İslam: Üçüncü Yol ve Balkan–Anadolu Köprüsü",
+        "in_degree": 9,
+        "out_degree": 8,
+        "hub_score": 17
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
+        "mod": "02",
+        "title": "Arvasi ve Türk-İslam Ülküsü",
+        "in_degree": 11,
+        "out_degree": 9,
+        "hub_score": 20
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
+        "mod": "02",
+        "title": "Erol Güngör ve Kültürel Psikoloji",
+        "in_degree": 13,
+        "out_degree": 8,
+        "hub_score": 21
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "mod": "02",
+        "title": "Kemal Tahir: Kerim Devlet ve Yerlilik",
+        "in_degree": 13,
+        "out_degree": 11,
+        "hub_score": 24
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md",
+        "mod": "02",
+        "title": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü: 13. Yüzyıl Restorasyonundan Dijital Çağın Merhamet Mühendisliğine",
+        "in_degree": 4,
+        "out_degree": 8,
+        "hub_score": 12
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "mod": "02",
+        "title": "Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş",
+        "in_degree": 10,
+        "out_degree": 11,
+        "hub_score": 21
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
+        "mod": "02",
+        "title": "Nurettin Topçu: Anadolu İrfanı ve İsyan Ahlakı",
+        "in_degree": 12,
+        "out_degree": 8,
+        "hub_score": 20
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+        "mod": "02",
+        "title": "Yahya Kemal ve Tanpınar: Estetik, Şehir ve Hafıza",
+        "in_degree": 9,
+        "out_degree": 8,
+        "hub_score": 17
+      },
+      {
+        "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "mod": "03",
+        "title": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+        "in_degree": 5,
+        "out_degree": 11,
+        "hub_score": 16
+      },
+      {
+        "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md",
+        "mod": "03",
+        "title": "Dijital Çağda Kızılelma ve Akıncı Ruhu",
+        "in_degree": 10,
+        "out_degree": 3,
+        "hub_score": 13
+      },
+      {
+        "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md",
+        "mod": "03",
+        "title": "İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)",
+        "in_degree": 22,
+        "out_degree": 4,
+        "hub_score": 26
+      },
+      {
+        "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md",
+        "mod": "03",
+        "title": "Kâinat Okulu ve 21. Yüzyıl Eğitim Manifestosu",
+        "in_degree": 15,
+        "out_degree": 4,
+        "hub_score": 19
+      },
+      {
+        "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md",
+        "mod": "03",
+        "title": "Küresel Sermaye Karşısında Yeni Medeniyet Tasavvuru",
+        "in_degree": 9,
+        "out_degree": 4,
+        "hub_score": 13
+      },
+      {
+        "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+        "mod": "03",
+        "title": "Medeniyet Diplomasisi: Kudüs, Balkanlar ve Küresel Adalet",
+        "in_degree": 5,
+        "out_degree": 9,
+        "hub_score": 14
+      },
+      {
+        "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md",
+        "mod": "03",
+        "title": "Medeniyet İktisadı, Dijital Vakıf ve Adil Finans",
+        "in_degree": 15,
+        "out_degree": 2,
+        "hub_score": 17
+      },
+      {
+        "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
+        "mod": "03",
+        "title": "Siber Vatan, Uzay Ekosistemi ve Kuantum Egemenliği (2030–2080 Teknik Yol Haritası)",
+        "in_degree": 3,
+        "out_degree": 5,
+        "hub_score": 8
+      },
+      {
+        "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md",
+        "mod": "03",
+        "title": "Turgut Cansever ve 21. Yüzyılda Medeniyet Şehirciliği",
+        "in_degree": 12,
+        "out_degree": 2,
+        "hub_score": 14
+      },
+      {
+        "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md",
+        "mod": "03",
+        "title": "Yapay Zeka ve Meta-Mühendislik Ahlakı",
+        "in_degree": 15,
+        "out_degree": 3,
+        "hub_score": 18
+      },
+      {
+        "path": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "mod": "04",
+        "title": "Külliyattan Seçkin Alıntılar Antolojisi (150 Kaynak Metin ve Öz)",
+        "in_degree": 6,
+        "out_degree": 28,
+        "hub_score": 34
+      },
+      {
+        "path": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "mod": "04",
+        "title": "Kavramlar Sözlüğü",
+        "in_degree": 6,
+        "out_degree": 31,
+        "hub_score": 37
+      },
+      {
+        "path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "mod": "04",
+        "title": "Kronoloji ve Fikir Haritası (Klasik Köklerden 2080'e)",
+        "in_degree": 4,
+        "out_degree": 31,
+        "hub_score": 35
+      },
+      {
+        "path": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "mod": "04",
+        "title": "Okuma Yol Haritası ve Müfredat Rehberi",
+        "in_degree": 1,
+        "out_degree": 33,
+        "hub_score": 34
+      },
+      {
+        "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md",
+        "mod": "05",
+        "title": "Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü",
+        "in_degree": 11,
+        "out_degree": 5,
+        "hub_score": 16
+      },
+      {
+        "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md",
+        "mod": "05",
+        "title": "AI Hizalama ve Etik Denetim Çerçevesi",
+        "in_degree": 12,
+        "out_degree": 5,
+        "hub_score": 17
+      },
+      {
+        "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md",
+        "mod": "05",
+        "title": "Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü",
+        "in_degree": 4,
+        "out_degree": 5,
+        "hub_score": 9
+      },
+      {
+        "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md",
+        "mod": "05",
+        "title": "Egemenlik Yığını (Sovereign Stack) Mimarisi",
+        "in_degree": 14,
+        "out_degree": 5,
+        "hub_score": 19
+      },
+      {
+        "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "mod": "05",
+        "title": "Seminer ve Fikir Halkası El Kitabı (12 Haftalık Müfredat)",
+        "in_degree": 12,
+        "out_degree": 25,
+        "hub_score": 37
+      },
+      {
+        "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
+        "mod": "05",
+        "title": "Türkçe Veri Egemenliği ve Külliyat LLM Rehberi",
+        "in_degree": 12,
+        "out_degree": 8,
+        "hub_score": 20
+      }
+    ],
+    "edges": [
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md",
+        "target": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+        "target": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md"
+      },
+      {
+        "source": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md",
+        "target": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "01-Fay-Hatti-ve-Kriz/Uc-Tarz-i-Siyaset-ve-Fikir-Akimlari-Carpismasi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
+        "target": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
+        "target": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+      },
+      {
+        "source": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md"
+      }
+    ],
+    "module_matrix": {
+      "01": {
+        "01": 10,
+        "02": 6,
+        "03": 8,
+        "04": 0,
+        "05": 2
+      },
+      "02": {
+        "01": 9,
+        "02": 37,
+        "03": 17,
+        "04": 2,
+        "05": 15
+      },
+      "03": {
+        "01": 0,
+        "02": 4,
+        "03": 33,
+        "04": 1,
+        "05": 9
+      },
+      "04": {
+        "01": 20,
+        "02": 36,
+        "03": 37,
+        "04": 9,
+        "05": 21
+      },
+      "05": {
+        "01": 4,
+        "02": 10,
+        "03": 16,
+        "04": 5,
+        "05": 18
+      }
+    },
+    "top_hubs": [
+      {
+        "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
+        "mod": "05",
+        "title": "Seminer ve Fikir Halkası El Kitabı (12 Haftalık Müfredat)",
+        "in_degree": 12,
+        "out_degree": 25,
+        "hub_score": 37
+      },
+      {
+        "path": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
+        "mod": "04",
+        "title": "Kavramlar Sözlüğü",
+        "in_degree": 6,
+        "out_degree": 31,
+        "hub_score": 37
+      },
+      {
+        "path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md",
+        "mod": "04",
+        "title": "Kronoloji ve Fikir Haritası (Klasik Köklerden 2080'e)",
+        "in_degree": 4,
+        "out_degree": 31,
+        "hub_score": 35
+      },
+      {
+        "path": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "mod": "04",
+        "title": "Külliyattan Seçkin Alıntılar Antolojisi (150 Kaynak Metin ve Öz)",
+        "in_degree": 6,
+        "out_degree": 28,
+        "hub_score": 34
+      },
+      {
+        "path": "04-Referans-ve-Kulliyat/Okuma-Yol-Haritasi.md",
+        "mod": "04",
+        "title": "Okuma Yol Haritası ve Müfredat Rehberi",
+        "in_degree": 1,
+        "out_degree": 33,
+        "hub_score": 34
+      },
+      {
+        "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md",
+        "mod": "03",
+        "title": "İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)",
+        "in_degree": 22,
+        "out_degree": 4,
+        "hub_score": 26
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md",
+        "mod": "02",
+        "title": "Kemal Tahir: Kerim Devlet ve Yerlilik",
+        "in_degree": 13,
+        "out_degree": 11,
+        "hub_score": 24
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
+        "mod": "02",
+        "title": "Erol Güngör ve Kültürel Psikoloji",
+        "in_degree": 13,
+        "out_degree": 8,
+        "hub_score": 21
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
+        "mod": "02",
+        "title": "Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı",
+        "in_degree": 12,
+        "out_degree": 9,
+        "hub_score": 21
+      },
+      {
+        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md",
+        "mod": "02",
+        "title": "Necip Fazıl ve Sezai Karakoç: Büyük Doğu ve Diriliş",
+        "in_degree": 10,
+        "out_degree": 11,
+        "hub_score": 21
+      }
+    ]
+  }
 }
