@@ -724,3 +724,13 @@ Bu depo açık bir fikir ve mühendislik meşvereti alanıdır. Katkı sunarken 
 [🌐 Canlı Portalı Keşfet](https://anadolu-mefkuresi.netlify.app) · [📜 150 Alıntı Antolojisi](04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md) · [📖 130 Kavram Sözlüğü](04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md) · [🛠️ Uygulama Atölyesi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [⬆️ Başa Dön](#anadolu-mefkuresi-ve-medeniyet-restorasyonu)
 
 </div>
+
+---
+
+<!-- ARAT-DYNAMICS-BRAND -->
+<div align="center">
+<img src="./assets/arat-dynamics-footer.svg" width="100%" alt="Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu — Arat Dynamics" />
+<br/>
+<sub><a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · Building What Comes Next · <a href="#readme">↑ Başa Dön</a></sub>
+</div>
+<!-- /ARAT-DYNAMICS-BRAND -->
